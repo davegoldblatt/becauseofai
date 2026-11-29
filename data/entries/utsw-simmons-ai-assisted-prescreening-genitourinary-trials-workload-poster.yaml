@@ -71,3 +71,24 @@ receipts:
     quote: Across four studies, AI-assisted prescreening reduced the number of patients requiring manual
     locator: Results, first paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 829ae5c59f551827ee538599d3604357e4e127520149206869bc94c798590b84
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: pass
+  record: utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster/2026-11-29.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The evaluation's calendar dates cannot be established from the unspecified six-month duration.).
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."

@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster",
+  "date": "2026-11-29",
+  "as_of": "2026-11-29",
+  "entry_sha256": "829ae5c59f551827ee538599d3604357e4e127520149206869bc94c798590b84",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.aaci-cancer.org/Files/Admin/CRI/2026/88-Poster-Real-World-Evaluation-AI-Assisted.pdf?d=2026611161955",
+      "ok": true,
+      "method": "pdf",
+      "fetched_at": "2026-11-29T18:22:47.857Z",
+      "final_url": "https://www.aaci-cancer.org/Files/Admin/CRI/2026/88-Poster-Real-World-Evaluation-AI-Assisted.pdf?d=2026611161955",
+      "sha256": "fc04bf2d74574cbd0959d47c52c8c6e2c25982dace7767fb0e4e2f1454082a58",
+      "chars": 16768,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "decreasing manual prescreening workload by 74–97% and cumulative prescreening",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "decreasing manual prescreening workload by 74–97% and cumulative prescreening",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "decreasing manual prescreening workload by 74–97% and cumulative prescreening",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "decreasing manual prescreening workload by 74–97% and cumulative prescreening",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Across four studies, AI-assisted prescreening reduced the number of patients requiring manual",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-29",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The comparison evaluates AI-assisted prescreening against manual prescreening for the same trials, with no separate non-AI intervention described.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the poster describes six months without calendar dates, and its 2025 background enrollment figure does not date the evaluation."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry discloses institutional self-evaluation, but the poster identifies no vendor funding, employment, equity, patent, or licence."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The evaluation's calendar dates cannot be established from the unspecified six-month duration."
+      },
+      "summary": "The poster supports a 74–97% reduction in manual prescreening workload across four trials in an actual clinical workflow. It supplies no calendar dates for the evaluation and does not establish improved enrollment or patient outcomes."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13673,
+      "output": 744,
+      "total": 14417,
+      "cached": 0,
+      "reasoning": 268
+    },
+    "duration_ms": 17753
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The poster supports a 74–97% reduction in manual prescreening workload across four trials in an actual clinical workflow. It supplies no calendar dates for the evaluation and does not establish improved enrollment or patient outcomes.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.",
+      "Not dated yet (The evaluation's calendar dates cannot be established from the unspecified six-month duration.).",
+      "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "isolated"
+      }
+    ]
+  }
+}

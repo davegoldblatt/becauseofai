@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification",
+  "date": "2026-11-29",
+  "as_of": "2026-11-29",
+  "entry_sha256": "bab3b627261f99b154431b8054864bcc39f67cd6c61efcdf974768b6cbefd6ae",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://ascopost.com/issues/may-10-2026/llm-tool-significantly-reduces-participant-screening-burdens-improves-enrollment-for-phase-iii-trial-in-polycythemia-vera/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-11-29T18:22:09.383Z",
+      "final_url": "https://ascopost.com/articles/2026/05-may/llm-tool-significantly-reduces-participant-screening-burdens-improves-enrollment-for-phase-iii-trial-in-polycythemia-vera/",
+      "sha256": "eb4fbbf4b88815c3607357253d34cea1d41ad3229c5a0b996be0616e911f2905",
+      "chars": 9217,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The system identified 22 patients who fit the inclusion criteria.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "clinical staff members prescreened nine patients, enrolled four patients, and treated three patients within 12 months",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The system identified 22 patients who fit the inclusion criteria.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The system identified 22 patients who fit the inclusion criteria.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Synapsis AI achieved a sevenfold increase in candidate identification",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In total, the system identified 50 patients before the trial was closed.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "clinical staff members prescreened nine patients, enrolled four patients, and treated three patients within 12 months",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "904 of these patients were identified as being diagnosed with polycythemia vera.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-29",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The reported comparison is AI prescreening with staff verification versus conventional staff prescreening, with no additional intervention package described.",
+      "achieved_dates": {
+        "from": "not-found",
+        "conflicting": false,
+        "note": "One week and 12 months are durations without calendar anchors; the publication and poster presentation dates do not establish when screening occurred."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Pharmaceutical funding and consulting are disclosed in both texts, but no AI vendor funding, employment, equity, patent, licence, or vendor-run evaluation is established."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the screening results have no established calendar dates."
+      },
+      "summary": "The complete news article supports the reported screening counts and conventional-staff comparison, based on investigators' operational account. It provides no achieved calendar dates or count of patients enrolled through AI screening."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14220,
+      "output": 699,
+      "total": 14919,
+      "cached": 0,
+      "reasoning": 210
+    },
+    "duration_ms": 17571
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The complete news article supports the reported screening counts and conventional-staff comparison, based on investigators' operational account. It provides no achieved calendar dates or count of patients enrolled through AI screening.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a news, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because the screening results have no established calendar dates.).",
+      "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "isolated"
+      }
+    ]
+  }
+}

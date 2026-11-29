@@ -83,3 +83,24 @@ receipts:
     quote: 904 of these patients were identified as being diagnosed with polycythemia vera.
     locator: Results, second paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: bab3b627261f99b154431b8054864bcc39f67cd6c61efcdf974768b6cbefd6ae
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: pass
+  record: cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification/2026-11-29.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the screening results have no established calendar dates.).
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."

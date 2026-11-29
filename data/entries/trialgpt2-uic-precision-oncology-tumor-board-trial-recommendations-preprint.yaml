@@ -81,3 +81,22 @@ receipts:
     quote: 27 POTB cases reviewed from February through July
     locator: Results, prospective precision oncology review, case level
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 90e05cc31d6657a2b755218bbf1503c0eb16158e6c0eaa30d947879f09c868a8
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: pass
+  record: trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint/2026-11-29.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
