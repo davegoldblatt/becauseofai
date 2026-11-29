@@ -90,3 +90,24 @@ receipts:
     quote: We conducted a prospective, cluster randomized trial between December 13, 2024, and July 8, 2025
     locator: Methods, Study Design and Setting
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 07dbc8bcef581a56de667ada1479406954c62b8d1ba63cf05038efd9548a7290
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians/2026-11-29.json
+held:
+  reason: grade-split
+  since: 2026-11-29
+  detail: "evidence: drafter B, verifier could not grade."
+  record: ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians/2026-11-29.json

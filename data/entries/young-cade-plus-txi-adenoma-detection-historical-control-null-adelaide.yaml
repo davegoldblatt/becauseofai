@@ -84,3 +84,13 @@ receipts:
     quote: 100 patients in the TXI and CADe group and 163 patients in the historical control group
     locator: Results, paragraph 1
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 46579689d8a7a708d123e94a2f0cd19b0ab2feb81496f91d7ad036a8e0117c47
+held:
+  reason: ungrounded
+  since: 2026-11-29
+  detail: "headline: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  record: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29.json
