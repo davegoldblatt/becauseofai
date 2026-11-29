@@ -1,0 +1,94 @@
+id: utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster
+section: because
+rank: 166
+headline: >-
+  Because UT Southwestern's genitourinary cancer research office pre-screened patients with an AI pipeline built into Epic,
+  manual chart-review workload fell by 74–97% across four trials.
+impact: "74–97% less manual prescreening workload"
+impact_number: "74–97%"
+impact_label: "less manual chart-review prescreening workload across four cancer trials with AI-assisted prescreening"
+summary: >-
+  A conference poster from the Simmons Comprehensive Cancer Center compared AI-assisted prescreening with manual chart
+  review in four ongoing cancer trials over six months and reported that staff needed to review far fewer patients.
+caveat: >-
+  A conference poster by the centre's own staff; it measures staff workload and screening accuracy, not how many more
+  patients enrolled, and gives no calendar dates for the six months.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Manual chart-review prescreening by trained research staff versus AI-assisted prescreening integrated into Epic, for the same trials"
+effect:
+  relative: "manual prescreening workload fell by 74–97%"
+  absolute: null
+reach: "Patients on provider schedules prescreened for four genitourinary cancer trials at the Simmons Comprehensive Cancer Center"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-06-11
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "Real-World Evaluation of AI-Assisted vs Manual Prescreening for Clinical Trial Eligibility (AACI CRI 2026 poster 88)"
+    url: https://www.aaci-cancer.org/Files/Admin/CRI/2026/88-Poster-Real-World-Evaluation-AI-Assisted.pdf?d=2026611161955
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a poster by the cancer centre's own research staff reporting on its own AI prescreening workflow; the
+  poster does not name the vendor or funder. It is not peer reviewed and has no independent audit.
+what_would_change: "A peer-reviewed report with dates, and enrolment and time-to-accrual outcomes with and without the tool."
+notes: >-
+  verify: the poster gives six months and four studies but no calendar dates, so achieved dates and the window grade are
+  left empty.
+  verify: the published date 2026-06-11 is taken from the stamp in the poster file URL, not from text in the poster.
+  verify: per-patient review time fell significantly in two studies (49.8% and 64.0%) and not in the other two; the 74–97% figure is the reduction in
+  workload from fewer patients needing manual review.
+related: []
+history:
+  - date: 2026-11-29
+    note: "Added by the backfill run."
+rationale: Bundled because the AI pipeline flagged patients and staff still verified every criterion, and the comparison is manual chart review on the same trials rather than an arm differing only by AI.
+receipts:
+  - field: headline
+    quote: decreasing manual prescreening workload by 74–97% and cumulative prescreening
+    locator: Results, first paragraph
+    source: 0
+  - field: impact
+    quote: decreasing manual prescreening workload by 74–97% and cumulative prescreening
+    locator: Results, first paragraph
+    source: 0
+  - field: impact_number
+    quote: decreasing manual prescreening workload by 74–97% and cumulative prescreening
+    locator: Results, first paragraph
+    source: 0
+  - field: effect.relative
+    quote: decreasing manual prescreening workload by 74–97% and cumulative prescreening
+    locator: Results, first paragraph
+    source: 0
+  - field: reach
+    quote: Across four studies, AI-assisted prescreening reduced the number of patients requiring manual
+    locator: Results, first paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 829ae5c59f551827ee538599d3604357e4e127520149206869bc94c798590b84
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: pass
+  record: utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster/2026-11-29.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The evaluation's calendar dates cannot be established from the unspecified six-month duration.).
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."

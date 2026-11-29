@@ -1,0 +1,106 @@
+id: cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification
+section: because
+rank: 167
+headline: >-
+  Because Cleveland Clinic ran Synapsis AI over its records for a phase 3 polycythemia vera trial, it found 22 eligible
+  patients within a week, against nine prescreened by clinic staff over 12 months.
+impact: "22 eligible patients found in one week"
+impact_number: "22"
+impact_label: "eligible polycythemia vera trial candidates found by AI within one week, all confirmed by staff; staff had prescreened nine in 12 months"
+summary: >-
+  For the givinostat versus hydroxyurea phase 3 trial, Cleveland Clinic investigators used the Synapsis AI language-model
+  system to screen 904 polycythemia vera patients, and reported a sevenfold increase in candidate identification.
+caveat: >-
+  A trade-press interview about a conference poster, with no calendar dates; the candidates were confirmed eligible by
+  research staff but the report does not say how many of them were enrolled.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Patients prescreened and enrolled by clinical staff using traditional methods within 12 months versus eligible patients identified by Synapsis AI with staff verification"
+effect:
+  relative: "a sevenfold increase in candidate identification"
+  absolute: "the system identified 22 eligible patients in a week and 50 before the trial closed; staff using traditional methods prescreened nine, enrolled four and treated three within 12 months"
+reach: "904 polycythemia vera patients in the Cleveland Clinic health system assessed against the trial's criteria"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-10
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "The ASCO Post: LLM Tool Significantly Reduces Participant Screening Burdens, Improves Enrollment for Phase III Trial in Polycythemia Vera (10 May 2026)"
+    url: https://ascopost.com/issues/may-10-2026/llm-tool-significantly-reduces-participant-screening-burdens-improves-enrollment-for-phase-iii-trial-in-polycythemia-vera/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a trade-press interview with a Cleveland Clinic investigator about the health system's own use of Dyania
+  Health's Synapsis AI, presented as an ASH 2025 poster; the investigator reports consulting and research funding from
+  several pharmaceutical companies. No independent audit.
+what_would_change: "The ASH abstract or a paper with dates and the number of patients enrolled through the tool, compared with the same site before the tool."
+notes: >-
+  verify: the article gives no calendar dates for the screening, so achieved dates and the window grade are left empty.
+  verify: the article says the comparison with traditional methods covered 12 months; it is not stated whether it is the same site and period.
+  verify: the introduction says AI led to more patients being enrolled, but the results give enrolment only for the traditional method.
+related:
+  - cleveland-clinic-synapsis-ai-attr-cm-trial-enrollment
+history:
+  - date: 2026-11-29
+    note: "Added by the backfill run."
+rationale: Bundled because the AI was used together with research-staff verification, and the comparison is the same trial's traditional prescreening rather than an arm differing only by AI.
+receipts:
+  - field: headline
+    quote: The system identified 22 patients who fit the inclusion criteria.
+    locator: Results, third paragraph
+    source: 0
+  - field: headline
+    quote: clinical staff members prescreened nine patients, enrolled four patients, and treated three patients within 12 months
+    locator: Results, fifth paragraph
+    source: 0
+  - field: impact
+    quote: The system identified 22 patients who fit the inclusion criteria.
+    locator: Results, third paragraph
+    source: 0
+  - field: impact_number
+    quote: The system identified 22 patients who fit the inclusion criteria.
+    locator: Results, third paragraph
+    source: 0
+  - field: effect.relative
+    quote: Synapsis AI achieved a sevenfold increase in candidate identification
+    locator: Results, sixth paragraph
+    source: 0
+  - field: effect.absolute
+    quote: In total, the system identified 50 patients before the trial was closed.
+    locator: Results, third paragraph
+    source: 0
+  - field: effect.absolute
+    quote: clinical staff members prescreened nine patients, enrolled four patients, and treated three patients within 12 months
+    locator: Results, fifth paragraph
+    source: 0
+  - field: reach
+    quote: 904 of these patients were identified as being diagnosed with polycythemia vera.
+    locator: Results, second paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: bab3b627261f99b154431b8054864bcc39f67cd6c61efcdf974768b6cbefd6ae
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: pass
+  record: cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification/2026-11-29.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the screening results have no established calendar dates.).
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
