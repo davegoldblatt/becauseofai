@@ -515,3 +515,15 @@ Candidates: 170 over 2026-11-26 to 2026-11-28, 11 flagged randomized, 16 announc
 ### Alerts
 
 - `jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment`: Crossref reports a new version (10.12688/f1000research.183558.2, dated 2026-09-17). Check whether the numbers changed.
+
+## 2026-11-29 (daily scout)
+
+Candidates: 103 over 2026-11-27 to 2026-11-29, 8 flagged randomized, 12 announcements, 0 alerts, 91 source errors (mostly Crossref 429s). No entries drafted.
+
+- Houston Methodist / HDAI predictive follow-up for high-risk Medicare surgical patients (already logged 2026-11-23, [MedPage Today](https://www.medpagetoday.com/hospitalbasedmedicine/generalhospitalpractice/124037)): checked the organisations' own pages. The [2024 press release](https://www.prnewswire.com/news-releases/follow-up-visits-can-significantly-reduce-post-discharge-mortality-and-readmissions-for-highest-risk-patients-302292909.html) has no figures; the HDAI [acute care page](https://www.hda-institute.com/solutions/acute-care/) gives a generic "12% reduction in readmission rate" and the 59th to 7th ranking with no dates or method; the HDAI news page returned 403. The 35% and 18% O/E figures exist only in the news report, so not draftable. Missing: the conference slides or an HDAI/Houston Methodist page carrying the O/E ratios and dates.
+- Hypertension Research AI vs case manager 7-2-2 RCT ([doi](https://doi.org/10.1038/s41440-026-02876-2)): already noted 2026-11-28.
+- Skipped: AEA registrations (in development or ongoing), MASLD protocol, EDITH trial start (protocol), JAMA ECG ATTR-CM (diagnostic validation), model development and validation papers, reviews, opinion, Nature news, NBER theory papers, school-policy and layoff news.
+
+### Alerts
+
+None.
