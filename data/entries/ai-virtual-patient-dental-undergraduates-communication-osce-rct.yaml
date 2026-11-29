@@ -1,0 +1,66 @@
+id: ai-virtual-patient-dental-undergraduates-communication-osce-rct
+section: because
+rank: 161
+headline: >-
+  Because of AI, fourth-year dental students who practised patient interviews on an AI virtual-patient system
+  scored higher on an OSCE of inquiry completeness than students who practised with peer role-play, in a
+  randomized trial of 60 students.
+impact: "Higher OSCE inquiry score (RCT)"
+impact_number: "86.4 vs 73.8"
+impact_label: "OSCE inquiry-completeness score, AI virtual patient vs peer role-play"
+summary: >-
+  Dental undergraduates were randomly assigned to eight weeks of self-directed practice with an AI virtual
+  patient or to peer role-play, and inquiry completeness on a clinical examination was compared after training.
+caveat: >-
+  Only the abstract could be read; the outcomes are student examination scores and self-reports, not patient
+  outcomes, and the AI arm combined practice with automated feedback.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "AI virtual-patient system with automated feedback (self-directed inquiry training) vs traditional peer role-play training"
+effect:
+  relative: null
+  absolute: "OSCE inquiry completeness 86.4 ± 5.2 vs. 73.8 ± 6.1 (intervention vs control)"
+reach: "60 fourth-year dental students"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-06-08
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "AI-based virtual patient training for clinical communication skills in dental undergraduates: A randomized controlled mixed methods study (Medical Teacher), abstract via Europe PMC"
+    url: https://doi.org/10.1080/0142159X.2026.2681199
+    type: primary
+conflicts: "No conflicts could be checked: only the abstract was read, and the authors appear to evaluate a system used in their own teaching programme."
+what_would_change: null
+notes: >-
+  verify: only the abstract was read; trial registration is not stated in it, so evidence is B rather than A.
+  verify: the abstract gives no calendar period for the training or the examinations, so achieved dates are empty and the window is not graded.
+  verify: the abstract's p-values were not legible in the text the reader printed, so none are quoted.
+  verify: the outcomes are OSCE scores and self-reported empathy and motivation; no patient outcomes were measured.
+related: []
+history:
+  - date: 2026-11-29
+    note: Added by the backfill run.
+rationale: Students were randomized to AI virtual-patient practice with automated feedback or to peer role-play, so the comparison tests the whole training package against the usual method and attribution is bundled.
+receipts:
+  - field: impact_number
+    quote: 86.4 ± 5.2 vs. 73.8 ± 6.1
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 86.4 ± 5.2 vs. 73.8 ± 6.1
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A prospective, single-blind, randomized controlled trial was conducted with 60 fourth-year dental students
+    locator: Abstract, Methods
+    source: 0
+  - field: headline
+    quote: A prospective, single-blind, randomized controlled trial was conducted with 60 fourth-year dental students
+    locator: Abstract, Methods
+    source: 0
