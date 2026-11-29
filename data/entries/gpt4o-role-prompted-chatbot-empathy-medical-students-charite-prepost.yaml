@@ -47,26 +47,47 @@ history:
 rationale: The only comparison is each student's own rating before and after one chatbot conversation with AI feedback, so the chatbot and feedback together are tested without a control and attribution is bundled.
 receipts:
   - field: impact_number
-    quote: "mean difference of 0.94 (SD 1.64; 95% CI 0.69-1.20; Cohen d =0.58)"
+    quote: mean difference of 0.94 (SD 1.64; 95% CI 0.69-1.20; Cohen d =0.58)
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "from 5.89 (95% CI 5.55-6.23; scale 0-10) before the conversation to 6.83 (95% CI 6.55-7.12) after the conversation"
+    quote: from 5.89 (95% CI 5.55-6.23; scale 0-10) before the conversation to 6.83 (95% CI 6.55-7.12) after the conversation
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "improves PCC in 162 medical students after a single conversation"
+    quote: improves PCC in 162 medical students after a single conversation
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "improves PCC in 162 medical students after a single conversation"
+    quote: improves PCC in 162 medical students after a single conversation
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "enabling participation between June 17, 2025, and September 14, 2025"
+    quote: enabling participation between June 17, 2025, and September 14, 2025
     locator: Methods, Sampling Method and Recruitment Strategies
     source: 0
   - field: dates.achieved_end
-    quote: "enabling participation between June 17, 2025, and September 14, 2025"
+    quote: enabling participation between June 17, 2025, and September 14, 2025
     locator: Methods, Sampling Method and Recruitment Strategies
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 5d3fb6394f433c41f4194985dc413f79c27df1369ac62937992d465e2b00dc28
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost/2026-11-29.json
+held:
+  reason: grade-split
+  since: 2026-11-29
+  detail: "evidence: drafter D, verifier could not grade."
+  record: gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost/2026-11-29.json

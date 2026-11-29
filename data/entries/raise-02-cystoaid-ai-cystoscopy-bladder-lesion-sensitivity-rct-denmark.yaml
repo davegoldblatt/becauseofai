@@ -50,26 +50,47 @@ history:
 rationale: The same patients were examined by white light and then with the AI overlay, so the comparison adds the AI as a second look to standard cystoscopy and attribution is bundled.
 receipts:
   - field: impact_number
-    quote: "Sensitivity was 96.2% (95% CI 87.0–99.5) for CystoAID and 88.7% (95% CI 77.0–95.7) for WLC (difference 7.5%; 95% CI −2.7 to 17.8)"
+    quote: Sensitivity was 96.2% (95% CI 87.0–99.5) for CystoAID and 88.7% (95% CI 77.0–95.7) for WLC (difference 7.5%; 95% CI −2.7 to 17.8)
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "Sensitivity was 96.2% (95% CI 87.0–99.5) for CystoAID and 88.7% (95% CI 77.0–95.7) for WLC (difference 7.5%; 95% CI −2.7 to 17.8)"
+    quote: Sensitivity was 96.2% (95% CI 87.0–99.5) for CystoAID and 88.7% (95% CI 77.0–95.7) for WLC (difference 7.5%; 95% CI −2.7 to 17.8)
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "included 64 patients undergoing transurethral resection of bladder tumor or laser fulguration"
+    quote: included 64 patients undergoing transurethral resection of bladder tumor or laser fulguration
     locator: Abstract, Methods
     source: 0
   - field: headline
-    quote: "included 64 patients undergoing transurethral resection of bladder tumor or laser fulguration"
+    quote: included 64 patients undergoing transurethral resection of bladder tumor or laser fulguration
     locator: Abstract, Methods
     source: 0
   - field: dates.achieved_start
-    quote: "conducted between November 2024 and September 2025"
+    quote: conducted between November 2024 and September 2025
     locator: Methods, 2.1 Study Design
     source: 0
   - field: dates.achieved_end
-    quote: "conducted between November 2024 and September 2025"
+    quote: conducted between November 2024 and September 2025
     locator: Methods, 2.1 Study Design
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 6266a7349f4b59dd80e8cedef4f2282b4fb1ed7bce61a120ce7c169d53531d61
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark/2026-11-29.json
+held:
+  reason: grade-split
+  since: 2026-11-29
+  detail: "evidence: drafter B, verifier could not grade."
+  record: raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark/2026-11-29.json

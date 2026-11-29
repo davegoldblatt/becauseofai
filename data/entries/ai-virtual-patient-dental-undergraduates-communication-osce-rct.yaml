@@ -64,3 +64,24 @@ receipts:
     quote: A prospective, single-blind, randomized controlled trial was conducted with 60 fourth-year dental students
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: cba4d94b6ee9a8c9bd8c056875e0fede98e10eac37ed5bc66d928374b4d97ef9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: ai-virtual-patient-dental-undergraduates-communication-osce-rct/2026-11-29.json
+held:
+  reason: grade-split
+  since: 2026-11-29
+  detail: "evidence: drafter B, verifier could not grade."
+  record: ai-virtual-patient-dental-undergraduates-communication-osce-rct/2026-11-29.json
