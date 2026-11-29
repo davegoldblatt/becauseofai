@@ -46,6 +46,8 @@ related: [eagle-cadde-colonoscopy-rct, cadly2-cad-eye-lynch-syndrome-surveillanc
 history:
   - date: 2026-11-29
     note: "Added by the backfill run."
+  - date: 2026-11-29
+    note: "Corrected: replaced the headline and reach receipts with the abstract's sentence giving 100 and 163 patients; the Results sentence joins the number to a dash and could not be matched. No value changed."
 rationale: Patients at the same centres and with the same endoscopists were compared with and without the CADe aid on top of identical imaging, though the controls are historical rather than concurrent.
 receipts:
   - field: headline
@@ -53,8 +55,8 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: 100 patients in the TXI and CADe group and 163 patients in the historical control group
-    locator: Results, paragraph 1
+    quote: "263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group"
+    locator: Abstract, Results
     source: 0
   - field: impact
     quote: number of adenomas per colonoscopy (mean 1.71 in both groups
@@ -81,8 +83,8 @@ receipts:
     locator: Results, paragraph 1
     source: 0
   - field: reach
-    quote: 100 patients in the TXI and CADe group and 163 patients in the historical control group
-    locator: Results, paragraph 1
+    quote: "263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group"
+    locator: Abstract, Results
     source: 0
 drafted:
   vendor: anthropic

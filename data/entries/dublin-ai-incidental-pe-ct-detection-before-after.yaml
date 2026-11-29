@@ -13,7 +13,8 @@ summary: >-
   for other reasons.
 caveat: >-
   Retrospective before-and-after comparison at one hospital with no concurrent control; the AI analysed only 78.7% of
-  eligible scans and had modest sensitivity, and the abstract does not say how many extra cases changed management.
+  eligible scans and had modest sensitivity. Management changed in 40 of 52 incidental PE cases across both periods,
+  and whether extra incidental emboli, mostly segmental, need treatment is unsettled.
 domain: medicine
 ai_type: classic-ml
 grades:
@@ -23,24 +24,25 @@ grades:
 comparison: "Incidental PE reporting rate on non-CTPA contrast CT, September to December 2022 (before AI) vs September to December 2023 (after AI), same hospital"
 effect:
   relative: null
-  absolute: "Incidental PE detection rate rose from 0.35% to 0.63% (P = .0389); segmental incidental PE rose from 0.08% to 0.42%"
+  absolute: "Incidental PE reported in 17 of 4,888 eligible studies (0.35%) before vs 35 of 5,523 (0.63%) after; segmental incidental PE 4 vs 23 (0.08% vs 0.42%)"
 reach: "11 690 contrast-enhanced CT studies, 10 411 of them eligible non-CTPA studies, at one tertiary care hospital"
 dates:
   achieved_start: 2023-09-01
   achieved_end: 2023-12-31
   published: 2026-12-01
   added: 2026-11-19
-  updated: 2026-11-22
+  updated: 2026-11-29
 sources:
-  - title: "Incidental pulmonary embolism detection on routine contrast-enhanced computed tomography before and after deployment of a commercial artificial intelligence tool: a real-world evaluation (British Journal of Radiology, abstract via Europe PMC)"
+  - title: "Incidental pulmonary embolism detection on routine contrast-enhanced computed tomography before and after deployment of a commercial artificial intelligence tool: a real-world evaluation (British Journal of Radiology, full text via Europe PMC, PMC13778334)"
     url: https://doi.org/10.1093/bjr/tqag222
     doi: 10.1093/bjr/tqag222
     type: primary
-conflicts: "none found; only the abstract could be read, so funding and author ties to the vendor were not seen."
+conflicts: "No funding. One author (F.N.A.) reports payments from Boston Scientific, Actelion, Bayer, Sanofi and Daiichi-Sankyo, paid to the institution or university; no author declares ties to Aidoc, the tool's maker."
 what_would_change: null
 notes: >-
-  verify: only the abstract was readable; the dates and numbers are taken from it.
-  verify: the abstract does not name the commercial tool or say whether the hospital or the vendor funded the evaluation.
+  The full text (Europe PMC) was read on 2026-11-29: the tool is Aidoc, integrated in February 2023; the authors
+  received no funding. A series-selection fault left 21.3% of eligible non-CTPA studies unanalysed until near the end
+  of the post-AI period.
   verify: the publication date 2026-12-01 is the journal issue date; the Europe PMC record shows online publication earlier.
 related: []
 history:
@@ -48,23 +50,25 @@ history:
     note: Added by the backfill run.
   - date: 2026-11-22
     note: "Corrected: added the missing headline receipt (the 0.35% to 0.63% rate, the abstract's Results, the quote the gate already found for impact_number); no value changed."
+  - date: 2026-11-29
+    note: "Corrected: the full text is now readable (Europe PMC). Stated the one author's industry payments the verifier found, named the tool (Aidoc), replaced effect.absolute with the counts behind the rates (17 of 4,888 vs 35 of 5,523; segmental 4 vs 23) with new receipts, moved the headline and impact_number receipts to the same Results sentence, and updated the caveat with the 40 of 52 management changes. Rates and dates unchanged."
 rationale: The same hospital's incidental PE reporting rate was compared across the same months before and after the AI tool was introduced, so the only planned change was the AI tool, though without a concurrent control.
 receipts:
   - field: headline
-    quote: iPE detection rate increased from 0.35% to 0.63% (P = .0389) following AI implementation
-    locator: Abstract, Results
+    quote: the rate of iPE increased significantly from 0.35% (17/4888 studies) in the pre-AI period to 0.63% (35/5523 studies)
+    locator: Results, iPE detection rates
     source: 0
   - field: impact_number
-    quote: iPE detection rate increased from 0.35% to 0.63% (P = .0389) following AI implementation
-    locator: Abstract, Results
+    quote: the rate of iPE increased significantly from 0.35% (17/4888 studies) in the pre-AI period to 0.63% (35/5523 studies)
+    locator: Results, iPE detection rates
     source: 0
   - field: effect.absolute
-    quote: iPE detection rate increased from 0.35% to 0.63% (P = .0389) following AI implementation
-    locator: Abstract, Results
+    quote: the rate of iPE increased significantly from 0.35% (17/4888 studies) in the pre-AI period to 0.63% (35/5523 studies)
+    locator: Results, iPE detection rates
     source: 0
   - field: effect.absolute
-    quote: The segmental iPE detection rate increased significantly (0.08% vs 0.42%
-    locator: Abstract, Results
+    quote: detection of segmental iPE increased significantly from 0.08% (4/4888) to 0.42% (23/5523
+    locator: Results, anatomical location
     source: 0
   - field: reach
     quote: A total of 11 690 contrast-enhanced CT studies were analyzed, 10 411 of which were eligible non-computed tomography pulmonary angiography

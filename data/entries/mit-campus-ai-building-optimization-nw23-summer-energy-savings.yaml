@@ -31,7 +31,7 @@ dates:
   achieved_end: null
   published: 2026-03-12
   added: 2026-11-25
-  updated: 2026-11-25
+  updated: 2026-11-29
 sources:
   - title: "MIT Office of Sustainability: AI to Reduce Building Energy Use: Pilot Program Update and Next Steps (12 March 2026)"
     url: https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps
@@ -49,8 +49,14 @@ notes: >-
 history:
   - date: 2026-11-25
     note: "Added by the backfill run."
+  - date: 2026-11-29
+    note: "Corrected: added the missing receipt for reach (the pilot building NW23). No value changed."
 rationale: Bundled because the savings come from a pilot that layers machine-learning optimization on scheduling and set-point controls, and the page states no comparison that isolates the AI layer.
 receipts:
+  - field: reach
+    quote: "10–70% summer energy savings in NW23 through Building-Level AI optimization"
+    locator: Early Results section
+    source: 0
   - field: headline
     quote: 10–70% summer energy savings in NW23 through Building-Level AI optimization that accounts for weather, occupancy, scheduling, and grid conditions
     locator: Early Results section

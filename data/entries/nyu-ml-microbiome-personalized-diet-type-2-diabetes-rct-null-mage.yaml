@@ -29,7 +29,7 @@ dates:
   achieved_end: 2025-05-22
   published: 2026-06-18
   added: 2026-11-28
-  updated: 2026-11-28
+  updated: 2026-11-29
 sources:
   - title: "ClinicalTrials.gov NCT05046886: Personalized Dietary Management in Type 2 Diabetes (DiaTeleMed), results posted"
     url: https://clinicaltrials.gov/study/NCT05046886
@@ -44,8 +44,14 @@ related: [fasikl-felix-neuroai-wristband-essential-tremor-tranquil-sham-rct]
 history:
   - date: 2026-11-28
     note: Added by the backfill run.
+  - date: 2026-11-29
+    note: "Corrected: added the missing receipt for the headline (the six-month MAGE assessment). No value changed."
 rationale: Participants were randomized to the same Mediterranean-diet counseling with or without the machine-learning personalization, so the personalized and standardized arms differ only by the algorithm.
 receipts:
+  - field: headline
+    quote: "missed their 6-month MAGE assessment and were excluded"
+    locator: Results, outcome measure 2 (primary, Month 6), populationDescription
+    source: 0
   - field: effect.absolute
     quote: "75.91843677"
     locator: Outcome measure 2 (primary, Month 6), Personalized group OG002
