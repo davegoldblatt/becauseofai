@@ -527,3 +527,9 @@ Candidates: 103 over 2026-11-27 to 2026-11-29, 8 flagged randomized, 12 announce
 ### Alerts
 
 None.
+
+## 2026-11-29 (weekly run)
+
+- Incentive-based digital hypertension management, pilot RCT of an AI health-education assistant vs human case managers, 1,957 randomized, Taiwan (NCT07147413). [Hypertension Research](https://doi.org/10.1038/s41440-026-02876-2). Read the abstract (Europe PMC) and the registry. Rejected: adherence 50.9% vs 50.5% is non-inferior only against a post hoc margin, the BP endpoint is an interim complete-case analysis of 292, and the abstract's August–December 2024 does not match the registry's actual start of 2025-09-01. Missing: the full text, the final BP analysis, and an explanation of the dates.
+- CAD EYE vs conventional high-definition colonoscopy, single-centre RCT in São Paulo, recruitment January 2025 to June 2026, 1,009 analysed (NCT07066046). [Life (Basel) secondary analysis](https://doi.org/10.3390/life16111786). The procedure-order analysis is out of scope (it gives no overall AI effect). Watch for the parent trial's primary adenoma-detection result: it would fall partly inside the window.
+- EDITH, the UK NIHR-funded £10m AI breast-screening trial, began recruiting in November 2026. [Cambridge Independent](https://www.cambridgeindependent.co.uk/news/world-s-largest-trial-of-ai-to-aid-breast-cancer-screening-b-9492589/). A launch only. Watch for results (compare masai-ai-mammography).

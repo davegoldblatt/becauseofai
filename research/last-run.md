@@ -1,36 +1,37 @@
-# Last research run — 2026-11-22
+# Last research run — 2026-11-29
 
-Window: 2025-11-22 to 2026-11-22. Inputs: `npm run validate` (77 held before this run), `.scout/candidates.json` (234 candidates over 2026-11-14 to 2026-11-22, 17 flagged randomized, 10 announcements, 0 alerts, 65 source errors), the inbox, and the existing entries. `pdftotext` was installed again in this session. Every quote was checked against the reader's text with the gate's own `findQuote`.
+Window: 2025-11-29 to 2026-11-29. Inputs: `npm run validate` (113 held before this run), `.scout/candidates.json` (237 candidates over 2026-11-21 to 2026-11-29: 17 flagged randomized, 14 announcements, 0 alerts, 91 source errors, mostly Crossref 429s), the inbox, and the existing entries. I checked every receipt I wrote or touched against the reader's text with the gate's own `findQuote`.
 
-## Added (1)
-- **instructor-designed-ai-19-universities-stem-exams-rct** (arXiv 2611.19099, 14 Nov 2026; read in full). Pre-registered (OSF, 28 Feb 2025) class-randomized trial: applied STEM classes at 19 universities used AI tools their instructors designed, now or a term later. Proctored, AI-free exams +0.32 SD at student level (95% CI 0.06 to 0.59) and +0.26 SD at class level. No change in engagement or satisfaction. Graded **B** (preprint; class-level randomization with 44 class-terms analysed; the headline regressions are slightly simpler than the pre-registered ones), **bundled** (the AI arrives with the instructor's course redesign and the team's support), and **ongoing** (cohorts in spring 2025, fall 2025 and spring 2026; only the last is fully in the window). Conflicts stated: the instructors who designed the tools are co-authors, and Google co-developed the platform.
+## Added (0)
+None of this week's candidates cleared the bar. The three I read in full or in part are under Rejected.
 
-## Held list worked (9 entry files changed)
-- **numi**: corrected 3.1 to **3.2 percentage points** in the headline, impact_number and effect.absolute. Tables A2 and A3 give 0.032, and 40.2 − 37.0 = 3.2; the prose rounds to 3.1. Receipts now quote the table rows, and the unsupported "suggestive" receipt is gone.
-- **nestle-zest**: the source gives both 480,529 and 499,863 meals, so the meals figure is removed from the summary and effect.absolute. The tonnage (201.9 t) and the 94,133 people stand.
-- **qingdao**: the headline said 189 patients got the AI follow-up. It is 96, against 93 on conventional care. Corrected, with a new receipt.
-- **link-hf2**: the paper counts 17 control HF rehospitalizations and the registry's posted 90-day result counts 16. The discrepancy is now stated in the caveat and notes, and the paper's values are kept (both sources show a null).
-- **Missing or unsupported receipts, no value changed**: dublin (headline), amgen (impact, plus a headline receipt for the 27 liaisons), medical-students-socratic (impact now quotes the 10-minute session), ai4u (dropped a headline receipt with no number), khanmigo (dropped the school-year receipt for achieved_start; Table 1's Nov 4 start remains).
-- Not fixable in the entry: most remaining holds are "verifier could not grade" on evidence or window. That is a gate-side outcome, so those entries were left alone.
+## Held list worked (7 entry files changed; no rank changed, no grade changed)
+- **dublin** (held: unstated conflict): the full text is now readable through Europe PMC (PMC13778334). The entry now states one author's payments from Boston Scientific, Actelion, Bayer, Sanofi and Daiichi-Sankyo, and that no author declares ties to Aidoc. It names the tool (Aidoc, February 2023) and gives the counts behind the rates: 17 of 4,888 against 35 of 5,523, and segmental 4 against 23. The receipts now quote the Results sentence instead of the abstract's p-value, because the abstract gives P = .0389 and the Results give P = .04. The caveat now carries the 40 of 52 management changes.
+- **albano** (contradicted p-value): the paper gives p = 0.42 in its Abstract and Results and p = 0.36 in its Discussion for the same recall comparison. I removed the p-value from the headline and effect fields and stated the discrepancy in the caveat. The recall counts are unchanged.
+- **young-cade** (receipts not found): the Results sentence puts a dash right before "100 patients", so the matcher could not find the quote. Both receipts now quote the abstract's sentence instead.
+- **Missing receipts, no value changed**: aitriage (impact), chatgpt4-vs-human-coach (impact), mit-campus (reach: building NW23), nyu-ml MAGE (headline: the six-month assessment).
+- **catalyze-ai**: every receipt matches today. The 2026-11-23 failure was the reader being unavailable, not the quotes. I did not edit the file, so the gate needs a manual re-run (`node scripts/verify.ts --entry catalyze-ai-methinks-tele-stroke-transfer-decision-quasi-experimental-null`).
+- **concern-ews**: I considered downgrading evidence from A after the RAND/Cedars-Sinai critique (medRxiv, 24 Nov), which raises ICU-bed spillover, EWS-driven exclusions and pre-trial unit imbalance. I kept A: the design still meets the rubric, and the entry already cites the critique in its caveat, sources and conflicts. The hold is the verifier's "could not grade".
+- Most other holds are "verifier could not grade" on evidence or window. That outcome belongs to the gate, so I left those entries alone.
 
 ## Placed below strict, and what would raise them
-- The 19-universities entry will be at most reasonable if the verifier says A on evidence (our B is the more cautious grade), and it may be speculative on the window (ongoing vs in). The peer-reviewed version would settle the evidence grade.
-- dublin and link-hf2 rest on abstracts (Europe PMC), so they are reasonable at best. Full texts would raise them.
-- nestle-zest stays speculative: trade press, no dates, no baseline.
+- aitriage reads only an accepted-article abstract and has no study period. Its registry, NCT07074808 (2022-11 to 2025-11, 1,120 enrolled), does not match the 560-patient pilot, so the achieved dates stay empty. The full paper would settle the dates.
+- mit-campus stays speculative: it is the institution's own announcement, with no baseline and no period.
+- dublin could reach strict now that the full text is read, but the gate decides that.
 
 ## Rejected (reached humans · measured against something · AI made the difference · we know when)
-- **GenAI-DBT** (arXiv 2611.25428, 45 students): its primary outcomes (MAAS, DERS, mood) were null, but it is a feasibility pilot not powered to show a difference. It is neither a clean benefit nor a clean null, so it fails **AI made the difference**. Inbox.
-- **Vibe Interventions** (arXiv 2611.20315) and the **AI Adoption Survey Experiment** (AEA 20199) fail **reached humans** as a measured benefit. **ACTIVE**, **ambient-AI nursing** and **HIET-2** are protocols.
-- **Pancreatic fistula multi-reader study** (BJS) and **DL-reconstruction low-contrast CTPA** (image quality): reader or image outcomes, so they fail **reached humans**.
-- **Agentic AI vs paediatric emergency physicians** (medRxiv): retrospective cases, failing **reached humans**.
-- Announcements: **Samsara** (already in the inbox; company report, no comparison group), **Alpha School** (no comparison), **Alzheimer's risk prediction** (validation, failing **reached humans**), **Microsoft farmer climate information** (deployment, no measurement), and the pharma timelines, Rockefeller/OpenAI funding and product news (no benefit measured).
+- **AI assistant vs case manager for home BP monitoring** (Hypertension Research, 27 Nov): non-inferiority only against a post hoc margin, and the BP result is an interim analysis of 292 patients. It fails **AI made the difference**. The trial dates (August–December 2024 in the abstract, a 2025-09 start in the registry) also fail **we know when**. Inbox.
+- **CAD EYE procedure-order secondary analysis** (Life, São Paulo): it reports no overall AI effect, so it fails **measured against something** for this question. The parent RCT goes to the inbox.
+- **CONCERN-EWS critique**: a commentary on an existing entry, not a new benefit.
+- BECA smartwatch loss-of-pulse, ECG amyloid prioritisation, LLM vignette comparisons, RoB-BERT and the other model-development or validation papers fail **reached humans**. The AEA registrations (AI search essays, Gemini causal reasoning, employer AI training) are protocols or lab experiments.
+- Announcements fail **measured against something**: the EDITH trial launch (inbox), Lampsy funding, consumer surveys, and SAP and TIDAL news.
 
 ## Searched, empty
-- Not-yet checks: **Every Cure**: ARPA-H follow-on funding and an OpenEvidence partnership, but no patient outcome from a MATRIX match. **FireSat**: no documented detection with an agency response since launch. **Flood Hub**: no independent evacuation or loss evaluation; the Bihar 30% medical-cost claim is still only a PreventionWeb case study (in the inbox since October). Rentosertib Phase III and GB-0895 were not re-searched this week (last week: readouts 2029 and recruiting).
-- Waymo's quarterly hub was not re-read this week.
+- Not-yet checks: **FireSat**: no documented detection with an agency response since launch. **Flood Hub**: no independent evaluation of flash-flood alerts. The Bihar 30% medical-cost study concerns river floods and is already in the inbox. **Every Cure**: an OpenEvidence partnership (17 Nov), but no patient outcome from a MATRIX match. **GB-0895** (NCT07276724, NCT07359846) and **rentosertib Phase III** (NCT07687459): still recruiting, with no results.
+- **Waymo**: the hub still runs through June 2026 (271.3M miles), so there is no new quarter to add.
+- Nulls: none of the candidates was a clean null that reached patients.
 
 ## Needs a human
-- **ai4u**: this run the reader fell back to the Europe PMC abstract, so receipts quoted from the full text (42 analysed, July 2022 to February 2023) did not match in my check. This is probably transient; if the gate reports them, it is the reader, not the quotes.
-- **link-hf2**: decide whether the registry's 90-day count (16) or the paper's (17) should lead.
-- **19-universities entry**: "7,200 students" sums enrollments across semesters (Fig. 1b), and the entry's reach says "enrollments". Check that a reader will not take it as unique students.
-- Carried over: the waymo-injury-crashes `achieved_start` receipt, rosie (403), oman (no primary source), the Crossref alert on the jordan nursing entry (new F1000 version 2), and the 15 published entries still lacking receipts.
+- **catalyze-ai**: re-run the gate on it (see above).
+- **dublin**: confirm that the readable full text and the stated conflict clear the hold when the gate re-runs.
+- Carried over: the waymo-injury-crashes `achieved_start` receipt (neither the hub nor the September post gives a 2019 start), rosie (403), oman (no primary source), the link-hf2 16-vs-17 choice, the 19-universities "enrollments" wording, the Crossref alert on the jordan nursing entry, and the 15 published entries still lacking receipts.

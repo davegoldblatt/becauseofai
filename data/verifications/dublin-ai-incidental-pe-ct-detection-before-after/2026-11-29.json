@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "dublin-ai-incidental-pe-ct-detection-before-after",
+  "date": "2026-11-29",
+  "as_of": "2026-11-29",
+  "entry_sha256": "9455b22dfc75d82f3debc2bfa16e5f8de863444764d6fa121edf7658e966d6de",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1093/bjr/tqag222",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-11-29T21:27:49.940Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13778334/fullTextXML",
+      "sha256": "33d6fc8dfa66dcf0600f6a9720401a878672a5b9cb1347380c75306fb167e2e3",
+      "chars": 29544,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the rate of iPE increased significantly from 0.35% (17/4888 studies) in the pre-AI period to 0.63% (35/5523 studies)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the rate of iPE increased significantly from 0.35% (17/4888 studies) in the pre-AI period to 0.63% (35/5523 studies)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "the rate of iPE increased significantly from 0.35% (17/4888 studies) in the pre-AI period to 0.63% (35/5523 studies)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "detection of segmental iPE increased significantly from 0.08% (4/4888) to 0.42% (23/5523",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 11 690 contrast-enhanced CT studies were analyzed, 10 411 of which were eligible non-computed tomography pulmonary angiography",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "September 1-December 31, 2023 (following introduction of AI)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "September 1-December 31, 2023 (following introduction of AI)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-29",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison tested routine reporting before implementation against an AI alert and clinical review workflow afterward, without separating algorithm detection from heightened radiologist scrutiny.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods and abstract both specify September 1–December 31, 2023 for the post-AI period."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The source discloses F.N.A.'s industry payments, accurately reflected in the entry; no Aidoc ties or project funding are reported."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports increased incidental PE reporting from 0.35% to 0.63% in actual clinical practice during the specified 2023 period. It does not isolate the algorithm's contribution from workflow effects or establish improved patient health outcomes."
+    },
+    "error": null,
+    "tokens": {
+      "input": 18971,
+      "output": 673,
+      "total": 19644,
+      "cached": 8448,
+      "reasoning": 157
+    },
+    "duration_ms": 17133
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The source supports increased incidental PE reporting from 0.35% to 0.63% in actual clinical practice during the specified 2023 period. It does not isolate the algorithm's contribution from workflow effects or establish improved patient health outcomes.",
+    "confidence": "speculative",
+    "relaxed": [
+      "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "bundled"
+      }
+    ]
+  }
+}

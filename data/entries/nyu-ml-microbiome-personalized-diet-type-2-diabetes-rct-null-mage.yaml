@@ -29,7 +29,7 @@ dates:
   achieved_end: 2025-05-22
   published: 2026-06-18
   added: 2026-11-28
-  updated: 2026-11-28
+  updated: 2026-11-29
 sources:
   - title: "ClinicalTrials.gov NCT05046886: Personalized Dietary Management in Type 2 Diabetes (DiaTeleMed), results posted"
     url: https://clinicaltrials.gov/study/NCT05046886
@@ -44,8 +44,14 @@ related: [fasikl-felix-neuroai-wristband-essential-tremor-tranquil-sham-rct]
 history:
   - date: 2026-11-28
     note: Added by the backfill run.
+  - date: 2026-11-29
+    note: "Corrected: added the missing receipt for the headline (the six-month MAGE assessment). No value changed."
 rationale: Participants were randomized to the same Mediterranean-diet counseling with or without the machine-learning personalization, so the personalized and standardized arms differ only by the algorithm.
 receipts:
+  - field: headline
+    quote: missed their 6-month MAGE assessment and were excluded
+    locator: Results, outcome measure 2 (primary, Month 6), populationDescription
+    source: 0
   - field: effect.absolute
     quote: "75.91843677"
     locator: Outcome measure 2 (primary, Month 6), Personalized group OG002
@@ -72,11 +78,22 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-11-28
-  content: 9344cfea7c314498eeca9a28d5cec0cb692f19fcc521f46475bb3ad5072211e9
+  model: claude-opus-5-5
+  date: 2026-11-29
+  content: 5fa9f988e012c620100e5649df173fbb6c4dff4d7ef44b3081126b67d1e0fda7
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-11-29.json
 held:
   reason: ungrounded
   since: 2026-11-28
-  detail: No receipt for headline.
-  record: nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-11-28.json
+  detail: "reach (receipt 5): contradicted, Participant flow and baseline data report 41 personalized-arm participants; 38 completed, rather than 38 randomized.."
+  record: nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-11-29.json

@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide",
+  "date": "2026-11-29",
+  "as_of": "2026-11-29",
+  "entry_sha256": "41cd58ab92a336108044f923712c4e5c4cea120a90b773edfb959e1359532fa6",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1111/jgh.70522",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-11-29T21:28:57.991Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13432225/fullTextXML",
+      "sha256": "0623f3dd0cc19858d48f23e7b0d16c58ed24512762750c166a7bcf95cfdbe38e",
+      "chars": 27174,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "number of adenomas per colonoscopy (mean 1.71 in both groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "number of adenomas per colonoscopy (mean 1.71 in both groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "number of adenomas per colonoscopy (mean 1.71 in both groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "no increase in adenoma detection with TXI and CADe (IRR = 1.0",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "number of adenomas per colonoscopy (mean 1.71 in both groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "62% in the intervention arm vs. 54.6% in the control arm",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 263 patients were included in the final analysis",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-29",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "contradicted",
+          "note": "Table 3 gives the adjusted treatment IRR as 0.79, contradicting the entry's adjusted IRR of 1.0 despite the quoted results prose."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "contradicted",
+          "note": "The abstract gives control ADR as 55.8%, conflicting with the entry's 54.6%, which the results body and Table 2 support."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The comparison adds CADe to TXI against historical TXI-only controls using the same centres, proceduralists, and procedural protocol.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the source provides no recruitment or procedure dates for this cohort."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The authors declare no conflicts and no study funding; use of Olympus equipment alone does not establish a vendor conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the source does not establish when the study procedures occurred."
+      },
+      "summary": "The source supports equal mean adenoma yield of 1.71 in 100 CADe patients and 163 historical controls. It lacks study dates and internally conflicts on control ADR and the adjusted treatment IRR."
+    },
+    "error": null,
+    "tokens": {
+      "input": 18937,
+      "output": 832,
+      "total": 19769,
+      "cached": 0,
+      "reasoning": 209
+    },
+    "duration_ms": 19045
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "effect.relative (receipt 5): contradicted, Table 3 gives the adjusted treatment IRR as 0.79, contradicting the entry's adjusted IRR of 1.0 despite the quoted results prose.; effect.absolute (receipt 6): contradicted, The abstract gives control ADR as 55.8%, conflicting with the entry's 54.6%, which the results body and Table 2 support.."
+  }
+}

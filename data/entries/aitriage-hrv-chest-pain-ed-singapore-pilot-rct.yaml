@@ -33,7 +33,7 @@ dates:
   achieved_end: null
   published: 2026-07-27
   added: 2026-11-23
-  updated: 2026-11-23
+  updated: 2026-11-29
 sources:
   - title: "Clinical and Experimental Emergency Medicine: Pilot Evaluation of a Novel AI Heart Rate Variability-Guided Risk Stratification for Chest Pain in the Emergency Department: A Randomized Controlled Trial (Wang et al.), accepted article abstract"
     url: https://doi.org/10.15441/ceem.26.035
@@ -50,10 +50,16 @@ notes: >-
 history:
   - date: 2026-11-23
     note: "Added by the backfill run."
+  - date: 2026-11-29
+    note: "Corrected: added the missing receipt for impact (the -10.9-point risk difference in admissions). No value changed. The registry (NCT07074808) gives 2022-11 to 2025-11 and 1,120 enrolled, which does not match the 560-patient pilot, so the achieved dates stay empty."
 rationale: Both arms recorded the same HRV and differed only in whether physicians saw the AI-generated risk score and triage advice, so the comparison isolates the AI output (isolated).
 receipts:
   - field: headline
     quote: "the HRV-guided protocol reduced hospital admissions (50.2% vs 61.1%; risk difference -10.9 percentage points, 95% CI: -20.1 to -1.8)"
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: "risk difference -10.9 percentage points, 95% CI: -20.1 to -1.8"
     locator: Abstract, Results
     source: 0
   - field: impact_number
@@ -78,11 +84,22 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-11-23
-  content: 0317a56e4613ddc8f7ef4ea799bd00a0bbe2dc7cabb8e4923d373f0fe8ef6693
+  model: claude-opus-5-5
+  date: 2026-11-29
+  content: 0ece8a6c6fc1767035a82bd9ecce4883efb400fdd1ef6e347f0deda219aa12c3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: aitriage-hrv-chest-pain-ed-singapore-pilot-rct/2026-11-29.json
 held:
-  reason: ungrounded
-  since: 2026-11-23
-  detail: No receipt for impact.
-  record: aitriage-hrv-chest-pain-ed-singapore-pilot-rct/2026-11-23.json
+  reason: grade-split
+  since: 2026-11-29
+  detail: "evidence: drafter B, verifier could not grade."
+  record: aitriage-hrv-chest-pain-ed-singapore-pilot-rct/2026-11-29.json

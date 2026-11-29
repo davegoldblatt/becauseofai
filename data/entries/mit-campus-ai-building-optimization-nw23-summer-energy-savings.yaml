@@ -31,7 +31,7 @@ dates:
   achieved_end: null
   published: 2026-03-12
   added: 2026-11-25
-  updated: 2026-11-25
+  updated: 2026-11-29
 sources:
   - title: "MIT Office of Sustainability: AI to Reduce Building Energy Use: Pilot Program Update and Next Steps (12 March 2026)"
     url: https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps
@@ -49,8 +49,14 @@ notes: >-
 history:
   - date: 2026-11-25
     note: "Added by the backfill run."
+  - date: 2026-11-29
+    note: "Corrected: added the missing receipt for reach (the pilot building NW23). No value changed."
 rationale: Bundled because the savings come from a pilot that layers machine-learning optimization on scheduling and set-point controls, and the page states no comparison that isolates the AI layer.
 receipts:
+  - field: reach
+    quote: 10–70% summer energy savings in NW23 through Building-Level AI optimization
+    locator: Early Results section
+    source: 0
   - field: headline
     quote: 10–70% summer energy savings in NW23 through Building-Level AI optimization that accounts for weather, occupancy, scheduling, and grid conditions
     locator: Early Results section
@@ -69,11 +75,21 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-11-25
-  content: cd3fc57f5bf2e6613ce2006c8f808fd8d4822ee79253cc49c41a8f0071dd9fdf
-held:
-  reason: ungrounded
-  since: 2026-11-25
-  detail: No receipt for reach.
-  record: mit-campus-ai-building-optimization-nw23-summer-energy-savings/2026-11-25.json
+  model: claude-opus-5-5
+  date: 2026-11-29
+  content: d3bc95efed5673ba08958fda7a97a9fc6827dea3da9f48d900136f7c01274ffb
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: pass
+  record: mit-campus-ai-building-optimization-nw23-summer-energy-savings/2026-11-29.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not measured against something or dated yet (No baseline or comparator underlying the savings is identified, and the summer measurement year cannot be established.).
