@@ -102,22 +102,18 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
+  model: claude-opus-5-5
   date: 2026-11-29
-  content: 7359a646492ca88f837f43ba5842d4fa024b7a18d6f46600d69e085a6f20a8a6
+  content: 67668fb5d9004b47b4a47e994c8a26b4a6b159f30b081615a609c09d55fa5267
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
+    model: claude-opus-5-5
     date: 2026-11-29
   verifier:
     vendor: openai
     model: gpt-6.1-sol
     date: 2026-11-29
-    verdict: fail
-  record: albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan/2026-11-29.json
-held:
-  reason: ungrounded
-  since: 2026-11-29
-  detail: "headline (receipt 1): contradicted, The Discussion gives p = 0.36 for overall recalls, conflicting with p = 0.42 in the headline, Abstract, and Results.; effect.relative (receipt 8): contradicted, The Discussion gives p = 0.36 for overall recalls, whereas the Abstract and Results give p = 0.42.; effect.absolute (receipt 9): contradicted, The Discussion gives p = 0.36 for overall recalls, conflicting with the field's p = 0.42.."
-  record: albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan/2026-11-29.json
+    verdict: pass
+  record: albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan/2026-11-29-2.json
+  confidence: strict

@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "aitriage-hrv-chest-pain-ed-singapore-pilot-rct",
+  "date": "2026-11-29",
+  "as_of": "2026-11-29",
+  "entry_sha256": "0ece8a6c6fc1767035a82bd9ecce4883efb400fdd1ef6e347f0deda219aa12c3",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.15441/ceem.26.035",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-11-29T21:25:49.104Z",
+      "final_url": "https://www.ceemjournal.org/journal/view.php?doi=10.15441/ceem.26.035",
+      "sha256": "7619a817413989a95bca050e2c86ec34685ad91e75ced56caeb9e7339fe9fcbe",
+      "chars": 8507,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the HRV-guided protocol reduced hospital admissions (50.2% vs 61.1%; risk difference -10.9 percentage points, 95% CI: -20.1 to -1.8)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "risk difference -10.9 percentage points, 95% CI: -20.1 to -1.8",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "hospital admissions (50.2% vs 61.1%; risk difference -10.9 percentage points",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "risk difference -10.9 percentage points, 95% CI: -20.1 to -1.8",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "serial cardiac enzyme testing (32.1% vs 41.7%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "hospital admissions (50.2% vs 61.1%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Of 426 analysed patients (mean age 54 ± 13 years",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-29",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "Both arms underwent HRV monitoring, but only intervention physicians received the AI risk score and triage recommendations.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the abstract supplies no study dates."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract names aiTriage but provides no vendor funding, employment, equity, patent, or licensing disclosures; the entry acknowledges that ties could not be checked."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Study dates are absent; publication dates do not establish when benefits occurred, and the abstract does not establish a preregistered primary endpoint needed for evidence grade A."
+      },
+      "summary": "The abstract supports the reported admission and testing reductions in a randomized trial involving 426 analysed patients. It does not establish study dates, a preregistered primary endpoint, or clinical safety."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14278,
+      "output": 563,
+      "total": 14841,
+      "cached": 0,
+      "reasoning": 199
+    },
+    "duration_ms": 14876
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

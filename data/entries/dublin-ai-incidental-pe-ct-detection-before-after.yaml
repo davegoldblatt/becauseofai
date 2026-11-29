@@ -85,21 +85,19 @@ receipts:
 drafted:
   vendor: anthropic
   model: claude-opus-5-5
-  date: 2026-11-22
-  content: fa5a0b979d8b85c95346027174ba50ccf4593dc8c1e2cbbe39c4e47124762364
+  date: 2026-11-29
+  content: 9455b22dfc75d82f3debc2bfa16e5f8de863444764d6fa121edf7658e966d6de
 verification:
   drafter:
     vendor: anthropic
     model: claude-opus-5-5
-    date: 2026-11-22
+    date: 2026-11-29
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-11-22
-    verdict: fail
-  record: dublin-ai-incidental-pe-ct-detection-before-after/2026-11-22.json
-held:
-  reason: fails-test
-  since: 2026-11-22
-  detail: "The source shows a conflict of interest the entry does not state: The paper discloses one author's payments from several medical companies, although no Aidoc ties are declared; the entry says none found."
-  record: dublin-ai-incidental-pe-ct-detection-before-after/2026-11-22.json
+    date: 2026-11-29
+    verdict: pass
+  record: dublin-ai-incidental-pe-ct-detection-before-after/2026-11-29.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."

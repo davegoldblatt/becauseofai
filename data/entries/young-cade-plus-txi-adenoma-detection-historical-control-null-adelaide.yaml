@@ -55,7 +55,7 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group"
+    quote: 263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group
     locator: Abstract, Results
     source: 0
   - field: impact
@@ -83,16 +83,27 @@ receipts:
     locator: Results, paragraph 1
     source: 0
   - field: reach
-    quote: "263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group"
+    quote: 263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group
     locator: Abstract, Results
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
+  model: claude-opus-5-5
   date: 2026-11-29
-  content: 46579689d8a7a708d123e94a2f0cd19b0ab2feb81496f91d7ad036a8e0117c47
+  content: 41cd58ab92a336108044f923712c4e5c4cea120a90b773edfb959e1359532fa6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29-2.json
 held:
   reason: ungrounded
   since: 2026-11-29
-  detail: "headline: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
-  record: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29.json
+  detail: "effect.relative (receipt 5): contradicted, Table 3 gives the adjusted treatment IRR as 0.79, contradicting the entry's adjusted IRR of 1.0 despite the quoted results prose.; effect.absolute (receipt 6): contradicted, The abstract gives control ADR as 55.8%, conflicting with the entry's 54.6%, which the results body and Table 2 support.."
+  record: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29-2.json
