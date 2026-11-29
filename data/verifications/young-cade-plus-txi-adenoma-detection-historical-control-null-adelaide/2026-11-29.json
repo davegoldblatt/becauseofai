@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide",
+  "date": "2026-11-29",
+  "as_of": "2026-11-29",
+  "entry_sha256": "46579689d8a7a708d123e94a2f0cd19b0ab2feb81496f91d7ad036a8e0117c47",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1111/jgh.70522",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-11-29T09:36:05.848Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13432225/fullTextXML",
+      "sha256": "0623f3dd0cc19858d48f23e7b0d16c58ed24512762750c166a7bcf95cfdbe38e",
+      "chars": 27174,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "number of adenomas per colonoscopy (mean 1.71 in both groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "100 patients in the TXI and CADe group and 163 patients in the historical control group",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "number of adenomas per colonoscopy (mean 1.71 in both groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "number of adenomas per colonoscopy (mean 1.71 in both groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "no increase in adenoma detection with TXI and CADe (IRR = 1.0",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "number of adenomas per colonoscopy (mean 1.71 in both groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "62% in the intervention arm vs. 54.6% in the control arm",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 263 patients were included in the final analysis",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "100 patients in the TXI and CADe group and 163 patients in the historical control group",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  }
+}

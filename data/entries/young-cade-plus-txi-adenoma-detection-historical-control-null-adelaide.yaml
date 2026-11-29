@@ -1,0 +1,96 @@
+id: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide
+section: not-because
+rank: 38
+headline: >-
+  Adding AI polyp detection (CADe) to Texture and Color Enhancement Imaging did not raise adenomas found per colonoscopy
+  in two South Australian hospitals: 1.71 in both groups, 100 patients with CADe against 163 historical controls.
+impact: "1.71 adenomas per colonoscopy in both groups"
+impact_number: "1.71 vs 1.71"
+impact_label: "adenomas per colonoscopy, with vs without AI detection added to TXI, no difference"
+summary: >-
+  Four experienced endoscopists at two South Australian tertiary centres used the ENDO-AID detection aid together with
+  Texture and Color Enhancement Imaging, and adenoma yield was compared with patients from an earlier trial arm who had
+  imaging enhancement alone.
+caveat: >-
+  The comparison group is historical (patients from the authors' earlier trial), not randomized, and the authors say the study may
+  be underpowered; withdrawal time and non-neoplastic polyp resections rose with the AI aid.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Colonoscopy with TXI and ENDO-AID CADe vs historical controls from the TXI arm of the authors' earlier randomized trial, same centres and proceduralists"
+effect:
+  relative: "Adjusted incidence rate ratio for adenomas per colonoscopy 1.0, no increase"
+  absolute: "Adenoma detection rate 62% with TXI and CADe vs 54.6% with TXI alone, not significant; adenomas per colonoscopy 1.71 in both groups"
+reach: "263 patients undergoing colonoscopy (100 with CADe, 163 historical controls)"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-06-26
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "Young et al., Journal of Gastroenterology and Hepatology 2026: The Addition of CADe to TXI Does Not Improve Adenoma Detection Rate During Colonoscopy, a prospective study (full text via Europe PMC)"
+    url: https://doi.org/10.1111/jgh.70522
+    type: primary
+conflicts: "The authors declare no conflicts of interest and received no funding. The CADe system is Olympus ENDO-AID."
+what_would_change: "A randomized trial of CADe added to enhanced imaging showing higher adenoma detection, in endoscopists with lower baseline detection."
+notes: >-
+  Filed under not-because: no difference in adenomas per colonoscopy.
+  verify: the source gives no calendar period for recruitment, so achieved dates and the window grade are left empty.
+  verify: the abstract gives the control adenoma detection rate as 55.8% but the results text and Table 2 give 54.6%; the entry uses 54.6%.
+  verify: in endoscopists with detection under 55% the AI aid raised detection (63% vs 44%, p = 0.046), a subgroup finding not claimed here.
+related: [eagle-cadde-colonoscopy-rct, cadly2-cad-eye-lynch-syndrome-surveillance-adenoma-detection-rct-null]
+history:
+  - date: 2026-11-29
+    note: "Added by the backfill run."
+rationale: Patients at the same centres and with the same endoscopists were compared with and without the CADe aid on top of identical imaging, though the controls are historical rather than concurrent.
+receipts:
+  - field: headline
+    quote: number of adenomas per colonoscopy (mean 1.71 in both groups
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: 100 patients in the TXI and CADe group and 163 patients in the historical control group
+    locator: Results, paragraph 1
+    source: 0
+  - field: impact
+    quote: number of adenomas per colonoscopy (mean 1.71 in both groups
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: number of adenomas per colonoscopy (mean 1.71 in both groups
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: no increase in adenoma detection with TXI and CADe (IRR = 1.0
+    locator: Results, paragraph 6
+    source: 0
+  - field: effect.absolute
+    quote: number of adenomas per colonoscopy (mean 1.71 in both groups
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 62% in the intervention arm vs. 54.6% in the control arm
+    locator: Results, paragraph 3
+    source: 0
+  - field: reach
+    quote: A total of 263 patients were included in the final analysis
+    locator: Results, paragraph 1
+    source: 0
+  - field: reach
+    quote: 100 patients in the TXI and CADe group and 163 patients in the historical control group
+    locator: Results, paragraph 1
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 46579689d8a7a708d123e94a2f0cd19b0ab2feb81496f91d7ad036a8e0117c47
+held:
+  reason: ungrounded
+  since: 2026-11-29
+  detail: "headline: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  record: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29.json

@@ -1,0 +1,113 @@
+id: ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians
+section: because
+rank: 164
+headline: >-
+  Because of AI, emergency physicians at two UC San Diego hospitals who received language-model case feedback had 82.9%
+  compliance with the CMS sepsis bundle (SEP-1) against 70.1% for physicians on standard feedback, a 13.0-point gain in a
+  cluster randomized trial.
+impact: "SEP-1 compliance 82.9% vs 70.1%"
+impact_number: "+13.0 pts"
+impact_label: "sepsis-bundle (SEP-1) compliance with AI-driven feedback"
+summary: >-
+  Attending emergency physicians were randomized to receive same-day feedback from a language model that abstracted each
+  sepsis case against the SEP-1 measure, or the usual feedback on a small random sample months later, and compliance with
+  the bundle was compared.
+caveat: >-
+  This is a process measure: the trial found no significant difference in 30-day mortality or intensive care admissions,
+  and the authors note the gain may reflect better documentation of fluid-bolus exemptions rather than changed care.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Attending physicians randomized to same-day LLM-determined SEP-1 feedback (emails, occasional phone call) vs the standard process of feedback only on cases sampled for CMS reporting, two UCSD emergency departments"
+effect:
+  relative: "Odds ratio 2.10 (95% CI 1.15-3.81), P=.02"
+  absolute: "SEP-1 compliance 82.9% with feedback vs 70.1% standard; 13.0% absolute improvement (95% CI 2.5%-23.4%)"
+reach: "66 attending physicians treating 301 patients (180 intervention, 121 control) at two UCSD emergency departments"
+dates:
+  achieved_start: 2024-12-13
+  achieved_end: 2025-07-08
+  published: 2026-06-01
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "Boussina et al., JAMA Network Open 2026: Medical Record Abstraction for Quality Improvement in Sepsis Care Using Artificial Intelligence, a Cluster Randomized Trial (full text via Europe PMC)"
+    url: https://doi.org/10.1001/jamanetworkopen.2026.11885
+    type: primary
+conflicts: "Several authors disclose ties to Clairyon Inc, a UCSD technology partner (cofounders and equity holders, its chief medical officer, and grant support from it during the study); the funders were NIH institutes and a UCSD pilot grant and had no role in the study."
+what_would_change: "A multi-site trial showing an effect on sepsis mortality or on delivered fluid volumes rather than on the compliance measure."
+notes: >-
+  Evidence graded B rather than A: the trial was randomized at physician level but, as the paper states, was not
+  prospectively registered (registered retrospectively at the editors' request).
+  verify: the intervention combines the Llama 3.1 8B abstraction with targeted emails and occasional calls from the
+  sepsis program director, so the benefit is of the feedback system, not the model alone.
+  verify: the 13.0% absolute improvement is a model-based marginal effect, not the raw 82.9 minus 70.1 gap of 12.8 points.
+related: []
+history:
+  - date: 2026-11-29
+    note: "Added by the backfill run."
+rationale: Physicians were randomized to AI-driven same-day feedback or the standard delayed feedback process, but the arms differ by a bundle of model abstraction plus targeted outreach, so the attribution is bundled.
+receipts:
+  - field: headline
+    quote: Physicians in the intervention group had an SEP-1 compliance rate of 82.9% and those in the control group had a compliance rate of 70.1%
+    locator: Results, paragraph 3
+    source: 0
+  - field: headline
+    quote: assignment to the intervention group resulted in a 13.0% absolute improvement in SEP-1 compliance (95% CI, 2.5%-23.4%
+    locator: Results, paragraph 3
+    source: 0
+  - field: impact
+    quote: Physicians in the intervention group had an SEP-1 compliance rate of 82.9% and those in the control group had a compliance rate of 70.1%
+    locator: Results, paragraph 3
+    source: 0
+  - field: impact_number
+    quote: assignment to the intervention group resulted in a 13.0% absolute improvement in SEP-1 compliance (95% CI, 2.5%-23.4%
+    locator: Results, paragraph 3
+    source: 0
+  - field: effect.relative
+    quote: odds ratio, 2.10 [95% CI, 1.15–3.81]; P = .02
+    locator: Results, paragraph 3
+    source: 0
+  - field: effect.absolute
+    quote: Physicians in the intervention group had an SEP-1 compliance rate of 82.9% and those in the control group had a compliance rate of 70.1%
+    locator: Results, paragraph 3
+    source: 0
+  - field: effect.absolute
+    quote: assignment to the intervention group resulted in a 13.0% absolute improvement in SEP-1 compliance (95% CI, 2.5%-23.4%
+    locator: Results, paragraph 3
+    source: 0
+  - field: reach
+    quote: 66 physicians who treated 301 patients (121 in the control group and 180 in the intervention group
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: We conducted a prospective, cluster randomized trial between December 13, 2024, and July 8, 2025
+    locator: Methods, Study Design and Setting
+    source: 0
+  - field: dates.achieved_end
+    quote: We conducted a prospective, cluster randomized trial between December 13, 2024, and July 8, 2025
+    locator: Methods, Study Design and Setting
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 07dbc8bcef581a56de667ada1479406954c62b8d1ba63cf05038efd9548a7290
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians/2026-11-29.json
+held:
+  reason: grade-split
+  since: 2026-11-29
+  detail: "evidence: drafter B, verifier could not grade."
+  record: ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians/2026-11-29.json

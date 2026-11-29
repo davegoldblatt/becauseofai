@@ -1,0 +1,125 @@
+id: albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan
+section: not-because
+rank: 37
+headline: >-
+  AI fracture detection (Gleamer BoneView) on night shifts without an on-site radiologist did not significantly cut
+  patient recalls at a Milan orthopaedic emergency department: 0.22% before (31 of 13,813) and 0.18% after (27 of 14,842), p = 0.42.
+impact: "Recalls 0.22% before, 0.18% after (n.s.)"
+impact_number: "0.22% vs 0.18%"
+impact_label: "patient recalls for missed or discrepant injuries, before vs after AI fracture detection, not significant"
+summary: >-
+  An orthopaedic emergency department in Milan introduced Gleamer BoneView for night shifts when orthopaedists read
+  radiographs alone, and compared the rate of patients recalled after next-morning radiologist review in the five months
+  before and the five months after.
+caveat: >-
+  A retrospective before-and-after comparison of recalls logged in a discrepancy register, with no concurrent control, and
+  the authors call it a pilot; the difference in recalls was not statistically significant.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Night-shift recalls after next-morning radiologist review, September 2024 to January 2025 (no AI) vs February to June 2025 (Gleamer BoneView available), same emergency department"
+effect:
+  relative: "No significant difference in recalls, p = 0.42"
+  absolute: "Recalls 31 of 13,813 patients (0.22%) before vs 27 of 14,842 (0.18%) after, p = 0.42"
+reach: "28,655 patients who had radiographs on night shifts at one orthopaedic emergency department"
+dates:
+  achieved_start: 2025-02
+  achieved_end: 2025-06
+  published: 2026-06-26
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "Albano et al., Journal of Imaging 2026: Fracture Detection on Bone Radiographs, The Impact of an AI Tool on Orthopaedic Night Shifts (full text via Europe PMC)"
+    url: https://doi.org/10.3390/jimaging12060252
+    type: primary
+conflicts: "The authors declare no conflicts of interest; the paper reports partial support from Ricerca Corrente funding of the Italian Ministry of Health to the hospital. The tool is made by Gleamer; no Gleamer funding is stated."
+what_would_change: "A concurrent-control or randomized study showing fewer missed fractures with the tool when no radiologist is on site."
+notes: >-
+  Filed under not-because: no significant change in recalls (p = 0.42), and missed fractures fell non-significantly.
+  verify: the study is retrospective and was approved in January 2026 after the data period; the paper calls it a pilot.
+related: [milvue-ai-paediatric-fracture-ed-leipzig-recall-null, gleamer-boneview-paediatric-ed-fracture-exclusion]
+history:
+  - date: 2026-11-29
+    note: "Added by the backfill run."
+rationale: The same emergency department and register were compared before and after the one change of making the AI overlay available, but without a concurrent control group.
+receipts:
+  - field: headline
+    quote: 13,813 patients were subjected to CRs due to trauma during night shifts in the ED, resulting in 31 recalls (0.22%)
+    locator: Results, paragraph 1
+    source: 0
+  - field: headline
+    quote: CRs were performed in 14,842 patients due to trauma, with 27 recalls (0.18%)
+    locator: Results, paragraph 1
+    source: 0
+  - field: headline
+    quote: the difference was not statistically significant ( p = 0.42)
+    locator: Results, paragraph 1
+    source: 0
+  - field: impact
+    quote: 13,813 patients were subjected to CRs due to trauma during night shifts in the ED, resulting in 31 recalls (0.22%)
+    locator: Results, paragraph 1
+    source: 0
+  - field: impact
+    quote: CRs were performed in 14,842 patients due to trauma, with 27 recalls (0.18%)
+    locator: Results, paragraph 1
+    source: 0
+  - field: impact_number
+    quote: 13,813 patients were subjected to CRs due to trauma during night shifts in the ED, resulting in 31 recalls (0.22%)
+    locator: Results, paragraph 1
+    source: 0
+  - field: impact_number
+    quote: CRs were performed in 14,842 patients due to trauma, with 27 recalls (0.18%)
+    locator: Results, paragraph 1
+    source: 0
+  - field: effect.relative
+    quote: the difference was not statistically significant ( p = 0.42)
+    locator: Results, paragraph 1
+    source: 0
+  - field: effect.absolute
+    quote: 13,813 patients were subjected to CRs due to trauma during night shifts in the ED, resulting in 31 recalls (0.22%)
+    locator: Results, paragraph 1
+    source: 0
+  - field: effect.absolute
+    quote: CRs were performed in 14,842 patients due to trauma, with 27 recalls (0.18%)
+    locator: Results, paragraph 1
+    source: 0
+  - field: effect.absolute
+    quote: the difference was not statistically significant ( p = 0.42)
+    locator: Results, paragraph 1
+    source: 0
+  - field: reach
+    quote: A total of 28,655 patients were subjected to radiographs
+    locator: Abstract
+    source: 0
+  - field: dates.achieved_start
+    quote: Gleamer BoneView ® was implemented from February 2025 to June 2025
+    locator: Methods, Study Design
+    source: 0
+  - field: dates.achieved_end
+    quote: Gleamer BoneView ® was implemented from February 2025 to June 2025
+    locator: Methods, Study Design
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 7359a646492ca88f837f43ba5842d4fa024b7a18d6f46600d69e085a6f20a8a6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan/2026-11-29.json
+held:
+  reason: ungrounded
+  since: 2026-11-29
+  detail: "headline (receipt 1): contradicted, The Discussion gives p = 0.36 for overall recalls, conflicting with p = 0.42 in the headline, Abstract, and Results.; effect.relative (receipt 8): contradicted, The Discussion gives p = 0.36 for overall recalls, whereas the Abstract and Results give p = 0.42.; effect.absolute (receipt 9): contradicted, The Discussion gives p = 0.36 for overall recalls, conflicting with the field's p = 0.42.."
+  record: albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan/2026-11-29.json

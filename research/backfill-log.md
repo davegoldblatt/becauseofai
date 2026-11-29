@@ -812,3 +812,21 @@ Looked at and rejected:
 - Hypokalemia ECG, respiratory speech triage, joint-space measurement (medRxiv): accuracy or agreement only.
 - Protocols, reviews, SPIRIT-CONSORT-ELM, model-development and retrospective prediction papers: no people reached.
 - Read 8 candidates in all; the pool had 14 flagged randomized, most protocols, reviews or non-outcome surveys.
+
+## 2026-11-29, slice 44: papers and trial results, 2026-06-22 to 2026-06-29
+
+Drafted (3):
+- ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians: cluster RCT, 66 ED physicians, SEP-1 compliance 82.9% vs 70.1%; retrospectively registered so B; Clairyon ties stated.
+- albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan: 28,655 patients, recalls 0.22% vs 0.18%, p = 0.42; null, before-after.
+- young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide: 263 patients, 1.71 adenomas per colonoscopy in both arms; historical controls; no dates in source, window empty.
+
+Looked at and rejected:
+- AI-personalised video self-modelling for dental fear (Eur Arch Paediatr Dent): only the abstract read, p-values cut off, no outcome number.
+- AI avatar tobacco prevention videos (medRxiv): online intention outcome, no between-group difference and no number beyond sample size.
+- Anna vs Judith AI therapy RCT (Internet Interventions): mixed result (null at post-treatment, one arm significant at follow-up); not filed cleanly in either section.
+- STEMI transfer-call LLM summaries (JMIR): rater scores on 31 calls, no patient outcome.
+- Agentic readmission review (medRxiv): review quality against physicians, no patient benefit.
+- Nursing documentation natural experiment (medRxiv): the LLM only classified flowsheet rows; the change came from a policy.
+- Implementing an AI fracture tool (JMIR Form Res): formative qualitative evaluation, no outcome number.
+- Reader studies, meta-analyses, protocols, prediction-model and review papers: no people reached.
+- Read 10 candidates in all, fewer than the fifteen the brief asks for; the rest of the 90 were flagged only by title as models, reviews, or protocols.
