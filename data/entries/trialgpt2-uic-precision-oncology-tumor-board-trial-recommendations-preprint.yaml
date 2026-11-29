@@ -1,0 +1,83 @@
+id: trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint
+section: because
+rank: 165
+headline: >-
+  Because a tumour board ran TrialGPT 2.0 beside its routine search, the cases with at least one trial recommendation rose
+  from 11 to 21 of 27 at UI Health.
+impact: "11 to 21 of 27 cases had a trial recommendation"
+impact_number: "11 → 21"
+impact_label: "of 27 tumour-board cases with at least one clinical-trial recommendation, once an AI matcher was added"
+summary: >-
+  In a prospective evaluation in the University of Illinois Chicago precision oncology tumor board, TrialGPT 2.0 found
+  final trial recommendations in 10 cases where the routine workflow had found none, and its output more than doubled the
+  final recommendation set from 17 to 54.
+caveat: >-
+  A preprint, not peer reviewed, from the group that built the system; 27 cases in one tumour board over six months; the
+  outcome is trial recommendations selected by clinicians, not patient contact, enrolment or health outcomes.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: in
+comparison: "Final clinician-selected trial recommendations from the routine tumour-board workflow alone versus the routine workflow plus TrialGPT 2.0, on the same 27 cases"
+effect:
+  relative: "number of cases with at least one final recommendation rose by 90.9% (from 11 to 21)"
+  absolute: "final recommendation set expanded from 17 to 54 trials; TrialGPT 2.0 found 10 recommendation-bearing cases the routine workflow had missed"
+reach: "27 precision oncology tumor board cases at UI Health, reviewed February through July 2026"
+dates:
+  achieved_start: 2026-02
+  achieved_end: 2026-07
+  published: 2026-10-28
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "Towards AI-Assisted Clinical Trial Matching: Practical Considerations, Multicenter Evaluation, and Real-World Deployment (arXiv preprint, v2)"
+    url: https://arxiv.org/pdf/2609.01202
+    type: primary
+conflicts: >-
+  A preprint not yet peer reviewed. The authors from the National Library of Medicine, NIH, and partner sites developed
+  TrialGPT 2.0 and report its evaluation themselves.
+what_would_change: "Peer-reviewed publication, a larger multi-site prospective evaluation, and enrolment or accrual outcomes for patients matched by the system."
+notes: >-
+  verify: the six-month window and the 27 cases come from the prospective evaluation section; the retrospective cohorts
+  and the synthetic benchmark are not used.
+  verify: the paper states that enrolment, accrual and patient outcomes were not assessed.
+related: []
+history:
+  - date: 2026-11-29
+    note: "Added by the backfill run."
+rationale: Bundled because the AI contributed alongside clinician review, and the comparison is the routine workflow's own list on the same cases, not an arm that differs only by AI.
+receipts:
+  - field: headline
+    quote: from 11 to 21, a 90.9% increase.
+    locator: Results, prospective precision oncology review, case level
+    source: 0
+  - field: impact
+    quote: from 11 to 21, a 90.9% increase.
+    locator: Results, prospective precision oncology review, case level
+    source: 0
+  - field: impact_number
+    quote: from 11 to 21, a 90.9% increase.
+    locator: Results, prospective precision oncology review, case level
+    source: 0
+  - field: effect.relative
+    quote: from 11 to 21, a 90.9% increase.
+    locator: Results, prospective precision oncology review, case level
+    source: 0
+  - field: effect.absolute
+    quote: recommendation set, expanding it from 17 to 54.
+    locator: Results, prospective precision oncology review, recommendation level
+    source: 0
+  - field: reach
+    quote: At the case level, the analysis included 27 POTB cases reviewed from February through July
+    locator: Results, prospective precision oncology review, case level
+    source: 0
+  - field: dates.achieved_start
+    quote: 27 POTB cases reviewed from February through July
+    locator: Results, prospective precision oncology review, case level
+    source: 0
+  - field: dates.achieved_end
+    quote: 27 POTB cases reviewed from February through July
+    locator: Results, prospective precision oncology review, case level
+    source: 0

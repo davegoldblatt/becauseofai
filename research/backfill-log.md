@@ -830,3 +830,23 @@ Looked at and rejected:
 - Implementing an AI fracture tool (JMIR Form Res): formative qualitative evaluation, no outcome number.
 - Reader studies, meta-analyses, protocols, prediction-model and review papers: no people reached.
 - Read 10 candidates in all, fewer than the fifteen the brief asks for; the rest of the 90 were flagged only by title as models, reviews, or protocols.
+
+## 2026-11-29, slice 49: announcements: medicines and trials, 2026-05-13 to 2026-08-12
+
+Drafted (3):
+- trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint: arXiv preprint, 27 tumour-board cases Feb-Jul 2026, cases with a trial recommendation 11 to 21; recommendations, not enrolment (evidence C, dates in text).
+- utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster: AACI poster, manual prescreening workload down 74-97% across four trials; staff workload only, no dates (speculative).
+- cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification: ASCO Post interview on ASH poster, 22 eligible patients in a week vs nine prescreened in 12 months; no dates (speculative).
+
+Looked at and rejected:
+- Rentosertib proteomic ageing clocks (Insilico release, Sept 2026): biomarker re-analysis of an existing trial, already an entry.
+- Iambic IAM1363 (ESMO 2026), Lantern LP-184 and LP-300, BPGbio BPM31510, Recursion REC-1245: uncontrolled early trials, AI role unclear; Insilico's like entry was held on that test. Not read in full.
+- Verge VRG50635, Generate GB-0895, Isomorphic: healthy volunteers, no phase 2 results, or no patient data.
+- Northwestern and Vizlitics (read): reports 95% screening coverage only, no enrolment or outcome.
+- Tempus TIME and TriHealth: Tempus pages gave HTTP 429, ASCO abstract HTTP 403; the 64% figure is vendor marketing.
+- Mount Sinai PRISM, Triomics: launch and funding releases, no measured result of their own.
+- Emory Nature Communications study: randomised on retrospective records, no patients reached.
+- Massive Bio 3,804-patient study (paper HTTP 403; commentary read): matching accuracy as the outcome.
+- UT Southwestern medRxiv ChatGPT screening (read): agreement with coordinators and cost per patient only.
+- Fujitsu/Paradigm Japan pilot: simulated trial. Every Cure and other repurposing items: no in-window patient outcome tied to AI.
+- About 27 searches and 12 pages read with the reader; fewer reads than the fifteen the brief asks for, as several pages refused.
