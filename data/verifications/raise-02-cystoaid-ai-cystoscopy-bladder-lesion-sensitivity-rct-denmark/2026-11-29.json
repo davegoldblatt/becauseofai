@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark",
+  "date": "2026-11-29",
+  "as_of": "2026-11-29",
+  "entry_sha256": "6266a7349f4b59dd80e8cedef4f2282b4fb1ed7bce61a120ce7c169d53531d61",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3390/cancers18111739",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-11-29T01:00:44.154Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13255740/fullTextXML",
+      "sha256": "15f81a28fb372be2d87980262b72acb5fae0cea4afcd6b6368397bf205b59ea1",
+      "chars": 32020,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Sensitivity was 96.2% (95% CI 87.0–99.5) for CystoAID and 88.7% (95% CI 77.0–95.7) for WLC (difference 7.5%; 95% CI −2.7 to 17.8)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Sensitivity was 96.2% (95% CI 87.0–99.5) for CystoAID and 88.7% (95% CI 77.0–95.7) for WLC (difference 7.5%; 95% CI −2.7 to 17.8)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "included 64 patients undergoing transurethral resection of bladder tumor or laser fulguration",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "included 64 patients undergoing transurethral resection of bladder tumor or laser fulguration",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "conducted between November 2024 and September 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "conducted between November 2024 and September 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-29",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The sensitivity comparison paired initial white-light cystoscopy with a subsequent AI-assisted examination, bundling AI with a second look.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Section 2.1 gives November 2024 through September 2025."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Manufacturer funding and involvement in planning, advisory-board membership, and travel funding are disclosed."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The randomized trial does not establish a preregistered primary endpoint: registration occurred after the reported study start, so evidence grade A cannot be confirmed; B–D do not fit this design."
+      },
+      "summary": "The source supports the reported sensitivity estimates in a 64-patient trial and establishes non-inferiority. It does not establish superiority or isolate AI from the additional examination, and recurrence or survival benefits were not measured."
+    },
+    "error": null,
+    "tokens": {
+      "input": 19405,
+      "output": 535,
+      "total": 19940,
+      "cached": 0,
+      "reasoning": 69
+    },
+    "duration_ms": 13066
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

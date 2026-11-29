@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost",
+  "date": "2026-11-29",
+  "as_of": "2026-11-29",
+  "entry_sha256": "5d3fb6394f433c41f4194985dc413f79c27df1369ac62937992d465e2b00dc28",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/88092",
+      "ok": true,
+      "method": "unpaywall:europepmc",
+      "fetched_at": "2026-11-29T01:00:13.283Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13309764/fullTextXML",
+      "sha256": "2d98fd5799143dadc871e4e6a7e96dbb9f12784e6bc0cd6177b0b51ab350cbbe",
+      "chars": 38613,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "mean difference of 0.94 (SD 1.64; 95% CI 0.69-1.20; Cohen d =0.58)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "from 5.89 (95% CI 5.55-6.23; scale 0-10) before the conversation to 6.83 (95% CI 6.55-7.12) after the conversation",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "improves PCC in 162 medical students after a single conversation",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "improves PCC in 162 medical students after a single conversation",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "enabling participation between June 17, 2025, and September 14, 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "enabling participation between June 17, 2025, and September 14, 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-29",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison measures students before versus after a package of GPT-4o patient simulation and AI feedback, without separating those components.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Participation ran from June 17 through September 14, 2025."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Authors developed the academic tool, as the entry discloses, but the source shows no vendor relationship, commercial interest, or external funding and declares no conflicts."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports a 0.94-point increase in self-rated preparedness among 162 students after chatbot practice and feedback, without establishing improved observed performance or a controlled causal effect. Evidence is null because this uncontrolled, 162-person pre-post study does not clearly fit any supplied evidence category, including D's single-case definition."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20394,
+      "output": 641,
+      "total": 21035,
+      "cached": 0,
+      "reasoning": 142
+    },
+    "duration_ms": 15500
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": null
+      }
+    ]
+  }
+}

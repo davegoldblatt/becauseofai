@@ -1,0 +1,93 @@
+id: gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost
+section: because
+rank: 163
+headline: >-
+  Because of AI, medical students at Charité rated themselves better prepared for difficult patient conversations
+  after a single practice conversation with a role-prompted GPT-4o chatbot, in a pre-post study of 162 students.
+impact: "Self-rated preparedness up (pre-post)"
+impact_number: "+0.94"
+impact_label: "points of self-rated communication preparedness after one chatbot conversation"
+summary: >-
+  Medical students each held one conversation with a GPT-4o patient persona, received AI feedback, and rated their
+  preparedness for that kind of consultation before and after.
+caveat: >-
+  Self-rated preparedness only, with no control group and no observed performance, so the gain may reflect
+  practice, expectation or the survey itself rather than the chatbot.
+domain: education
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: pre
+comparison: "Students' own self-rated preparedness before vs after one conversation with the chatbot and its feedback (no control group)"
+effect:
+  relative: null
+  absolute: "Self-rated preparedness rose from 5.89 to 6.83 (scale 0-10), mean difference 0.94"
+reach: "162 medical students at Charité – Universitätsmedizin Berlin"
+dates:
+  achieved_start: 2025-06-17
+  achieved_end: 2025-09-14
+  published: 2026-06-12
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "Training Empathetic Communication Skills in Medical Students With a Role-Prompted GPT-4o Chatbot: Quasi-Experimental Intervention Study (JMIR Medical Education)"
+    url: https://doi.org/10.2196/88092
+    type: primary
+conflicts: "The authors built the chatbot tool and ran the study at their own university; no funding or commercial conflict was stated in the text read."
+what_would_change: null
+notes: >-
+  verify: the design is a single-arm pre-post comparison of self-reported preparedness; there is no control arm, so attribution cannot be isolated.
+  verify: the study was preregistered at AsPredicted, but a single-arm self-report study is graded D because none of the A-C definitions fits.
+  verify: dates are the recruitment window in the methods.
+related: []
+history:
+  - date: 2026-11-29
+    note: Added by the backfill run.
+rationale: The only comparison is each student's own rating before and after one chatbot conversation with AI feedback, so the chatbot and feedback together are tested without a control and attribution is bundled.
+receipts:
+  - field: impact_number
+    quote: mean difference of 0.94 (SD 1.64; 95% CI 0.69-1.20; Cohen d =0.58)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: from 5.89 (95% CI 5.55-6.23; scale 0-10) before the conversation to 6.83 (95% CI 6.55-7.12) after the conversation
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: improves PCC in 162 medical students after a single conversation
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: improves PCC in 162 medical students after a single conversation
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: enabling participation between June 17, 2025, and September 14, 2025
+    locator: Methods, Sampling Method and Recruitment Strategies
+    source: 0
+  - field: dates.achieved_end
+    quote: enabling participation between June 17, 2025, and September 14, 2025
+    locator: Methods, Sampling Method and Recruitment Strategies
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 5d3fb6394f433c41f4194985dc413f79c27df1369ac62937992d465e2b00dc28
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost/2026-11-29.json
+held:
+  reason: grade-split
+  since: 2026-11-29
+  detail: "evidence: drafter D, verifier could not grade."
+  record: gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost/2026-11-29.json

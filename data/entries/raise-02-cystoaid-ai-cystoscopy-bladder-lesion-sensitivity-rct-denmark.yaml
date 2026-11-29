@@ -1,0 +1,96 @@
+id: raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark
+section: because
+rank: 162
+headline: >-
+  Because of AI, a real-time overlay (CystoAID) added to cystoscopy flagged bladder lesions with higher
+  per-lesion sensitivity than white-light cystoscopy alone, in a randomized non-inferiority trial of 64 patients
+  in Denmark.
+impact: "Higher bladder-lesion sensitivity (RCT)"
+impact_number: "96.2% vs 88.7%"
+impact_label: "per-lesion sensitivity, AI-assisted vs white-light cystoscopy in the same patients"
+summary: >-
+  Patients having bladder-tumour resection or laser treatment were randomized, and in the intervention group an
+  AI-assisted pass followed the standard white-light pass so sensitivity per lesion could be compared in the same
+  patients.
+caveat: >-
+  The AI pass came after the white-light pass, so it is a second look; lesion detection is the outcome rather than
+  recurrence or survival, false positives were higher with the AI, and many AI-flagged lesions were not biopsied.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "CystoAID-assisted cystoscopy after white-light cystoscopy vs white-light cystoscopy alone, per-lesion sensitivity within the intervention group (paired)"
+effect:
+  relative: null
+  absolute: "Per-lesion sensitivity 96.2% vs 88.7% (difference 7.5%; 95% CI −2.7 to 17.8)"
+reach: "64 patients undergoing transurethral resection of bladder tumor or laser fulguration at Aarhus University Hospital"
+dates:
+  achieved_start: 2024-11
+  achieved_end: 2025-09
+  published: 2026-05-26
+  added: 2026-11-29
+  updated: 2026-11-29
+sources:
+  - title: "Study of Bladder Cancer Detection in Standard White Light Versus AI-Supported Endoscopy-02 (RAISE-02): A Randomized Controlled Non-Inferiority Trial (Cancers)"
+    url: https://doi.org/10.3390/cancers18111739
+    type: primary
+conflicts: "Funded by Cystotech ApS, the manufacturer of CystoAID, which was part of planning the study; one author reports advisory-board membership for Cystotech and another reports travel funding from it. The authors state the company had no further influence on data, analysis or interpretation."
+what_would_change: null
+notes: >-
+  verify: the trial was registered on 13 January 2025, after the November 2024 start in the methods, so evidence is B rather than A.
+  verify: the primary outcome is sensitivity within the intervention group (AI pass after white-light pass), a paired comparison rather than a between-arm one; the AI-assisted pass also adds a second look.
+  verify: the design is non-inferiority and the paper says it cannot claim superiority.
+  verify: the study period is taken from the methods and may be the enrolment window.
+related: []
+history:
+  - date: 2026-11-29
+    note: Added by the backfill run.
+rationale: The same patients were examined by white light and then with the AI overlay, so the comparison adds the AI as a second look to standard cystoscopy and attribution is bundled.
+receipts:
+  - field: impact_number
+    quote: Sensitivity was 96.2% (95% CI 87.0–99.5) for CystoAID and 88.7% (95% CI 77.0–95.7) for WLC (difference 7.5%; 95% CI −2.7 to 17.8)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Sensitivity was 96.2% (95% CI 87.0–99.5) for CystoAID and 88.7% (95% CI 77.0–95.7) for WLC (difference 7.5%; 95% CI −2.7 to 17.8)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: included 64 patients undergoing transurethral resection of bladder tumor or laser fulguration
+    locator: Abstract, Methods
+    source: 0
+  - field: headline
+    quote: included 64 patients undergoing transurethral resection of bladder tumor or laser fulguration
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: conducted between November 2024 and September 2025
+    locator: Methods, 2.1 Study Design
+    source: 0
+  - field: dates.achieved_end
+    quote: conducted between November 2024 and September 2025
+    locator: Methods, 2.1 Study Design
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-29
+  content: 6266a7349f4b59dd80e8cedef4f2282b4fb1ed7bce61a120ce7c169d53531d61
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-29
+    verdict: fail
+  record: raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark/2026-11-29.json
+held:
+  reason: grade-split
+  since: 2026-11-29
+  detail: "evidence: drafter B, verifier could not grade."
+  record: raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark/2026-11-29.json

@@ -794,3 +794,21 @@ Looked at and rejected:
 - Respiratory triage by speech (medRxiv, Amplifier Health): retrospective AUC.
 - Protocols (MindCraft, AMI-SSS01), systematic review, SPIRIT-CONSORT-ELM, model-development and benchmark papers: no people reached.
 - Read 14 candidates in all; the pool had 12 flagged randomized and none of the remaining flagged-outcome items were trials of deployed systems.
+
+## 2026-11-29, slice 48: papers and trial results, 2026-06-08 to 2026-06-15
+
+Drafted (3):
+- ai-virtual-patient-dental-undergraduates-communication-osce-rct: RCT of 60 dental students, OSCE inquiry 86.4 vs 73.8; abstract only, no dates, window empty.
+- raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark: RCT of 64 patients, per-lesion sensitivity 96.2% vs 88.7% (paired, AI as second look); manufacturer-funded; registered after start so B.
+- gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost: 162 medical students, self-rated preparedness +0.94, single-arm pre-post; evidence D.
+
+Looked at and rejected:
+- HPV chatbot vs materials (JAMA Netw Open): outcome is vaccination intention in an online experiment.
+- AI-simplified brain MRI report (J Clin Med): MTurk survey of one report, no patients.
+- Ambient scribe trends (Appl Clin Inform): clinician survey perceptions, no usable number in the abstract.
+- Psoriasis home imaging (JAAD): measurement reliability, not an outcome.
+- Neurosurgery vision navigation first-in-human (medRxiv): six patients, feasibility only, no benefit number.
+- AI psychosis EHR review (medRxiv): harm case series with no comparison; attribution and window could not be graded cleanly.
+- Hypokalemia ECG, respiratory speech triage, joint-space measurement (medRxiv): accuracy or agreement only.
+- Protocols, reviews, SPIRIT-CONSORT-ELM, model-development and retrospective prediction papers: no people reached.
+- Read 8 candidates in all; the pool had 14 flagged randomized, most protocols, reviews or non-outcome surveys.
