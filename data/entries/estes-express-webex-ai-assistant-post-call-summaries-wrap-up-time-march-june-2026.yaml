@@ -1,0 +1,102 @@
+id: estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026
+section: because
+rank: 169
+headline: >-
+  Because of Webex AI Assistant post-call summaries and auto wrap-up codes, Estes Express Lines
+  says agents' wrap-up time fell from 15.3 seconds in March 2026 to 10.9 seconds in June 2026,
+  about 28%.
+impact: "Wrap-up time per call down about 28%"
+impact_number: "28%"
+impact_label: "shorter wrap-up time for Estes contact-centre agents, March to June 2026, company says"
+summary: >-
+  The freight carrier Estes Express Lines uses Cisco's Webex AI Assistant in its contact centre
+  to write post-call and mid-call summaries and apply wrap-up codes. A Cisco customer story
+  reports the average time agents spend finishing a call fell over three months.
+caveat: >-
+  A vendor blog post about a customer, co-written by a Cisco consultant and an Estes director,
+  which the post itself calls "an early capacity signal". It compares two months of the same
+  contact centre with no control group, gives no number of agents or calls, and reports no
+  quality or customer outcome.
+domain: work
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: in
+comparison: "The same contact centre's average wrap-up time in March 2026"
+effect:
+  relative: "Wrap-up time reduced by about 28%"
+  absolute: "Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026"
+reach: null
+dates:
+  achieved_start: 2026-03
+  achieved_end: 2026-06
+  published: 2026-08-05
+  added: 2026-11-30
+  updated: 2026-11-30
+sources:
+  - title: "Cisco Webex blog: How Estes Is Building Smarter Customer Care with Webex AI (5 August 2026)"
+    url: https://blog.webex.com/innovation-ai/how-estes-is-building-smarter-customer-care-with-webex-ai/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a Cisco marketing post about Cisco's own Webex products, co-authored by a Cisco
+  consultant and an Estes director, describing Estes's own contact centre. No independent audit.
+what_would_change: "Wrap-up times with the number of agents and calls, a comparison against agents or queues without the summaries, and a quality or repeat-contact measure."
+notes: >-
+  verify: the post gives no count of agents or calls behind the wrap-up figures, so reach is
+  left empty.
+  verify: the post says several tools were used together (Webex AI Quality Management and
+  AI Assistant); only the wrap-up figure is tied to post-call summaries by implication.
+history:
+  - date: 2026-11-30
+    note: "Added by the backfill run."
+rationale: Bundled because the figure compares one contact centre's own March and June averages with no control group while quality tools and coaching changed at the same time.
+receipts:
+  - field: headline
+    quote: Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026 — a reduction of about 28%.
+    locator: Measuring Impact
+    source: 0
+  - field: impact
+    quote: Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026 — a reduction of about 28%.
+    locator: Measuring Impact
+    source: 0
+  - field: impact_number
+    quote: Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026 — a reduction of about 28%.
+    locator: Measuring Impact
+    source: 0
+  - field: effect.relative
+    quote: Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026 — a reduction of about 28%.
+    locator: Measuring Impact
+    source: 0
+  - field: effect.absolute
+    quote: Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026 — a reduction of about 28%.
+    locator: Measuring Impact
+    source: 0
+  - field: dates.achieved_start
+    quote: Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026 — a reduction of about 28%.
+    locator: Measuring Impact
+    source: 0
+  - field: dates.achieved_end
+    quote: Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026 — a reduction of about 28%.
+    locator: Measuring Impact
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-30
+  content: d0c30d0a5a6a5da2ac184e6ce535220a1f22a51f430409c60b61e3f9e6aca323
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-30
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-30
+    verdict: pass
+  record: estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026/2026-11-30.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.

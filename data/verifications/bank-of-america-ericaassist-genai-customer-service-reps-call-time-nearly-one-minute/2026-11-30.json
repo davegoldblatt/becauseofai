@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute",
+  "date": "2026-11-30",
+  "as_of": "2026-11-30",
+  "entry_sha256": "29b1b0697c2a70c217244c532ff2c245c5539fcc7f7319e2b81e0e190983c613",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-30"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.prnewswire.com/news-releases/bank-of-america-enhances-ericaassist-with-generative-ai-to-help-employees-resolve-client-needs-faster-302831047.html",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-11-30T01:41:49.043Z",
+      "final_url": "https://www.prnewswire.com/news-releases/bank-of-america-enhances-ericaassist-with-generative-ai-to-help-employees-resolve-client-needs-faster-302831047.html",
+      "sha256": "4089445237d703ace4de0df706c3a64e527849a16e5869c15d9af81ca23d35c6",
+      "chars": 6086,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "EricaAssist reduces average call times by nearly one minute per interaction",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "More than 18,000 employees use EricaAssist as a human-assisted AI agent to help serve clients.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "EricaAssist reduces average call times by nearly one minute per interaction",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "EricaAssist reduces average call times by nearly one minute per interaction",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "EricaAssist reduces average call times by nearly one minute per interaction",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Used by more than 18,000 customer service representatives",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-30",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "The release identifies no comparison that establishes whether EricaAssist's contribution was isolated or tested within a broader package.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the release gives its publication date but no period for the reported call-time reduction."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Bank of America reports benefits from its own tool, and the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No identifiable baseline, comparison group, or measurement period is supplied; the publication date does not establish when the benefit occurred."
+      },
+      "summary": "The release supports the bank's reported nearly one-minute call-time reduction and use by more than 18,000 representatives. It does not establish the comparison, measurement dates, or the incremental contribution of the generative AI enhancements."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13139,
+      "output": 507,
+      "total": 13646,
+      "cached": 0,
+      "reasoning": 164
+    },
+    "duration_ms": 14162
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}

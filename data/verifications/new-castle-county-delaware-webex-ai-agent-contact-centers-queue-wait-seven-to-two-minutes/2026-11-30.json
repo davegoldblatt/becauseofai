@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes",
+  "date": "2026-11-30",
+  "as_of": "2026-11-30",
+  "entry_sha256": "703bd9f01192b178a87ff9a8345f65685db3e2bb864816a19944cf4cf87e513f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-30"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://blog.webex.com/customer-experience/new-castle-county-cuts-queue-waits-from-seven-minutes-to-two-with-webex-ai-agent/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-11-30T01:42:17.954Z",
+      "final_url": "https://blog.webex.com/customer-experience/new-castle-county-cuts-queue-waits-from-seven-minutes-to-two-with-webex-ai-agent/",
+      "sha256": "544148cd5088bdde730f4f665b2639719ff01d0527e133f1263b93f2b61dfa8d",
+      "chars": 8382,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Average queue wait cut by more than 71%, from more than seven minutes to about two.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "AI agents resolve more than 40% of them without a live agent",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Average queue wait cut by more than 71%, from more than seven minutes to about two.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Average queue wait cut by more than 71%, from more than seven minutes to about two.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Average queue wait cut by more than 71%, from more than seven minutes to about two.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Average queue wait cut by more than 71%, from more than seven minutes to about two.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "AI agents resolve more than 40% of them without a live agent",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "About 4,500 calls a month come into the county’s AI-enabled contact centers",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-30",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "in"
+      },
+      "attribution_rationale": "The county compares waits before and after deploying AI-enabled contact-center services with prepared knowledge bases and call routing, without separately testing those components.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the report dates deployment to February–July 2026 and describes current benefits, but supplies no precise measurement period."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Cisco's customer marketing manager wrote this promotional account of a Cisco customer's results; the entry discloses that relationship."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports the county's reported queue-wait reduction, call-resolution share and monthly call volume following its 2026 deployment. It provides neither an independent comparison nor precise before-and-after measurement periods."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14007,
+      "output": 778,
+      "total": 14785,
+      "cached": 0,
+      "reasoning": 298
+    },
+    "duration_ms": 20274
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier in.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "in"
+      }
+    ]
+  }
+}

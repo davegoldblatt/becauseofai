@@ -850,3 +850,24 @@ Looked at and rejected:
 - UT Southwestern medRxiv ChatGPT screening (read): agreement with coordinators and cost per patient only.
 - Fujitsu/Paradigm Japan pilot: simulated trial. Every Cure and other repurposing items: no in-window patient outcome tied to AI.
 - About 27 searches and 12 pages read with the reader; fewer reads than the fifteen the brief asks for, as several pages refused.
+
+## 2026-11-30, slice 51: announcements: workplaces and customer service, 2026-05-13 to 2026-08-12
+
+Drafted (3):
+- bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute: BofA press release (PR Newswire), average calls shorter by nearly one minute, 18,000+ reps; no period (speculative).
+- estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026: Cisco customer story, wrap-up 15.3 s to 10.9 s, March to June 2026 (speculative).
+- new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes: Cisco customer story, queue wait 7+ min to about 2, 40%+ calls resolved without an agent; no period (speculative).
+
+Looked at and rejected:
+- Westminster City Council chatbot (Technology Record, read): already an entry.
+- Derby City Council Darcie and Ali (read): 54% and 44% answered without staff, but no comparison or period, and the figures are cumulative since 2023.
+- UAE Ministry of Finance call centre H1 2026 (read): first-contact resolution against targets; many tools, AI share not separable.
+- MoHRE Tawasul (Gulf News, read): 2025 year, news rewrite, AI role bundled with the call platform.
+- Oxfordshire County Council Copilot (read): November 2025, projected and estimated hours.
+- Tecban Copilot (read): self-estimated hours and "up to" percentages.
+- Bank of America newsroom page: NOT READ (stub); used the PR Newswire copy. PYMNTS copy read, secondary.
+- Salesforce Agentforce Help site, Telepass, PenFed: figures only in an analyst article, no primary page found in window.
+- Voxel, Viso, Optalert, Readi safety claims: vendor marketing with no dated customer result.
+- Mastercard and GM scheduling, Klarna, Telstra, BMO, DBS: older, projected, or vendor-written without a dated result.
+- Danish chatbot earnings study and the 2023 customer-support study: surveys or already known; not announcements in window.
+- About 17 searches and 10 pages read with the reader; below the floor of twenty queries and fifteen reads, as most results were vendor roundups with no named customer figures.
