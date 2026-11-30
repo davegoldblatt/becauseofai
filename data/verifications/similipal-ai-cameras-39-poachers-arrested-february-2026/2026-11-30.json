@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "similipal-ai-cameras-39-poachers-arrested-february-2026",
+  "date": "2026-11-30",
+  "as_of": "2026-11-30",
+  "entry_sha256": "ea16f9c35a3c6c8cf6c7aaf40619b43d9c4bdde8f966efd4c586d77d12fd66f7",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-30"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://odishatv.in/odisha/ai-surveillance-foils-major-poaching-bid-in-similipal-39-poachers-arrested-11138607",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-11-30T17:31:02.917Z",
+      "final_url": "https://odishatv.in/odisha/ai-surveillance-foils-major-poaching-bid-in-similipal-39-poachers-arrested-11138607",
+      "sha256": "486c3b81fda780408345293e3201f845082ce0194573a2b49ec7081ef11bff1d",
+      "chars": 2412,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The recovered items include nine country-made firearms, 20 bows, and a substantial quantity of explosives",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-30",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "D",
+        "attribution": null,
+        "window": "in"
+      },
+      "attribution_rationale": "No comparison is reported, so the source cannot establish any comparison-based attribution grade.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the body places the arrests on Friday, corresponding to the article's February 20, 2026 dateline."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The entry discloses reliance on officials describing their own programme, but the source shows no vendor funding, employment, equity, patent, licence, or company-run study."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The comparison test fails because the report provides no control, prior period, or other benchmark."
+      },
+      "summary": "The report supports 39 arrests and the stated weapons seizures following AI camera alerts on February 20, 2026. It provides no comparison establishing an improvement attributable to the surveillance programme."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12532,
+      "output": 785,
+      "total": 13317,
+      "cached": 0,
+      "reasoning": 329
+    },
+    "duration_ms": 19233
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in.",
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "in"
+      }
+    ]
+  }
+}

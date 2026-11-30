@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo",
+  "date": "2026-11-30",
+  "as_of": "2026-11-30",
+  "entry_sha256": "c32ec04d583f87e0197fe739617d36d86d54fe02de25c62c4618526a6b70f5b3",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-30"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2025.1527976/full",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-11-30T17:30:43.312Z",
+      "final_url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2025.1527976/full",
+      "sha256": "d059fbcb00b61c5c2ce8991189ebf63a5842fc7b1566793547e9123cf97d2b93",
+      "chars": 73411,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In total, 111 vessels were detected at sea, of which 60 were intercepted.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "In total, 111 vessels were detected at sea, of which 60 were intercepted.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In total, 111 vessels were detected at sea, of which 60 were intercepted.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "the PNCD marine program conducted 40 sea-going missions, of which Skylight data-informed 18",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In total, 111 vessels were detected at sea, of which 60 were intercepted.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Of the 60 intercepted vessels, 55 were artisanal pirogues, and five were industrial fishing trawlers.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "In total, 111 vessels were detected at sea, of which 60 were intercepted.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-30",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "No comparative arm is reported; the operational counts describe a package of Skylight, EarthRanger, satellite data and patrols, with Skylight informing 18 missions.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; section 3.2 describes eight months without calendar endpoints, necessarily preceding publication in May 2025."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Authors work for the EarthRanger and Skylight programs, and the conflict statement discloses employment by organizations that created the tools."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Actual patrol operations used an identifiable AI-containing package, but no comparator or calendar dates for the eight-month period are supplied."
+      },
+      "summary": "The source supports the reported mission, detection and interception counts from actual marine patrol operations. It supplies neither a comparative measure of benefit nor calendar dates for the reporting period, and does not attribute all 60 interceptions to Skylight."
+    },
+    "error": null,
+    "tokens": {
+      "input": 26291,
+      "output": 705,
+      "total": 26996,
+      "cached": 0,
+      "reasoning": 164
+    },
+    "duration_ms": 19155
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

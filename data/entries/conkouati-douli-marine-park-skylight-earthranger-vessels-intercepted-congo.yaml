@@ -83,3 +83,24 @@ receipts:
     quote: In total, 111 vessels were detected at sea, of which 60 were intercepted.
     locator: Section 3.2, paragraph beginning "The implementation of EarthRanger's unified platform"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-30
+  content: c32ec04d583f87e0197fe739617d36d86d54fe02de25c62c4618526a6b70f5b3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-30
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-30
+    verdict: fail
+  record: conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo/2026-11-30.json
+held:
+  reason: grade-split
+  since: 2026-11-30
+  detail: "window: drafter no grade, verifier pre."
+  record: conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo/2026-11-30.json

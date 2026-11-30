@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "similipal-south-ai-camera-three-poachers-arrested-july-2026",
+  "date": "2026-11-30",
+  "as_of": "2026-11-30",
+  "entry_sha256": "ec4bc03ca9ca959106d79a228347f47ee949b6163e96811924e1eb484702fcfb",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-11-30"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://ommcomnews.com/odisha-news/ai-camera-traps-three-poachers-in-similipal-deer-antler-recovered-guns-seized/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-11-30T17:31:23.134Z",
+      "final_url": "https://ommcomnews.com/odisha-news/ai-camera-traps-three-poachers-in-similipal-deer-antler-recovered-guns-seized/",
+      "sha256": "f16c8383d07371b026d6716244748d9370606ca3c07383f277c95c882ef7688e",
+      "chars": 3541,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "captured images of suspects, leading to the arrest of three persons",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "four country-made guns were seized from the three accused persons",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "captured images of suspects, leading to the arrest of three persons",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "four country-made guns were seized from the three accused persons",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "captured images of suspects, leading to the arrest of three persons",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "captured images of suspects, leading to the arrest of three persons",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "four country-made guns were seized from the three accused persons",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "captured images of suspects, leading to the arrest of three persons",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-11-30",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "D",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "No comparison is reported, so the source cannot establish any of the defined attribution categories.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source supplies a publication date but no date for detection or arrests."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The report quotes officials but identifies no vendor funding, ownership, employment, patent or licence conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Actual arrests and seizures are reported and linked to AI camera detection, but there is no comparator or established occurrence date."
+      },
+      "summary": "The news report supports three arrests and four guns seized following AI camera detection. It provides neither a comparison nor an occurrence date, so it does not pass all four tests."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12938,
+      "output": 806,
+      "total": 13744,
+      "cached": 0,
+      "reasoning": 338
+    },
+    "duration_ms": 19010
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}
