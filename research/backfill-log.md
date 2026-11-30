@@ -871,3 +871,20 @@ Looked at and rejected:
 - Mastercard and GM scheduling, Klarna, Telstra, BMO, DBS: older, projected, or vendor-written without a dated result.
 - Danish chatbot earnings study and the 2023 customer-support study: surveys or already known; not announcements in window.
 - About 17 searches and 10 pages read with the reader; below the floor of twenty queries and fifteen reads, as most results were vendor roundups with no named customer figures.
+
+## 2026-11-30, slice 47: announcements: conservation and environment, 2026-05-13 to 2026-08-12
+
+Drafted (4):
+- conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo: Frontiers paper (2025), 111 vessels detected, 60 intercepted over eight months; no dates, authors tied to Skylight (speculative or reasonable).
+- skylight-2025-26-impact-report-partners-vessels-interdicted-fines: Skylight year-in-review, partners report 21+ vessels interdicted, $915,000+ fines, June 2025 to May 2026 (speculative).
+- similipal-ai-cameras-39-poachers-arrested-february-2026: OTV news report, 39 arrested after AI camera alerts; February, before window (speculative).
+- similipal-south-ai-camera-three-poachers-arrested-july-2026: Ommcom News, three arrested and four guns seized after an AI camera; no arrest date (speculative).
+
+Looked at and rejected:
+- GFW Gabon trawler seizure (read): three trawlers boarded July 2026, but the page says satellite intelligence, never AI.
+- CNN southern resident orca AI buoy (read): the 50% noise drop is from ship slowdowns, not the AI buoy.
+- RESOLVE TrailGuard AI page (read): 2023, no outcome number. EarthRanger Thailand elephant page (read): 400+ alerts and 25 elephants identified, no crop-loss result.
+- Similipal March 2026 (four arrests, read): already covered by the same source family; February and July taken instead.
+- Brazil DETER and IBAMA embargoes: satellite alerts, AI not named. Rainforest Connection, Smart Parks, PAWS, WhaleSpotter, Cerulean, Carbon Mapper: no dated 2026 outcome numbers found.
+- Skylight Argentina XINRUN 579 (read): March 2025, no number beyond timing; GFW Panama patrol manual: process, not AI.
+- About 22 searches and 14 pages read; short of the fifteen reads, as most results were blogs or launches.

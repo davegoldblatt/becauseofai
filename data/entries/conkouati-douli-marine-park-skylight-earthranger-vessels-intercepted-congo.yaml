@@ -1,0 +1,106 @@
+id: conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo
+section: because
+rank: 171
+headline: >-
+  Because of Skylight's AI vessel detection used with EarthRanger, marine patrols at
+  Conkouati-Douli National Park in Congo intercepted 60 of the 111 vessels detected at sea
+  over eight months.
+impact: "60 of 111 vessels detected at sea were intercepted"
+impact_number: "60"
+impact_label: "vessels intercepted at sea in eight months by Conkouati-Douli park patrols using Skylight AI and EarthRanger"
+summary: >-
+  A 2025 paper in Frontiers in Ecology and Evolution reports that over eight months the marine
+  programme of Conkouati-Douli National Park, Republic of the Congo, ran 40 sea missions, 18 of
+  them informed by Skylight (Ai2's satellite and AI vessel-detection tool), detected 111 vessels
+  at sea and intercepted 60, of which 55 were artisanal pirogues and five were industrial
+  trawlers.
+caveat: >-
+  A case description inside a review-style paper, written by authors who include staff of the
+  Skylight programme. It gives no dates for the eight months, no comparison with patrols before
+  Skylight, and does not say how many of the 60 interceptions came from Skylight data rather than
+  visible patrolling.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "None shown; the paper reports counts for the eight months without a before period or other park"
+effect:
+  relative: null
+  absolute: "40 sea missions, 18 informed by Skylight data; 111 vessels detected at sea, 60 intercepted (55 artisanal pirogues, five industrial trawlers)"
+reach: "Marine protected area of Conkouati-Douli National Park, Republic of the Congo: 60 vessels intercepted"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-05-27
+  added: 2026-11-30
+  updated: 2026-11-30
+sources:
+  - title: "Lynam et al., The rising tide of conservation technology: empowering the fight against poaching and unsustainable wildlife harvest (Front. Ecol. Evol. 13, 2025), section 3.2"
+    url: https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2025.1527976/full
+    type: primary
+conflicts: >-
+  One author lists the Skylight Program at the Allen Institute for AI (Ai2), the developer of
+  Skylight, as an affiliation, and the case describes EarthRanger and Skylight, tools made by
+  organisations the authors work with.
+what_would_change: "Dated mission logs for the park showing interceptions before and after Skylight, and how many interceptions followed a Skylight alert."
+notes: >-
+  verify: the paper says "an eight month period" without dates, so achieved dates and the window
+  grade are left empty. verify: the paper is from May 2025, outside the slice window, and was
+  found through a 2026 search on Skylight and EarthRanger. verify: the 60 interceptions are not
+  all credited to Skylight; only 18 of the 40 missions are.
+history:
+  - date: 2026-11-30
+    note: "Added by the backfill run."
+rationale: Bundled because Skylight alerts, EarthRanger tracking, the park's patrol vessel and visible patrols all acted together and the paper gives no comparison without Skylight.
+receipts:
+  - field: headline
+    quote: In total, 111 vessels were detected at sea, of which 60 were intercepted.
+    locator: Section 3.2, paragraph beginning "The implementation of EarthRanger's unified platform"
+    source: 0
+  - field: impact
+    quote: In total, 111 vessels were detected at sea, of which 60 were intercepted.
+    locator: Section 3.2, paragraph beginning "The implementation of EarthRanger's unified platform"
+    source: 0
+  - field: impact_number
+    quote: In total, 111 vessels were detected at sea, of which 60 were intercepted.
+    locator: Section 3.2, paragraph beginning "The implementation of EarthRanger's unified platform"
+    source: 0
+  - field: effect.absolute
+    quote: the PNCD marine program conducted 40 sea-going missions, of which Skylight data-informed 18
+    locator: Section 3.2, paragraph beginning "The implementation of EarthRanger's unified platform"
+    source: 0
+  - field: effect.absolute
+    quote: In total, 111 vessels were detected at sea, of which 60 were intercepted.
+    locator: Section 3.2, paragraph beginning "The implementation of EarthRanger's unified platform"
+    source: 0
+  - field: effect.absolute
+    quote: Of the 60 intercepted vessels, 55 were artisanal pirogues, and five were industrial fishing trawlers.
+    locator: Section 3.2, paragraph beginning "The implementation of EarthRanger's unified platform"
+    source: 0
+  - field: reach
+    quote: In total, 111 vessels were detected at sea, of which 60 were intercepted.
+    locator: Section 3.2, paragraph beginning "The implementation of EarthRanger's unified platform"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-30
+  content: c32ec04d583f87e0197fe739617d36d86d54fe02de25c62c4618526a6b70f5b3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-30
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-30
+    verdict: fail
+  record: conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo/2026-11-30.json
+held:
+  reason: grade-split
+  since: 2026-11-30
+  detail: "window: drafter no grade, verifier pre."
+  record: conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo/2026-11-30.json
