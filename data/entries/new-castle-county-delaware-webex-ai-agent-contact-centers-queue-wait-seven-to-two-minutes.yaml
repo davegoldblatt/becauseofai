@@ -1,0 +1,87 @@
+id: new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes
+section: because
+rank: 170
+headline: >-
+  Because of Webex AI Agents answering routine calls, New Castle County, Delaware says average
+  queue waits fell by more than 71%, from more than seven minutes to about two, with more than
+  40% of calls resolved without a live agent.
+impact: "Queue wait cut from 7+ minutes to about 2"
+impact_number: "71%"
+impact_label: "shorter average queue wait at New Castle County's AI-enabled contact centers, county says"
+summary: >-
+  Delaware's most populous county put Webex AI Agents in front of four of its contact centers
+  (IT help desk, inclusionary housing, assessment and treasury) during 2026. A Cisco customer
+  story reports the county's own queue-wait and call-resolution figures.
+caveat: >-
+  A vendor customer story about the county's own programme: no control group, no period for the
+  before and after waits, no resident-satisfaction or repeat-call measure. The story notes live
+  agents' average handle time rose, which the county reads as agents taking harder calls.
+domain: work
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Average queue wait in the county's contact centers before the AI agents (more than seven minutes)"
+effect:
+  relative: "Average queue wait cut by more than 71%"
+  absolute: "From more than seven minutes to about two; AI agents resolve more than 40% of calls without a live agent"
+reach: "About 4,500 calls a month into the county's AI-enabled contact centers"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-11-20
+  added: 2026-11-30
+  updated: 2026-11-30
+sources:
+  - title: "Cisco Webex blog: New Castle County Cuts Queue Waits from Seven Minutes to Two with Webex AI Agent (20 November 2026)"
+    url: https://blog.webex.com/customer-experience/new-castle-county-cuts-queue-waits-from-seven-minutes-to-two-with-webex-ai-agent/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a Cisco customer-advocacy post about Cisco's Webex products, written by a Cisco
+  marketing manager and quoting county staff. The county is a long-time Cisco customer and was
+  a finalist in Cisco's 2026 Webex Customer Awards. No independent audit.
+what_would_change: "Queue-wait and abandonment data with the before and after periods, per department, and a resident-satisfaction or repeat-call measure."
+notes: >-
+  verify: the page names go-live months for the four centers (February to July 2026) but gives
+  no period for the before and after queue waits, so achieved dates and window are left empty.
+  verify: published date is the post's "Nov 20, 2026" line; the slice window is earlier, the
+  deployment happened during it.
+history:
+  - date: 2026-11-30
+    note: "Added by the backfill run."
+rationale: Bundled because the county compares its own queue waits before and after the AI agents with no control group while staffing and call volumes also changed.
+receipts:
+  - field: headline
+    quote: Average queue wait cut by more than 71%, from more than seven minutes to about two.
+    locator: Business value table, Faster service
+    source: 0
+  - field: headline
+    quote: AI agents resolve more than 40% of them without a live agent
+    locator: Body, "Business value delivered" paragraph
+    source: 0
+  - field: impact
+    quote: Average queue wait cut by more than 71%, from more than seven minutes to about two.
+    locator: Business value table, Faster service
+    source: 0
+  - field: impact_number
+    quote: Average queue wait cut by more than 71%, from more than seven minutes to about two.
+    locator: Business value table, Faster service
+    source: 0
+  - field: effect.relative
+    quote: Average queue wait cut by more than 71%, from more than seven minutes to about two.
+    locator: Business value table, Faster service
+    source: 0
+  - field: effect.absolute
+    quote: Average queue wait cut by more than 71%, from more than seven minutes to about two.
+    locator: Business value table, Faster service
+    source: 0
+  - field: effect.absolute
+    quote: AI agents resolve more than 40% of them without a live agent
+    locator: Body, "Business value delivered" paragraph
+    source: 0
+  - field: reach
+    quote: About 4,500 calls a month come into the county’s AI-enabled contact centers
+    locator: Body, "Business value delivered" paragraph
+    source: 0

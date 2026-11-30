@@ -1,0 +1,77 @@
+id: bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute
+section: because
+rank: 168
+headline: >-
+  Because of EricaAssist, a human-assisted AI agent used by more than 18,000 customer service
+  representatives, Bank of America says average call times fell by nearly one minute per
+  interaction.
+impact: "Average call time cut by nearly one minute per interaction"
+impact_number: "~1 min"
+impact_label: "shorter average call at Bank of America with the EricaAssist AI agent, bank says"
+summary: >-
+  Bank of America's customer service representatives use EricaAssist during calls. It summarises
+  why a client is calling, pulls together relevant information and recommends next steps, and
+  the bank has added generative AI to it. The bank reports shorter average calls.
+caveat: >-
+  The bank's own press release, with no baseline period, comparison group, quality or
+  repeat-contact measure, and no independent audit. The release does not say how the
+  one-minute figure was measured or whether it comes from before the generative AI additions.
+domain: work
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Average call time without EricaAssist (no baseline or period given)"
+effect:
+  relative: null
+  absolute: "Average call times reduced by nearly one minute per interaction"
+reach: "More than 18,000 customer service representatives use EricaAssist"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-07-21
+  added: 2026-11-30
+  updated: 2026-11-30
+sources:
+  - title: "Bank of America: Bank of America Enhances EricaAssist with Generative AI to Help Employees Resolve Client Needs Faster (PR Newswire, 21 July 2026)"
+    url: https://www.prnewswire.com/news-releases/bank-of-america-enhances-ericaassist-with-generative-ai-to-help-employees-resolve-client-needs-faster-302831047.html
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Bank of America's own press release about its own tool. No independent audit.
+what_would_change: "Before-and-after call times with the measurement period, call mix and a quality or repeat-contact measure, ideally against representatives not given the tool."
+notes: >-
+  verify: the release gives no period for the call-time figure, so achieved dates and window
+  are left empty.
+  verify: the release does not say whether the one-minute reduction belongs to EricaAssist as a
+  whole or to the new generative AI features.
+history:
+  - date: 2026-11-30
+    note: "Added by the backfill run."
+rationale: Bundled because the bank states a reduction in average call time with no control group and no separation from other changes to its call handling.
+receipts:
+  - field: headline
+    quote: EricaAssist reduces average call times by nearly one minute per interaction
+    locator: Key takeaways
+    source: 0
+  - field: headline
+    quote: More than 18,000 employees use EricaAssist as a human-assisted AI agent to help serve clients.
+    locator: Key takeaways
+    source: 0
+  - field: impact
+    quote: EricaAssist reduces average call times by nearly one minute per interaction
+    locator: Key takeaways
+    source: 0
+  - field: impact_number
+    quote: EricaAssist reduces average call times by nearly one minute per interaction
+    locator: Key takeaways
+    source: 0
+  - field: effect.absolute
+    quote: EricaAssist reduces average call times by nearly one minute per interaction
+    locator: Key takeaways
+    source: 0
+  - field: reach
+    quote: Used by more than 18,000 customer service representatives
+    locator: Body, first paragraph after dateline
+    source: 0
