@@ -81,3 +81,22 @@ receipts:
     quote: Wrap-up time declined from 15.3 seconds in March 2026 to 10.9 seconds in June 2026 — a reduction of about 28%.
     locator: Measuring Impact
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-30
+  content: d0c30d0a5a6a5da2ac184e6ce535220a1f22a51f430409c60b61e3f9e6aca323
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-30
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-30
+    verdict: pass
+  record: estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026/2026-11-30.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.

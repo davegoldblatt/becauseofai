@@ -75,3 +75,24 @@ receipts:
     quote: Used by more than 18,000 customer service representatives
     locator: Body, first paragraph after dateline
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-11-30
+  content: 29b1b0697c2a70c217244c532ff2c245c5539fcc7f7319e2b81e0e190983c613
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-11-30
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-11-30
+    verdict: fail
+  record: bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute/2026-11-30.json
+held:
+  reason: grade-split
+  since: 2026-11-30
+  detail: "attribution: drafter bundled, verifier could not grade."
+  record: bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute/2026-11-30.json
