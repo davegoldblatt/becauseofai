@@ -1,89 +1,110 @@
 {
-  "generated_at": "2026-11-29T14:11:16.102Z",
-  "since": "2026-11-28T14:11:16Z",
+  "generated_at": "2026-11-30T14:11:33.707Z",
+  "since": "2026-11-29T14:11:33Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 94,
-    "held": 113,
+    "published": 101,
+    "held": 112,
     "counts": {
       "because": 28,
-      "not-because": 8,
+      "not-because": 9,
       "not-yet": 5
     },
     "lower_levels": {
       "reasonable": 7,
-      "speculative": 46
+      "speculative": 52
     },
     "changed": [
       {
-        "id": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan",
-        "headline": "AI fracture detection (Gleamer BoneView) on night shifts without an on-site radiologist did not significantly cut patient recalls at a Milan orthopaedic emergency department: 0.22% before (31 of 13,813) and 0.18% after (27 of 14,842), p = 0.42.",
+        "id": "bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute",
+        "headline": "Because of EricaAssist, a human-assisted AI agent used by more than 18,000 customer service representatives, Bank of America says average call times fell by nearly one minute per interaction.",
         "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026",
+        "headline": "Because of Webex AI Assistant post-call summaries and auto wrap-up codes, Estes Express Lines says agents' wrap-up time fell from 15.3 seconds in March 2026 to 10.9 seconds in June 2026, about 28%.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026"
+      },
+      {
+        "id": "new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes",
+        "headline": "Because of Webex AI Agents answering routine calls, New Castle County, Delaware says average queue waits fell by more than 71%, from more than seven minutes to about two, with more than 40% of calls resolved without a live agent.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "aitriage-hrv-chest-pain-ed-singapore-pilot-rct",
+        "headline": "Because of AI, fewer emergency-department chest-pain patients in Singapore were admitted to hospital (50.2% vs 61.1%) when physicians were guided by an AI heart-rate-variability risk score, in a pilot randomized trial.",
+        "change": "changed",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan",
+        "headline": "AI fracture detection (Gleamer BoneView) on night shifts without an on-site radiologist did not significantly cut patient recalls at a Milan orthopaedic emergency department: 0.22% before (31 of 13,813) and 0.18% after (27 of 14,842).",
+        "change": "changed",
+        "state": "published",
+        "url": "https://becauseofai.org/entry/albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan"
+      },
+      {
+        "id": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
+        "headline": "A ChatGPT-4 coach did not reduce procrastination significantly more than a human coach in a randomized pilot of 62 German university students, and 43.1% reported unwanted negative effects.",
+        "change": "changed",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians",
-        "headline": "Because of AI, emergency physicians at two UC San Diego hospitals who received language-model case feedback had 82.9% compliance with the CMS sepsis bundle (SEP-1) against 70.1% for physicians on standard feedback, a 13.0-point gain in a cluster randomized trial.",
-        "change": "added",
-        "state": "held (grade-split)",
+        "id": "dublin-ai-incidental-pe-ct-detection-before-after",
+        "headline": "After a Dublin tertiary hospital deployed a commercial AI tool for pulmonary embolism on routine contrast CT, reported incidental PE rose from 0.35% to 0.63% of eligible scans.",
+        "change": "changed",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/dublin-ai-incidental-pe-ct-detection-before-after"
+      },
+      {
+        "id": "mit-campus-ai-building-optimization-nw23-summer-energy-savings",
+        "headline": "Because of AI building optimization, MIT reports 10–70% summer energy savings in one campus building.",
+        "change": "changed",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/mit-campus-ai-building-optimization-nw23-summer-energy-savings"
+      },
+      {
+        "id": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage",
+        "headline": "A machine-learning diet tool that predicted each patient's blood-sugar response to meals did not lower glucose swings at six months compared with the same counseling without it, in a randomized trial in New York City adults with early type 2 diabetes.",
+        "change": "changed",
+        "state": "held (ungrounded)",
         "url": null
       },
       {
         "id": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide",
         "headline": "Adding AI polyp detection (CADe) to Texture and Color Enhancement Imaging did not raise adenomas found per colonoscopy in two South Australian hospitals: 1.71 in both groups, 100 patients with CADe against 163 historical controls.",
-        "change": "added",
+        "change": "changed",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "ai-virtual-patient-dental-undergraduates-communication-osce-rct",
-        "headline": "Because of AI, fourth-year dental students who practised patient interviews on an AI virtual-patient system scored higher on an OSCE of inquiry completeness than students who practised with peer role-play, in a randomized trial of 60 students.",
+        "id": "cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification",
+        "headline": "Because Cleveland Clinic ran Synapsis AI over its records for a phase 3 polycythemia vera trial, it found 22 eligible patients within a week, against nine prescreened by clinic staff over 12 months.",
         "change": "added",
-        "state": "held (grade-split)",
-        "url": null
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification"
       },
       {
-        "id": "gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost",
-        "headline": "Because of AI, medical students at Charité rated themselves better prepared for difficult patient conversations after a single practice conversation with a role-prompted GPT-4o chatbot, in a pre-post study of 162 students.",
+        "id": "trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint",
+        "headline": "Because a tumour board ran TrialGPT 2.0 beside its routine search, the cases with at least one trial recommendation rose from 11 to 21 of 27 at UI Health.",
         "change": "added",
-        "state": "held (grade-split)",
-        "url": null
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint"
       },
       {
-        "id": "raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark",
-        "headline": "Because of AI, a real-time overlay (CystoAID) added to cystoscopy flagged bladder lesions with higher per-lesion sensitivity than white-light cystoscopy alone, in a randomized non-inferiority trial of 64 patients in Denmark.",
+        "id": "utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster",
+        "headline": "Because UT Southwestern's genitourinary cancer research office pre-screened patients with an AI pipeline built into Epic, manual chart-review workload fell by 74–97% across four trials.",
         "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "denti-i-vietnam-ai-oral-healthcare-platform-plaque-primary-school-hanoi-randomized",
-        "headline": "Because of an AI-driven oral healthcare platform, Hanoi primary school children who used it had lower dental plaque scores than before, in a randomized study that compared them with children given pamphlets.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "fasikl-felix-neuroai-wristband-pilot-essential-tremor-parkinson-tetras",
-        "headline": "Because of AI that adjusts stimulation to each patient's tremor through the day, adults with essential tremor wearing the Felix wristband scored lower on a physician-rated hand-tremor test after a week, in an open-label pilot with no control group.",
-        "change": "added",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/fasikl-felix-neuroai-wristband-pilot-essential-tremor-parkinson-tetras"
-      },
-      {
-        "id": "negotiage-ai-avatar-negotiation-training-dementia-caregivers-most-trial",
-        "headline": "Because of an AI negotiation-practice program with conversational avatars, family caregivers of people with Alzheimer's dementia reported less burden and less negative affect one month later, in a randomized factorial trial with no untreated comparison group.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage",
-        "headline": "A machine-learning diet tool that predicted each patient's blood-sugar response to meals did not lower glucose swings at six months compared with the same counseling without it, in a randomized trial in New York City adults with early type 2 diabetes.",
-        "change": "added",
-        "state": "held (ungrounded)",
-        "url": null
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster"
       }
     ],
     "held_list": [
@@ -181,16 +202,9 @@
       {
         "id": "aitriage-hrv-chest-pain-ed-singapore-pilot-rct",
         "headline": "Because of AI, fewer emergency-department chest-pain patients in Singapore were admitted to hospital (50.2% vs 61.1%) when physicians were guided by an AI heart-rate-variability risk score, in a pilot randomized trial.",
-        "reason": "ungrounded",
-        "since": "2026-11-23",
-        "detail": "No receipt for impact."
-      },
-      {
-        "id": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan",
-        "headline": "AI fracture detection (Gleamer BoneView) on night shifts without an on-site radiologist did not significantly cut patient recalls at a Milan orthopaedic emergency department: 0.22% before (31 of 13,813) and 0.18% after (27 of 14,842), p = 0.42.",
-        "reason": "ungrounded",
+        "reason": "grade-split",
         "since": "2026-11-29",
-        "detail": "headline (receipt 1): contradicted, The Discussion gives p = 0.36 for overall recalls, conflicting with p = 0.42 in the headline, Abstract, and Results.; effect.relative (receipt 8): contradicted, The Discussion gives p = 0.36 for overall recalls, whereas the Abstract and Results give p = 0.42.; effect.absolute (receipt 9): contradicted, The Discussion gives p = 0.36 for overall recalls, conflicting with the field's p = 0.42.."
+        "detail": "evidence: drafter B, verifier could not grade."
       },
       {
         "id": "alibaba-taobao-genai-assistant-after-sales-agents-rct",
@@ -212,6 +226,13 @@
         "reason": "grade-split",
         "since": "2026-11-18",
         "detail": "evidence: drafter C, verifier could not grade."
+      },
+      {
+        "id": "bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute",
+        "headline": "Because of EricaAssist, a human-assisted AI agent used by more than 18,000 customer service representatives, Bank of America says average call times fell by nearly one minute per interaction.",
+        "reason": "grade-split",
+        "since": "2026-11-30",
+        "detail": "attribution: drafter bundled, verifier could not grade."
       },
       {
         "id": "boston-google-project-green-light-ai-signal-retiming-delay-inrix",
@@ -260,7 +281,7 @@
         "headline": "A ChatGPT-4 coach did not reduce procrastination significantly more than a human coach in a randomized pilot of 62 German university students, and 43.1% reported unwanted negative effects.",
         "reason": "ungrounded",
         "since": "2026-11-23",
-        "detail": "No receipt for impact."
+        "detail": "impact (receipt 2): unsupported, The interaction p-value supports the null finding but does not establish the impact field's numeric value of 43.1%.."
       },
       {
         "id": "china-delivery-platform-ai-calling-tool-deaf-workers",
@@ -324,13 +345,6 @@
         "reason": "grade-split",
         "since": "2026-11-28",
         "detail": "evidence: drafter B, verifier could not grade."
-      },
-      {
-        "id": "dublin-ai-incidental-pe-ct-detection-before-after",
-        "headline": "After a Dublin tertiary hospital deployed a commercial AI tool for pulmonary embolism on routine contrast CT, reported incidental PE rose from 0.35% to 0.63% of eligible scans.",
-        "reason": "fails-test",
-        "since": "2026-11-22",
-        "detail": "The source shows a conflict of interest the entry does not state: The paper discloses one author's payments from several medical companies, although no Aidoc ties are declared; the entry says none found."
       },
       {
         "id": "dvla-webchat-chatbot-handling-time",
@@ -536,13 +550,6 @@
         "detail": "evidence: drafter A, verifier could not grade; window: drafter no grade, verifier pre."
       },
       {
-        "id": "mit-campus-ai-building-optimization-nw23-summer-energy-savings",
-        "headline": "Because of AI building optimization, MIT reports 10–70% summer energy savings in one campus building.",
-        "reason": "ungrounded",
-        "since": "2026-11-25",
-        "detail": "No receipt for reach."
-      },
-      {
         "id": "mitchell-sd-amira-summer-pilot-reading-growth-goal",
         "headline": "Mitchell School District in South Dakota says 47 of the more than 60 students who attended 80 percent of a summer programme using the Amira AI reading tutor, 76 percent, met or exceeded the district's goal of a quarter-year of reading growth.",
         "reason": "grade-split",
@@ -592,6 +599,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes",
+        "headline": "Because of Webex AI Agents answering routine calls, New Castle County, Delaware says average queue waits fell by more than 71%, from more than seven minutes to about two, with more than 40% of calls resolved without a live agent.",
+        "reason": "grade-split",
+        "since": "2026-11-30",
+        "detail": "window: drafter no grade, verifier in."
+      },
+      {
         "id": "nigeria-edo-copilot-english-tutoring-world-bank-rct",
         "headline": "In a randomised trial in Nigeria, six weeks of GPT-4-powered Microsoft Copilot tutoring for first-year senior secondary students raised English scores by 0.23 standard deviations, and a wider curriculum assessment by 0.31 standard deviations.",
         "reason": "grade-split",
@@ -617,7 +631,7 @@
         "headline": "A machine-learning diet tool that predicted each patient's blood-sugar response to meals did not lower glucose swings at six months compared with the same counseling without it, in a randomized trial in New York City adults with early type 2 diabetes.",
         "reason": "ungrounded",
         "since": "2026-11-28",
-        "detail": "No receipt for headline."
+        "detail": "reach (receipt 5): contradicted, Participant flow and baseline data report 41 personalized-arm participants; 38 completed, rather than 38 randomized.."
       },
       {
         "id": "nz-wairarapa-ai-treatment-injury",
@@ -876,7 +890,7 @@
         "headline": "Adding AI polyp detection (CADe) to Texture and Color Enhancement Imaging did not raise adenomas found per colonoscopy in two South Australian hospitals: 1.71 in both groups, 100 patients with CADe against 163 historical controls.",
         "reason": "ungrounded",
         "since": "2026-11-29",
-        "detail": "headline: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+        "detail": "effect.relative (receipt 5): contradicted, Table 3 gives the adjusted treatment IRR as 0.79, contradicting the entry's adjusted IRR of 1.0 despite the quoted results prose.; effect.absolute (receipt 6): contradicted, The abstract gives control ADR as 55.8%, conflicting with the entry's 54.6%, which the results body and Table 2 support.."
       }
     ]
   },
@@ -890,28 +904,60 @@
       "record": "ai-virtual-patient-dental-undergraduates-communication-osce-rct/2026-11-29.json"
     },
     {
-      "id": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan",
+      "id": "aitriage-hrv-chest-pain-ed-singapore-pilot-rct",
       "date": "2026-11-29",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "headline (receipt 1): contradicted, The Discussion gives p = 0.36 for overall recalls, conflicting with p = 0.42 in the headline, Abstract, and Results.; effect.relative (receipt 8): contradicted, The Discussion gives p = 0.36 for overall recalls, whereas the Abstract and Results give p = 0.42.; eff",
-      "record": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan/2026-11-29.json"
-    },
-    {
-      "id": "denti-i-vietnam-ai-oral-healthcare-platform-plaque-primary-school-hanoi-randomized",
-      "date": "2026-11-28",
       "result": "held",
       "reason": "grade-split",
       "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "denti-i-vietnam-ai-oral-healthcare-platform-plaque-primary-school-hanoi-randomized/2026-11-28.json"
+      "record": "aitriage-hrv-chest-pain-ed-singapore-pilot-rct/2026-11-29.json"
     },
     {
-      "id": "fasikl-felix-neuroai-wristband-pilot-essential-tremor-parkinson-tetras",
-      "date": "2026-11-28",
+      "id": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan",
+      "date": "2026-11-29",
       "result": "published",
       "reason": null,
-      "detail": "The registry supports a reported −2.7-point essential-tremor score change at seven days (p <0.001), with 25 ET participants enrolled and 17 providing seven-day scores. The uncontrolled sponsor-run study does not establish the separate contribution of AI adjustment.",
-      "record": "fasikl-felix-neuroai-wristband-pilot-essential-tremor-parkinson-tetras/2026-11-28.json"
+      "detail": "The source supports the reported patient counts, recall rates, dates, and absence of a statistically significant reduction after AI introduction. The retrospective, underpowered comparison does not establish that AI has no benefit, and AI-visible reference review limits interpretation.",
+      "record": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan/2026-11-29-2.json"
+    },
+    {
+      "id": "bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute",
+      "date": "2026-11-30",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "attribution: drafter bundled, verifier could not grade.",
+      "record": "bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute/2026-11-30.json"
+    },
+    {
+      "id": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
+      "date": "2026-11-29",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "impact (receipt 2): unsupported, The interaction p-value supports the null finding but does not establish the impact field's numeric value of 43.1%..",
+      "record": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null/2026-11-29.json"
+    },
+    {
+      "id": "cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification",
+      "date": "2026-11-29",
+      "result": "published",
+      "reason": null,
+      "detail": "The complete news article supports the reported screening counts and conventional-staff comparison, based on investigators' operational account. It provides no achieved calendar dates or count of patients enrolled through AI screening.",
+      "record": "cleveland-clinic-synapsis-ai-polycythemia-vera-phase-3-trial-candidate-identification/2026-11-29.json"
+    },
+    {
+      "id": "dublin-ai-incidental-pe-ct-detection-before-after",
+      "date": "2026-11-29",
+      "result": "published",
+      "reason": null,
+      "detail": "The source supports increased incidental PE reporting from 0.35% to 0.63% in actual clinical practice during the specified 2023 period. It does not isolate the algorithm's contribution from workflow effects or establish improved patient health outcomes.",
+      "record": "dublin-ai-incidental-pe-ct-detection-before-after/2026-11-29.json"
+    },
+    {
+      "id": "estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026",
+      "date": "2026-11-30",
+      "result": "published",
+      "reason": null,
+      "detail": "The source reports actual agents' wrap-up time falling from 15.3 to 10.9 seconds between March and June 2026, described as about 28%. It supports a company-reported before-and-after benefit for a bundled AI deployment, without an independent comparison or isolation of individual AI features.",
+      "record": "estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026/2026-11-30.json"
     },
     {
       "id": "gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost",
@@ -922,20 +968,28 @@
       "record": "gpt4o-role-prompted-chatbot-empathy-medical-students-charite-prepost/2026-11-29.json"
     },
     {
-      "id": "negotiage-ai-avatar-negotiation-training-dementia-caregivers-most-trial",
-      "date": "2026-11-28",
+      "id": "mit-campus-ai-building-optimization-nw23-summer-energy-savings",
+      "date": "2026-11-29",
+      "result": "published",
+      "reason": null,
+      "detail": "The source reports 10–70% summer energy savings from building-level AI optimization in MIT Building NW23. It provides neither an identifiable comparison nor achieved dates, and does not isolate AI from the broader controls package.",
+      "record": "mit-campus-ai-building-optimization-nw23-summer-energy-savings/2026-11-29.json"
+    },
+    {
+      "id": "new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes",
+      "date": "2026-11-30",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter C, verifier could not grade.",
-      "record": "negotiage-ai-avatar-negotiation-training-dementia-caregivers-most-trial/2026-11-28.json"
+      "detail": "window: drafter no grade, verifier in.",
+      "record": "new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes/2026-11-30.json"
     },
     {
       "id": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "No receipt for headline.",
-      "record": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-11-28.json"
+      "detail": "reach (receipt 5): contradicted, Participant flow and baseline data report 41 personalized-arm participants; 38 completed, rather than 38 randomized..",
+      "record": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-11-29.json"
     },
     {
       "id": "raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark",
@@ -946,6 +1000,14 @@
       "record": "raise-02-cystoaid-ai-cystoscopy-bladder-lesion-sensitivity-rct-denmark/2026-11-29.json"
     },
     {
+      "id": "trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint",
+      "date": "2026-11-29",
+      "result": "published",
+      "reason": null,
+      "detail": "The developer-led prospective operational evaluation supports an increase from 11 to 21 of 27 live tumour-board cases with final trial recommendations during February–July 2026. It does not establish patient contact, enrollment or improved health outcomes.",
+      "record": "trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint/2026-11-29.json"
+    },
+    {
       "id": "ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians",
       "date": "2026-11-29",
       "result": "held",
@@ -954,54 +1016,64 @@
       "record": "ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians/2026-11-29.json"
     },
     {
-      "id": "uiowa-note-depot-lectureai-class-notes-accommodations",
-      "date": "2026-11-28",
+      "id": "utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster",
+      "date": "2026-11-29",
       "result": "published",
       "reason": null,
-      "detail": "The source supports the reported notes, course, enrollment, and combined accommodation counts for the fall 2025 deployment. It does not establish improved student outcomes or accommodation delivery against a comparator.",
-      "record": "uiowa-note-depot-lectureai-class-notes-accommodations/2026-11-28.json"
+      "detail": "The poster supports a 74–97% reduction in manual prescreening workload across four trials in an actual clinical workflow. It supplies no calendar dates for the evaluation and does not establish improved enrollment or patient outcomes.",
+      "record": "utsw-simmons-ai-assisted-prescreening-genitourinary-trials-workload-poster/2026-11-29.json"
     },
     {
       "id": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide",
       "date": "2026-11-29",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "headline: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text).",
-      "record": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29.json"
+      "detail": "effect.relative (receipt 5): contradicted, Table 3 gives the adjusted treatment IRR as 0.79, contradicting the entry's adjusted IRR of 1.0 despite the quoted results prose.; effect.absolute (receipt 6): contradicted, The abstract gives control ADR as 55.8%, conflicting with the entry's 54.6%, which ",
+      "record": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29-2.json"
     }
   ],
   "announced": [
     {
-      "id": "esteps-ml-fall-risk-exercise-cds-cluster-rct-brigham-primary-care",
-      "date": "2026-11-27",
-      "url": "https://becauseofai.org/entry/esteps-ml-fall-risk-exercise-cds-cluster-rct-brigham-primary-care"
-    },
-    {
-      "id": "fasikl-felix-neuroai-wristband-essential-tremor-tranquil-sham-rct",
-      "date": "2026-11-27",
-      "url": "https://becauseofai.org/entry/fasikl-felix-neuroai-wristband-essential-tremor-tranquil-sham-rct"
-    },
-    {
       "id": "fasikl-felix-neuroai-wristband-pilot-essential-tremor-parkinson-tetras",
       "date": "2026-11-28",
       "url": "https://becauseofai.org/entry/fasikl-felix-neuroai-wristband-pilot-essential-tremor-parkinson-tetras"
+    },
+    {
+      "id": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan",
+      "date": "2026-11-29",
+      "url": "https://becauseofai.org/entry/albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan"
     }
   ],
   "leads_added": [
-    "AI Health Education Assistant vs human case manager for 7-2-2 home blood pressure monitoring, 1,957 randomized, Taiwan, pilot RCT, [Hypertension Research](https://doi.org/10.1038/s41440-026-02876-2): adherence 50.9% vs 50.5%, a non-inferiority result against human case management (NCT07147413). Only the abstract could be read (Europe PMC). Missing: the full text for methods dates, whether it belongs in `not-because` or as a substitution result, the exploratory post hoc margin.",
-    "Skipped: AEA registrations (in development or ongoing), coronary CTA and MASLD protocols, Life secondary analysis (already noted 2026-11-27), model validations, reviews, vignette comparisons, opinion, survey and market-report news.",
-    "`jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment`: Crossref reports a new version (10.12688/f1000research.183558.2, dated 2026-09-17). Check whether the numbers changed."
+    "Incentive-based digital hypertension management, pilot RCT of an AI health-education assistant vs human case managers, 1,957 randomized, Taiwan (NCT07147413). [Hypertension Research](https://doi.org/10.1038/s41440-026-02876-2). Read the abstract (Europe PMC) and the registry. Rejected: adherence 50.9% vs 50.5% is non-inferior only against a post hoc margin, the BP endpoint is an interim complete-case analysis of 292, and the abstract's August–December 2024 does not match the registry's actual start of 2025-09-01. Missing: the full text, the final BP analysis, and an explanation of the dates.",
+    "CAD EYE vs conventional high-definition colonoscopy, single-centre RCT in São Paulo, recruitment January 2025 to June 2026, 1,009 analysed (NCT07066046). [Life (Basel) secondary analysis](https://doi.org/10.3390/life16111786). The procedure-order analysis is out of scope (it gives no overall AI effect). Watch for the parent trial's primary adenoma-detection result: it would fall partly inside the window.",
+    "EDITH, the UK NIHR-funded £10m AI breast-screening trial, began recruiting in November 2026. [Cambridge Independent](https://www.cambridgeindependent.co.uk/news/world-s-largest-trial-of-ai-to-aid-breast-cancer-screening-b-9492589/). A launch only. Watch for results (compare masai-ai-mammography).",
+    "Houston Methodist / HDAI predictive follow-up for high-risk Medicare surgical patients (already logged 2026-11-23, [MedPage Today](https://www.medpagetoday.com/hospitalbasedmedicine/generalhospitalpractice/124037)): checked the organisations' own pages. The [2024 press release](https://www.prnewswire.com/news-releases/follow-up-visits-can-significantly-reduce-post-discharge-mortality-and-readmissions-for-highest-risk-patients-302292909.html) has no figures; the HDAI [acute care page](https://www.hda-institute.com/solutions/acute-care/) gives a generic \"12% reduction in readmission rate\" and the 59th to 7th ranking with no dates or method; the HDAI news page returned 403. The 35% and 18% O/E figures exist only in the news report, so not draftable. Missing: the conference slides or an HDAI/Houston Methodist page carrying the O/E ratios and dates.",
+    "Hypertension Research AI vs case manager 7-2-2 RCT ([doi](https://doi.org/10.1038/s41440-026-02876-2)): already noted 2026-11-28.",
+    "Skipped: AEA registrations (in development or ongoing), MASLD protocol, EDITH trial start (protocol), JAMA ECG ATTR-CM (diagnostic validation), model development and validation papers, reviews, opinion, Nature news, NBER theory papers, school-policy and layoff news."
   ],
   "x": {
     "username": "bcuz_of_ai",
     "followers": 6,
     "posts": [
       {
+        "id": "2127170146280104177",
+        "url": "https://x.com/bcuz_of_ai/status/2127170146280104177",
+        "text": "AI fracture detection (Gleamer BoneView) on night shifts without an on-site radiologist did not significantly cut patient recalls at a Milan orthopaedic emergency…\n\nhttps://t.co/ov0qUcyPep https://t.co/3HNSACFywv",
+        "created_at": "2026-11-29T22:37:38.000Z",
+        "impressions": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0,
+        "quotes": 0
+      },
+      {
         "id": "2126805069693632890",
         "url": "https://x.com/bcuz_of_ai/status/2126805069693632890",
         "text": "Because of AI that adjusts stimulation to each patient's tremor through the day, adults with essential tremor wearing the Felix wristband scored lower on a physician-rated…\n\nhttps://t.co/YHrs49DeRI https://t.co/f16dciBHBR",
         "created_at": "2026-11-28T22:26:57.000Z",
-        "impressions": 5,
+        "impressions": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1037,7 +1109,7 @@
         "url": "https://x.com/bcuz_of_ai/status/2125743213608665446",
         "text": "Because of AI aeration control, French wastewater plants used 5.4% less electricity and emitted 6% less carbon, and paid 8.2% less for energy.\n\nhttps://t.co/exwqaBVALF https://t.co/qxxjmAR3dt",
         "created_at": "2026-11-26T00:07:31.000Z",
-        "impressions": 13,
+        "impressions": 14,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1055,58 +1127,46 @@
         "reposts": 0,
         "bookmarks": 0,
         "quotes": 0
-      },
-      {
-        "id": "2124618874142220547",
-        "url": "https://x.com/bcuz_of_ai/status/2124618874142220547",
-        "text": "Because of autonomous AI diabetic eye screening in Johns Hopkins primary care, African-American patients were more likely to present to specialist eye care, an exploratory…\n\nhttps://t.co/ADhhE491l6 https://t.co/gKq5tow1j6",
-        "created_at": "2026-11-22T21:39:47.000Z",
-        "impressions": 3,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "bookmarks": 0,
-        "quotes": 0
       }
     ],
     "mentions": []
   },
   "traffic": {
-    "day": "2026-11-28",
-    "pageviews": 27,
-    "visits": 19,
+    "day": "2026-11-29",
+    "pageviews": 55,
+    "visits": 36,
     "top_paths": [
       {
-        "path": "/",
-        "views": 16
-      },
-      {
-        "path": "/entry/aim-chd-ai-secondary-prevention-fuwai-rct",
-        "views": 2
-      },
-      {
         "path": "/not-yet",
-        "views": 2
+        "views": 9
       },
       {
         "path": "/changelog",
-        "views": 2
+        "views": 8
       },
       {
-        "path": "/entry/spot-tb-ai-camp-targeting-null",
-        "views": 1
+        "path": "/not-because-of-ai",
+        "views": 7
       },
       {
-        "path": "/entry/goa-ai-lung-cancer-screening",
-        "views": 1
+        "path": "/",
+        "views": 7
       },
       {
-        "path": "/entry/ethiopia-tb-ai-cxr",
-        "views": 1
+        "path": "/home.php",
+        "views": 6
       },
       {
         "path": "/method",
-        "views": 1
+        "views": 4
+      },
+      {
+        "path": "/entry/columbia-star-birth",
+        "views": 3
+      },
+      {
+        "path": "/register",
+        "views": 2
       }
     ]
   },
