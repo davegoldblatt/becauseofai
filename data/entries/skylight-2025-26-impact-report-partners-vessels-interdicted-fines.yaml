@@ -1,0 +1,103 @@
+id: skylight-2025-26-impact-report-partners-vessels-interdicted-fines
+section: because
+rank: 172
+headline: >-
+  Because of Skylight's AI-based satellite vessel detection, partner agencies and
+  organisations reported 21+ vessels interdicted with fines issued between June 2025 and
+  May 2026.
+impact: "21+ vessels interdicted and fines issued; $915,000+ in fines collected"
+impact_number: "21+"
+impact_label: "vessels interdicted and fined by Skylight partners, June 2025 to May 2026, partner-reported"
+summary: >-
+  Skylight, a maritime monitoring tool from the Allen Institute for AI, reports in its
+  2025-2026 impact summary that partners said they interdicted and fined 21+ vessels, collected
+  $915,000+ in fines, seized 6,000+ kg of illegally caught fish and protected 171 sea turtles
+  between June 1, 2025 and May 31, 2026.
+caveat: >-
+  Skylight's own summary of figures its partners reported to it. It does not say how many of
+  these actions followed a Skylight alert rather than other intelligence, names no agency or
+  case for the totals, and says the inspections, fines and decisions belong to the agencies.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: in
+comparison: "None shown; partner-reported totals for one year with no earlier year or non-users"
+effect:
+  relative: null
+  absolute: "21+ vessels interdicted and fines issued; $915,000+ USD in fines collected; 6,000+ kg of illegally caught fish seized; 171 sea turtles protected"
+reach: "Skylight partner agencies and organisations worldwide; 21+ vessels interdicted"
+dates:
+  achieved_start: 2025-06-01
+  achieved_end: 2026-05-31
+  published: 2026-10-05
+  added: 2026-11-30
+  updated: 2026-11-30
+sources:
+  - title: "Skylight, Year in Review: Skylight Opens to the Public, Introduces Shippy, and Helps Partners Act at Sea (2025-2026 Impact Report summary, 5 October 2026)"
+    url: https://www.skylight.global/news/impact-report-2025-2026
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Skylight's own year-in-review page about its own product; Skylight is a
+  programme of the Allen Institute for AI (Ai2). The figures were reported by partners to
+  Skylight and not audited. The full PDF report was not read.
+what_would_change: "Agency records naming each interdiction and showing whether a Skylight alert preceded it."
+notes: >-
+  verify: the page does not say how many of the 21+ interdictions followed an AI detection
+  rather than other sources, and describes Skylight as surfacing signals while agencies decide.
+  verify: the announcement is dated October 2026, after the slice window.
+history:
+  - date: 2026-11-30
+    note: "Added by the backfill run."
+rationale: Bundled because the partners' interdictions and fines come from agencies acting on Skylight signals together with their own patrols and intelligence, and the page offers no comparison without Skylight.
+receipts:
+  - field: headline
+    quote: 21+ vessels interdicted and fines issued
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: headline
+    quote: "Reported by partners, June 1, 2025 to May 31, 2026:"
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: impact
+    quote: 21+ vessels interdicted and fines issued
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: impact
+    quote: $915,000+ USD in fines collected
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: impact_number
+    quote: 21+ vessels interdicted and fines issued
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: effect.absolute
+    quote: 21+ vessels interdicted and fines issued
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: effect.absolute
+    quote: $915,000+ USD in fines collected
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: effect.absolute
+    quote: 6,000+ kg of illegally caught fish seized
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: effect.absolute
+    quote: 171 sea turtles protected
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: reach
+    quote: 21+ vessels interdicted and fines issued
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: dates.achieved_start
+    quote: "Reported by partners, June 1, 2025 to May 31, 2026:"
+    locator: Section "What partners did with the data"
+    source: 0
+  - field: dates.achieved_end
+    quote: "Reported by partners, June 1, 2025 to May 31, 2026:"
+    locator: Section "What partners did with the data"
+    source: 0

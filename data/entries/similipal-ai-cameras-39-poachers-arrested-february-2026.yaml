@@ -1,0 +1,77 @@
+id: similipal-ai-cameras-39-poachers-arrested-february-2026
+section: because
+rank: 173
+headline: >-
+  Because of AI-enabled surveillance cameras, Odisha forest officials arrested 39 poachers
+  inside Similipal Sanctuary in February 2026, according to a news report citing official sources.
+impact: "39 poachers arrested after AI camera alerts"
+impact_number: "39"
+impact_label: "poachers arrested in Similipal Sanctuary after AI camera detection, February 2026"
+summary: >-
+  OTV reports that Odisha's Forest Department arrested 39 people in the South Division of the
+  Similipal Wildlife Sanctuary after AI-enabled cameras spotted them, and seized nine
+  country-made firearms, 20 bows and explosives.
+caveat: >-
+  A single news report citing unnamed official sources. It gives no comparison, does not say
+  how many patrol hours or cameras were involved, and the guilt of those arrested is not
+  established.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None shown; a single enforcement case"
+effect:
+  relative: null
+  absolute: "39 people arrested; nine country-made firearms and 20 bows seized, with explosives"
+reach: "Similipal Sanctuary South Division, Mayurbhanj district, Odisha, India: 39 people arrested"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-20
+  added: 2026-11-30
+  updated: 2026-11-30
+sources:
+  - title: "OTV (odishatv.in): AI surveillance foils major poaching bid in Similipal, 39 poachers arrested (20 February 2026)"
+    url: https://odishatv.in/odisha/ai-surveillance-foils-major-poaching-bid-in-similipal-39-poachers-arrested-11138607
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a news report relaying what official sources of the Odisha Forest Department
+  said about their own AI camera programme; the vendor of the cameras is not named and no
+  independent check was possible.
+what_would_change: "Forest Department records of the operation with the camera system named and the court outcome for those arrested."
+notes: >-
+  verify: the report says the arrests were made "on Friday" without giving a date inside the
+  text, so achieved dates and the window grade are left empty. verify: the report is from
+  February 2026, before the slice window.
+history:
+  - date: 2026-11-30
+    note: "Added by the backfill run."
+rationale: Bundled because the AI camera alert and the Special Tiger Protection Force raid acted together and the report offers no comparison with patrols without the cameras.
+receipts:
+  - field: headline
+    quote: arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district
+    locator: Body, first paragraph
+    source: 0
+  - field: impact
+    quote: arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district
+    locator: Body, first paragraph
+    source: 0
+  - field: impact_number
+    quote: arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.absolute
+    quote: arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.absolute
+    quote: The recovered items include nine country-made firearms, 20 bows, and a substantial quantity of explosives
+    locator: Body, second paragraph
+    source: 0
+  - field: reach
+    quote: arrested as many as 39 poachers from the Similipal Sanctuary in Mayurbhanj district
+    locator: Body, first paragraph
+    source: 0
