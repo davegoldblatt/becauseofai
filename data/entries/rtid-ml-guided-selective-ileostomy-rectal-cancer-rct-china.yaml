@@ -1,0 +1,86 @@
+id: rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china
+section: because
+rank: 175
+headline: >-
+  Because of AI, a machine learning leak-risk model cut temporary ileostomy use in rectal cancer surgery to 18.6% of
+  patients against 40.5% with surgeon discretion, with anastomotic leakage at 2.4% against 2.7%.
+impact: "18.6% vs 40.5% temporary ileostomy rate"
+impact_number: "18.6%"
+impact_label: "of rectal cancer patients given a temporary ileostomy, against 40.5% with surgeon discretion"
+summary: >-
+  Patients having anterior resection for rectal cancer were randomized to surgeon discretion or to decisions guided by
+  the RTID machine learning model, which predicts anastomotic leakage risk, and ileostomy use and leakage were compared.
+caveat: >-
+  The trial was underpowered to formally test non-inferiority for leakage, which was rare (19 cases in 750 patients),
+  and the improvement in ileostomy use for patients who did leak (55.6% vs 10.0%) was not statistically significant.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "RTID machine learning risk-guided temporary ileostomy decisions vs surgeon-discretion decisions, 1:1 randomization"
+effect:
+  relative: null
+  absolute: "Temporary ileostomy rate 18.6% vs 40.5%; unnecessary stoma formation 17.7% vs 41.3%; anastomotic leakage 2.4% vs 2.7%"
+reach: "750 patients with stage I-III rectal cancer analysed (382 RTID, 368 control) after anterior resection"
+dates:
+  achieved_start: 2021-09
+  achieved_end: 2025-03
+  published: 2026-05-25
+  added: 2026-12-01
+  updated: 2026-12-01
+sources:
+  - title: "Shao et al., Nature Communications 2026: Machine learning model-guided selective use of temporary diverting ileostomy in rectal cancer surgery: a randomized controlled trial"
+    url: https://doi.org/10.1038/s41467-026-73565-4
+    doi: 10.1038/s41467-026-73565-4
+    type: primary
+conflicts: "none found: the authors declare no competing interests; funding is from Chinese national and provincial research programmes, and the funders had no role in the study."
+what_would_change: null
+notes: >-
+  verify: the trial states registration on ClinicalTrials.gov (NCT04999007) on 2021-08-08, before enrolment began in
+  September 2021. verify: the paper carries a published correction notice (Nat Commun 2026 Sep 3); the numbers quoted
+  here were read from the version the reader printed. verify: 122 of 872 randomized patients were excluded after
+  randomization (surgery postponed, cancelled or protocol deviations), so the analysis is not strictly intention to treat.
+related: []
+history:
+  - date: 2026-12-01
+    note: Added by the backfill run.
+rationale: Patients were randomized to surgeon discretion or to the machine learning model's risk-guided decision, so the arms differ only in whether the model guided the ileostomy choice.
+receipts:
+  - field: headline
+    quote: "The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)"
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: "AL, was comparable between the RTID and control groups (2.4% vs. 2.7%; P = 0.753)"
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: "AL, was comparable between the RTID and control groups (2.4% vs. 2.7%; P = 0.753)"
+    locator: Abstract
+    source: 0
+  - field: impact
+    quote: "The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)"
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: "The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)"
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: "The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001) and unnecessary stoma formation (17.7% vs. 41.3%; P < 0.001)"
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: "The final analysis included 750 patients (control, n = 368; RTID, n = 382)"
+    locator: Abstract
+    source: 0
+  - field: dates.achieved_start
+    quote: "872 consecutive eligible patients with rectal adenocarcinoma between September 2021 and March 2025 were enrolled"
+    locator: Results, Participants
+    source: 0
+  - field: dates.achieved_end
+    quote: "872 consecutive eligible patients with rectal adenocarcinoma between September 2021 and March 2025 were enrolled"
+    locator: Results, Participants
+    source: 0

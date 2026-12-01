@@ -888,3 +888,20 @@ Looked at and rejected:
 - Brazil DETER and IBAMA embargoes: satellite alerts, AI not named. Rainforest Connection, Smart Parks, PAWS, WhaleSpotter, Cerulean, Carbon Mapper: no dated 2026 outcome numbers found.
 - Skylight Argentina XINRUN 579 (read): March 2025, no number beyond timing; GFW Panama patrol manual: process, not AI.
 - About 22 searches and 14 pages read; short of the fifteen reads, as most results were blogs or launches.
+
+## 2026-12-01, slice 52: papers and trial results, 2026-05-25 to 2026-06-01
+
+Drafted (3):
+- rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china: RCT of 750 rectal cancer patients, ileostomy 18.6% vs 40.5% with leakage 2.4% vs 2.7% (full text read, strict candidate).
+- yale-ambient-ai-scribe-feedback-notes-medical-students-rct: 13 instructors randomized, feedback-quality median 3.00 vs 2.00 (full text read; Abridge advisory tie stated).
+- czech-screening-unit-ai-mammography-further-assessment-rate-2023-vs-2022: one unit, further assessment 3.9% vs 5.2% (preprint abstract only, reasonable at best).
+
+Looked at and rejected:
+- ChulaCancer chatbot pilot RCT (read): scripted closed-loop menu bot, primary endpoint not significant (3/20 vs 7/20, P=.24); not clearly AI doing the work.
+- ML bolus priming T1D, NCT06728059 (read): 15-person crossover, both arms on AI insulin delivery, safety pilot.
+- AI avatar postoperative education RCT (read): participants were health care workers, not patients.
+- Multilingual primary care chatbot (read): bilingual volunteers role-playing synthetic cases.
+- Closed-loop QA for AI documentation (read): engineering latency metric, vendor-authored, no patient or user outcome.
+- PocketED-K hypokalemia AI-ECG (read): AUROC only, 18-patient pilot with no outcome.
+- Not read, plainly out of scope: reviews, protocols, surveys, retrospective model-development and benchmark preprints, plant and sensor papers, neural-network methods papers.
+- Seven candidates read in full; short of fifteen because most of the 91 candidates were model development or benchmarks.

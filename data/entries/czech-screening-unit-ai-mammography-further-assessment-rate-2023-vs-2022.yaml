@@ -1,0 +1,81 @@
+id: czech-screening-unit-ai-mammography-further-assessment-rate-2023-vs-2022
+section: because
+rank: 177
+headline: >-
+  Because of AI, a Czech breast screening unit that read mammograms with AI in 2023 sent 3.9% of women for further
+  assessment, down from 5.2% in 2022 without it, with cancer detection unchanged.
+impact: "Further assessment rate 3.9% vs 5.2%"
+impact_number: "3.9%"
+impact_label: "of screened women sent for further assessment with AI-assisted reading, against 5.2% the year before without AI"
+summary: >-
+  A registry comparison of one Czech screening unit that now uses AI routinely, for women aged 45 to 69, set the
+  further assessment and recall rates in 2023 with AI against those in 2022 without it.
+caveat: >-
+  A one-unit before-and-after comparison of two calendar years in a preprint, not a randomized trial, so other changes
+  between the years could contribute; cancer detection did not change significantly (5.0 to 5.2 per 1,000), and the
+  fall in recall rate (2.4% to 1.9%) was not statistically significant.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Women aged 45-69 screened in 2023 with AI-assisted mammography reading vs women screened in 2022 without AI at the same screening unit, adjusted for age, risk level and screening round"
+effect:
+  relative: "Odds ratio for further assessment 0.665 (95% CI 0.529-0.836)"
+  absolute: "Further assessment rate 3.9% with AI vs 5.2% without"
+reach: "4,049 women aged 45-69 screened in 2023 with AI, compared with 4,034 in 2022 without AI, at one Czech screening unit"
+dates:
+  achieved_start: 2023
+  achieved_end: 2023
+  published: 2026-05-26
+  added: 2026-12-01
+  updated: 2026-12-01
+sources:
+  - title: "Veverková et al., medRxiv preprint 2026: Impact of AI-Assisted Mammography Reading on Quality Indicators in the Czech Breast Cancer Screening Programme: A Retrospective Study (abstract)"
+    url: https://www.medrxiv.org/content/10.64898/2026.05.25.26353869v1
+    type: primary
+conflicts: "none found: the authors declare no competing interest; funding is a Czech research programme project (SALVAGE), and the AI product is not named in the abstract."
+what_would_change: null
+notes: >-
+  verify: only the preprint page with its abstract was read, so the dates and numbers come from the abstract and the entry
+  is at best reasonable. verify: the preprint is not peer reviewed. verify: the abstract does not name the AI system or
+  say how it was used in reading.
+related: []
+history:
+  - date: 2026-12-01
+    note: Added by the backfill run.
+rationale: The same screening unit is compared across two calendar years, with AI in routine use in only the second, so other changes between the years are bundled with the AI.
+receipts:
+  - field: headline
+    quote: "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001"
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "OR (95% CI): 0.665 (0.529–0.836)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: "In 2022, without AI, 4,034 women aged 45–69 were included, compared with 4,049 women in 2023 when AI was used."
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: "in the year 2023, when AI was used, and the year 2022, without AI"
+    locator: Abstract, Method
+    source: 0
+  - field: dates.achieved_end
+    quote: "in the year 2023, when AI was used, and the year 2022, without AI"
+    locator: Abstract, Method
+    source: 0
