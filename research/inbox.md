@@ -533,3 +533,15 @@ None.
 - Incentive-based digital hypertension management, pilot RCT of an AI health-education assistant vs human case managers, 1,957 randomized, Taiwan (NCT07147413). [Hypertension Research](https://doi.org/10.1038/s41440-026-02876-2). Read the abstract (Europe PMC) and the registry. Rejected: adherence 50.9% vs 50.5% is non-inferior only against a post hoc margin, the BP endpoint is an interim complete-case analysis of 292, and the abstract's August–December 2024 does not match the registry's actual start of 2025-09-01. Missing: the full text, the final BP analysis, and an explanation of the dates.
 - CAD EYE vs conventional high-definition colonoscopy, single-centre RCT in São Paulo, recruitment January 2025 to June 2026, 1,009 analysed (NCT07066046). [Life (Basel) secondary analysis](https://doi.org/10.3390/life16111786). The procedure-order analysis is out of scope (it gives no overall AI effect). Watch for the parent trial's primary adenoma-detection result: it would fall partly inside the window.
 - EDITH, the UK NIHR-funded £10m AI breast-screening trial, began recruiting in November 2026. [Cambridge Independent](https://www.cambridgeindependent.co.uk/news/world-s-largest-trial-of-ai-to-aid-breast-cancer-screening-b-9492589/). A launch only. Watch for results (compare masai-ai-mammography).
+
+## 2026-12-01
+
+- What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending, survey RCT of an AI-assistant conversation and planned and actual household spending (AEARCTR-0019094). [NBER w36084](https://www.nber.org/papers/w36084). Working-paper landing page only (abstract). Missing: full paper, effect sizes, dates; benefit is advice shifting spending, not clearly a benefit to people.
+- Fracture detection on emergency radiographs with and without AI, meta-analysis of 15 reader studies (sensitivity 76.6% to 85.0%). [Emergency Radiology](https://doi.org/10.1007/s10140-026-02574-z). Reader studies, not patients; context for ai-fracture-detection-ortho-ed-los-before-after-israel only.
+- Checked and dropped: JAMIA blinded evaluation of AI portal-message replies (clinician ratings of de-identified 2016-2020 messages, no patients); Cureus AI-personalised skincare (single arm, no comparison); Hypertension Research AI vs case manager RCT (already logged 2026-11-28 and 2026-11-29).
+- Skipped: AEA registrations (in development), EDITH start, JAMA ECG ATTR-CM (page returned 403; already in the inbox), model development and validation papers, reviews, opinion, surveys, school-policy and news items. 105 candidates in all; 92 source errors (mostly Crossref 429s).
+
+### Alerts
+
+- columbia-star-birth: window is "in" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-01; re-grade or re-verify.
+- fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.
