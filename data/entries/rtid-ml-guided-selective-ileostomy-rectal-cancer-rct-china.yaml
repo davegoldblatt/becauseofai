@@ -49,38 +49,55 @@ history:
 rationale: Patients were randomized to surgeon discretion or to the machine learning model's risk-guided decision, so the arms differ only in whether the model guided the ileostomy choice.
 receipts:
   - field: headline
-    quote: "The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)"
+    quote: The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)
     locator: Abstract
     source: 0
   - field: headline
-    quote: "AL, was comparable between the RTID and control groups (2.4% vs. 2.7%; P = 0.753)"
+    quote: AL, was comparable between the RTID and control groups (2.4% vs. 2.7%; P = 0.753)
     locator: Abstract
     source: 0
   - field: effect.absolute
-    quote: "AL, was comparable between the RTID and control groups (2.4% vs. 2.7%; P = 0.753)"
+    quote: AL, was comparable between the RTID and control groups (2.4% vs. 2.7%; P = 0.753)
     locator: Abstract
     source: 0
   - field: impact
-    quote: "The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)"
+    quote: The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)
     locator: Abstract
     source: 0
   - field: impact_number
-    quote: "The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)"
+    quote: The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001)
     locator: Abstract
     source: 0
   - field: effect.absolute
-    quote: "The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001) and unnecessary stoma formation (17.7% vs. 41.3%; P < 0.001)"
+    quote: The RTID group showed lower overall TDI rate (18.6% vs. 40.5%; P < 0.001) and unnecessary stoma formation (17.7% vs. 41.3%; P < 0.001)
     locator: Abstract
     source: 0
   - field: reach
-    quote: "The final analysis included 750 patients (control, n = 368; RTID, n = 382)"
+    quote: The final analysis included 750 patients (control, n = 368; RTID, n = 382)
     locator: Abstract
     source: 0
   - field: dates.achieved_start
-    quote: "872 consecutive eligible patients with rectal adenocarcinoma between September 2021 and March 2025 were enrolled"
+    quote: 872 consecutive eligible patients with rectal adenocarcinoma between September 2021 and March 2025 were enrolled
     locator: Results, Participants
     source: 0
   - field: dates.achieved_end
-    quote: "872 consecutive eligible patients with rectal adenocarcinoma between September 2021 and March 2025 were enrolled"
+    quote: 872 consecutive eligible patients with rectal adenocarcinoma between September 2021 and March 2025 were enrolled
     locator: Results, Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-01
+  content: daef8f6c455cdeaf7f78844f4d9a2d7532a8a195b7a3f8519c9ac8e7fe539dbb
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-01
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-01
+    verdict: pass
+  record: rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china/2026-12-01.json
+  confidence: strict

@@ -50,46 +50,67 @@ history:
 rationale: Instructors were randomized to write feedback with or without the AI scribe and language model, so the arms differ only in whether AI drafted the note.
 receipts:
   - field: headline
-    quote: "higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)"
+    quote: higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)"
+    quote: than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)"
+    quote: higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)"
+    quote: than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)"
+    quote: higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)"
+    quote: higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)"
+    quote: than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "Thirteen instructors were randomized to control (human-only) or intervention (AI scribe–assisted) workflows"
+    quote: Thirteen instructors were randomized to control (human-only) or intervention (AI scribe–assisted) workflows
     locator: Abstract, Methods
     source: 0
   - field: reach
-    quote: "Instructors submitted feedback on 92.2% (94/102) of the students."
+    quote: Instructors submitted feedback on 92.2% (94/102) of the students.
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "formative medical interviewing workshop for first-year medical students in March and April 2025"
+    quote: formative medical interviewing workshop for first-year medical students in March and April 2025
     locator: Abstract, Objective
     source: 0
   - field: dates.achieved_end
-    quote: "formative medical interviewing workshop for first-year medical students in March and April 2025"
+    quote: formative medical interviewing workshop for first-year medical students in March and April 2025
     locator: Abstract, Objective
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-01
+  content: 8459e5e5c8c61718ecb432fadf423e3d1fc85ad4e1fef84c77c1dd6704cbb517
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-01
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-01
+    verdict: fail
+  record: yale-ambient-ai-scribe-feedback-notes-medical-students-rct/2026-12-01.json
+held:
+  reason: grade-split
+  since: 2026-12-01
+  detail: "evidence: drafter B, verifier could not grade."
+  record: yale-ambient-ai-scribe-feedback-notes-medical-students-rct/2026-12-01.json

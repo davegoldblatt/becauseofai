@@ -48,15 +48,15 @@ history:
 rationale: The same screening unit is compared across two calendar years, with AI in routine use in only the second, so other changes between the years are bundled with the AI.
 receipts:
   - field: headline
-    quote: "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001"
+    quote: a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001"
+    quote: a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001"
+    quote: a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001
     locator: Abstract, Results
     source: 0
   - field: effect.relative
@@ -64,18 +64,39 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001"
+    quote: a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "In 2022, without AI, 4,034 women aged 45–69 were included, compared with 4,049 women in 2023 when AI was used."
+    quote: In 2022, without AI, 4,034 women aged 45–69 were included, compared with 4,049 women in 2023 when AI was used.
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "in the year 2023, when AI was used, and the year 2022, without AI"
+    quote: in the year 2023, when AI was used, and the year 2022, without AI
     locator: Abstract, Method
     source: 0
   - field: dates.achieved_end
-    quote: "in the year 2023, when AI was used, and the year 2022, without AI"
+    quote: in the year 2023, when AI was used, and the year 2022, without AI
     locator: Abstract, Method
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-01
+  content: 3e4e6b7d422048ab8446ccdf4be7e8379f7b756ba73344477fe56f8e9328771f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-01
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-01
+    verdict: fail
+  record: czech-screening-unit-ai-mammography-further-assessment-rate-2023-vs-2022/2026-12-01.json
+held:
+  reason: grade-split
+  since: 2026-12-01
+  detail: "attribution: drafter bundled, verifier could not grade."
+  record: czech-screening-unit-ai-mammography-further-assessment-rate-2023-vs-2022/2026-12-01.json
