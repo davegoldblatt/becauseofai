@@ -1,0 +1,116 @@
+id: yale-ambient-ai-scribe-feedback-notes-medical-students-rct
+section: because
+rank: 176
+headline: >-
+  Because of AI, an ambient scribe and a language model drafted written feedback for first-year Yale medical students
+  that scored a median 3.00 on a 0 to 5 feedback-quality scale, against 2.00 for instructors writing alone.
+impact: "Median feedback-quality score 3.00 vs 2.00"
+impact_number: "3.00"
+impact_label: "median feedback-quality score (0 to 5) for AI-assisted notes, against 2.00 written by instructors alone"
+summary: >-
+  Thirteen clinician educators were randomized to write narrative feedback for medical students after an interviewing
+  workshop either alone or from an AI scribe transcript summarized by a language model and then edited, and blinded
+  raters scored the notes.
+caveat: >-
+  Only 13 instructors were randomized and the AI notes were far longer than the human ones, which may drive part of the
+  score; the study measured the quality of the notes, not what students learned, and a sample of AI summaries
+  contained some mischaracterizations and hallucinations.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "AI scribe transcript summarized by a large language model and edited by the instructor vs instructors writing feedback narratives without AI, instructors randomized"
+effect:
+  relative: null
+  absolute: "Median feedback-quality score 3.00 (IQR 2.00-4.00) for human-edited AI narratives vs 2.00 (IQR 1.75-3.00) for human-only narratives"
+reach: "13 instructors randomized and feedback submitted on 94 of 102 first-year medical students"
+dates:
+  achieved_start: 2025-03
+  achieved_end: 2025-04
+  published: 2026-05-28
+  added: 2026-12-01
+  updated: 2026-12-01
+sources:
+  - title: "Talwalkar et al., JMIR Medical Education 2026: Ambient AI Scribes to Create Educational Feedback Notes for Medical Students: Randomized Trial"
+    url: https://doi.org/10.2196/89996
+    doi: 10.2196/89996
+    type: primary
+conflicts: "one author reports serving on a hospital advisory committee for Abridge, the ambient AI company whose scribe was used, and holds a pending AI-related patent; the study reports no external funding."
+what_would_change: null
+notes: >-
+  verify: the study received an educational-research IRB exemption and no trial registration is stated in the text read,
+  so evidence is graded B. verify: the human-edited AI notes were much longer than human-only notes (median word count
+  312.5 vs 45.5), so note length may account for some of the score gap.
+related: []
+history:
+  - date: 2026-12-01
+    note: Added by the backfill run.
+rationale: Instructors were randomized to write feedback with or without the AI scribe and language model, so the arms differ only in whether AI drafted the note.
+receipts:
+  - field: headline
+    quote: higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Thirteen instructors were randomized to control (human-only) or intervention (AI scribe–assisted) workflows
+    locator: Abstract, Methods
+    source: 0
+  - field: reach
+    quote: Instructors submitted feedback on 92.2% (94/102) of the students.
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: formative medical interviewing workshop for first-year medical students in March and April 2025
+    locator: Abstract, Objective
+    source: 0
+  - field: dates.achieved_end
+    quote: formative medical interviewing workshop for first-year medical students in March and April 2025
+    locator: Abstract, Objective
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-01
+  content: 8459e5e5c8c61718ecb432fadf423e3d1fc85ad4e1fef84c77c1dd6704cbb517
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-01
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-01
+    verdict: fail
+  record: yale-ambient-ai-scribe-feedback-notes-medical-students-rct/2026-12-01.json
+held:
+  reason: grade-split
+  since: 2026-12-01
+  detail: "evidence: drafter B, verifier could not grade."
+  record: yale-ambient-ai-scribe-feedback-notes-medical-students-rct/2026-12-01.json

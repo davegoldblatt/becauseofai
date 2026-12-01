@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "czech-screening-unit-ai-mammography-further-assessment-rate-2023-vs-2022",
+  "date": "2026-12-01",
+  "as_of": "2026-12-01",
+  "entry_sha256": "3e4e6b7d422048ab8446ccdf4be7e8379f7b756ba73344477fe56f8e9328771f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-01"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.05.25.26353869v1",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-01T09:16:07.583Z",
+      "final_url": "https://www.medrxiv.org/content/10.64898/2026.05.25.26353869v1",
+      "sha256": "c638fc77568650c348fde577925ae10f9efaf7630ea6016c7d9bb5d65ebe4339",
+      "chars": 12372,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "OR (95% CI): 0.665 (0.529–0.836)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "a significant decrease in the FAR from 5.2% to 3.9%, p < 0.001",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "In 2022, without AI, 4,034 women aged 45–69 were included, compared with 4,049 women in 2023 when AI was used.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "in the year 2023, when AI was used, and the year 2022, without AI",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "in the year 2023, when AI was used, and the year 2022, without AI",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-01",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": null,
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison is AI-assisted screening in 2023 versus screening without AI in 2022, but the abstract establishes neither that AI was the only difference nor that a bundled package was tested.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract identifies 2023 as the AI screening year and 2022 as the comparison year."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The authors declare no competing interest; the listed funding and affiliations show no vendor conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the reported rates, odds ratio, participant counts, and 2023 benefit dates in a registry-based before-and-after comparison. It does not establish causal isolation of AI or describe a tested bundle."
+    },
+    "error": null,
+    "tokens": {
+      "input": 15297,
+      "output": 559,
+      "total": 15856,
+      "cached": 0,
+      "reasoning": 79
+    },
+    "duration_ms": 13980
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}

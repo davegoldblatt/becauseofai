@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "yale-ambient-ai-scribe-feedback-notes-medical-students-rct",
+  "date": "2026-12-01",
+  "as_of": "2026-12-01",
+  "entry_sha256": "8459e5e5c8c61718ecb432fadf423e3d1fc85ad4e1fef84c77c1dd6704cbb517",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-01"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/89996",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-01T09:21:32.612Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13218648/fullTextXML",
+      "sha256": "f7bdc60d4ab7d1860f8bc62fc832aff788d41c202dd5d77de5d087f35f3fc046",
+      "chars": 38196,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "higher for human-edited AI narratives (median 3.00, IQR 2.00-4.00)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "than for human-only narratives (median 2.00, IQR 1.75-3.00; P <.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Thirteen instructors were randomized to control (human-only) or intervention (AI scribe–assisted) workflows",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Instructors submitted feedback on 92.2% (94/102) of the students.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "formative medical interviewing workshop for first-year medical students in March and April 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "formative medical interviewing workshop for first-year medical students in March and April 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-01",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized instructors used either AI transcription and summarization with human editing or the same feedback task without AI assistance.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract specifies March and April 2025; the methods consistently describe spring 2025."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The entry discloses the author's Abridge advisory committee role and pending AI-related patent."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports the reported feedback-quality scores, participant counts, and dates for feedback submitted to actual students, but does not establish improved student learning. Evidence is ungraded because this small randomized trial reports no preregistered primary endpoint and does not fit the other supplied evidence categories."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20308,
+      "output": 615,
+      "total": 20923,
+      "cached": 0,
+      "reasoning": 87
+    },
+    "duration_ms": 17296
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}
