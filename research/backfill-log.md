@@ -905,3 +905,20 @@ Looked at and rejected:
 - PocketED-K hypokalemia AI-ECG (read): AUROC only, 18-patient pilot with no outcome.
 - Not read, plainly out of scope: reviews, protocols, surveys, retrospective model-development and benchmark preprints, plant and sensor papers, neural-network methods papers.
 - Seven candidates read in full; short of fifteen because most of the 91 candidates were model development or benchmarks.
+
+## 2026-12-02, slice 54: papers and trial results, 2026-05-18 to 2026-05-25
+
+Drafted (3):
+- llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal: registered RCT, 128 inpatients, PAM-13 higher by 9.6 points with GPT-4o patient summary (Lancet Digit Health; abstract only, reasonable at best).
+- genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou: class-randomised trial, 301 nursing students, module score 82.5 vs 74.1 lecture (full text; no dates, window empty).
+- chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd: 57 rhinology patients, decisional conflict -35.8% vs -19.9%, not significant (not-because; full text).
+
+Looked at and rejected:
+- AI PECS II block RCT, Agri (read): 70 patients, NerveBlox, but the text gives no pain-score or other number about patients, only p-values.
+- WhatsApp chatbot infection-control training, dialysis nurses (read): 50 nurses, outcome is self-reported questionnaire with only F statistics in the text.
+- AI-assisted PBL-CBL teaching, post-herpetic neuralgia (read): interns; what the AI did is unclear.
+- ChatGPT vs search engine for colorectal cancer information (read first part): attitude and trust survey outcomes, no benefit measure.
+- GenAI nursing decisions (read): simulation, perceptions only.
+- SPOT-TB and voice AI coach phase 2 RCT: already entries.
+- Protocols (MELISSA, FIBROIA, WARIFA, AICC, Epic summarizer) and reader or model-validation studies: skipped.
+- Eight candidates read; short of fifteen because most of the 98 candidates were model development, reviews, or benchmarks.

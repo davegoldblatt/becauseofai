@@ -1,0 +1,87 @@
+id: chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd
+section: not-because
+rank: 39
+headline: >-
+  In a randomized pilot, 57 rhinology patients weighing sinus surgery who asked ChatGPT their questions cut their
+  decisional conflict by 35.8%, not significantly more than the 19.9% for patients who used Google.
+impact: "No clear edge over a Google search"
+impact_number: "35.8%"
+impact_label: "drop in decisional conflict with ChatGPT, vs 19.9% with Google (difference not significant)"
+summary: >-
+  At a UC San Diego rhinology clinic, adults deciding on sinus surgery were randomised after routine counselling to
+  spend 15 minutes asking ChatGPT-4 or Google their own treatment questions; both groups' decisional conflict fell and
+  the groups did not differ significantly.
+caveat: >-
+  A 57-patient single-centre pilot done in one visit straight after counselling, so it cannot show whether ChatGPT beats
+  physician counselling alone; treatment preference and knowledge did not change in either arm.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "ChatGPT (GPT-4) vs Google search with generative AI features disabled, 1:1 randomisation, 15 minutes of free questions after routine counselling"
+effect:
+  relative: "Percent change in total decisional conflict: ChatGPT −35.8% vs Google −19.9%, mean difference −15.9% (95% CI −35.6% to 3.8%), not significant"
+  absolute: "Total decisional conflict score fell by 4.31 points in the ChatGPT group and 2.68 in the Google group (0–100 scale)"
+reach: "57 adults with medically refractory chronic rhinosinusitis or nasal obstruction, one academic rhinology clinic at UC San Diego Health"
+dates:
+  achieved_start: 2024-06
+  achieved_end: 2024-12
+  published: 2026-05-15
+  added: 2026-12-02
+  updated: 2026-12-02
+sources:
+  - title: "Laryngoscope Investigative Otolaryngology: Large Language Model-Assisted Shared Decision-Making (SDM) in Rhinology: A Randomized Controlled Pilot Study (Baker et al.)"
+    url: https://doi.org/10.1002/lio2.70440
+    doi: 10.1002/lio2.70440
+    type: primary
+conflicts: "The authors declare no conflicts of interest; first author supported by a UC San Diego School of Medicine Summer Research Fellowship."
+what_would_change: "A larger multi-centre trial with a physician-counselling-only arm, or a follow-up showing decisions or satisfaction after surgery."
+notes: >-
+  Full text read via Europe PMC. Evidence B: randomised pilot, no trial registration stated (UCSD IRB number only).
+  Window argued as pre: recruitment ran June to December 2024; dates are given as months only.
+  verify: the within-group drop for ChatGPT was significant on its own, but so was Google's; the entry records the
+  between-group comparison, which was not significant (p 0.111).
+related: [urogynecology-chatgpt-4o-peri-visit-decisional-conflict-rct-null]
+history:
+  - date: 2026-12-02
+    note: Added by the backfill run.
+rationale: The two arms differed only in whether patients asked ChatGPT or a conventional search engine with its AI features turned off, so the comparison isolates the chatbot against search.
+receipts:
+  - field: headline
+    quote: A total of 57 participants completed the study (ChatGPT arm = 29; Google arm = 28)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: the ChatGPT group showed a 35.8% decrease in total DCS scores compared to 19.9% in the Google group
+    locator: Results, percent change from baseline
+    source: 0
+  - field: impact_number
+    quote: the ChatGPT group showed a 35.8% decrease in total DCS scores compared to 19.9% in the Google group
+    locator: Results, percent change from baseline
+    source: 0
+  - field: effect.relative
+    quote: "(mean difference −15.9%, 95% CI: −35.6% to 3.8%)"
+    locator: Results, percent change from baseline
+    source: 0
+  - field: effect.absolute
+    quote: "A mean difference of −4.31 (95% CI: −7.12 to −1.50"
+    locator: Results, total DCS score
+    source: 0
+  - field: effect.absolute
+    quote: "−2.68 (95% CI: −4.25 to −1.11"
+    locator: Results, total DCS score
+    source: 0
+  - field: reach
+    quote: A total of 57 participants completed the study (ChatGPT arm = 29; Google arm = 28)
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: between June 2024 and December 2024
+    locator: Methods, Study Design and Setting
+    source: 0
+  - field: dates.achieved_end
+    quote: between June 2024 and December 2024
+    locator: Methods, Study Design and Setting
+    source: 0

@@ -1,0 +1,79 @@
+id: genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou
+section: because
+rank: 179
+headline: >-
+  Because of AI, first-year nursing students at Cangzhou Medical College who studied anatomy with a generative AI tutor
+  scored 8.4 points higher on module exams than students taught by lecture alone.
+impact: "8.4 points higher anatomy module scores"
+impact_number: "8.4 pts"
+impact_label: "higher anatomy module exam score with a generative AI tutor, vs lecture-only teaching"
+summary: >-
+  A three-arm trial, randomised by class, taught a 16-week anatomy and histology course with a generative AI tutor plus
+  a knowledge graph, with the knowledge graph and teacher tutoring, or by lecture, and compared exam results.
+caveat: >-
+  Randomised by class (six classes), not registered, one college, no dates for the semester, and the AI-tutor arm
+  bundles the tutor with a knowledge-graph environment; exam scores, not clinical competence.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "Generative AI digital tutor with knowledge graph vs knowledge graph with teacher tutoring vs conventional lecture teaching, same 16-week course, class-level randomisation"
+effect:
+  relative: "AI-enhanced group module scores 82.5 vs 77.6 (blended) vs 74.1 (traditional); 8.4 points above traditional (95% CI 5.6–11.2)"
+  absolute: "Knowledge retention 82.3% and case-based inference accuracy 91.2% in the AI-enhanced group"
+reach: "362 first-year nursing students enrolled, 301 completed, Cangzhou Medical College, China"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-22
+  added: 2026-12-02
+  updated: 2026-12-02
+sources:
+  - title: "BMC Medical Education: Effectiveness of a generative AI-powered digital tutor integrated with a knowledge graph in anatomy education for nursing students: a randomized controlled trial (Zhao et al.)"
+    url: https://doi.org/10.1186/s12909-026-09469-0
+    doi: 10.1186/s12909-026-09469-0
+    type: primary
+conflicts: "The authors declare no competing interests and report no external funding. The study team built and ran the AI tutor environment."
+what_would_change: "A registered, multi-college replication with calendar dates and an external examination."
+notes: >-
+  Full text read via Europe PMC. Evidence B, not A: allocation was by class (six classes) and no trial registration is
+  stated in the text. Attribution bundled: the AI tutor came with the knowledge-graph environment, though the blended arm
+  had the same graph with teacher tutoring.
+  verify: the source gives only "the 2025 cohort" and a 16-week course, no calendar period, so dates and the window
+  grade are left empty.
+related: [chatgpt-concept-mapping-orthopaedic-nursing-students-critical-thinking-quasi-experiment]
+history:
+  - date: 2026-12-02
+    note: Added by the backfill run.
+rationale: The blended arm had the same knowledge graph with teacher-delivered tutoring, so the AI tutor differs from it as a package with the tutoring strategy, not as the AI alone (bundled).
+receipts:
+  - field: headline
+    quote: "Traditional Teaching Group (mean difference = 8.4 points, 95% CI: 5.6–11.2"
+    locator: Results, Module scores
+    source: 0
+  - field: impact
+    quote: "Traditional Teaching Group (mean difference = 8.4 points, 95% CI: 5.6–11.2"
+    locator: Results, Module scores
+    source: 0
+  - field: impact_number
+    quote: "Traditional Teaching Group (mean difference = 8.4 points, 95% CI: 5.6–11.2"
+    locator: Results, Module scores
+    source: 0
+  - field: effect.relative
+    quote: The AI-Enhanced Group achieved higher module scores (82.5 ± 7.3) compared with the Blended Group (77.6 ± 8.1) and Traditional Teaching Group (74.1 ± 8.5)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "Traditional Teaching Group (mean difference = 8.4 points, 95% CI: 5.6–11.2"
+    locator: Results, Module scores
+    source: 0
+  - field: effect.absolute
+    quote: the AI-Enhanced Group demonstrated higher knowledge retention rates (82.3%) and case-based inference accuracy (91.2%)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A three-arm parallel randomized controlled trial was conducted among 362 first-year nursing students at Cangzhou Medical College, of whom 301 completed the study
+    locator: Abstract, Methods
+    source: 0
