@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
+  "date": "2026-12-02",
+  "as_of": "2026-12-02",
+  "entry_sha256": "8986d30ddd46afc7b4eb2923d274016512ac7ce5c34cfdb292796cf1ceb49a27",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-02"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/S0140-6736(26)01728-9",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-02T10:47:44.147Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2FS0140-6736(26)01728-9%22&format=json&resultType=core",
+      "sha256": "810d06862a5f7072605cd91ec59b44b15c08eec8bee9af0283c10eacaee16bdd",
+      "chars": 3428,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "4·8 (95% CI 1·0 to 13·9) per 1000 women in the supplemental MRI group and 26·1 (15·3 to 41·4)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Among women in the high-risk group, 1315 agreed to participate; 663 were assigned to supplemental MRI, of whom 559 (84%) underwent MRI",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "We screened 59 810 women between April 1, 2021, and April 7, 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "We screened 59 810 women between April 1, 2021, and April 7, 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for headline, impact."
+  }
+}

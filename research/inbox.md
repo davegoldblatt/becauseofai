@@ -546,3 +546,15 @@ None.
 
 - columbia-star-birth: window is "in" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-01; re-grade or re-verify.
 - fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.
+
+## 2026-12-02
+
+- ScreenTrustMRI, RCT of supplemental MRI in women an AI tool scored high risk after negative mammography, Karolinska (NCT04832594). [Lancet](https://doi.org/10.1016/S0140-6736(26)01728-9). Drafted as an entry today from the abstract (full text not readable). Missing: full text, an AI-versus-other-selection comparison.
+- AI-generated guided imagery for pain, anxiety and fear during paediatric burn dressing, RCT. [Burns](https://doi.org/10.1016/j.burns.2026.108283). Reader returned a stub (NOT READ). Missing: abstract text, effect sizes, dates, what the AI did versus a standard imagery script.
+- "AI Tool Measures Fat on CT to Spot Common Deadly Disorder", PR Newswire, 2026-12-02. [PR Newswire](https://www.prnewswire.com/news-releases/ai-tool-measures-fat-on-ct-to-spot-common-deadly-disorder-302950951.html). Likely a conference study of model performance; check for a patient outcome. Missing: the paper, any people reached.
+- Checked and dropped: Thai medical students' pharmacology chatbot (quasi-experimental, adoption), JoVE business-English and tourism-education AI feedback randomised studies (no outcome for people's benefit read), AAPS rifampin protocol evaluation, a multi-omics pulmonary-nodule panel, model development and validation preprints, reviews, market-report and policy news. 128 candidates; 102 source errors.
+
+### Alerts
+
+- columbia-star-birth: window is "in" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-02; re-grade or re-verify.
+- fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.

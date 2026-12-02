@@ -1,0 +1,86 @@
+id: screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska
+section: because
+rank: 180
+headline: >-
+  Because AI picked out women at high risk after a negative mammogram, a supplemental MRI could be offered to
+  them, and early detection failure fell from 26.1 to 4.8 per 1,000 women in a Swedish randomised trial.
+impact: "21 fewer early detection failures per 1,000 high-risk women"
+impact_number: "−21.3"
+impact_label: "early detection failures per 1,000 women offered supplemental MRI after AI risk selection"
+summary: >-
+  At Karolinska University Hospital, an image-based AI tool (AISmartDensity) scored 59,810 women with negative
+  screening mammograms; 1,315 of those it flagged as high risk agreed to be randomised to supplemental MRI or no MRI.
+caveat: >-
+  The trial randomised MRI, not the AI, so it shows MRI helps AI-selected women, not that AI selection beats other
+  ways of choosing; one centre, 1,315 women, and only 49% of those invited agreed to join.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: bundled
+  window: pre
+comparison: "Supplemental MRI vs no MRI (mammography alone) among women the AI scored as high risk, 1:1 randomised"
+effect:
+  relative: "Early detection failure 4.8 vs 26.1 per 1,000 women"
+  absolute: "−21.3 per 1,000 women (95% CI −34.9 to −7.7; p=0.0021)"
+reach: "1,315 women aged 40-74 randomised at Karolinska University Hospital, Sweden; 559 had the MRI"
+dates:
+  achieved_start: 2021-04
+  achieved_end: 2023-04
+  published: 2026-11-30
+  added: 2026-12-02
+  updated: 2026-12-02
+sources:
+  - title: "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial (Lancet)"
+    url: https://doi.org/10.1016/S0140-6736(26)01728-9
+    type: primary
+  - title: "ScreenTrustMRI registry record (ClinicalTrials.gov NCT04832594)"
+    url: https://clinicaltrials.gov/study/NCT04832594
+    type: secondary
+conflicts: "Funded by the Swedish Cancer Society, Swedish Breast Cancer Society, Region Stockholm and MedTechLabs; the abstract states no company ties, and the AI tool was developed by the research group's own institutions."
+what_would_change: "A trial that compares AI-selected women with women selected by density or other risk scores, or breast-cancer mortality follow-up."
+notes: >-
+  verify: only the abstract could be read; the full text was not available, so the entry is at most reasonable.
+  verify: the abstract gives enrolment as 1 April 2021 to 7 April 2023 and the registry gives a start of 2021-04 and a primary completion of 2023-04; the 27-month outcome follow-up ran later, so the window is graded pre.
+  verify: the abstract's AI-tool developers and the authors' relationship to AISmartDensity are not shown.
+related:
+  - masai-ai-mammography
+history:
+  - date: 2026-12-02
+    note: Added by the daily scout.
+rationale: The randomised arms differ by supplemental MRI, not by the AI, so the trial tests an AI-selected MRI pathway and attribution is bundled.
+receipts:
+  - field: impact_number
+    quote: yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women
+    locator: Abstract, Findings
+    source: 0
+  - field: effect.relative
+    quote: 4·8 (95% CI 1·0 to 13·9) per 1000 women in the supplemental MRI group and 26·1 (15·3 to 41·4)
+    locator: Abstract, Findings
+    source: 0
+  - field: effect.absolute
+    quote: yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women
+    locator: Abstract, Findings
+    source: 0
+  - field: reach
+    quote: Among women in the high-risk group, 1315 agreed to participate; 663 were assigned to supplemental MRI, of whom 559 (84%) underwent MRI
+    locator: Abstract, Findings
+    source: 0
+  - field: dates.achieved_start
+    quote: We screened 59 810 women between April 1, 2021, and April 7, 2023
+    locator: Abstract, Findings
+    source: 0
+  - field: dates.achieved_end
+    quote: We screened 59 810 women between April 1, 2021, and April 7, 2023
+    locator: Abstract, Findings
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-02
+  content: 8986d30ddd46afc7b4eb2923d274016512ac7ce5c34cfdb292796cf1ceb49a27
+held:
+  reason: ungrounded
+  since: 2026-12-02
+  detail: No receipt for headline, impact.
+  record: screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska/2026-12-02.json
