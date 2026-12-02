@@ -1,0 +1,109 @@
+id: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal
+section: because
+rank: 178
+headline: >-
+  Because of AI, 128 internal-medicine inpatients at a German university hospital who got a GPT-4o-written
+  patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than those who got the
+  standard summary.
+impact: "Higher patient activation at discharge"
+impact_number: "+9.6 pts"
+impact_label: "patient activation (PAM-13) at discharge with an LLM-written patient summary, vs the standard summary"
+summary: >-
+  A single-centre, single-blind randomised trial at Helios University Hospital Wuppertal gave adult inpatients either
+  the standard discharge summary or a physician-reviewed GPT-4o patient-oriented summary, and measured patient
+  activation (PAM-13) at discharge.
+caveat: >-
+  One hospital, one month of recruitment, and the outcome is a self-rated activation score at discharge, not later
+  readmissions or health; only the abstract could be read.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "GPT-4o-generated patient-oriented discharge summary (reviewed by the treating physician) vs the standard discharge summary, 1:1 randomisation"
+effect:
+  relative: "Hodges–Lehmann median of differences in PAM-13 scores 9.6 points (95% CI 4.3–15.1)"
+  absolute: "64 patients received the LLM-generated summary and 64 the standard summary"
+reach: "128 adult inpatients, Department of Internal Medicine, Helios University Hospital Wuppertal, Germany"
+dates:
+  achieved_start: 2025-01-07
+  achieved_end: 2025-02-05
+  published: 2026-06-01
+  added: 2026-12-02
+  updated: 2026-12-02
+sources:
+  - title: "The Lancet Digital Health: Effects of large language model-generated, patient-oriented discharge summaries on patient activation (Rust et al.), abstract via the Fraunhofer repository"
+    url: https://doi.org/10.1016/j.landig.2026.100991
+    doi: 10.1016/j.landig.2026.100991
+    type: primary
+conflicts: >-
+  Funded by the School of Medicine, Faculty of Health, Witten/Herdecke University. The model was OpenAI's GPT-4o, used
+  as a product; one author is affiliated with Fraunhofer ISST. The abstract read does not carry the authors'
+  disclosures.
+what_would_change: "A multi-site replication, a clinical outcome after discharge (readmission, adherence), or full-text disclosures showing a conflict not stated here."
+notes: >-
+  Placed as reasonable at best: the Lancet page was not read, only the abstract on the Fraunhofer repository.
+  Window argued as pre: recruitment ran 7 January to 5 February 2025, before the window that opened in December 2025.
+  Evidence A: registered in the German Clinical Trials Register (DRKS00035739) per the abstract, primary outcome PAM-13
+  as reported.
+  verify: the registry record itself was not read; registration rests on the abstract's statement.
+related: [ai-infocare-lay-summaries-rct]
+history:
+  - date: 2026-12-02
+    note: Added by the backfill run.
+rationale: The arms differed only in whether the discharge summary was the standard one or an LLM-generated patient-oriented one, so the comparison isolates the AI output.
+receipts:
+  - field: headline
+    quote: 128 participants were recruited and randomly assigned, 64 to the intervention group and 64 to the control group
+    locator: Abstract, Findings
+    source: 0
+  - field: headline
+    quote: Hodges–Lehmann median of differences 9·6 points [95% CI 4·3–15·1]
+    locator: Abstract, Findings
+    source: 0
+  - field: impact_number
+    quote: Hodges–Lehmann median of differences 9·6 points [95% CI 4·3–15·1]
+    locator: Abstract, Findings
+    source: 0
+  - field: effect.relative
+    quote: Hodges–Lehmann median of differences 9·6 points [95% CI 4·3–15·1]
+    locator: Abstract, Findings
+    source: 0
+  - field: effect.absolute
+    quote: 128 participants were recruited and randomly assigned, 64 to the intervention group and 64 to the control group
+    locator: Abstract, Findings
+    source: 0
+  - field: reach
+    quote: 128 participants were recruited and randomly assigned, 64 to the intervention group and 64 to the control group
+    locator: Abstract, Findings
+    source: 0
+  - field: dates.achieved_start
+    quote: Between Jan 7 and Feb 5, 2025, 128 participants were recruited
+    locator: Abstract, Findings
+    source: 0
+  - field: dates.achieved_end
+    quote: Between Jan 7 and Feb 5, 2025, 128 participants were recruited
+    locator: Abstract, Findings
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-02
+  content: 992c2ef5d772871327d2eeaaa859c3a73e6d46d23a94dc10736b5acba9ae3df1
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-02
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-02
+    verdict: fail
+  record: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-02.json
+held:
+  reason: ungrounded
+  since: 2026-12-02
+  detail: "headline (receipt 1): contradicted, The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants.."
+  record: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-02.json

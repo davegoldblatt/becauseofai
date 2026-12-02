@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal",
+  "date": "2026-12-02",
+  "as_of": "2026-12-02",
+  "entry_sha256": "992c2ef5d772871327d2eeaaa859c3a73e6d46d23a94dc10736b5acba9ae3df1",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-02"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.landig.2026.100991",
+      "ok": true,
+      "method": "unpaywall:html",
+      "fetched_at": "2026-12-02T07:31:45.320Z",
+      "final_url": "https://publica.fraunhofer.de/entities/publication/445e9fae-8a58-4dbb-87c9-f8ec76fc5d2f",
+      "sha256": "3de796868609a26386eb1d503dd28bbe362e37385bd4d23309f40ca5965dbb64",
+      "chars": 3224,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "128 participants were recruited and randomly assigned, 64 to the intervention group and 64 to the control group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Hodges–Lehmann median of differences 9·6 points [95% CI 4·3–15·1]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Hodges–Lehmann median of differences 9·6 points [95% CI 4·3–15·1]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Hodges–Lehmann median of differences 9·6 points [95% CI 4·3–15·1]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "128 participants were recruited and randomly assigned, 64 to the intervention group and 64 to the control group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "128 participants were recruited and randomly assigned, 64 to the intervention group and 64 to the control group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Between Jan 7 and Feb 5, 2025, 128 participants were recruited",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Between Jan 7 and Feb 5, 2025, 128 participants were recruited",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-02",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants."
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison tests a physician-reviewed, AI-generated patient-oriented summary against a standard summary, without separating AI generation from the patient-oriented format and review.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract gives recruitment dates of January 7–February 5, 2025, but does not separately date discharge assessments."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Academic funding and affiliations are listed; no vendor funding, employment, equity, patent, or licence is disclosed in the supplied text."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports a 9.6-point patient-activation difference in a randomized trial of 128 patients, with 64 receiving the AI intervention. It does not establish preregistration of the primary endpoint, so evidence grade A cannot be confirmed."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13011,
+      "output": 717,
+      "total": 13728,
+      "cached": 0,
+      "reasoning": 149
+    },
+    "duration_ms": 17020
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants.."
+  }
+}

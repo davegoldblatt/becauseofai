@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd",
+  "date": "2026-12-02",
+  "as_of": "2026-12-02",
+  "entry_sha256": "853df241747c3c73622b5b3c9e821ce8e077c792290c624948e33d8101e58d27",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-02"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1002/lio2.70440",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-02T07:26:40.984Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13179143/fullTextXML",
+      "sha256": "12d8a538882dd8ada493dc1d68ecfeaaf051d211a8bbbf59b0373d900ec03687",
+      "chars": 28924,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 57 participants completed the study (ChatGPT arm = 29; Google arm = 28)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the ChatGPT group showed a 35.8% decrease in total DCS scores compared to 19.9% in the Google group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the ChatGPT group showed a 35.8% decrease in total DCS scores compared to 19.9% in the Google group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "(mean difference −15.9%, 95% CI: −35.6% to 3.8%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "A mean difference of −4.31 (95% CI: −7.12 to −1.50",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "−2.68 (95% CI: −4.25 to −1.11",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 57 participants completed the study (ChatGPT arm = 29; Google arm = 28)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "between June 2024 and December 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "between June 2024 and December 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-02",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Participants were randomized after the same routine counselling to ChatGPT-4 or Google with generative AI features disabled.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Recruitment occurred June–December 2024, with intervention and outcome assessment during a single clinic encounter."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The authors declare no conflicts; the disclosed university fellowship does not establish a vendor conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The paper supports the reported numbers and a measured null comparison between ChatGPT and Google in 57 patients during 2024. Evidence is ungraded because preregistration is not established for grade A, and this small randomized pilot does not fit the supplied B–D definitions."
+    },
+    "error": null,
+    "tokens": {
+      "input": 19543,
+      "output": 640,
+      "total": 20183,
+      "cached": 0,
+      "reasoning": 145
+    },
+    "duration_ms": 15859
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}
