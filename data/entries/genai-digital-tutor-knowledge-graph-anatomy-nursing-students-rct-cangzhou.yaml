@@ -77,3 +77,24 @@ receipts:
     quote: A three-arm parallel randomized controlled trial was conducted among 362 first-year nursing students at Cangzhou Medical College, of whom 301 completed the study
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-02
+  content: 623c9f7cf5d0240998b5c370d7635dd8a164be4899ca519da08d2202606d94d7
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-02
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-02
+    verdict: fail
+  record: genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou/2026-12-02.json
+held:
+  reason: grade-split
+  since: 2026-12-02
+  detail: "evidence: drafter B, verifier could not grade."
+  record: genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou/2026-12-02.json

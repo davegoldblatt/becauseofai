@@ -85,3 +85,24 @@ receipts:
     quote: between June 2024 and December 2024
     locator: Methods, Study Design and Setting
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-02
+  content: 853df241747c3c73622b5b3c9e821ce8e077c792290c624948e33d8101e58d27
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-02
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-02
+    verdict: fail
+  record: chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd/2026-12-02.json
+held:
+  reason: grade-split
+  since: 2026-12-02
+  detail: "evidence: drafter B, verifier could not grade."
+  record: chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd/2026-12-02.json

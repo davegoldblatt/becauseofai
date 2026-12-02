@@ -86,3 +86,24 @@ receipts:
     quote: Between Jan 7 and Feb 5, 2025, 128 participants were recruited
     locator: Abstract, Findings
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-02
+  content: 992c2ef5d772871327d2eeaaa859c3a73e6d46d23a94dc10736b5acba9ae3df1
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-02
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-02
+    verdict: fail
+  record: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-02.json
+held:
+  reason: ungrounded
+  since: 2026-12-02
+  detail: "headline (receipt 1): contradicted, The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants.."
+  record: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-02.json

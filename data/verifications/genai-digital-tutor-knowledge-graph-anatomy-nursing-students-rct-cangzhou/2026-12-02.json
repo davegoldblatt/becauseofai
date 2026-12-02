@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou",
+  "date": "2026-12-02",
+  "as_of": "2026-12-02",
+  "entry_sha256": "623c9f7cf5d0240998b5c370d7635dd8a164be4899ca519da08d2202606d94d7",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-02"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s12909-026-09469-0",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-02T07:29:30.393Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13295220/fullTextXML",
+      "sha256": "faf8b09461397cb8345c3acaea4ef21c03e273d5e9e195df67f5cd39ed27e44d",
+      "chars": 40195,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Traditional Teaching Group (mean difference = 8.4 points, 95% CI: 5.6–11.2",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Traditional Teaching Group (mean difference = 8.4 points, 95% CI: 5.6–11.2",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Traditional Teaching Group (mean difference = 8.4 points, 95% CI: 5.6–11.2",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "The AI-Enhanced Group achieved higher module scores (82.5 ± 7.3) compared with the Blended Group (77.6 ± 8.1) and Traditional Teaching Group (74.1 ± 8.5)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Traditional Teaching Group (mean difference = 8.4 points, 95% CI: 5.6–11.2",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "the AI-Enhanced Group demonstrated higher knowledge retention rates (82.3%) and case-based inference accuracy (91.2%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A three-arm parallel randomized controlled trial was conducted among 362 first-year nursing students at Cangzhou Medical College, of whom 301 completed the study",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-02",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The reported 8.4-point comparison tests AI tutoring plus a knowledge graph and adaptive learning activities against conventional lectures.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the 2025 cohort, 16-week duration, and ethics approval identifier do not establish calendar dates for the intervention or outcomes."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The source declares no external funding or competing interests and identifies no vendor relationship, equity, patent, or licence."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Outcome calendar dates cannot be established; evidence is ungraded because the randomized study has no documented preregistered primary endpoint and fits none of the other defined evidence categories."
+      },
+      "summary": "The source supports all receipted numbers, including an 8.4-point module-score advantage for the AI-containing teaching package over lectures. It does not establish outcome calendar dates or a preregistered primary endpoint."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20743,
+      "output": 598,
+      "total": 21341,
+      "cached": 0,
+      "reasoning": 103
+    },
+    "duration_ms": 14868
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}
