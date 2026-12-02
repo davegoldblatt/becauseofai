@@ -74,3 +74,13 @@ receipts:
     quote: We screened 59 810 women between April 1, 2021, and April 7, 2023
     locator: Abstract, Findings
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-02
+  content: 8986d30ddd46afc7b4eb2923d274016512ac7ce5c34cfdb292796cf1ceb49a27
+held:
+  reason: ungrounded
+  since: 2026-12-02
+  detail: No receipt for headline, impact.
+  record: screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska/2026-12-02.json
