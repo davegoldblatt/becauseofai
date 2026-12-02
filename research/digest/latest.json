@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T14:11:57.474Z",
-  "since": "2026-11-30T14:11:57Z",
+  "generated_at": "2026-12-02T14:12:25.361Z",
+  "since": "2026-12-01T14:12:25Z",
   "site": "https://becauseofai.org",
   "entries": {
     "published": 102,
-    "held": 118,
+    "held": 122,
     "counts": {
       "because": 29,
       "not-because": 9,
@@ -16,52 +16,31 @@
     },
     "changed": [
       {
-        "id": "czech-screening-unit-ai-mammography-further-assessment-rate-2023-vs-2022",
-        "headline": "Because of AI, a Czech breast screening unit that read mammograms with AI in 2023 sent 3.9% of women for further assessment, down from 5.2% in 2022 without it, with cancer detection unchanged.",
+        "id": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
+        "headline": "Because AI picked out women at high risk after a negative mammogram, a supplemental MRI could be offered to them, and early detection failure fell from 26.1 to 4.8 per 1,000 women in a Swedish randomised trial.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd",
+        "headline": "In a randomized pilot, 57 rhinology patients weighing sinus surgery who asked ChatGPT their questions cut their decisional conflict by 35.8%, not significantly more than the 19.9% for patients who used Google.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china",
-        "headline": "Because of AI, a machine learning leak-risk model cut temporary ileostomy use in rectal cancer surgery to 18.6% of patients against 40.5% with surgeon discretion, with anastomotic leakage at 2.4% against 2.7%.",
-        "change": "added",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china"
-      },
-      {
-        "id": "yale-ambient-ai-scribe-feedback-notes-medical-students-rct",
-        "headline": "Because of AI, an ambient scribe and a language model drafted written feedback for first-year Yale medical students that scored a median 3.00 on a 0 to 5 feedback-quality scale, against 2.00 for instructors writing alone.",
+        "id": "genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou",
+        "headline": "Because of AI, first-year nursing students at Cangzhou Medical College who studied anatomy with a generative AI tutor scored 8.4 points higher on module exams than students taught by lecture alone.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo",
-        "headline": "Because of Skylight's AI vessel detection used with EarthRanger, marine patrols at Conkouati-Douli National Park in Congo intercepted 60 of the 111 vessels detected at sea over eight months.",
+        "id": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal",
+        "headline": "Because of AI, 128 internal-medicine inpatients at a German university hospital who got a GPT-4o-written patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than those who got the standard summary.",
         "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "similipal-ai-cameras-39-poachers-arrested-february-2026",
-        "headline": "Because of AI-enabled surveillance cameras, Odisha forest officials arrested 39 poachers inside Similipal Sanctuary in February 2026, according to a news report citing official sources.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "similipal-south-ai-camera-three-poachers-arrested-july-2026",
-        "headline": "Because of an AI camera in Similipal South Wildlife Division, forest officials arrested three suspected poachers and seized four country-made guns, a news report says.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "skylight-2025-26-impact-report-partners-vessels-interdicted-fines",
-        "headline": "Because of Skylight's AI-based satellite vessel detection, partner agencies and organisations reported 21+ vessels interdicted with fines issued between June 2025 and May 2026.",
-        "change": "added",
-        "state": "held (fails-test)",
+        "state": "held (ungrounded)",
         "url": null
       }
     ],
@@ -235,6 +214,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd",
+        "headline": "In a randomized pilot, 57 rhinology patients weighing sinus surgery who asked ChatGPT their questions cut their decisional conflict by 35.8%, not significantly more than the 19.9% for patients who used Google.",
+        "reason": "grade-split",
+        "since": "2026-12-02",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
         "id": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
         "headline": "A ChatGPT-4 coach did not reduce procrastination significantly more than a human coach in a randomized pilot of 62 German university students, and 43.1% reported unwanted negative effects.",
         "reason": "ungrounded",
@@ -351,6 +337,13 @@
         "headline": "Because of a machine-learning model that found people overdue for bowel cancer screening, Geisinger patients who got nurse outreach were 6% more likely to have a colonoscopy within three months, and two-year mortality was 6.2% lower.",
         "reason": "grade-split",
         "since": "2026-11-11",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou",
+        "headline": "Because of AI, first-year nursing students at Cangzhou Medical College who studied anatomy with a generative AI tutor scored 8.4 points higher on module exams than students taught by lecture alone.",
+        "reason": "grade-split",
+        "since": "2026-12-02",
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
@@ -492,6 +485,13 @@
         "reason": "ungrounded",
         "since": "2026-11-17",
         "detail": "effect.absolute (receipt 5): contradicted, The abstract reports 17 control patients, but the registry reports 16 control heart-failure hospitalizations.."
+      },
+      {
+        "id": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal",
+        "headline": "Because of AI, 128 internal-medicine inpatients at a German university hospital who got a GPT-4o-written patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than those who got the standard summary.",
+        "reason": "ungrounded",
+        "since": "2026-12-02",
+        "detail": "headline (receipt 1): contradicted, The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants.."
       },
       {
         "id": "lungimpact-ai-cxr-prioritisation-null",
@@ -718,6 +718,13 @@
         "detail": "attribution: drafter bundled, verifier could not grade."
       },
       {
+        "id": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
+        "headline": "Because AI picked out women at high risk after a negative mammogram, a supplemental MRI could be offered to them, and early detection failure fell from 26.1 to 4.8 per 1,000 women in a Swedish randomised trial.",
+        "reason": "ungrounded",
+        "since": "2026-12-02",
+        "detail": "No receipt for headline, impact."
+      },
+      {
         "id": "searca-upm-ai-fish-feeder-malaysia-tilapia",
         "headline": "Because of an AI-based smart fish feeder, small-scale tilapia farmers in Negeri Sembilan, Malaysia cut manual feeding time by 70% and feed waste by 20%, SEARCA reports.",
         "reason": "grade-split",
@@ -896,20 +903,12 @@
   },
   "verifications": [
     {
-      "id": "bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute",
-      "date": "2026-11-30",
+      "id": "chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd",
+      "date": "2026-12-02",
       "result": "held",
       "reason": "grade-split",
-      "detail": "attribution: drafter bundled, verifier could not grade.",
-      "record": "bank-of-america-ericaassist-genai-customer-service-reps-call-time-nearly-one-minute/2026-11-30.json"
-    },
-    {
-      "id": "conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo",
-      "date": "2026-11-30",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier pre.",
-      "record": "conkouati-douli-marine-park-skylight-earthranger-vessels-intercepted-congo/2026-11-30.json"
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd/2026-12-02.json"
     },
     {
       "id": "czech-screening-unit-ai-mammography-further-assessment-rate-2023-vs-2022",
@@ -920,20 +919,20 @@
       "record": "czech-screening-unit-ai-mammography-further-assessment-rate-2023-vs-2022/2026-12-01.json"
     },
     {
-      "id": "estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026",
-      "date": "2026-11-30",
-      "result": "published",
-      "reason": null,
-      "detail": "The source reports actual agents' wrap-up time falling from 15.3 to 10.9 seconds between March and June 2026, described as about 28%. It supports a company-reported before-and-after benefit for a bundled AI deployment, without an independent comparison or isolation of individual AI features.",
-      "record": "estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026/2026-11-30.json"
-    },
-    {
-      "id": "new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes",
-      "date": "2026-11-30",
+      "id": "genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou",
+      "date": "2026-12-02",
       "result": "held",
       "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier in.",
-      "record": "new-castle-county-delaware-webex-ai-agent-contact-centers-queue-wait-seven-to-two-minutes/2026-11-30.json"
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou/2026-12-02.json"
+    },
+    {
+      "id": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal",
+      "date": "2026-12-02",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "headline (receipt 1): contradicted, The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants..",
+      "record": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-02.json"
     },
     {
       "id": "rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china",
@@ -944,28 +943,12 @@
       "record": "rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china/2026-12-01.json"
     },
     {
-      "id": "similipal-ai-cameras-39-poachers-arrested-february-2026",
-      "date": "2026-11-30",
+      "id": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
+      "date": "2026-12-02",
       "result": "held",
-      "reason": "grade-split",
-      "detail": "attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in.",
-      "record": "similipal-ai-cameras-39-poachers-arrested-february-2026/2026-11-30.json"
-    },
-    {
-      "id": "similipal-south-ai-camera-three-poachers-arrested-july-2026",
-      "date": "2026-11-30",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "attribution: drafter bundled, verifier could not grade.",
-      "record": "similipal-south-ai-camera-three-poachers-arrested-july-2026/2026-11-30.json"
-    },
-    {
-      "id": "skylight-2025-26-impact-report-partners-vessels-interdicted-fines",
-      "date": "2026-11-30",
-      "result": "held",
-      "reason": "fails-test",
-      "detail": "Failed: the AI did something that would not otherwise have happened (No benchmark is given, and the text does not identify AI's contribution to the reported actions.).",
-      "record": "skylight-2025-26-impact-report-partners-vessels-interdicted-fines/2026-11-30.json"
+      "reason": "ungrounded",
+      "detail": "No receipt for headline, impact.",
+      "record": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska/2026-12-02.json"
     },
     {
       "id": "yale-ambient-ai-scribe-feedback-notes-medical-students-rct",
@@ -978,23 +961,36 @@
   ],
   "announced": [
     {
-      "id": "albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan",
-      "date": "2026-11-29",
-      "url": "https://becauseofai.org/entry/albano-gleamer-boneview-orthopaedic-night-shift-ed-recalls-before-after-null-milan"
+      "id": "rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china",
+      "date": "2026-12-02",
+      "url": "https://becauseofai.org/entry/rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china"
     }
   ],
   "leads_added": [
-    "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending, survey RCT of an AI-assistant conversation and planned and actual household spending (AEARCTR-0019094). [NBER w36084](https://www.nber.org/papers/w36084). Working-paper landing page only (abstract). Missing: full paper, effect sizes, dates; benefit is advice shifting spending, not clearly a benefit to people.",
-    "Fracture detection on emergency radiographs with and without AI, meta-analysis of 15 reader studies (sensitivity 76.6% to 85.0%). [Emergency Radiology](https://doi.org/10.1007/s10140-026-02574-z). Reader studies, not patients; context for ai-fracture-detection-ortho-ed-los-before-after-israel only.",
-    "Checked and dropped: JAMIA blinded evaluation of AI portal-message replies (clinician ratings of de-identified 2016-2020 messages, no patients); Cureus AI-personalised skincare (single arm, no comparison); Hypertension Research AI vs case manager RCT (already logged 2026-11-28 and 2026-11-29).",
-    "Skipped: AEA registrations (in development), EDITH start, JAMA ECG ATTR-CM (page returned 403; already in the inbox), model development and validation papers, reviews, opinion, surveys, school-policy and news items. 105 candidates in all; 92 source errors (mostly Crossref 429s).",
-    "columbia-star-birth: window is \"in\" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-01; re-grade or re-verify.",
-    "fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify."
+    "ScreenTrustMRI, RCT of supplemental MRI in women an AI tool scored high risk after negative mammography, Karolinska (NCT04832594). [Lancet](https://doi.org/10.1016/S0140-6736(26)01728-9). Drafted as an entry today from the abstract (full text not readable). Missing: full text, an AI-versus-other-selection comparison.",
+    "AI-generated guided imagery for pain, anxiety and fear during paediatric burn dressing, RCT. [Burns](https://doi.org/10.1016/j.burns.2026.108283). Reader returned a stub (NOT READ). Missing: abstract text, effect sizes, dates, what the AI did versus a standard imagery script.",
+    "\"AI Tool Measures Fat on CT to Spot Common Deadly Disorder\", PR Newswire, 2026-12-02. [PR Newswire](https://www.prnewswire.com/news-releases/ai-tool-measures-fat-on-ct-to-spot-common-deadly-disorder-302950951.html). Likely a conference study of model performance; check for a patient outcome. Missing: the paper, any people reached.",
+    "Checked and dropped: Thai medical students' pharmacology chatbot (quasi-experimental, adoption), JoVE business-English and tourism-education AI feedback randomised studies (no outcome for people's benefit read), AAPS rifampin protocol evaluation, a multi-omics pulmonary-nodule panel, model development and validation preprints, reviews, market-report and policy news. 128 candidates; 102 source errors.",
+    "columbia-star-birth: window is \"in\" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-02; re-grade or re-verify.",
+    "fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.",
+    "AI cameras for rat reinvasion on cleared islands (viral X thread, Dec 2026: \"AI drones are wiping the rats off tropical islands\"). Motutapu Island, New Zealand, 2024: DOC tracked a lone Norway rat with about 50 cameras, two of them DOC AI CAM thermal units that sent real-time alerts, and declared it dead in October 2024. [DOC media release](https://www.doc.govt.nz/news/media-releases/2024-media-releases/motutapu-pest-free-again/). Not an entry as posted: the thread's Marshall Islands result (Jemo and Bikar, bait by drone and by hand, July 2024, seabirds back after) used no AI. [Island Conservation](https://www.islandconservation.org/restoring-rmi-an-adventure-of-hope/). Its \"8 rats in 27,000 photos\" figure was not found in any source. Missing: a comparison showing AI cameras catch reinvaders sooner or more often than standard trail cameras, traps and dogs; any benefit to people (wildlife only, no matching domain); in-window dates (Motutapu is 2024, pre)."
   ],
   "x": {
     "username": "bcuz_of_ai",
     "followers": 7,
     "posts": [
+      {
+        "id": "2128123162647028026",
+        "url": "https://x.com/bcuz_of_ai/status/2128123162647028026",
+        "text": "Because of AI, a machine learning leak-risk model cut temporary ileostomy use in rectal cancer surgery to 18.6% of patients against 40.5% with surgeon discretion, with anastomotic leakage…\n\nhttps://t.co/AP5OcL1skw https://t.co/0uJbvUNXQo",
+        "created_at": "2026-12-02T13:44:35.000Z",
+        "impressions": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0,
+        "quotes": 0
+      },
       {
         "id": "2127170146280104177",
         "url": "https://x.com/bcuz_of_ai/status/2127170146280104177",
@@ -1059,40 +1055,40 @@
     "mentions": []
   },
   "traffic": {
-    "day": "2026-11-30",
-    "pageviews": 97,
-    "visits": 55,
+    "day": "2026-12-01",
+    "pageviews": 28,
+    "visits": 23,
     "top_paths": [
       {
         "path": "/",
-        "views": 62
+        "views": 11
       },
       {
-        "path": "/not-because-of-ai",
-        "views": 9
-      },
-      {
-        "path": "/not-yet",
-        "views": 6
+        "path": "/entry/tampa-general-palantir-sepsis-deaths-886-lives",
+        "views": 2
       },
       {
         "path": "/changelog",
-        "views": 5
+        "views": 2
+      },
+      {
+        "path": "/entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower",
+        "views": 1
       },
       {
         "path": "/about",
-        "views": 3
+        "views": 1
       },
       {
-        "path": "/method",
-        "views": 2
+        "path": "/entry/india-tribal-tb-ai-cxr",
+        "views": 1
       },
       {
-        "path": "/entry/aim-chd-ai-secondary-prevention-fuwai-rct",
-        "views": 2
+        "path": "/entry/honolulu-civcheck-ai-permit-review-decision-time",
+        "views": 1
       },
       {
-        "path": "/entry/columbia-star-birth",
+        "path": "/entry/dublin-ai-incidental-pe-ct-detection-before-after",
         "views": 1
       }
     ]
