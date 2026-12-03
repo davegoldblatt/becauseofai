@@ -558,3 +558,24 @@ None.
 
 - columbia-star-birth: window is "in" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-02; re-grade or re-verify.
 - fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.
+
+## 2026-12-03
+
+144 candidates, 14 flagged randomized, 11 announcements; no entry drafted today (the reader could not return full text for the strongest leads in the run). Leads:
+
+- Generative AI in colorectal surgery clinical teaching, exploratory cluster-randomized trial. [Int J Colorectal Dis](https://doi.org/10.1007/s00384-026-05231-6). Missing: full text, trial dates, absolute scores, what the AI did that teaching would not otherwise have done.
+- AI-assisted PET/CT analysis platform and image interpretation skill, RCT. [JMIR Med Educ](https://doi.org/10.2196/100375). Missing: whether learners are real trainees, dates, absolute effect.
+- Generative AI feedback on business English request emails, randomized study. [JoVE](https://doi.org/10.3791/75967). Education outcome; missing: dates, comparison details, full text.
+- AI-supported discussion and industry feedback in tourism management education, randomized study. [JoVE](https://doi.org/10.3791/75352). Missing: dates, effect sizes, full text.
+- Thyroid ultrasound report quality before and after AI-assisted draft reporting, 164,529 reports. [JACR](https://doi.org/10.1016/j.jacr.2026.11.020). Real-world before/after; the reader timed out. Missing: full text, dates, absolute figures.
+- Barts Health extends AI lung cancer pilot to breast cancer. [HTN](https://htn.co.uk/2026/12/03/barts-health-to-extend-ai-lung-cancer-pilot-to-breast-cancer-cases/). Announcement; find the trust's own page and any number about patients.
+- Vituity AI agents at the urgent care front door. [PR Newswire](https://www.prnewswire.com/news-releases/vituity-puts-ai-agents-at-the-urgent-care-front-door-to-improve-patient-communications-302956634.html). Launch; no result number seen yet.
+- AEA registry trial 17749, expertise and tasks with a purpose-built AI system, ongoing to 2027-03. [AEA](https://www.socialscienceregistry.org/trials/17749). Watch for results.
+
+### Alerts
+
+- columbia-star-birth: stale window (achieved 2025-11 before the 12-month window starting 2025-12-03); re-grade or re-verify.
+- fortell-ai-hearing-aids: same stale window (achieved 2025-11).
+- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed.
+
+Sources that errored: 77 Crossref lookups returned 429 (rate limited).
