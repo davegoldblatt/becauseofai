@@ -1,0 +1,83 @@
+id: atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment
+section: because
+rank: 182
+headline: >-
+  Because of AI, pharmacy undergraduates who practised with ATLAS, a generative
+  AI patient avatar that gave feedback, gained a median 1.55 points in their
+  exam communication score, while students who did not use it showed no change.
+impact: "+1.55 points on OSCE communication"
+impact_number: "+1.55"
+impact_label: "median points gained in OSCE communication score by students who practised with GenAI patient avatars; non-users showed no change"
+summary: >-
+  In a quasi-experimental study, pharmacy undergraduates could practise patient
+  conversations with ATLAS in the month before their summative OSCE; the change
+  in communication scores since the previous OSCE was compared between users
+  and non-users.
+caveat: >-
+  Students chose whether to use ATLAS, so self-selection may explain part of the
+  gain, and only the abstract could be read, so the study period, funding and
+  any ties to the tool's developers are not confirmed.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Change in OSCE communication score from the previous OSCE, ATLAS users vs non-users (a control group), pharmacy undergraduates"
+effect:
+  relative: "Users improved (median increase 1.55 points, p = 0.0045); controls showed no change between years (p = 0.7)"
+  absolute: "Median increase of 1.55 points in OSCE communication score among 188 users with two data points"
+reach: "Pharmacy undergraduates: 201 ATLAS users and 313 non-users"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-06-01
+  added: 2026-12-03
+  updated: 2026-12-03
+sources:
+  - title: "Currents in Pharmacy Teaching and Learning: Using an educator-guided generative artificial intelligence (GenAI) tool for developing communication skills in undergraduate pharmacy students, abstract via Europe PMC"
+    url: https://doi.org/10.1016/j.cptl.2026.102675
+    doi: 10.1016/j.cptl.2026.102675
+    type: primary
+conflicts: >-
+  The abstract carries no funding or disclosure statement. ATLAS is a prototype
+  presented by the same educators who evaluated it; the full text, which may
+  name developers and ties, could not be read.
+notes: >-
+  The authors call the evidence associational and ask for multi-site
+  randomised trials to remove self-selection bias.
+  verify: the source gives no period for the study or the OSCE, so the achieved dates and window are left empty.
+  verify: country, funding and the GenAI model behind ATLAS, from the full text.
+history:
+  - date: 2026-12-03
+    note: "Added by the backfill run."
+rationale: Students who chose to practise with ATLAS were compared with non-users on the change in OSCE communication score, so the comparison separates ATLAS practice from none, though not self-selection (isolated).
+receipts:
+  - field: headline
+    quote: "median increase = 1.55 points, p = 0.0045"
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: "median increase = 1.55 points, p = 0.0045"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "median increase = 1.55 points, p = 0.0045"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "median increase = 1.55 points, p = 0.0045"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "controls (273) showed no change between years (p = 0.7)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "ATLAS users (188) showed significant improvement in their communication scores (median increase = 1.55 points"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: "ATLAS users (201) and non-users (313; a control group)"
+    locator: Abstract, Methods
+    source: 0

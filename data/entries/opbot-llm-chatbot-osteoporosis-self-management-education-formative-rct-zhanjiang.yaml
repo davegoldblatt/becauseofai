@@ -1,0 +1,100 @@
+id: opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang
+section: because
+rank: 181
+headline: >-
+  Because of AI, hospitalised osteoporosis patients in China scored higher on a
+  knowledge test (median 80 vs 75) and nurses spent a median 5 minutes instead
+  of 23 on their education when an LLM chatbot did the teaching.
+impact: "Nurse education time 5 vs 23 min"
+impact_number: "5 vs 23 min"
+impact_label: "median nurse time on osteoporosis education, with the LLM chatbot vs without"
+summary: >-
+  In a formative randomized trial at a tertiary hospital, adults with
+  osteoporosis learned about the disease through OPBot, an LLM chatbot, or
+  through face-to-face teaching and a handbook; the chatbot group scored higher
+  on the knowledge test at discharge and took far less nurse time.
+caveat: >-
+  A 100-patient formative trial at one hospital that was not registered, with
+  nurse time self-recorded, unblinded patients, and adherence at 1, 3 and 6
+  months mostly no different between arms.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "OPBot LLM chatbot education (with daily nurse monitoring of its backend and in-person help when needed) vs traditional face-to-face education plus a written handbook, 1:1 randomization"
+effect:
+  relative: "Higher post-intervention osteoporosis knowledge score with the chatbot (median 80.0 vs 75.0; P = .01)"
+  absolute: "Nurse education time median 5.0 vs 23.0 minutes (P < .001)"
+reach: "100 adults with osteoporosis randomized (88 analysed) on one orthopedic ward at a tertiary hospital in Zhanjiang, China"
+dates:
+  achieved_start: 2024-02
+  achieved_end: 2025-03
+  published: 2026-06-02
+  added: 2026-12-03
+  updated: 2026-12-03
+sources:
+  - title: "JMIR Formative Research: Preliminary Evaluation of a Large Language Model-Powered Chatbot for Osteoporosis Self-Management Education: Formative Randomized Controlled Trial (open access, PMC)"
+    url: https://doi.org/10.2196/85475
+    doi: 10.2196/85475
+    type: primary
+conflicts: >-
+  Authors declare no conflicts of interest. The chatbot was built by the study
+  team with the hospital's clinical staff and computer engineers, so the
+  evaluators also developed the tool. The trial was not registered; the journal
+  granted an exception because it was formative.
+notes: >-
+  Evidence is B rather than A because the randomized trial was not registered
+  and is a pilot, so no preregistered primary endpoint exists; the paper itself
+  calls it formative and warns readers to assess claims about effectiveness
+  carefully. Attribution is bundled: the chatbot arm also had a nurse checking
+  the chatbot's backend daily and stepping in when needed. Window is pre: the
+  follow-up ended in March 2025, before the last twelve months.
+  verify: the printed text shows no funding statement.
+related: [medical-students-socratic-llm-chatbots-rct]
+history:
+  - date: 2026-12-03
+    note: "Added by the backfill run."
+rationale: Patients were randomized to learn through the OPBot chatbot (with nurse backup) or through face-to-face teaching and a handbook, so the arms differ by the whole chatbot-based education package (bundled).
+receipts:
+  - field: headline
+    quote: "median 80.0, IQR 70.0-89.0 vs median 75.0, IQR 65.5-80.0; P =.01"
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: "median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001"
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: "median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "median 80.0, IQR 70.0-89.0 vs median 75.0, IQR 65.5-80.0; P =.01"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: "A total of 100 participants were randomized"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: "88% (88/100) participants for analysis"
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: "A formative randomized controlled trial was conducted in a tertiary hospital from February 2024 to March 2025."
+    locator: Methods, Study Design and Setting
+    source: 0
+  - field: dates.achieved_end
+    quote: "A formative randomized controlled trial was conducted in a tertiary hospital from February 2024 to March 2025."
+    locator: Methods, Study Design and Setting
+    source: 0
