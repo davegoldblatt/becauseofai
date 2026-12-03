@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment",
+  "date": "2026-12-03",
+  "as_of": "2026-12-03",
+  "entry_sha256": "30c1fad18d096a580e2d4d266bf102ce5e2e3b8391d96ee91833dcb6ba225a11",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-03"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.cptl.2026.102675",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-03T12:21:12.433Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.cptl.2026.102675%22&format=json&resultType=core",
+      "sha256": "135eb8fef7b1482ed265c6eb36bd42d4110823587b5b2a56c7ae2ebbcea680db",
+      "chars": 2747,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "median increase = 1.55 points, p = 0.0045",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "median increase = 1.55 points, p = 0.0045",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "median increase = 1.55 points, p = 0.0045",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "median increase = 1.55 points, p = 0.0045",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "controls (273) showed no change between years (p = 0.7)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "ATLAS users (188) showed significant improvement in their communication scores (median increase = 1.55 points",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "ATLAS users (201) and non-users (313; a control group)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-03",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The study compared changes in OSCE communication scores between ATLAS users and non-users, although self-selection limits causal attribution.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the abstract gives timing relative to the OSCE but no calendar dates for the study."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract provides no funding, commercial ties, employment, equity, patent or licensing disclosures; presenting an educator-guided prototype alone does not establish such a conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The study dates cannot be established from the abstract; the publication date does not date the benefit."
+      },
+      "summary": "The abstract supports the reported participant counts and a median 1.55-point improvement among ATLAS users with paired scores, alongside no significant change among controls. It provides associational evidence, but no calendar dates for the benefit or disclosures establishing conflicts of interest."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12678,
+      "output": 598,
+      "total": 13276,
+      "cached": 0,
+      "reasoning": 108
+    },
+    "duration_ms": 15489
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The abstract supports the reported participant counts and a median 1.55-point improvement among ATLAS users with paired scores, alongside no significant change among controls. It provides associational evidence, but no calendar dates for the benefit or disclosures establishing conflicts of interest.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document.",
+      "Not dated yet (The study dates cannot be established from the abstract; the publication date does not date the benefit.)."
+    ]
+  }
+}

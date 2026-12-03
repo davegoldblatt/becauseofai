@@ -922,3 +922,25 @@ Looked at and rejected:
 - SPOT-TB and voice AI coach phase 2 RCT: already entries.
 - Protocols (MELISSA, FIBROIA, WARIFA, AICC, Epic summarizer) and reader or model-validation studies: skipped.
 - Eight candidates read; short of fifteen because most of the 98 candidates were model development, reviews, or benchmarks.
+
+## 2026-12-03, slice 50: papers and trial results, 2026-06-01 to 2026-06-08
+
+Drafted (2):
+- opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang: 100 inpatients randomized, knowledge score median 80 vs 75, nurse time 5 vs 23 min (full text; unregistered formative trial, evidence B, window pre).
+- atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment: GenAI patient avatar users vs non-users, +1.55 median OSCE communication points (abstract only, no dates, window empty).
+
+Looked at and rejected:
+- ChulaCancer chatbot pilot RCT, Thailand (read): menu-driven closed-loop bot, primary endpoint not significant (3/20 vs 7/20, P=.24); what the AI did is unclear.
+- LLM chatbot vs public health materials, parental HPV vaccination intentions (read): outcome is stated intention in an online survey, no benefit measured.
+- AI-assisted evidence-based nursing, respiratory patients (abstract): no numbers in the printed abstract.
+- AI feedback on lateral knee radiographs, radiographers (read): reader study at a congress, no patients.
+- Deep-learning blended teaching, ECMO nurses (read): "deep learning" is pedagogy, not AI.
+- Cancer trial eligibility matching, Stanford preprint (read): synthetic patients only.
+- TRIAGE trial matching, JCO OP (abstract): retrospective accuracy.
+- Deep learning stroke CT detection, Sci Rep (read): validation accuracy.
+- PocketED-K hypokalemia AI-ECG, medRxiv (read): AUROC, 18-patient pilot with no outcome.
+- CMV protocol case study with generative AI (read): economic modelling, no patients.
+- Physician-LLM automation-bias nudge RCT (read): vignettes, no patients.
+- LLM discharge summaries for longer stays (read): reviewer preference on retrospective encounters, no patient outcome.
+- Protocols, surveys, reviews, and model-development or benchmark preprints: skipped.
+- Fifteen candidates read or checked of 102; most of the rest were model development or benchmarks.
