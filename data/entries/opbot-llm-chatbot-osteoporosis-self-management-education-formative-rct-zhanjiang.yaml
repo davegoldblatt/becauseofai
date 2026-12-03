@@ -59,42 +59,63 @@ history:
 rationale: Patients were randomized to learn through the OPBot chatbot (with nurse backup) or through face-to-face teaching and a handbook, so the arms differ by the whole chatbot-based education package (bundled).
 receipts:
   - field: headline
-    quote: "median 80.0, IQR 70.0-89.0 vs median 75.0, IQR 65.5-80.0; P =.01"
+    quote: median 80.0, IQR 70.0-89.0 vs median 75.0, IQR 65.5-80.0; P =.01
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001"
+    quote: median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001"
+    quote: median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001"
+    quote: median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: "median 80.0, IQR 70.0-89.0 vs median 75.0, IQR 65.5-80.0; P =.01"
+    quote: median 80.0, IQR 70.0-89.0 vs median 75.0, IQR 65.5-80.0; P =.01
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001"
+    quote: median 5.0, IQR 2.0-17.0 vs median 23.0, IQR 20.0-25.0 minutes; P <.001
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "A total of 100 participants were randomized"
+    quote: A total of 100 participants were randomized
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "88% (88/100) participants for analysis"
+    quote: 88% (88/100) participants for analysis
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "A formative randomized controlled trial was conducted in a tertiary hospital from February 2024 to March 2025."
+    quote: A formative randomized controlled trial was conducted in a tertiary hospital from February 2024 to March 2025.
     locator: Methods, Study Design and Setting
     source: 0
   - field: dates.achieved_end
-    quote: "A formative randomized controlled trial was conducted in a tertiary hospital from February 2024 to March 2025."
+    quote: A formative randomized controlled trial was conducted in a tertiary hospital from February 2024 to March 2025.
     locator: Methods, Study Design and Setting
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-03
+  content: c4644a4e10452b7ac8f1c3be82183ef04e7ac5ce22a68e05e1d13a3250178d05
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-03
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-03
+    verdict: fail
+  record: opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang/2026-12-03.json
+held:
+  reason: grade-split
+  since: 2026-12-03
+  detail: "evidence: drafter B, verifier could not grade."
+  record: opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang/2026-12-03.json

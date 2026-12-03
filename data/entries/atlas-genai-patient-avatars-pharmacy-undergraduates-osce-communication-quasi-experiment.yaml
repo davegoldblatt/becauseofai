@@ -54,30 +54,50 @@ history:
 rationale: Students who chose to practise with ATLAS were compared with non-users on the change in OSCE communication score, so the comparison separates ATLAS practice from none, though not self-selection (isolated).
 receipts:
   - field: headline
-    quote: "median increase = 1.55 points, p = 0.0045"
+    quote: median increase = 1.55 points, p = 0.0045
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "median increase = 1.55 points, p = 0.0045"
+    quote: median increase = 1.55 points, p = 0.0045
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "median increase = 1.55 points, p = 0.0045"
+    quote: median increase = 1.55 points, p = 0.0045
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: "median increase = 1.55 points, p = 0.0045"
+    quote: median increase = 1.55 points, p = 0.0045
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: "controls (273) showed no change between years (p = 0.7)"
+    quote: controls (273) showed no change between years (p = 0.7)
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "ATLAS users (188) showed significant improvement in their communication scores (median increase = 1.55 points"
+    quote: ATLAS users (188) showed significant improvement in their communication scores (median increase = 1.55 points
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "ATLAS users (201) and non-users (313; a control group)"
+    quote: ATLAS users (201) and non-users (313; a control group)
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-03
+  content: 30c1fad18d096a580e2d4d266bf102ce5e2e3b8391d96ee91833dcb6ba225a11
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-03
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-03
+    verdict: pass
+  record: atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment/2026-12-03.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - Not dated yet (The study dates cannot be established from the abstract; the publication date does not date the benefit.).
