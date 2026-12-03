@@ -1,15 +1,14 @@
-Because of AI, the day in plain words. Facts gathered 2026-12-02 14:12 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
+Because of AI, the day in plain words. Facts gathered 2026-12-03 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
 
 WHAT WE POSTED
 - 2026-12-02: "rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china" https://becauseofai.org/entry/rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china
 
 HOW THE POSTS ARE DOING (last 7 days, newest first)
-- 5 views, 0 likes, 0 replys, 0 reposts: "Because of AI, a machine learning leak-risk model cut temporary ileostomy use in rectal cancer surgery to 18.6" https://x.com/bcuz_of_ai/status/2128123162647028026
+- 20 views, 0 likes, 0 replys, 0 reposts: "Because of AI, a machine learning leak-risk model cut temporary ileostomy use in rectal cancer surgery to 18.6" https://x.com/bcuz_of_ai/status/2128123162647028026
 - 7 views, 0 likes, 0 replys, 0 reposts: "AI fracture detection (Gleamer BoneView) on night shifts without an on-site radiologist did not significantly " https://x.com/bcuz_of_ai/status/2127170146280104177
 - 8 views, 0 likes, 0 replys, 0 reposts: "Because of AI that adjusts stimulation to each patient's tremor through the day, adults with essential tremor " https://x.com/bcuz_of_ai/status/2126805069693632890
 - 10 views, 0 likes, 0 replys, 0 reposts: "Because of AI, a wrist-worn neurostimulator that adapts its stimulation with an AI algorithm improved essentia" https://x.com/bcuz_of_ai/status/2126111105026035774
 - 2 views, 0 likes, 0 replys, 0 reposts: "Because of AI, older adults in primary clinics using a machine-learning fall-risk screen with a tailored exerc" https://x.com/bcuz_of_ai/status/2126110924763189741
-- 15 views, 0 likes, 0 replys, 0 reposts: "Because of AI aeration control, French wastewater plants used 5.4% less electricity and emitted 6% less carbon" https://x.com/bcuz_of_ai/status/2125743213608665446
 
 FOLLOWERS: 7
 
@@ -17,35 +16,32 @@ PEOPLE WHO REPLIED TO OR MENTIONED THE ACCOUNT (last 7 days, 0 new since yesterd
 - None.
 
 SITE TRAFFIC
-- 2026-12-01: 28 page views, 23 visits.
-  - /: 11
-  - /entry/tampa-general-palantir-sepsis-deaths-886-lives: 2
+- 2026-12-02: 35 page views, 31 visits.
+  - /: 17
+  - /entry/macquarie-virtual-peer-chatbot-psychology-exam-scores: 2
   - /changelog: 2
-  - /entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower: 1
-  - /about: 1
-  - /entry/india-tribal-tb-ai-cxr: 1
+  - /entry/fluix-ai-cooling-tenhats-knoxville-data-center-pue: 2
+  - /entry/hopkins-lumineticscore-autonomous-ai-dr-screening-african-american-eye-care: 1
   - /entry/honolulu-civcheck-ai-permit-review-decision-time: 1
-  - /entry/dublin-ai-incidental-pe-ct-detection-before-after: 1
+  - /entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower: 1
+  - /entry/columbia-epic-ai-draft-replies-null: 1
 
 THE REGISTRY
-- Live on the site, strict: 29 benefits, 9 null results, 5 watchlist items. Less certain, behind the switch: 7 reasonable, 52 speculative. Held off the site: 122.
+- Live on the site, strict: 29 benefits, 9 null results, 5 watchlist items. Less certain, behind the switch: 7 reasonable, 53 speculative. Held off the site: 123.
 
 ENTRIES ADDED OR CHANGED IN THE LAST DAY
-- added: "Because AI picked out women at high risk after a negative mammogram, a supplemental MRI could be offered to them, and early detection failure fell from 26.1 to 4.8 per 1,000 women in a Swedish randomised trial." (held because a number on the entry is not in the source word for word)
-- added: "In a randomized pilot, 57 rhinology patients weighing sinus surgery who asked ChatGPT their questions cut their decisional conflict by 35.8%, not significantly more than the 19.9% for patients who used Google." (held because the two models graded it differently)
-- added: "Because of AI, first-year nursing students at Cangzhou Medical College who studied anatomy with a generative AI tutor scored 8.4 points higher on module exams than students taught by lecture alone." (held because the two models graded it differently)
-- added: "Because of AI, 128 internal-medicine inpatients at a German university hospital who got a GPT-4o-written patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than those who got the standard summary." (held because a number on the entry is not in the source word for word)
+- added: "Because of AI, pharmacy undergraduates who practised with ATLAS, a generative AI patient avatar that gave feedback, gained a median 1.55 points in their exam communication score, while students who did not use it showed no change." (live: https://becauseofai.org/entry/atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment)
+- added: "Because of AI, hospitalised osteoporosis patients in China scored higher on a knowledge test (median 80 vs 75) and nurses spent a median 5 minutes instead of 23 on their education when an LLM chatbot did the teaching." (held because the two models graded it differently)
 
 WHAT THE SECOND MODEL DECIDED IN THE LAST DAY
+- "Because of AI, pharmacy undergraduates who practised with ATLAS, a generative AI patient avatar that gave feedback, gained a median 1.55 points in their exam communication score, while students who did not use it showed no change.": agreed, so it is live. The abstract supports the reported participant counts and a median 1.55-point improvement among ATLAS users with paired scores, alongside no significant change among controls. It provides associational evidence, but no calendar dates for the benefit or disclosures establishing conflicts of interest.
 - "In a randomized pilot, 57 rhinology patients weighing sinus surgery who asked ChatGPT their questions cut their decisional conflict by 35.8%, not significantly more than the 19.9% for patients who used Google.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
-- "Because of AI, a Czech breast screening unit that read mammograms with AI in 2023 sent 3.9% of women for further assessment, down from 5.2% in 2022 without it, with cancer detection unchanged.": held because the two models graded it differently. attribution: drafter bundled, verifier could not grade.
 - "Because of AI, first-year nursing students at Cangzhou Medical College who studied anatomy with a generative AI tutor scored 8.4 points higher on module exams than students taught by lecture alone.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
 - "Because of AI, 128 internal-medicine inpatients at a German university hospital who got a GPT-4o-written patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than those who got the standard summary.": held because a number on the entry is not in the source word for word. headline (receipt 1): contradicted, The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants..
-- "rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china": agreed, so it is live. The randomized trial supports lower ileostomy use in 750 analyzed patients during 2021–2025. Per-protocol exclusions limit interpretation, and similar observed leakage rates do not establish safety non-inferiority.
+- "Because of AI, hospitalised osteoporosis patients in China scored higher on a knowledge test (median 80 vs 75) and nurses spent a median 5 minutes instead of 23 on their education when an LLM chatbot did the teaching.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
 - "Because AI picked out women at high risk after a negative mammogram, a supplemental MRI could be offered to them, and early detection failure fell from 26.1 to 4.8 per 1,000 women in a Swedish randomised trial.": held because a number on the entry is not in the source word for word. No receipt for headline, impact.
-- "Because of AI, an ambient scribe and a language model drafted written feedback for first-year Yale medical students that scored a median 3.00 on a 0 to 5 feedback-quality scale, against 2.00 for instructors writing alone.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
 
-STILL HELD OFF THE SITE (122)
+STILL HELD OFF THE SITE (123)
 - "Because of an autonomous AI eye exam at the point of care, 98% of non-White and 99.5% of White youth with diabetes completed a diabetic retinopathy screen, though before it fewer non-White youth had had a prior exam.": the two models graded it differently (since 2026-11-23). evidence: drafter C, verifier could not grade.
 - "A machine-learning system that chose motivational text messages did not significantly raise biochemically verified quitting at 6 months among 757 socioeconomically disadvantaged US smokers, against quitline-facilitation texts alone.": a number on the entry is not in the source word for word (since 2026-11-23). No receipt for impact.
 - "Because of an AI smartphone app that judged stool photos, patients preparing for colonoscopy drank 1245.5 mL of bowel-cleansing solution against 1586.2 mL in the control group, with adequate cleansing in 93.3% against 88.8%.": the two models graded it differently (since 2026-11-27). evidence: drafter A, verifier could not grade.
@@ -131,6 +127,7 @@ STILL HELD OFF THE SITE (122)
 - "Because of AI, adults in rural Odisha villages who got four weeks of chatbot-guided oral health education over WhatsApp went from 28% to 64% brushing twice daily, against 30% to 37% in control villages given a health talk and leaflet.": the two models graded it differently (since 2026-11-16). evidence: drafter B, verifier could not grade.
 - "Because of AI, Qventus says its discharge-planning software saved OhioHealth nearly 13,000 excess hospital days, equivalent to almost 35 patient-years.": the two models graded it differently (since 2026-11-22). attribution: drafter bundled, verifier could not grade.
 - "Because of AI, Oman screened 43,000 diabetics for retinopathy, flagged 12,000 for treatment, and cut specialist waiting lists by 87%.": it has no primary source, only a press release or a news story (since 2026-10-25). No source is typed primary.
+- "Because of AI, hospitalised osteoporosis patients in China scored higher on a knowledge test (median 80 vs 75) and nurses spent a median 5 minutes instead of 23 on their education when an LLM chatbot did the teaching.": the two models graded it differently (since 2026-12-03). evidence: drafter B, verifier could not grade.
 - "AI assistance during real prenatal ultrasound scans of high-risk pregnancies at five Chinese centres raised sonographers' sensitivity for fetal intracranial malformations by 0.087 without losing specificity.": the two models graded it differently (since 2026-11-19). evidence: drafter A, verifier could not grade.
 - "AI-assisted starting gonadotropin dosing did not raise IVF live birth (49.6% vs 50.4%) in 119 matched pairs at a Beijing reproductive centre.": the two models graded it differently (since 2026-11-22). evidence: drafter C, verifier could not grade.
 - "A machine-learning tool that scored each young person's likelihood of success in different care placements showed no better symptom change in a randomized trial: children's symptom z-scores changed by 0.45 with the tool against 0.14 without it, where higher means worse.": the two models graded it differently (since 2026-11-26). evidence: drafter A, verifier could not grade; window: drafter pre, verifier in.
@@ -168,12 +165,3 @@ STILL HELD OFF THE SITE (122)
 - "Because of AI, an ambient scribe and a language model drafted written feedback for first-year Yale medical students that scored a median 3.00 on a 0 to 5 feedback-quality scale, against 2.00 for instructors writing alone.": the two models graded it differently (since 2026-12-01). evidence: drafter B, verifier could not grade.
 - "Because of AI, obstetrics and gynecology residents who trained with an AI virtual-patient platform scored higher on colposcopy case analysis after one month than residents on traditional teaching alone, in a randomized trial of 60 residents at two Chinese teaching hospitals.": the two models graded it differently (since 2026-11-15). evidence: drafter B, verifier could not grade.
 - "Adding AI polyp detection (CADe) to Texture and Color Enhancement Imaging did not raise adenomas found per colonoscopy in two South Australian hospitals: 1.71 in both groups, 100 patients with CADe against 163 historical controls.": a number on the entry is not in the source word for word (since 2026-11-29). effect.relative (receipt 5): contradicted, Table 3 gives the adjusted treatment IRR as 0.79, contradicting the entry's adjusted IRR of 1.0 despite the quoted results prose.; effect.absolute (receipt 6): contradicted, The abstract gives control ADR as 55.8%, conflicting with the entry's 54.6%, which the results body and Table 2 support..
-
-LEADS THE MORNING SCAN LOGGED (7)
-- ScreenTrustMRI, RCT of supplemental MRI in women an AI tool scored high risk after negative mammography, Karolinska (NCT04832594). [Lancet](https://doi.org/10.1016/S0140-6736(26)01728-9). Drafted as an entry today from the abstract (full text not readable). Missing: full text, an AI-versus-other-selection comparison.
-- AI-generated guided imagery for pain, anxiety and fear during paediatric burn dressing, RCT. [Burns](https://doi.org/10.1016/j.burns.2026.108283). Reader returned a stub (NOT READ). Missing: abstract text, effect sizes, dates, what the AI did versus a standard imagery script.
-- "AI Tool Measures Fat on CT to Spot Common Deadly Disorder", PR Newswire, 2026-12-02. [PR Newswire](https://www.prnewswire.com/news-releases/ai-tool-measures-fat-on-ct-to-spot-common-deadly-disorder-302950951.html). Likely a conference study of model performance; check for a patient outcome. Missing: the paper, any people reached.
-- Checked and dropped: Thai medical students' pharmacology chatbot (quasi-experimental, adoption), JoVE business-English and tourism-education AI feedback randomised studies (no outcome for people's benefit read), AAPS rifampin protocol evaluation, a multi-omics pulmonary-nodule panel, model development and validation preprints, reviews, market-report and policy news. 128 candidates; 102 source errors.
-- columbia-star-birth: window is "in" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-02; re-grade or re-verify.
-- fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.
-- AI cameras for rat reinvasion on cleared islands (viral X thread, Dec 2026: "AI drones are wiping the rats off tropical islands"). Motutapu Island, New Zealand, 2024: DOC tracked a lone Norway rat with about 50 cameras, two of them DOC AI CAM thermal units that sent real-time alerts, and declared it dead in October 2024. [DOC media release](https://www.doc.govt.nz/news/media-releases/2024-media-releases/motutapu-pest-free-again/). Not an entry as posted: the thread's Marshall Islands result (Jemo and Bikar, bait by drone and by hand, July 2024, seabirds back after) used no AI. [Island Conservation](https://www.islandconservation.org/restoring-rmi-an-adventure-of-hope/). Its "8 rats in 27,000 photos" figure was not found in any source. Missing: a comparison showing AI cameras catch reinvaders sooner or more often than standard trail cameras, traps and dogs; any benefit to people (wildlife only, no matching domain); in-window dates (Motutapu is 2024, pre).
