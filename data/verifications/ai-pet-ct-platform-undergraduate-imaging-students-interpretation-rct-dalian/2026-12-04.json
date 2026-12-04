@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "fb58e7a3df9cc0dcc318788db056b7457288e9854c8ac30dd66e29d6d5e4aafe",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/100375",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-04T20:59:05.768Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13829084/fullTextXML",
+      "sha256": "fce87aaf2e773642ddf191f54c34dd7f9619a8e8bee6f0c003864a6fde6897b5",
+      "chars": 40672,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "(21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P <.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "(21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P <.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "68 fourth-year students were randomly assigned in a 1:1 ratio to AI-assisted or traditional practical training.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "68 fourth-year students were randomly assigned in a 1:1 ratio to AI-assisted or traditional practical training.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized groups received identical teaching content, cases, duration, instructors, and assessment, differing only in use of the AI-assisted versus conventional viewing platform.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods place the four-week course in the second semester of the 2024-2025 academic year; precise calendar dates are unavailable and the entry leaves its achieved dates null."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The paper declares no conflicts and identifies the commercial platform, but does not establish vendor funding, product donation, employment, equity, or licensing."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports higher unaided examination scores among actual students after AI-assisted training, with the reported scores and enrollment confirmed. The trial was explicitly not prospectively registered, so it does not meet evidence grade A and fits none of the other defined evidence categories; the measured benefit predates the window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 19959,
+      "output": 645,
+      "total": 20604,
+      "cached": 0,
+      "reasoning": 184
+    },
+    "duration_ms": 18217
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier isolated; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "isolated"
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

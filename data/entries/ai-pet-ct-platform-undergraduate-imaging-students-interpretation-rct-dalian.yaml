@@ -49,11 +49,11 @@ history:
 rationale: Students were randomized to the AI-assisted platform or a conventional workstation with identical content, so the comparison tests the whole platform-based training against usual practice and attribution is bundled.
 receipts:
   - field: impact_number
-    quote: "(21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P <.001)"
+    quote: (21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P <.001)
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "(21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P <.001)"
+    quote: (21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P <.001)
     locator: Abstract, Results
     source: 0
   - field: reach
@@ -64,3 +64,24 @@ receipts:
     quote: 68 fourth-year students were randomly assigned in a 1:1 ratio to AI-assisted or traditional practical training.
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: fb58e7a3df9cc0dcc318788db056b7457288e9854c8ac30dd66e29d6d5e4aafe
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier isolated; window: drafter no grade, verifier pre."
+  record: ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian/2026-12-04.json
