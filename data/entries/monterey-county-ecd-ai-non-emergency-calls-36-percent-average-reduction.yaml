@@ -1,0 +1,71 @@
+id: monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction
+section: because
+rank: 190
+headline: >-
+  Because of AI call handling, NTIA reports that non-emergency call volume at
+  Monterey County's emergency communications department fell 36% on average.
+impact: "36% fewer non-emergency calls on average"
+impact_number: "36%"
+impact_label: "average reduction in non-emergency calls at a county 911 centre using AI"
+summary: >-
+  The US National Telecommunications and Information Administration's 2025
+  summary of 911-centre AI use says AI tools cut non-emergency call volume by an
+  average of 36% at Monterey County's emergency communications department, with
+  a peak near 39% in 2024.
+caveat: >-
+  A federal summary of what centre leaders said in interviews: no baseline,
+  method or exact period is given, and nothing is said about caller outcomes.
+domain: disaster
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Non-emergency call volume after AI call handling against an unstated earlier level, as relayed by NTIA from the centre"
+effect:
+  relative: "36% reduction in non-emergency call volume on average, with a peak near 39% in 2024"
+  absolute: null
+reach: "Callers to the Monterey County emergency communications non-emergency line"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11-17
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "NTIA: AI-Driven Transformation in 9-1-1 Operations, 17 November 2025"
+    url: https://www.ntia.gov/other-publication/2025/ai-driven-transformation-9-1-1-operations
+    type: primary
+    announcement: true
+conflicts: >-
+  The figure is the centre's own account, summarised by a federal agency from
+  interviews and site visits; the AI vendor is not named on the page and no
+  independent audit is described.
+what_would_change: "The centre's monthly non-emergency call counts before and after the AI assistant, with the period stated."
+notes: >-
+  verify: the NTIA page gives no baseline or period beyond "a peak near 39% in
+  2024", so achieved dates and the window grade are left empty.
+  verify: a local newsletter quotes the department as reporting a 30% average
+  monthly decline; the two figures differ and only the NTIA figure is used here.
+  verify: the full white paper PDF was not read; only the NTIA summary page.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the reduction is a centre-reported average with no stated baseline, comparison group or method, credited to AI call handling alongside other changes.
+receipts:
+  - field: headline
+    quote: by 36% on average at Monterey County ECD, with a peak near 39% in 2024
+    locator: Section "Proven Impact"
+    source: 0
+  - field: impact
+    quote: by 36% on average at Monterey County ECD, with a peak near 39% in 2024
+    locator: Section "Proven Impact"
+    source: 0
+  - field: impact_number
+    quote: by 36% on average at Monterey County ECD, with a peak near 39% in 2024
+    locator: Section "Proven Impact"
+    source: 0
+  - field: effect.relative
+    quote: by 36% on average at Monterey County ECD, with a peak near 39% in 2024
+    locator: Section "Proven Impact"
+    source: 0

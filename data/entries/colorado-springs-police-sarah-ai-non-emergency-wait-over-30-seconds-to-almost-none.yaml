@@ -1,0 +1,69 @@
+id: colorado-springs-police-sarah-ai-non-emergency-wait-over-30-seconds-to-almost-none
+section: because
+rank: 192
+headline: >-
+  Because of an AI call-taker, Colorado Springs police say the wait on their
+  non-emergency line fell from more than 30 seconds to almost none.
+impact: "Non-emergency wait from over 30 seconds to almost none"
+impact_number: "30s+"
+impact_label: "former wait on the non-emergency line, now almost none with an AI call-taker"
+summary: >-
+  Colorado Springs Police began routing all non-emergency calls to an AI
+  call-taker (S.A.R.A.H., from Axon) in September 2026. The deputy chief told the
+  Gazette that the wait, usually more than 30 seconds, is now almost none.
+caveat: >-
+  Police's own statement days after launch, with no measured post-launch figure
+  and no control group; the page also reports a beta-test estimate rather than
+  full-use results.
+domain: disaster
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Non-emergency call wait before the AI call-taker (usually more than 30 seconds) against the wait after, as stated by police"
+effect:
+  relative: "Wait for non-emergency calls went from usually more than 30 seconds to almost no wait"
+  absolute: null
+reach: "Callers to the Colorado Springs police non-emergency line"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-09-23
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "Colorado Politics (The Gazette): AI chatbot begins answering Colorado Springs non-emergency calls, 23 September 2026"
+    url: https://www.coloradopolitics.com/2026/09/23/ai-chatbot-begins-answering-colorado-springs-non-emergency-calls/
+    type: primary
+    announcement: true
+conflicts: >-
+  The statement is the police department's own about its own system, which is
+  made by Axon, a long-standing vendor to the department (which has a $170,000 a
+  year contract), reported by a newspaper. No independent audit.
+what_would_change: "Measured non-emergency hold times and 911 answer times over several months after launch, from the communications centre."
+notes: >-
+  verify: the source says the chatbot began "Tuesday" without a date and gives no
+  period for the wait comparison, so achieved dates and the window grade are left
+  empty.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the before-and-after wait is the police department's own statement with no measured post-launch number or comparison group.
+receipts:
+  - field: headline
+    quote: the wait time for non-emergency calls usually takes more than 30 seconds
+    locator: Paragraph 2
+    source: 0
+  - field: impact
+    quote: the wait time for non-emergency calls usually takes more than 30 seconds
+    locator: Paragraph 2
+    source: 0
+  - field: impact_number
+    quote: the wait time for non-emergency calls usually takes more than 30 seconds
+    locator: Paragraph 2
+    source: 0
+  - field: effect.relative
+    quote: the wait time for non-emergency calls usually takes more than 30 seconds
+    locator: Paragraph 2
+    source: 0

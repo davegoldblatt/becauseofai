@@ -1,0 +1,80 @@
+id: givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak
+section: because
+rank: 193
+headline: >-
+  Because of AI flood forecasts, GiveDirectly sent early cash to 3,250 people in
+  flood-prone Kogi, Nigeria, weeks before the October 2024 flood peak.
+impact: "3,250 people paid before the flood peak"
+impact_number: "3,250"
+impact_label: "people sent cash before floods peaked, triggered by AI flood forecasts"
+summary: >-
+  GiveDirectly used Google's AI-driven FloodHub forecasts to trigger payments in
+  six wards of Kogi State. Its own write-up says 3,250 people were paid between
+  29 August and 6 October 2024, several weeks before floods peaked on 21 October.
+caveat: >-
+  The charity's own account of its own pilot. An investigation by The New
+  Humanitarian questioned the earlier "households" count, and the page itself
+  says it was revised in July 2026; no comparison group is reported for the
+  forecast's effect.
+domain: disaster
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "Payments sent after forecast triggers fired, before the flood peak, against the 2022 pilot where payments came only after major flooding, as described by the organisation"
+effect:
+  relative: null
+  absolute: "3,250 people received early payments between 29 August and 6 October, before floods peaked on 21 October"
+reach: "People in six flood-prone wards of Ibaji, Kogi State, Nigeria"
+dates:
+  achieved_start: 2024-08-29
+  achieved_end: 2024-10-06
+  published: 2025-06-27
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "GiveDirectly: How AI helped send cash just before floods hit in Nigeria (published 27 June 2025, updated July 2026)"
+    url: https://www.givedirectly.org/flood-forecast-ai
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is GiveDirectly's own report on its own programme, which used
+  Google's FloodHub forecasts and was part of a Google.org-funded effort with
+  the International Rescue Committee. Not independently audited; The New
+  Humanitarian has reported disputes over its beneficiary counts.
+what_would_change: "An independent evaluation comparing flood losses and evacuations between paid and unpaid comparable households."
+notes: >-
+  verify: the payment dates are given without a year in the quoted sentence; the
+  same page places the flood in October 2024 and the pilot in 2024.
+  verify: the page also says over 4,600 individuals were paid in total, including
+  1,400 paid on 24 October after the peak; only the 3,250 before the peak is used.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: The grade is bundled because early payments were triggered by the AI forecast together with community monitoring and local flood thresholds, and no comparison group is reported.
+receipts:
+  - field: headline
+    quote: We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21
+    locator: Section "Our hyper-accurate flood model told us when to trigger payments"
+    source: 0
+  - field: impact
+    quote: We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21
+    locator: Section "Our hyper-accurate flood model told us when to trigger payments"
+    source: 0
+  - field: impact_number
+    quote: We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21
+    locator: Section "Our hyper-accurate flood model told us when to trigger payments"
+    source: 0
+  - field: effect.absolute
+    quote: We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21
+    locator: Section "Our hyper-accurate flood model told us when to trigger payments"
+    source: 0
+  - field: dates.achieved_start
+    quote: We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21
+    locator: Section "Our hyper-accurate flood model told us when to trigger payments"
+    source: 0
+  - field: dates.achieved_end
+    quote: We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21
+    locator: Section "Our hyper-accurate flood model told us when to trigger payments"
+    source: 0
