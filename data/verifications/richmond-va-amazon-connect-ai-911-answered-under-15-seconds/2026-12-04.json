@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "d2d00157f83282fbdad137466898a4347d45ff1f59e4a2c47839d4496de9b91e",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://statetechmagazine.com/article/2026/03/richmond-reclaims-precious-seconds-911-calls-amazon-connect",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T18:26:01.611Z",
+      "final_url": "https://statetechmagazine.com/article/2026/03/richmond-reclaims-precious-seconds-911-calls-amazon-connect",
+      "sha256": "010f06cf19663875aa83d88c8795bc60912f133cf975b3ea873f5b6daa25aeda",
+      "chars": 6830,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for reach."
+  }
+}

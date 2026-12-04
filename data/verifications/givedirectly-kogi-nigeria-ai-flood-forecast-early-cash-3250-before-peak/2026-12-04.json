@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "48c86716bdfdb356589881196f9700f80fd52bc3c04059fdcaf493e083ef4de0",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.givedirectly.org/flood-forecast-ai",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T18:25:05.299Z",
+      "final_url": "https://www.givedirectly.org/flood-forecast-ai",
+      "sha256": "3026956232879fb090d451a5e8ae8e871b2e0e17f259bc106b48bcab3bf090c2",
+      "chars": 16657,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "program-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "program-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "The body supports 3,250 early recipients, but the summary inconsistently says over 4,600 individuals received payments before the flood peak."
+        },
+        {
+          "field": "impact",
+          "status": "contradicted",
+          "note": "The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak."
+        },
+        {
+          "field": "impact_number",
+          "status": "contradicted",
+          "note": "The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "contradicted",
+          "note": "The body supports the stated count and dates, but the summary inconsistently gives over 4,600 recipients before the peak."
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The report compares the 2024 package of AI forecasts, community-informed triggers and revised enrollment with the 2022 pilot's payments after major flooding.",
+      "achieved_dates": {
+        "from": "report-body",
+        "conflicting": false,
+        "note": "The body establishes payments from August 29 through October 6, 2024; no alternative dates for that early-payment span are given."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "GiveDirectly reports on its own programme, as the entry discloses; Google.org funding is not established by the supplied text."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The report supports actual early payments through an AI-assisted package, with a descriptive timing comparison against the 2022 pilot. Its body reports 3,250 early recipients, contradicting its summary's over 4,600, and it does not isolate AI's effect on recipient outcomes."
+    },
+    "error": null,
+    "tokens": {
+      "input": 15722,
+      "output": 810,
+      "total": 16532,
+      "cached": 0,
+      "reasoning": 189
+    },
+    "duration_ms": 19709
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, The body supports 3,250 early recipients, but the summary inconsistently says over 4,600 individuals received payments before the flood peak.; impact (receipt 2): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak.; impact_number (receipt 3): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak.; effect.absolute (receipt 4): contradicted, The body supports the stated count and dates, but the summary inconsistently gives over 4,600 recipients before the peak.."
+  }
+}

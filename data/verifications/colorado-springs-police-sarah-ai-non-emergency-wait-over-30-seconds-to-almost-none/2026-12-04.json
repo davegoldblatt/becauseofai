@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "colorado-springs-police-sarah-ai-non-emergency-wait-over-30-seconds-to-almost-none",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "965fea34af1582e372d6e1f0d78c500ed7972ffa415214e284fa151d08de3ab6",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.coloradopolitics.com/2026/09/23/ai-chatbot-begins-answering-colorado-springs-non-emergency-calls/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T18:24:45.985Z",
+      "final_url": "https://www.coloradopolitics.com/2026/09/23/ai-chatbot-begins-answering-colorado-springs-non-emergency-calls/",
+      "sha256": "e0c7d68aaf26e1ae9ad3792eaadb4b71396f0c2f9791fc9726a3fa1aa9de5f76",
+      "chars": 4801,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the wait time for non-emergency calls usually takes more than 30 seconds",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "the wait time for non-emergency calls usually takes more than 30 seconds",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the wait time for non-emergency calls usually takes more than 30 seconds",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "the wait time for non-emergency calls usually takes more than 30 seconds",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "Police compare waits on the same non-emergency line before and after adding the AI call-taker; the other Axon products are not described as components of this intervention.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the article says deployment began Tuesday but supplies no unambiguous calendar date in its body."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The department reports results for its own contracted Axon system, costing $170,000 annually, and describes a proposed development partnership."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the text does not unambiguously establish when the reported benefit occurred; the URL's publication date does not establish an achieved date."
+      },
+      "summary": "The complete news article supports the police-reported comparison of waits exceeding 30 seconds before deployment with almost no wait afterward. It provides no independent verification, quantified post-deployment wait, or unambiguous achieved date."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12999,
+      "output": 656,
+      "total": 13655,
+      "cached": 0,
+      "reasoning": 186
+    },
+    "duration_ms": 19208
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The complete news article supports the police-reported comparison of waits exceeding 30 seconds before deployment with almost no wait afterward. It provides no independent verification, quantified post-deployment wait, or unambiguous achieved date.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a news, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because the text does not unambiguously establish when the reported benefit occurred; the URL's publication date does not establish an achieved date.).",
+      "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D.",
+      "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "isolated"
+      }
+    ]
+  }
+}

@@ -66,3 +66,24 @@ receipts:
     quote: According to county officials, the system has already handled more than 40,000 calls.
     locator: Section "AI system handles thousands of calls in La Crosse County"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: f564f257c59445798315e6622cc9bd6b40c98e463a5f9144a56e64932198894a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled/2026-12-04.json

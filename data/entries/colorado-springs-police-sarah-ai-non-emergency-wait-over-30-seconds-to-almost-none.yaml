@@ -67,3 +67,25 @@ receipts:
     quote: the wait time for non-emergency calls usually takes more than 30 seconds
     locator: Paragraph 2
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 965fea34af1582e372d6e1f0d78c500ed7972ffa415214e284fa151d08de3ab6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: pass
+  record: colorado-springs-police-sarah-ai-non-emergency-wait-over-30-seconds-to-almost-none/2026-12-04.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the text does not unambiguously establish when the reported benefit occurred; the URL's publication date does not establish an achieved date.).
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."

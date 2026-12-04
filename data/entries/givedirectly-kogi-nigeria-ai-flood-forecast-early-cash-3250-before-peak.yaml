@@ -78,3 +78,24 @@ receipts:
     quote: We sent early payments to 3,250 people between August 29 and October 6, several weeks before floods peaked on October 21
     locator: Section "Our hyper-accurate flood model told us when to trigger payments"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 48c86716bdfdb356589881196f9700f80fd52bc3c04059fdcaf493e083ef4de0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak/2026-12-04.json
+held:
+  reason: ungrounded
+  since: 2026-12-04
+  detail: "headline (receipt 1): contradicted, The body supports 3,250 early recipients, but the summary inconsistently says over 4,600 individuals received payments before the flood peak.; impact (receipt 2): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak.; impact_number (receipt 3): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak.; effect.absolute (receipt 4): contradicted, The body supports the stated count and dates, but the summary inconsistently gives over 4,600 recipients before the peak.."
+  record: givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak/2026-12-04.json

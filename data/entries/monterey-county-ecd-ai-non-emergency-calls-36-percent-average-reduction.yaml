@@ -69,3 +69,24 @@ receipts:
     quote: by 36% on average at Monterey County ECD, with a peak near 39% in 2024
     locator: Section "Proven Impact"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 0714c45c96c5baa98401fa46702fc29c45a35443ead5fa175365310bf63739ea
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre."
+  record: monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction/2026-12-04.json

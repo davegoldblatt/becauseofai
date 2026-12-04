@@ -69,3 +69,13 @@ receipts:
     quote: dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year
     locator: Section "How Richmond Measures the Benefits of the 911 Upgrade"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: d2d00157f83282fbdad137466898a4347d45ff1f59e4a2c47839d4496de9b91e
+held:
+  reason: ungrounded
+  since: 2026-12-04
+  detail: No receipt for reach.
+  record: richmond-va-amazon-connect-ai-911-answered-under-15-seconds/2026-12-04.json
