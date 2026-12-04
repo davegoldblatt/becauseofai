@@ -93,3 +93,24 @@ receipts:
     quote: Across 183 locations in all 23 districts of Punjab, 15,069 women underwent screening using the AI-powered Thermalytix tool.
     locator: Opening paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 0c4986349efbaa0bb4b72515165b0297a5d5d434eb017f0532423fd3f2dabeda
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "window: drafter no grade, verifier pre."
+  record: punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed/2026-12-04.json

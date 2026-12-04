@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "15157f23b4aa44267df5fe74fbdca00858d1d161322cce0530b62a36d648c13a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.qure.ai/news-press-coverages/qureai-unveils-aiin-action-report-at-india-ai-impact-summit-mapping-ais-ole-across-indias-public-healthcare-system",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T08:53:47.934Z",
+      "final_url": "https://www.qure.ai/us/news-press-coverages/qureai-unveils-aiin-action-report-at-india-ai-impact-summit-mapping-ais-ole-across-indias-public-healthcare-system",
+      "sha256": "fcd299b3a75691a62a31db106a0950f2f5f47491f0e925311289b6889863e2ca",
+      "chars": 4511,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "The release attributes the estimate to AI-enabled screening but describes no comparison that establishes whether AI was isolated or tested within a package.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the release gives no dates for the Maharashtra outcomes."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Qure.ai issued the release describing outcomes from its own technology, and the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The estimated increase has no specified comparator or baseline, and the outcome period cannot be established from the publication date."
+      },
+      "summary": "The complete vendor press release reports an estimated 35% increase in TB detection through AI-enabled incidental screening in Maharashtra. It supplies no baseline, comparison design, case counts, or outcome dates."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12824,
+      "output": 639,
+      "total": 13463,
+      "cached": 0,
+      "reasoning": 204
+    },
+    "duration_ms": 18267
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}

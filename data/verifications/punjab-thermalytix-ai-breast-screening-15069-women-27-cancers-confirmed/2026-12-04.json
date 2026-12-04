@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "0c4986349efbaa0bb4b72515165b0297a5d5d434eb017f0532423fd3f2dabeda",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.digitalhealthnews.com/punjab-s-ai-driven-breast-cancer-screening-boosts-detection-rates-threefold",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T08:54:20.932Z",
+      "final_url": "https://www.digitalhealthnews.com/punjab-s-ai-driven-breast-cancer-screening-boosts-detection-rates-threefold",
+      "sha256": "a7af888ffdb6f4ba7a7aa7dd7d9e728efd3feea303ad064ddb603037563b5ebb",
+      "chars": 10327,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Histopathology confirmed breast cancer in 27 cases",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Across 183 locations in all 23 districts of Punjab, 15,069 women underwent screening using the AI-powered Thermalytix tool.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "age-adjusted incidence (AAI) rate of 120.94 per lakh, far surpassing the 38-48 per lakh range",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Histopathology confirmed breast cancer in 27 cases",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Across 183 locations in all 23 districts of Punjab, 15,069 women underwent screening using the AI-powered Thermalytix tool.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Histopathology confirmed breast cancer in 27 cases",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "age-adjusted incidence (AAI) rate of 120.94 per lakh, far surpassing the 38-48 per lakh range",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Histopathology confirmed breast cancer in 27 cases",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Out of the 15,069 participants, 460 were identified for follow-up imaging.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Across 183 locations in all 23 districts of Punjab, 15,069 women underwent screening using the AI-powered Thermalytix tool.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison with national programme incidence evaluates a package of AI screening, patient navigation, diagnostic imaging and histopathology.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source gives no screening period, though the reported results precede its July 2025 publication."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "No vendor funding, employment, equity, patent or licence conflict is disclosed; the entry acknowledges uncertain vendor involvement."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The screening and diagnostic period is absent; publication dates and unrelated registry years do not establish when the benefit occurred."
+      },
+      "summary": "The complete news article reports 15,069 women screened, 27 confirmed cancers and a national programme benchmark. It supplies no screening dates or comparison isolating AI's contribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14901,
+      "output": 647,
+      "total": 15548,
+      "cached": 0,
+      "reasoning": 126
+    },
+    "duration_ms": 15629
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

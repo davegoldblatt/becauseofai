@@ -80,3 +80,24 @@ receipts:
     quote: The hospital has used the technology for ten large vessel occlusion stroke patients since launch in May 2024.
     locator: Data note paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 42d2102985f005209fdd549a324dcaec11e2adf9936001b37ca3db3d69e8009a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier C; window: drafter no grade, verifier pre."
+  record: adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis/2026-12-04.json

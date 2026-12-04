@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "66062f74b1458291f5c8f7e5d274d43aaf9435b91bc7f045948a443ff4c2cae2",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.qure.ai/news-press-coverages/qureai-unveils-aiin-action-report-at-india-ai-impact-summit-mapping-ais-ole-across-indias-public-healthcare-system",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T08:53:31.424Z",
+      "final_url": "https://www.qure.ai/us/news-press-coverages/qureai-unveils-aiin-action-report-at-india-ai-impact-summit-mapping-ais-ole-across-indias-public-healthcare-system",
+      "sha256": "fcd299b3a75691a62a31db106a0950f2f5f47491f0e925311289b6889863e2ca",
+      "chars": 4511,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In Karnataka, a government-led partnership enabled the incidental detection of over 6,400 TB cases alongside high-risk lung nodules through a single AI-driven workflow.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "In Karnataka, a government-led partnership enabled the incidental detection of over 6,400 TB cases alongside high-risk lung nodules through a single AI-driven workflow.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In Karnataka, a government-led partnership enabled the incidental detection of over 6,400 TB cases alongside high-risk lung nodules through a single AI-driven workflow.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In Karnataka, a government-led partnership enabled the incidental detection of over 6,400 TB cases alongside high-risk lung nodules through a single AI-driven workflow.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "No comparison is reported for Karnataka, so the text cannot establish isolation of AI's contribution or a tested package.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the source provides no Karnataka implementation period."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Qure.ai issued the release about its own technology and government partnerships, as the entry discloses."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The Karnataka result has neither a comparator nor dates establishing when detection occurred; the publication date does not date the benefit."
+      },
+      "summary": "The vendor release reports over 6,400 incidental TB detections through an AI-driven workflow in Karnataka. It provides no comparator, implementation dates, or confirmation and treatment counts."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12880,
+      "output": 621,
+      "total": 13501,
+      "cached": 0,
+      "reasoning": 193
+    },
+    "duration_ms": 16120
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}

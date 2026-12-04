@@ -65,3 +65,24 @@ receipts:
     quote: In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection
     locator: Bullet list of state results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 15157f23b4aa44267df5fe74fbdca00858d1d161322cce0530b62a36d648c13a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection/2026-12-04.json
