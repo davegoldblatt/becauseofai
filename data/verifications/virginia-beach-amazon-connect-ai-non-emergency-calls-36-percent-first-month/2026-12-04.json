@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "a5b1792713e0aadb6513a4e4bcdfa1fa398a1f1ae49bbbfc2b706561fd2b29f2",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://virginiabeach.gov/connect/blog/award-winning-non-emergency-call-routing-system-reduces-hold-times-prioritizes-emergency-calls",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T18:26:01.897Z",
+      "final_url": "https://virginiabeach.gov/connect/blog/award-winning-non-emergency-call-routing-system-reduces-hold-times-prioritizes-emergency-calls",
+      "sha256": "76cf5ee0e273917bd2a3b4ab408322a59d3bf1af4edc01a68cbd1ac98407e9a2",
+      "chars": 10721,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "36% of all incoming calls to the non-emergency line were handled completely by Amazon Connect or transferred to more appropriate departments",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "36% of all incoming calls to the non-emergency line were handled completely by Amazon Connect or transferred to more appropriate departments",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "36% of all incoming calls to the non-emergency line were handled completely by Amazon Connect or transferred to more appropriate departments",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "36% of all incoming calls to the non-emergency line were handled completely by Amazon Connect or transferred to more appropriate departments",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": "pre"
+      },
+      "attribution_rationale": "No comparison arm or measured prior-period benchmark establishes how separately the AI contributed.",
+      "achieved_dates": {
+        "from": "report-body",
+        "conflicting": false,
+        "note": "Implementation occurred in April 2024 and results cover the first month after launch; exact start and end dates are not given."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The city reports results for its own implementation and publicizes its award; the entry discloses this self-reporting."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "Measured-against fails: the 36% is an operational share without a comparison arm or quantified baseline; shorter hold times are reported without comparative measurements."
+      },
+      "summary": "The city reports that its system handled or redirected 36% of non-emergency calls during its first month following implementation in April 2024. The source provides no measured comparator establishing improved caller outcomes or hold times."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14349,
+      "output": 648,
+      "total": 14997,
+      "cached": 0,
+      "reasoning": 221
+    },
+    "duration_ms": 17602
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

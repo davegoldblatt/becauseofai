@@ -963,3 +963,22 @@ Looked at and rejected:
 - Goa lung X-ray AI (Qure.ai): already an entry. Poland school eye screen (2024, read): accuracy outcome only.
 - Punjab, Telangana launches, UK colorectal FIT threshold change, Duke DR launch: plans or no AI result.
 - About 16 queries and 13 pages read; fewer than the twenty and fifteen floor because most hits were already entries or unreadable.
+
+## 2026-12-04, slice 57: announcements: emergency response and weather, 2026-02-11 to 2026-05-13
+
+Drafted (6, all speculative; organisations' own figures in their pages, NTIA, or news):
+- richmond-va-amazon-connect-ai-911-answered-under-15-seconds: 92.9% of 911 calls under 15 s in Jan 2026 vs 84.9% a year earlier (StateTech, Mar 2026).
+- virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month: 36% of non-emergency calls handled or redirected in month one (city blog, 2024).
+- monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction: 36% average cut in non-emergency calls (NTIA page, Nov 2025).
+- la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled: more than 40,000 calls handled (Police1, Dec 2025; no period).
+- colorado-springs-police-sarah-ai-non-emergency-wait-over-30-seconds-to-almost-none: wait from over 30 s to almost none (Gazette, Sept 2026).
+- givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak: 3,250 people paid 29 Aug to 6 Oct 2024 before flood peak (GiveDirectly page).
+
+Looked at and rejected:
+- AP wildfire AI story (KATU, read), Pano and ALERTCalifornia: already entries. KOLD Arizona and CBS Colorado Douglas County (read): Pano use, no measured outcome.
+- NGA 911 blog (read): vendor repost of NTIA figures; Orleans "40 seconds" not found in any primary source. Jeffcom 33% and 40% already an entry.
+- Boulder AI assistant page, gov.uk 101 AI routing (read): launch or plan, no result. Axios San Diego: HTTP 403.
+- London Ambulance AI scribe page (read): "hundreds of extra patients a day" is an estimate with no number measured.
+- Searches with no measured AI outcome: heat warnings, earthquake alerts, Korea and Japan 119 AI, cardiac-arrest recognition, ambulance triage, ED triage.
+- Richmond Axios, Colorado Springs Axios: not read; the StateTech and Gazette pages used instead.
+- About 14 queries and 15 pages read; short of the floor because most hits had no measured result.

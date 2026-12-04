@@ -1,0 +1,92 @@
+id: virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month
+section: because
+rank: 189
+headline: >-
+  Because of an AI call-diversion tool, Virginia Beach says 36% of calls to its
+  non-emergency line were handled by the system or sent to the right department
+  in its first month.
+impact: "36% of non-emergency calls handled without a live agent"
+impact_number: "36%"
+impact_label: "of non-emergency calls handled by AI or redirected in the first month"
+summary: >-
+  Virginia Beach put Amazon Connect, a natural-language call tool, on its
+  non-emergency line in April 2024. The city's own blog says that in the first
+  month the tool handled or redirected 36% of incoming calls, and callers
+  reported shorter hold times.
+caveat: >-
+  The city's own account of its own system, with no stated baseline for hold
+  times and no independent measurement; the 36% counts calls diverted, not
+  outcomes for callers.
+domain: disaster
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Share of non-emergency calls handled by the AI tool or transferred to another department in the first month, as reported by the city"
+effect:
+  relative: "36% of all incoming non-emergency calls handled by the tool or transferred to more appropriate departments"
+  absolute: null
+reach: "Callers to the Virginia Beach non-emergency line"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2024-09-24
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "City of Virginia Beach: Award-Winning Non-Emergency Call Routing System Reduces Hold Times, Prioritizes Emergency Calls, 24 September 2024"
+    url: https://virginiabeach.gov/connect/blog/award-winning-non-emergency-call-routing-system-reduces-hold-times-prioritizes-emergency-calls
+    type: primary
+    announcement: true
+conflicts: >-
+  The figure is the city's own statement about its own system (Amazon Connect,
+  bought from Amazon Web Services), published on the city blog alongside an award
+  the city itself received. No independent audit.
+what_would_change: "Hold-time and 911 answer-time data before and after, over a longer period, from the communications centre."
+notes: >-
+  verify: the source says the tool went live in April 2024 but gives no day, and
+  the first-month period is not dated, so achieved dates and the window grade are
+  left empty.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the 36% is the share of calls diverted in the first month alone, with no baseline or comparison group, and the city credits the tool together with the new routing arrangement.
+receipts:
+  - field: headline
+    quote: 36% of all incoming calls to the non-emergency line were handled completely by Amazon Connect or transferred to more appropriate departments
+    locator: Section "What were the results?"
+    source: 0
+  - field: impact
+    quote: 36% of all incoming calls to the non-emergency line were handled completely by Amazon Connect or transferred to more appropriate departments
+    locator: Section "What were the results?"
+    source: 0
+  - field: impact_number
+    quote: 36% of all incoming calls to the non-emergency line were handled completely by Amazon Connect or transferred to more appropriate departments
+    locator: Section "What were the results?"
+    source: 0
+  - field: effect.relative
+    quote: 36% of all incoming calls to the non-emergency line were handled completely by Amazon Connect or transferred to more appropriate departments
+    locator: Section "What were the results?"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: a5b1792713e0aadb6513a4e4bcdfa1fa398a1f1ae49bbbfc2b706561fd2b29f2
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre."
+  record: virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month/2026-12-04.json

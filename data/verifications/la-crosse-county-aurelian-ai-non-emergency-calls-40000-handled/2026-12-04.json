@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "f564f257c59445798315e6622cc9bd6b40c98e463a5f9144a56e64932198894a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.police1.com/911-and-dispatch/wis-counties-turn-to-ai-to-manage-non-emergency-police-calls",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T18:25:25.215Z",
+      "final_url": "https://www.police1.com/911-and-dispatch/wis-counties-turn-to-ai-to-manage-non-emergency-police-calls",
+      "sha256": "1cc52e1880c0eb6b52300702a9ded28101d32d92c17f737b6418eaba94d7ce08",
+      "chars": 7483,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "According to county officials, the system has already handled more than 40,000 calls.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "According to county officials, the system has already handled more than 40,000 calls.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "According to county officials, the system has already handled more than 40,000 calls.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "According to county officials, the system has already handled more than 40,000 calls.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "The source describes earlier dispatcher handling but supplies no measured comparison that establishes an attribution grade.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the article places deployment and accumulated calls in 2025 without establishing whether any occurred within the assessment window."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The entry discloses county self-reporting; the source shows no vendor funding, employment, equity, patent or licence conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "No measured comparator is supplied: prior holds are described qualitatively, without comparative call counts or waiting times; delivery is dated only to 2025."
+      },
+      "summary": "The source supports the county's report of more than 40,000 calls handled by AI during 2025. It does not establish a measured improvement against a benchmark or whether the reported benefit occurred within the assessment window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13567,
+      "output": 682,
+      "total": 14249,
+      "cached": 0,
+      "reasoning": 228
+    },
+    "duration_ms": 19151
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}

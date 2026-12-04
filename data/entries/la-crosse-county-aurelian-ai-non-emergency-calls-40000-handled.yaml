@@ -1,0 +1,89 @@
+id: la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled
+section: because
+rank: 191
+headline: >-
+  Because of an AI call agent, La Crosse County, Wisconsin says its system has
+  handled more than 40,000 non-emergency calls without putting callers on hold.
+impact: "40,000+ non-emergency calls handled by AI"
+impact_number: "40,000+"
+impact_label: "non-emergency calls handled by an AI agent at a county dispatch centre"
+summary: >-
+  La Crosse County's public safety communications centre began using the
+  Aurelian AI platform ("Ava") to answer non-emergency calls in 2025. Police1,
+  citing Wisconsin Public Radio, reports county officials saying it had already
+  handled more than 40,000 calls.
+caveat: >-
+  A call count from county officials, with no share of total calls, wait times or
+  caller outcomes, and no stated period.
+domain: disaster
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Number of non-emergency calls handled by the AI agent rather than held for a dispatcher, as reported by county officials"
+effect:
+  relative: null
+  absolute: "More than 40,000 non-emergency calls handled by the AI system"
+reach: "Callers to the La Crosse County non-emergency line"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-12-15
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "Police1: Wis. counties turn to AI to manage non-emergency police calls, 15 December 2025"
+    url: https://www.police1.com/911-and-dispatch/wis-counties-turn-to-ai-to-manage-non-emergency-police-calls
+    type: primary
+    announcement: true
+conflicts: >-
+  The figure is the county's own statement about its own system (vendor Aurelian),
+  relayed by a trade publication from a public-radio report. No independent audit.
+what_would_change: "Call-handling data with the period, the share of all non-emergency calls, and hold times before and after."
+notes: >-
+  verify: the source says "earlier this year" with no dates, so achieved dates
+  and the window grade are left empty.
+  verify: the original Wisconsin Public Radio report was not read.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the source gives only a total count of calls handled, with no baseline, comparison group or share of volume.
+receipts:
+  - field: headline
+    quote: According to county officials, the system has already handled more than 40,000 calls.
+    locator: Section "AI system handles thousands of calls in La Crosse County"
+    source: 0
+  - field: impact
+    quote: According to county officials, the system has already handled more than 40,000 calls.
+    locator: Section "AI system handles thousands of calls in La Crosse County"
+    source: 0
+  - field: impact_number
+    quote: According to county officials, the system has already handled more than 40,000 calls.
+    locator: Section "AI system handles thousands of calls in La Crosse County"
+    source: 0
+  - field: effect.absolute
+    quote: According to county officials, the system has already handled more than 40,000 calls.
+    locator: Section "AI system handles thousands of calls in La Crosse County"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: f564f257c59445798315e6622cc9bd6b40c98e463a5f9144a56e64932198894a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled/2026-12-04.json

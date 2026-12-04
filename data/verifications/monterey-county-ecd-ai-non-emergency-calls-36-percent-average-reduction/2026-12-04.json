@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "0714c45c96c5baa98401fa46702fc29c45a35443ead5fa175365310bf63739ea",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.ntia.gov/other-publication/2025/ai-driven-transformation-9-1-1-operations",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T18:25:44.460Z",
+      "final_url": "https://www.ntia.gov/other-publication/2025/ai-driven-transformation-9-1-1-operations",
+      "sha256": "46d67534b0ab1191901ed4c26c84a9054f2608b251bf9113003f1fa2126a5906",
+      "chars": 3411,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "by 36% on average at Monterey County ECD, with a peak near 39% in 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "by 36% on average at Monterey County ECD, with a peak near 39% in 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "by 36% on average at Monterey County ECD, with a peak near 39% in 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "by 36% on average at Monterey County ECD, with a peak near 39% in 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": false,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": "pre"
+      },
+      "attribution_rationale": "The reported reduction implies an earlier call-volume benchmark, but the text does not describe the comparison sufficiently to distinguish isolated AI effects from a bundled intervention.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source dates the peak reduction to 2024 but gives no period for the average."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "No vendor funding, employment, equity, patent, licence, or company-run study is disclosed."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The government summary supports the reported 36% average reduction and peak near 39% in 2024 in an operating emergency communications department. It links to a separate full white paper and supplies neither the average's measurement period nor sufficient comparison details to establish an attribution grade."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12641,
+      "output": 636,
+      "total": 13277,
+      "cached": 0,
+      "reasoning": 195
+    },
+    "duration_ms": 17025
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}
