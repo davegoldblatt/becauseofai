@@ -1,0 +1,67 @@
+id: karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership
+section: because
+rank: 186
+headline: >-
+  Because of Qure.ai chest X-ray AI in a government partnership in Karnataka,
+  over 6,400 TB cases were found incidentally, alongside high-risk lung nodules,
+  in a single AI-driven workflow, the vendor says.
+impact: "6,400+ TB cases found incidentally"
+impact_number: "6,400+"
+impact_label: "TB cases detected incidentally on routine chest X-rays by AI in a Karnataka government partnership"
+summary: >-
+  Qure.ai's February 2026 'AI in Action' report says a government-led
+  partnership in the Indian state of Karnataka used AI on chest X-rays to find
+  TB and high-risk lung nodules in one workflow, with more than 6,400 TB cases
+  detected incidentally.
+caveat: >-
+  The vendor's own summary of a report: no period, no number of X-rays read, no
+  comparison, and no statement of how many cases were confirmed.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: null
+effect:
+  relative: "Not stated"
+  absolute: "Over 6,400 TB cases detected incidentally alongside high-risk lung nodules"
+reach: "Patients getting chest X-rays in Karnataka's government partnership with Qure.ai; the number is not stated"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-16
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "Qure.ai: Qure.ai Unveils 'AI in Action' Report at India AI Impact Summit (16 February 2026)"
+    url: https://www.qure.ai/news-press-coverages/qureai-unveils-aiin-action-report-at-india-ai-impact-summit-mapping-ais-ole-across-indias-public-healthcare-system
+    type: primary
+    announcement: true
+conflicts: "The source is a press release by the vendor Qure.ai about its own product and its partnerships with state governments. No independent audit, and the underlying report was not read."
+what_would_change: "The report or a government statement giving the period, the number of X-rays read, and how many of the cases were confirmed and started treatment."
+notes: >-
+  verify: the release gives no period for the 6,400 figure, so dates and the
+  window grade are left empty.
+  verify: the release says "detection", not confirmed diagnoses.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: There is no comparison in the release and the AI-read X-rays sit inside a government referral workflow, so the AI's share of the cases found is bundled.
+receipts:
+  - field: headline
+    quote: In Karnataka, a government-led partnership enabled the incidental detection of over 6,400 TB cases alongside high-risk lung nodules through a single AI-driven workflow.
+    locator: Bullet list of state results
+    source: 0
+  - field: impact
+    quote: In Karnataka, a government-led partnership enabled the incidental detection of over 6,400 TB cases alongside high-risk lung nodules through a single AI-driven workflow.
+    locator: Bullet list of state results
+    source: 0
+  - field: impact_number
+    quote: In Karnataka, a government-led partnership enabled the incidental detection of over 6,400 TB cases alongside high-risk lung nodules through a single AI-driven workflow.
+    locator: Bullet list of state results
+    source: 0
+  - field: effect.absolute
+    quote: In Karnataka, a government-led partnership enabled the incidental detection of over 6,400 TB cases alongside high-risk lung nodules through a single AI-driven workflow.
+    locator: Bullet list of state results
+    source: 0
