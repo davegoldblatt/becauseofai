@@ -1,0 +1,87 @@
+id: ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian
+section: because
+rank: 194
+headline: >-
+  Because of AI, fourth-year medical imaging students who practised PET/CT interpretation on an AI-assisted
+  platform scored higher on an unaided case examination than students who used a conventional viewing
+  workstation, in a randomized trial of 68 students.
+impact: "Higher PET/CT case exam score (RCT)"
+impact_number: "21.0 vs 16.5"
+impact_label: "median score out of 30 on PET/CT case analysis, AI-assisted vs traditional training"
+summary: >-
+  Undergraduate medical imaging students were randomly assigned to practical PET/CT training on an AI-assisted
+  analysis platform or on a conventional workstation, with the same cases, instructors and duration, and sat
+  the same examination afterwards.
+caveat: >-
+  The outcome is a short-term examination score in one university's students, not patient care; the trial
+  gives no calendar dates beyond an academic year, and the platform's maker supplied the product.
+domain: education
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "AI-assisted PET/CT analysis platform (uAI Discover-PET/CT Oncology System) vs conventional image-viewing workstation without AI, same content, cases, duration and instructors"
+effect:
+  relative: null
+  absolute: "Median total score 21.0 (IQR 19.75-22.0) vs 16.5 (IQR 14.5-18.0) on a 30-point examination; P <.001"
+reach: "68 fourth-year medical imaging students randomized; 66 completed the assessment"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-02
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "Effect of an AI-Assisted PET/CT Analysis Platform on Image Interpretation Skills Among Undergraduate Medical Imaging Students: Randomized Controlled Trial (JMIR Medical Education), full text via Europe PMC"
+    url: https://doi.org/10.2196/100375
+    type: primary
+conflicts: "The paper's conflict statement was not checked against the platform vendor; the training used a commercial product from Shanghai United Imaging Intelligence."
+what_would_change: null
+notes: >-
+  verify: the paper says only that the study ran during the 2024-2025 academic year, so achieved dates are empty and the window is not graded.
+  verify: no trial registration was found in the text read, so evidence is B rather than A.
+  verify: the outcome is an examination score taken without AI; no patient outcomes were measured.
+related: []
+history:
+  - date: 2026-12-04
+    note: Added by the daily scout.
+rationale: Students were randomized to the AI-assisted platform or a conventional workstation with identical content, so the comparison tests the whole platform-based training against usual practice and attribution is bundled.
+receipts:
+  - field: impact_number
+    quote: (21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P <.001)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: (21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P <.001)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 68 fourth-year students were randomly assigned in a 1:1 ratio to AI-assisted or traditional practical training.
+    locator: Abstract, Methods
+    source: 0
+  - field: headline
+    quote: 68 fourth-year students were randomly assigned in a 1:1 ratio to AI-assisted or traditional practical training.
+    locator: Abstract, Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: fb58e7a3df9cc0dcc318788db056b7457288e9854c8ac30dd66e29d6d5e4aafe
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier isolated; window: drafter no grade, verifier pre."
+  record: ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian/2026-12-04.json

@@ -579,3 +579,21 @@ None.
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed.
 
 Sources that errored: 77 Crossref lookups returned 429 (rate limited).
+
+## 2026-12-04
+
+162 candidates, 11 flagged randomized, 9 announcements. One entry drafted (below). Leads:
+
+- AI-assisted low-dose CT screening of never-smokers with a family history, LC-SHIELD, Hong Kong, ESMO Asia 2026. [Medical Xpress](https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html). Baseline result: 34 cancers in 1,788 people, 31 stage I. Missing: the ESMO abstract or paper (the page is a rewrite), a comparison, dates.
+- Out-of-hospital cardiac arrest detection with smartwatches, BECA-S1. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.11.30.26369301v1). Missing: whether it reached people and what happened versus usual care.
+- ECG-AI chest pain pathway, counterfactual evaluation. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.11.30.26369345v1). Counterfactual, so likely fails "reached people"; check.
+- Prognostic value of AI-enabled ECG for mortality. [JMIR](https://doi.org/10.2196/105695). Prognostic accuracy; probably drop.
+- AEA registry trial 17749, expertise and tasks with a purpose-built AI system, ongoing to 2027-03. [AEA](https://www.socialscienceregistry.org/trials/17749). Watch for results.
+- NHS approval of CaRi-Heart. [IBTimes](https://www.ibtimes.sg/what-cari-heart-nhs-approves-ai-tool-detect-hidden-heart-attack-risks-96946). Approval, no result; find NHS or Caristo page for any measured outcome.
+
+### Alerts
+
+- columbia-star-birth: window is "in" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-04; re-grade or re-verify.
+- fortell-ai-hearing-aids: same stale window (achieved 2025-11).
+
+Sources that errored: OSF preprint servers (500) and several Crossref lookups (429).
