@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T14:11:50.168Z",
-  "since": "2026-12-02T14:11:50Z",
+  "generated_at": "2026-12-04T14:11:51.015Z",
+  "since": "2026-12-03T14:11:51Z",
   "site": "https://becauseofai.org",
   "entries": {
     "published": 103,
-    "held": 123,
+    "held": 128,
     "counts": {
       "because": 29,
       "not-because": 9,
@@ -16,15 +16,36 @@
     },
     "changed": [
       {
-        "id": "atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment",
-        "headline": "Because of AI, pharmacy undergraduates who practised with ATLAS, a generative AI patient avatar that gave feedback, gained a median 1.55 points in their exam communication score, while students who did not use it showed no change.",
+        "id": "adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis",
+        "headline": "Because of Viz.ai stroke-alert software, Adventist Health Rideout in California cut the average door-in-door-out time for stroke transfers to UC Davis Health from 202 minutes in 2023 to 109 minutes, the hospital says.",
         "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment"
+        "state": "held (grade-split)",
+        "url": null
       },
       {
-        "id": "opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang",
-        "headline": "Because of AI, hospitalised osteoporosis patients in China scored higher on a knowledge test (median 80 vs 75) and nurses spent a median 5 minutes instead of 23 on their education when an LLM chatbot did the teaching.",
+        "id": "karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership",
+        "headline": "Because of Qure.ai chest X-ray AI in a government partnership in Karnataka, over 6,400 TB cases were found incidentally, alongside high-risk lung nodules, in a single AI-driven workflow, the vendor says.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection",
+        "headline": "Because of Qure.ai chest X-ray AI used for incidental screening in Maharashtra, TB detection rose by an estimated 35%, including among patients with no symptoms, the vendor says.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer",
+        "headline": "Because of AI nodule-detection software on every chest CT, six European hospitals found 10 early-stage lung cancers among 619 patients with incidental nodules tracked in a virtual nodule clinic.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed",
+        "headline": "Because of AI-read thermal breast screening across Punjab, India, 15,069 women were screened and 27 breast cancers were confirmed by biopsy, an incidence of 120.94 per lakh against 38-48 in the national programme.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
@@ -44,6 +65,13 @@
         "reason": "ungrounded",
         "since": "2026-11-23",
         "detail": "No receipt for impact."
+      },
+      {
+        "id": "adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis",
+        "headline": "Because of Viz.ai stroke-alert software, Adventist Health Rideout in California cut the average door-in-door-out time for stroke transfers to UC Davis Health from 202 minutes in 2023 to 109 minutes, the hospital says.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "evidence: drafter D, verifier C; window: drafter no grade, verifier pre."
       },
       {
         "id": "ai-bowel-prep-app-personalized-laxative-colonoscopy-rct-zhengzhou",
@@ -424,6 +452,13 @@
         "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
       },
       {
+        "id": "karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership",
+        "headline": "Because of Qure.ai chest X-ray AI in a government partnership in Karnataka, over 6,400 TB cases were found incidentally, alongside high-risk lung nodules, in a single AI-driven workflow, the vendor says.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
         "id": "kenya-gpt4-whatsapp-business-assistant-entrepreneurs-null",
         "headline": "A GPT-4 business assistant on WhatsApp, randomly offered to Kenyan small-business owners, had no detectable average effect on revenues or profits; high performers gained about 15% and low performers did about 8% worse.",
         "reason": "grade-split",
@@ -485,6 +520,13 @@
         "reason": "grade-split",
         "since": "2026-11-15",
         "detail": "evidence: drafter A, verifier could not grade; attribution: drafter isolated, verifier ai-vs-ai."
+      },
+      {
+        "id": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection",
+        "headline": "Because of Qure.ai chest X-ray AI used for incidental screening in Maharashtra, TB detection rose by an estimated 35%, including among patients with no symptoms, the vendor says.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
       },
       {
         "id": "medical-students-socratic-llm-chatbots-rct",
@@ -641,6 +683,13 @@
         "detail": "evidence: drafter A, verifier could not grade."
       },
       {
+        "id": "pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer",
+        "headline": "Because of AI nodule-detection software on every chest CT, six European hospitals found 10 early-stage lung cancers among 619 patients with incidental nodules tracked in a virtual nodule clinic.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "evidence: drafter D, verifier could not grade."
+      },
+      {
         "id": "povastim-ai-gonadotropin-starting-dose-ivf-cohort-null-beijing",
         "headline": "AI-assisted starting gonadotropin dosing did not raise IVF live birth (49.6% vs 50.4%) in 119 matched pairs at a Beijing reproductive centre.",
         "reason": "grade-split",
@@ -653,6 +702,13 @@
         "reason": "grade-split",
         "since": "2026-11-26",
         "detail": "evidence: drafter A, verifier could not grade; window: drafter pre, verifier in."
+      },
+      {
+        "id": "punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed",
+        "headline": "Because of AI-read thermal breast screening across Punjab, India, 15,069 women were screened and 27 breast cancers were confirmed by biopsy, an incidence of 120.94 per lakh against 38-48 in the national programme.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "window: drafter no grade, verifier pre."
       },
       {
         "id": "qingdao-ai-nurse-supervised-chemotherapy-follow-up-quasi-experiment-qol",
@@ -896,6 +952,14 @@
   },
   "verifications": [
     {
+      "id": "adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis",
+      "date": "2026-12-04",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier C; window: drafter no grade, verifier pre.",
+      "record": "adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis/2026-12-04.json"
+    },
+    {
       "id": "atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment",
       "date": "2026-12-03",
       "result": "published",
@@ -904,28 +968,20 @@
       "record": "atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment/2026-12-03.json"
     },
     {
-      "id": "chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd",
-      "date": "2026-12-02",
+      "id": "karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership",
+      "date": "2026-12-04",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "chatgpt-vs-google-shared-decision-making-sinus-surgery-pilot-rct-null-ucsd/2026-12-02.json"
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership/2026-12-04.json"
     },
     {
-      "id": "genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou",
-      "date": "2026-12-02",
+      "id": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection",
+      "date": "2026-12-04",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "genai-digital-tutor-knowledge-graph-anatomy-nursing-students-rct-cangzhou/2026-12-02.json"
-    },
-    {
-      "id": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal",
-      "date": "2026-12-02",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "headline (receipt 1): contradicted, The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants..",
-      "record": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-02.json"
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection/2026-12-04.json"
     },
     {
       "id": "opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang",
@@ -936,12 +992,20 @@
       "record": "opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang/2026-12-03.json"
     },
     {
-      "id": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
-      "date": "2026-12-02",
+      "id": "pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer",
+      "date": "2026-12-04",
       "result": "held",
-      "reason": "ungrounded",
-      "detail": "No receipt for headline, impact.",
-      "record": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska/2026-12-02.json"
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier could not grade.",
+      "record": "pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer/2026-12-04.json"
+    },
+    {
+      "id": "punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed",
+      "date": "2026-12-04",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed/2026-12-04.json"
     }
   ],
   "announced": [
@@ -951,7 +1015,19 @@
       "url": "https://becauseofai.org/entry/rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china"
     }
   ],
-  "leads_added": [],
+  "leads_added": [
+    "Generative AI in colorectal surgery clinical teaching, exploratory cluster-randomized trial. [Int J Colorectal Dis](https://doi.org/10.1007/s00384-026-05231-6). Missing: full text, trial dates, absolute scores, what the AI did that teaching would not otherwise have done.",
+    "AI-assisted PET/CT analysis platform and image interpretation skill, RCT. [JMIR Med Educ](https://doi.org/10.2196/100375). Missing: whether learners are real trainees, dates, absolute effect.",
+    "Generative AI feedback on business English request emails, randomized study. [JoVE](https://doi.org/10.3791/75967). Education outcome; missing: dates, comparison details, full text.",
+    "AI-supported discussion and industry feedback in tourism management education, randomized study. [JoVE](https://doi.org/10.3791/75352). Missing: dates, effect sizes, full text.",
+    "Thyroid ultrasound report quality before and after AI-assisted draft reporting, 164,529 reports. [JACR](https://doi.org/10.1016/j.jacr.2026.11.020). Real-world before/after; the reader timed out. Missing: full text, dates, absolute figures.",
+    "Barts Health extends AI lung cancer pilot to breast cancer. [HTN](https://htn.co.uk/2026/12/03/barts-health-to-extend-ai-lung-cancer-pilot-to-breast-cancer-cases/). Announcement; find the trust's own page and any number about patients.",
+    "Vituity AI agents at the urgent care front door. [PR Newswire](https://www.prnewswire.com/news-releases/vituity-puts-ai-agents-at-the-urgent-care-front-door-to-improve-patient-communications-302956634.html). Launch; no result number seen yet.",
+    "AEA registry trial 17749, expertise and tasks with a purpose-built AI system, ongoing to 2027-03. [AEA](https://www.socialscienceregistry.org/trials/17749). Watch for results.",
+    "columbia-star-birth: stale window (achieved 2025-11 before the 12-month window starting 2025-12-03); re-grade or re-verify.",
+    "fortell-ai-hearing-aids: same stale window (achieved 2025-11).",
+    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed."
+  ],
   "x": {
     "username": "bcuz_of_ai",
     "followers": 7,
@@ -961,7 +1037,7 @@
         "url": "https://x.com/bcuz_of_ai/status/2128123162647028026",
         "text": "Because of AI, a machine learning leak-risk model cut temporary ileostomy use in rectal cancer surgery to 18.6% of patients against 40.5% with surgeon discretion, with anastomotic leakage…\n\nhttps://t.co/AP5OcL1skw https://t.co/0uJbvUNXQo",
         "created_at": "2026-12-02T13:44:35.000Z",
-        "impressions": 20,
+        "impressions": 23,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -991,69 +1067,45 @@
         "reposts": 0,
         "bookmarks": 0,
         "quotes": 0
-      },
-      {
-        "id": "2126111105026035774",
-        "url": "https://x.com/bcuz_of_ai/status/2126111105026035774",
-        "text": "Because of AI, a wrist-worn neurostimulator that adapts its stimulation with an AI algorithm improved essential-tremor daily-living scores by 6.9 points at 90 days against 2.7…\n\nhttps://t.co/SoBsvheStD https://t.co/FKHZs3hvUN",
-        "created_at": "2026-11-27T00:29:23.000Z",
-        "impressions": 10,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "bookmarks": 0,
-        "quotes": 0
-      },
-      {
-        "id": "2126110924763189741",
-        "url": "https://x.com/bcuz_of_ai/status/2126110924763189741",
-        "text": "Because of AI, older adults in primary clinics using a machine-learning fall-risk screen with a tailored exercise plan had 19.3 falls per 100 person-years against 21.2 in usual-care…\n\nhttps://t.co/xfG1Y5PIwk https://t.co/F92Vom2SiH",
-        "created_at": "2026-11-27T00:28:40.000Z",
-        "impressions": 2,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "bookmarks": 0,
-        "quotes": 0
       }
     ],
     "mentions": []
   },
   "traffic": {
-    "day": "2026-12-02",
-    "pageviews": 35,
-    "visits": 31,
+    "day": "2026-12-03",
+    "pageviews": 41,
+    "visits": 36,
     "top_paths": [
       {
         "path": "/",
-        "views": 17
+        "views": 15
       },
       {
-        "path": "/entry/macquarie-virtual-peer-chatbot-psychology-exam-scores",
+        "path": "/entry/trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint",
+        "views": 3
+      },
+      {
+        "path": "/entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time",
         "views": 2
       },
       {
-        "path": "/changelog",
-        "views": 2
-      },
-      {
-        "path": "/entry/fluix-ai-cooling-tenhats-knoxville-data-center-pue",
-        "views": 2
-      },
-      {
-        "path": "/entry/hopkins-lumineticscore-autonomous-ai-dr-screening-african-american-eye-care",
+        "path": "/entry/alertcalifornia-ai-cameras-before-911",
         "views": 1
       },
       {
-        "path": "/entry/honolulu-civcheck-ai-permit-review-decision-time",
+        "path": "/entry/ai-micro-tese-nonobstructive-azoospermia",
         "views": 1
       },
       {
-        "path": "/entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower",
+        "path": "/not-because-of-ai",
         "views": 1
       },
       {
-        "path": "/entry/columbia-epic-ai-draft-replies-null",
+        "path": "/entry/waymo-injury-crashes",
+        "views": 1
+      },
+      {
+        "path": "/entry/rwjbarnabas-ai-rapid-response",
         "views": 1
       }
     ]
