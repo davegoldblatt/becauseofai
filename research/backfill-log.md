@@ -944,3 +944,22 @@ Looked at and rejected:
 - LLM discharge summaries for longer stays (read): reviewer preference on retrospective encounters, no patient outcome.
 - Protocols, surveys, reviews, and model-development or benchmark preprints: skipped.
 - Fifteen candidates read or checked of 102; most of the rest were model development or benchmarks.
+
+## 2026-12-04, slice 55: announcements: screening and public health programmes, 2026-02-11 to 2026-05-13
+
+Drafted (5, all speculative, announcement or news source):
+- adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis: door-in-door-out 202 to 109 min after Viz.ai, 10 LVO patients (UC Davis Health release, Oct 2024; no end date).
+- pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer: 10 early-stage cancers in 619 managed nodule patients, 65,344 patients (trade-press report of Clinical Lung Cancer paper; no dates).
+- punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed: 27 biopsy-confirmed cancers in 15,069 women (news report, July 2025; no period).
+- karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership: 6,400+ TB cases found incidentally (Qure.ai release, no period).
+- maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection: estimated 35% rise in TB detection (same release, no baseline).
+
+Looked at and rejected:
+- Delhi slums AI chest X-ray TB (PTI, read), Tanzania DR RCT, Hopkins LumineticsCore, MASAI full results: already entries.
+- GEMINI/Mia NHS Grampian, Nature Cancer (Glasgow and Aberdeen releases read): scenarios simulated on a prospective cohort, not AI used in care; no paper read.
+- PAVE nine-country cervical study (EurekAlert read): risk-prediction accuracy, AI did not change care.
+- Wisconsin/Lancet-LSHTM DR pages, Viz.ai 2026 businesswire, AuntMinnie, Radiology Business, NHS England lung robot page: not readable (403, 404 or empty).
+- Guy's and St Thomas' Optellum robot pilot (read): launch with one case, no numbers.
+- Goa lung X-ray AI (Qure.ai): already an entry. Poland school eye screen (2024, read): accuracy outcome only.
+- Punjab, Telangana launches, UK colorectal FIT threshold change, Duke DR launch: plans or no AI result.
+- About 16 queries and 13 pages read; fewer than the twenty and fifteen floor because most hits were already entries or unreadable.

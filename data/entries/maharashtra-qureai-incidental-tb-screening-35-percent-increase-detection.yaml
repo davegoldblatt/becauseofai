@@ -1,0 +1,88 @@
+id: maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection
+section: because
+rank: 187
+headline: >-
+  Because of Qure.ai chest X-ray AI used for incidental screening in
+  Maharashtra, TB detection rose by an estimated 35%, including among patients
+  with no symptoms, the vendor says.
+impact: "TB detection up an estimated 35%"
+impact_number: "35%"
+impact_label: "estimated increase in TB detection from AI incidental screening of chest X-rays across public and private facilities in Maharashtra"
+summary: >-
+  Qure.ai's February 2026 'AI in Action' report says AI-enabled incidental
+  screening of chest X-rays in Maharashtra, in public and private facilities,
+  contributed to an estimated 35% increase in TB detection, including in
+  asymptomatic patients X-rayed for unrelated reasons.
+caveat: >-
+  The vendor's own summary: the 35% is called an estimate, with no baseline,
+  period, or count of cases given, and the release says the AI "contributed" to
+  it.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "TB detection with AI incidental screening against an unstated earlier level"
+effect:
+  relative: "An estimated 35% increase in tuberculosis detection"
+  absolute: "Not stated"
+reach: "Patients getting chest X-rays at public and private facilities in Maharashtra, India; the number is not stated"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-16
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "Qure.ai: Qure.ai Unveils 'AI in Action' Report at India AI Impact Summit (16 February 2026)"
+    url: https://www.qure.ai/news-press-coverages/qureai-unveils-aiin-action-report-at-india-ai-impact-summit-mapping-ais-ole-across-indias-public-healthcare-system
+    type: primary
+    announcement: true
+conflicts: "The source is a press release by the vendor Qure.ai about its own product. No independent audit, and the underlying report was not read."
+what_would_change: "The report or a state TB programme statement giving the period, the baseline, and the number of cases detected."
+notes: >-
+  verify: the release gives no period and no baseline for the 35% figure, so
+  dates and the window grade are left empty.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: The comparison is an unstated earlier detection level, and the AI screening ran alongside the state TB programme's testing, so the AI's share of the increase is bundled.
+receipts:
+  - field: headline
+    quote: In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection
+    locator: Bullet list of state results
+    source: 0
+  - field: impact
+    quote: In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection
+    locator: Bullet list of state results
+    source: 0
+  - field: impact_number
+    quote: In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection
+    locator: Bullet list of state results
+    source: 0
+  - field: effect.relative
+    quote: In Maharashtra, AI-enabled incidental screening across public and private facilities contributed to an estimated 35% increase in tuberculosis detection
+    locator: Bullet list of state results
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 15157f23b4aa44267df5fe74fbdca00858d1d161322cce0530b62a36d648c13a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection/2026-12-04.json

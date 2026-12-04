@@ -1,0 +1,94 @@
+id: pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer
+section: because
+rank: 184
+headline: >-
+  Because of AI nodule-detection software on every chest CT, six European
+  hospitals found 10 early-stage lung cancers among 619 patients with incidental
+  nodules tracked in a virtual nodule clinic.
+impact: "10 early-stage lung cancers from incidental nodules"
+impact_number: "10"
+impact_label: "early-stage lung cancers diagnosed among 619 patients with incidental nodules flagged by AI software on routine chest CTs at six hospitals"
+summary: >-
+  In the PINPOINT pilot, six hospitals in the Netherlands, Italy, Spain and
+  Portugal ran computer-assisted detection software on every chest CT and
+  followed actionable nodules through a navigator-tracked virtual nodule clinic.
+  The programme analysed 65,344 patients and found lung cancer in 10 of the 619
+  managed in the clinic.
+caveat: >-
+  A feasibility pilot with no comparison group yet (the trial is still comparing
+  against a historical baseline), read from a trade-press report of the journal
+  paper, and uptake of the follow-up clinic was uneven.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None yet: the trial is still evaluating early lung cancer detection against a historical baseline"
+effect:
+  relative: "Not stated"
+  absolute: "10 of 619 patients managed in the virtual nodule clinic (1.6%) were diagnosed with lung cancer, all early stage"
+reach: "65,344 patients and 114,644 chest CT scans at six hospitals in the Netherlands, Italy, Spain and Portugal"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-08-26
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "Managed Healthcare Executive: AI-assisted nodule detection could boost early lung cancer diagnosis (26 August 2026), reporting a Clinical Lung Cancer paper"
+    url: https://www.managedhealthcareexecutive.com/view/ai-assisted-nodule-detection-could-boost-early-lung-cancer-diagnosis
+    type: primary
+    announcement: true
+conflicts: "The source is a trade-press news report of the study, not the paper; the report names no funder or vendor ties, and the paper was not read, so any such ties are not known."
+what_would_change: "The paper's full text with the vendor and funding disclosures, and the PINPOINT comparison against the historical baseline."
+notes: >-
+  verify: the report gives a mean duration of 14 months and a 2-year pilot but
+  no calendar dates, so dates and the window grade are left empty.
+  verify: the paper itself was not found; the numbers come from the news report.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: There is no comparison group in the pilot, and the software was introduced together with a navigator-tracked follow-up clinic, so the AI's share of the cancers found is bundled with the new pathway.
+receipts:
+  - field: headline
+    quote: Radiologists identified 619 patients with IPN to be managed in the VNC, and 10 of those patients, or 1.6%, were diagnosed with lung cancer.
+    locator: Results paragraph
+    source: 0
+  - field: impact
+    quote: Radiologists identified 619 patients with IPN to be managed in the VNC, and 10 of those patients, or 1.6%, were diagnosed with lung cancer.
+    locator: Results paragraph
+    source: 0
+  - field: impact_number
+    quote: Radiologists identified 619 patients with IPN to be managed in the VNC, and 10 of those patients, or 1.6%, were diagnosed with lung cancer.
+    locator: Results paragraph
+    source: 0
+  - field: effect.absolute
+    quote: Radiologists identified 619 patients with IPN to be managed in the VNC, and 10 of those patients, or 1.6%, were diagnosed with lung cancer.
+    locator: Results paragraph
+    source: 0
+  - field: reach
+    quote: The mean duration was 14 months, and the program analyzed a total of 114,644 chest CT scans from 65,344 patients.
+    locator: Results paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 2ca6674fff8d6968b02b8c65aa901f4d6cb7709f08de25e75bcc432909f6ec05
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier could not grade."
+  record: pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer/2026-12-04.json

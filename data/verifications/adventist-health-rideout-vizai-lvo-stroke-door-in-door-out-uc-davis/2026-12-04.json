@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis",
+  "date": "2026-12-04",
+  "as_of": "2026-12-04",
+  "entry_sha256": "42d2102985f005209fdd549a324dcaec11e2adf9936001b37ca3db3d69e8009a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-04"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://health.ucdavis.edu/medical-school-research/news/headlines/ai-tech-helps-partner-hospital-reduce-stroke-transfer-time-by-half/2024/10",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-04T08:53:14.889Z",
+      "final_url": "https://health.ucdavis.edu/medical-school-research/news/headlines/ai-tech-helps-partner-hospital-reduce-stroke-transfer-time-by-half/2024/10",
+      "sha256": "f070bb9acb5eedab896808cc59c26fdbd9778f820b57a6dfa1842b69d4577b59",
+      "chars": 4272,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "AHRO’s stroke program reduced what’s known as door-in-door-out time from an average of 202 minutes in 2023 to 109 minutes now.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "AHRO’s stroke program reduced what’s known as door-in-door-out time from an average of 202 minutes in 2023 to 109 minutes now.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "AHRO’s stroke program reduced what’s known as door-in-door-out time from an average of 202 minutes in 2023 to 109 minutes now.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "AHRO’s stroke program reduced what’s known as door-in-door-out time from an average of 202 minutes in 2023 to 109 minutes now.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Viz.ai has decreased our door-in-door-out times by nearly 50%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The hospital has used the technology for ten large vessel occlusion stroke patients since launch in May 2024.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "The hospital has used the technology for ten large vessel occlusion stroke patients since launch in May 2024.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-04",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The historical comparison tests implementation of AI scan analysis, mobile alerts, and coordinated hospital transfers together, without separating their contributions.",
+      "achieved_dates": {
+        "from": "press-release",
+        "conflicting": false,
+        "note": "The source explicitly dates launch and the ten-patient experience to May 2024 onward; no exact endpoint or in-window data are provided."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The receiving partner health system reports the hospital's own preliminary operational data; the entry discloses this relationship."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports preliminary hospital-reported transfer times falling from 202 to 109 minutes following implementation, with ten patients exposed since May 2024. It does not independently isolate AI's contribution or establish improved patient outcomes."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13064,
+      "output": 596,
+      "total": 13660,
+      "cached": 0,
+      "reasoning": 133
+    },
+    "duration_ms": 16149
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

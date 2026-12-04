@@ -1,0 +1,103 @@
+id: adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis
+section: because
+rank: 183
+headline: >-
+  Because of Viz.ai stroke-alert software, Adventist Health Rideout in California
+  cut the average door-in-door-out time for stroke transfers to UC Davis Health
+  from 202 minutes in 2023 to 109 minutes, the hospital says.
+impact: "Stroke transfer time 202 → 109 min"
+impact_number: "202→109 min"
+impact_label: "average door-in-door-out time for stroke patients transferred to a comprehensive stroke centre, 2023 vs after Viz.ai"
+summary: >-
+  A rural California hospital began using Viz.ai in May 2024 to read stroke CT
+  scans and alert neurologists at the hospital and at UC Davis Health's
+  Comprehensive Stroke Center. UC Davis Health reported the hospital's
+  preliminary transfer times after ten large vessel occlusion patients.
+caveat: >-
+  Preliminary: ten patients, compared with a 2023 average, no control group, and
+  reported by the hospital's partner health system rather than audited.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "The hospital's 2023 average door-in-door-out time for stroke transfers against the average after Viz.ai launched in May 2024"
+effect:
+  relative: "Viz.ai has decreased door-in-door-out times by nearly 50%, per the hospital's chief medical officer"
+  absolute: "Average door-in-door-out time fell from 202 minutes in 2023 to 109 minutes"
+reach: "Ten large vessel occlusion stroke patients at Adventist Health Rideout, Marysville, California, since May 2024"
+dates:
+  achieved_start: 2024-05
+  achieved_end: null
+  published: 2024-10
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "UC Davis Health: AI tech helps partner hospital reduce stroke-transfer time by half (October 2024)"
+    url: https://health.ucdavis.edu/medical-school-research/news/headlines/ai-tech-helps-partner-hospital-reduce-stroke-transfer-time-by-half/2024/10
+    type: primary
+    announcement: true
+conflicts: "The source is a news release from UC Davis Health, the partner health system that receives the transferred patients, reporting its partner hospital's own preliminary data about the vendor product Viz.ai. No independent audit."
+what_would_change: "A longer period with more patients, a comparison with transfers over the same months without the tool, and outcomes for the patients transferred."
+notes: >-
+  verify: the release gives a start (May 2024) but no end date for the "now"
+  figure, so the end date and the window grade are left empty.
+  verify: the release is dated October 2024 in its address; the day is not
+  shown.
+  verify: a later vendor release (Viz.ai, March 2026) reports 202 to 113 minutes;
+  it could not be read, so it is not used.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: The only comparison is the hospital's own 2023 average against the period after Viz.ai launched, with transfer-process changes alongside the software, so the AI's share is bundled with the new workflow.
+receipts:
+  - field: headline
+    quote: AHRO’s stroke program reduced what’s known as door-in-door-out time from an average of 202 minutes in 2023 to 109 minutes now.
+    locator: Opening paragraph
+    source: 0
+  - field: impact
+    quote: AHRO’s stroke program reduced what’s known as door-in-door-out time from an average of 202 minutes in 2023 to 109 minutes now.
+    locator: Opening paragraph
+    source: 0
+  - field: impact_number
+    quote: AHRO’s stroke program reduced what’s known as door-in-door-out time from an average of 202 minutes in 2023 to 109 minutes now.
+    locator: Opening paragraph
+    source: 0
+  - field: effect.absolute
+    quote: AHRO’s stroke program reduced what’s known as door-in-door-out time from an average of 202 minutes in 2023 to 109 minutes now.
+    locator: Opening paragraph
+    source: 0
+  - field: effect.relative
+    quote: Viz.ai has decreased our door-in-door-out times by nearly 50%
+    locator: Chief medical officer quote
+    source: 0
+  - field: reach
+    quote: The hospital has used the technology for ten large vessel occlusion stroke patients since launch in May 2024.
+    locator: Data note paragraph
+    source: 0
+  - field: dates.achieved_start
+    quote: The hospital has used the technology for ten large vessel occlusion stroke patients since launch in May 2024.
+    locator: Data note paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 42d2102985f005209fdd549a324dcaec11e2adf9936001b37ca3db3d69e8009a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "evidence: drafter D, verifier C; window: drafter no grade, verifier pre."
+  record: adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis/2026-12-04.json

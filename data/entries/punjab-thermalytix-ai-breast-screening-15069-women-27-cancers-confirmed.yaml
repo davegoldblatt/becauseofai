@@ -1,0 +1,116 @@
+id: punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed
+section: because
+rank: 185
+headline: >-
+  Because of AI-read thermal breast screening across Punjab, India, 15,069 women
+  were screened and 27 breast cancers were confirmed by biopsy, an incidence of
+  120.94 per lakh against 38-48 in the national programme.
+impact: "27 breast cancers confirmed among 15,069 women screened"
+impact_number: "27"
+impact_label: "biopsy-confirmed breast cancers among 15,069 women screened with the AI-powered Thermalytix tool across Punjab"
+summary: >-
+  Punjab's health department screened women at 183 locations in all 23 districts
+  with the Thermalytix AI tool, which sorts women into five risk levels and
+  sends the higher-risk ones for diagnostic imaging. 460 were referred, and
+  histopathology confirmed 27 cancers.
+caveat: >-
+  Programme data reported by a trade outlet: follow-up was incomplete (imaging
+  reports for 150 of the 268 women who gave follow-up information), and the
+  comparison is with the incidence the national programme achieved elsewhere,
+  not with a control group in Punjab.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Age-adjusted incidence found by the Punjab AI screening project against the 38-48 per lakh range achieved by the National Programme for Prevention and Control of Non-Communicable Diseases"
+effect:
+  relative: "Age-adjusted incidence of 120.94 per lakh against 38-48 per lakh in the national programme"
+  absolute: "27 histopathology-confirmed breast cancers among 15,069 women screened; 460 referred for follow-up imaging"
+reach: "15,069 women screened at 183 locations in all 23 districts of Punjab, India"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-07-02
+  added: 2026-12-04
+  updated: 2026-12-04
+sources:
+  - title: "Digital Health News: Punjab's AI-Driven Breast Cancer Screening Boosts Detection Rates Threefold (2 July 2025)"
+    url: https://www.digitalhealthnews.com/punjab-s-ai-driven-breast-cancer-screening-boosts-detection-rates-threefold
+    type: primary
+    announcement: true
+conflicts: "The source is a trade-press report of the programme's own results, not an independent evaluation; the page does not say who funds the tool or whether the vendor was involved. The report names officials of the state health department as the leads."
+what_would_change: "The programme's own report or paper with the screening period, complete follow-up, and a like-for-like comparison with the incidence found by clinical examination in the same districts."
+notes: >-
+  verify: the report gives no screening period, so dates and the window grade
+  are left empty.
+  verify: the comparison is an incidence found by screening against the range
+  the national programme achieved; the two are not the same population or
+  period.
+history:
+  - date: 2026-12-04
+    note: "Added by the backfill run."
+rationale: The comparison is the programme's age-adjusted incidence against the range the national programme achieved, a different population and method, and the AI tool came with patient navigators and referral pathways, so attribution is bundled.
+receipts:
+  - field: headline
+    quote: Histopathology confirmed breast cancer in 27 cases
+    locator: Screening results paragraph
+    source: 0
+  - field: headline
+    quote: Across 183 locations in all 23 districts of Punjab, 15,069 women underwent screening using the AI-powered Thermalytix tool.
+    locator: Opening paragraph
+    source: 0
+  - field: headline
+    quote: age-adjusted incidence (AAI) rate of 120.94 per lakh, far surpassing the 38-48 per lakh range
+    locator: Opening paragraph
+    source: 0
+  - field: impact
+    quote: Histopathology confirmed breast cancer in 27 cases
+    locator: Screening results paragraph
+    source: 0
+  - field: impact
+    quote: Across 183 locations in all 23 districts of Punjab, 15,069 women underwent screening using the AI-powered Thermalytix tool.
+    locator: Opening paragraph
+    source: 0
+  - field: impact_number
+    quote: Histopathology confirmed breast cancer in 27 cases
+    locator: Screening results paragraph
+    source: 0
+  - field: effect.relative
+    quote: age-adjusted incidence (AAI) rate of 120.94 per lakh, far surpassing the 38-48 per lakh range
+    locator: Opening paragraph
+    source: 0
+  - field: effect.absolute
+    quote: Histopathology confirmed breast cancer in 27 cases
+    locator: Screening results paragraph
+    source: 0
+  - field: effect.absolute
+    quote: Out of the 15,069 participants, 460 were identified for follow-up imaging.
+    locator: Screening results paragraph
+    source: 0
+  - field: reach
+    quote: Across 183 locations in all 23 districts of Punjab, 15,069 women underwent screening using the AI-powered Thermalytix tool.
+    locator: Opening paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-04
+  content: 0c4986349efbaa0bb4b72515165b0297a5d5d434eb017f0532423fd3f2dabeda
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-04
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-04
+    verdict: fail
+  record: punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed/2026-12-04.json
+held:
+  reason: grade-split
+  since: 2026-12-04
+  detail: "window: drafter no grade, verifier pre."
+  record: punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed/2026-12-04.json
