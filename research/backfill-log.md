@@ -982,3 +982,23 @@ Looked at and rejected:
 - Searches with no measured AI outcome: heat warnings, earthquake alerts, Korea and Japan 119 AI, cardiac-arrest recognition, ambulance triage, ED triage.
 - Richmond Axios, Colorado Springs Axios: not read; the StateTech and Gazette pages used instead.
 - About 14 queries and 15 pages read; short of the floor because most hits had no measured result.
+
+## 2026-12-05, slice 53: announcements: hospitals and health systems, 2026-02-11 to 2026-05-13
+
+Drafted (6, all speculative at best; organisations' or vendors' own pages or news):
+- intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal: 27% less time in notes per appointment, 2,285 clinicians (Microsoft customer story, Mar 2026).
+- boone-health-meditech-predictive-no-show-rate-7-to-3-percent: no-show rate about 7% to 3% (Boone Health post on MEDITECH blog, Mar 2026; no period).
+- tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one: GP letters 44 days to within one day (Metro North Health, May 2026; no dates).
+- infoway-national-ai-scribe-program-primary-care-same-day-notes: same-day notes 55.9% to nearly 75%, 12,019 clinicians (Infoway release, Jun 2026).
+- fraser-health-meditech-ai-discharge-summary-time-12-5-to-5-5-minutes: discharge summary 12.5 to 5.5 minutes (Fraser Health, Mar 2026; no period).
+- tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent: call abandonment 34% to 14.9% (Fierce Healthcare, Dec 2025; no dates).
+
+Read and rejected:
+- Cooper University Dragon Copilot (Microsoft story, read): 4.15 minutes from a survey of 40 users, self-reported.
+- Oxford University Hospitals AVT pilot (trust page and HTN, read): clinician survey self-reports; Leeds TORTUS pilot: not found in window.
+- Mount Sinai PIPAI pressure injuries (read): 9% more patients discharged injury-free, but the page has no date.
+- Penn Medicine IVR no-show trial (NEJM Catalyst page, read): randomised, but the variable is automated calls, not the model.
+- Mayo Clinic Arizona ED streaming (EurekAlert, read): decision-tree protocol, not AI in use. Mercy Aidoc, Johns Hopkins TREWS, RWJBarnabas, NHS stroke: already entries or no new 2026 figure.
+- Fierce Abridge ROI (read, Oct 2025) and NHS England and DSIT AI forecasting pages (read): vendor benchmark of unnamed periods, or no outcome number.
+- Not read (HTTP 403 or empty): JMIR Singapore chest X-ray triage, Becker's, HealthcareIT News (Corewell, Nebraska Medicine), NHS England July 2026 page, Digital Health.
+- About 35 queries and 24 pages read.

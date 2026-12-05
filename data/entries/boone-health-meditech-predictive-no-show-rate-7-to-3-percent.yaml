@@ -1,0 +1,76 @@
+id: boone-health-meditech-predictive-no-show-rate-7-to-3-percent
+section: because
+rank: 196
+headline: >-
+  Because of AI, Boone Health says its appointment no-show rate fell from about
+  7% to 3% after it began calling patients its predictive model flagged as high
+  risk.
+impact: "No-show rate down from about 7% to 3%"
+impact_number: "3%"
+impact_label: "no-show rate, down from about 7%, per Boone Health"
+summary: >-
+  In a March 2026 post on its software vendor's blog, Boone Health's director of
+  IS/IT says a predictive no-show model built into MEDITECH scheduling scores
+  every appointment, staff call patients scoring 50% or higher, and the clinics'
+  no-show rate has fallen from about 7% to 3%.
+caveat: >-
+  A hospital director's account on the vendor's blog: no period, counts or
+  comparison group are given, and the fall is credited to the scores together
+  with staff calls on top of existing automated reminders.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "No-show rate since using the predictive model with targeted staff outreach, against the rate before, with automated reminders already in place"
+effect:
+  relative: null
+  absolute: "No-show rate lowered from about 7% to 3%"
+reach: "Boone Health scheduling: more than 96,000 appointment predictions in December 2025"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-03-12
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "MEDITECH blog: How Boone Health is using predictive no-show modeling to improve access and outcomes (Brenda Sexson, Boone Health)"
+    url: https://blog.meditech.com/how-boone-health-is-using-predictive-no-show-modeling-to-improve-access-and-outcomes
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the hospital's own account of its own programme, published on the
+  blog of the software vendor MEDITECH, whose product it describes. No
+  independent audit of the figures.
+what_would_change: "Appointment counts for a named before and after period, or an independent evaluation against a comparison group."
+notes: >-
+  verify: the post gives no period for the 7% to 3% change, so dates and the
+  window grade are left empty.
+  verify: the 7% and 3% are given as "about" and the post does not define how
+  no-shows are counted.
+history:
+  - date: 2026-12-05
+    note: "Added by the backfill run."
+rationale: The fall is credited to the risk scores together with staff phone calls and double-booking decisions on top of existing reminders, so the model's own share cannot be separated out.
+receipts:
+  - field: headline
+    quote: "lowering our no-show rate from about 7% to 3% since using the solution"
+    locator: Section "Proactive outreach that reduces missed appointments"
+    source: 0
+  - field: impact
+    quote: "lowering our no-show rate from about 7% to 3% since using the solution"
+    locator: Section "Proactive outreach that reduces missed appointments"
+    source: 0
+  - field: impact_number
+    quote: "lowering our no-show rate from about 7% to 3% since using the solution"
+    locator: Section "Proactive outreach that reduces missed appointments"
+    source: 0
+  - field: effect.absolute
+    quote: "lowering our no-show rate from about 7% to 3% since using the solution"
+    locator: Section "Proactive outreach that reduces missed appointments"
+    source: 0
+  - field: reach
+    quote: "In December 2025, our teams generated more than 96,000 appointment predictions"
+    locator: Section "Turning insight into action with predictive modeling"
+    source: 0

@@ -1,0 +1,84 @@
+id: intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal
+section: because
+rank: 195
+headline: >-
+  Because of AI, Intermountain Health says clinicians who used Microsoft Dragon
+  Copilot cut their time in notes per appointment by 27%.
+impact: "27% less time in notes per appointment"
+impact_number: "27%"
+impact_label: "less time in notes per appointment, per Microsoft's story of Intermountain"
+summary: >-
+  A March 2026 Microsoft customer story says an internal analysis of Epic Signal
+  data found that 2,285 Intermountain Health clinicians who used the AI
+  ambient-documentation assistant Dragon Copilot in 10 or more encounters spent
+  27% less time in notes per appointment when using it.
+caveat: >-
+  The vendor's customer story reports an internal analysis with no stated
+  comparison group; the figure covers only clinicians who used the tool in at
+  least 10 encounters, so heavier users may differ from the rest.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "Time in notes per appointment for the same clinicians when using Dragon Copilot against when not using it, from Epic Signal data (internal analysis)"
+effect:
+  relative: "27% reduction in time in notes per appointment"
+  absolute: null
+reach: "2,285 Intermountain Health clinicians who used Dragon Copilot in 10 or more encounters"
+dates:
+  achieved_start: 2024-04
+  achieved_end: 2025-12
+  published: 2026-03-04
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Microsoft Customer Stories: Intermountain Health reduces clinician burnout with Microsoft Dragon Copilot"
+    url: https://www.microsoft.com/en/customers/story/25891-intermountain-health-microsoft-dragon-copilot
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Microsoft's own customer story about its own product, with
+  Intermountain Health and the implementation partner Accenture quoted. The
+  figure is labelled an internal analysis and was not independently audited.
+what_would_change: "A peer-reviewed or independent evaluation at Intermountain with a named comparison group, or the figures for all clinicians rather than those with 10 or more encounters."
+notes: >-
+  verify: the page gives the Epic Signal data period (April 2024 to December
+  2025) for the whole analysis but does not say when each clinician began using
+  the tool, so the period may include months before adoption.
+  verify: the story does not say whether "when using Dragon Copilot" compares
+  the same clinicians' encounters with and without the tool or an earlier period.
+history:
+  - date: 2026-12-05
+    note: "Added by the backfill run."
+rationale: The comparison is the clinicians' own time in notes with the tool against their time without it in an internal vendor-reported analysis, and the tool was rolled out with training and coaching, so the tool's share cannot be separated out.
+receipts:
+  - field: headline
+    quote: "have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot"
+    locator: Impact section, paragraph 2
+    source: 0
+  - field: impact
+    quote: "have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot"
+    locator: Impact section, paragraph 2
+    source: 0
+  - field: impact_number
+    quote: "have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot"
+    locator: Impact section, paragraph 2
+    source: 0
+  - field: effect.relative
+    quote: "have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot"
+    locator: Impact section, paragraph 2
+    source: 0
+  - field: reach
+    quote: "2,285 clinicians who have used Dragon Copilot with 10 or more encounters"
+    locator: Impact section, paragraph 2
+    source: 0
+  - field: dates.achieved_start
+    quote: "From a view of their Epic Signal data between April 2024 and December 2025"
+    locator: Impact section, paragraph 2
+    source: 0
+  - field: dates.achieved_end
+    quote: "From a view of their Epic Signal data between April 2024 and December 2025"
+    locator: Impact section, paragraph 2
+    source: 0

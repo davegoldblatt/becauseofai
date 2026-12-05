@@ -1,0 +1,80 @@
+id: tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent
+section: because
+rank: 200
+headline: >-
+  Because of AI voice agents, Tampa General Hospital says daily call abandonment
+  at its contact centre fell 56%, from 34% to 14.9%, within two weeks of
+  go-live.
+impact: "Call abandonment down from 34% to 14.9%"
+impact_number: "14.9%"
+impact_label: "daily call abandonment, down from 34%, per Tampa General"
+summary: >-
+  A December 2025 Fierce Healthcare report quotes Tampa General Hospital
+  executives saying that within two weeks of go-live of Hyro's AI voice agents,
+  daily call abandonment fell from 34% to 14.9% and average wait times fell from
+  6.2 minutes to 2.4 minutes.
+caveat: >-
+  A trade-press report of executives' figures about a vendor deployment: no
+  period, call counts or comparison group are given, and the story also reports
+  the vendor's funding round.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Daily call abandonment in the two weeks after go-live of the voice agents against the rate before them"
+effect:
+  relative: "Daily call abandonment declined by 56%"
+  absolute: "Daily call abandonment fell from 34% to 14.9%"
+reach: "Tampa General Hospital's contact centre, at a 1,529-bed academic health system"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-12-01
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Fierce Healthcare: How Tampa General Hospital and startup Hyro rolled out AI voice agents in 3 months"
+    url: https://www.fiercehealthcare.com/ai-and-machine-learning/how-tampa-general-hospital-and-startup-hyro-rolled-out-ai-voice-agents-3
+    type: primary
+    announcement: true
+conflicts: >-
+  The figures are the hospital's and the vendor Hyro's own account of a
+  deployment, reported by a trade outlet that also reports Hyro's funding round.
+  Not independently audited.
+what_would_change: "Call volumes and abandonment over a defined before and after period, or an independent evaluation."
+notes: >-
+  verify: the story gives no calendar dates for the two weeks after go-live, so
+  dates and the window grade are left empty.
+  verify: the story calls the figures what executives said; the hospital's own
+  report was not read.
+history:
+  - date: 2026-12-05
+    note: "Added by the backfill run."
+rationale: The voice agents answered and routed calls that staff were failing to reach, but staffing and other call-centre changes over the same weeks are not ruled out and no comparison group is given.
+receipts:
+  - field: headline
+    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    locator: Paragraph 4
+    source: 0
+  - field: impact
+    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    locator: Paragraph 4
+    source: 0
+  - field: impact_number
+    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    locator: Paragraph 4
+    source: 0
+  - field: effect.relative
+    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    locator: Paragraph 4
+    source: 0
+  - field: effect.absolute
+    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    locator: Paragraph 4
+    source: 0
+  - field: reach
+    quote: "TGH is a 1,529-bed, not-for-profit academic health system"
+    locator: Paragraph 6
+    source: 0

@@ -1,0 +1,76 @@
+id: fraser-health-meditech-ai-discharge-summary-time-12-5-to-5-5-minutes
+section: because
+rank: 199
+headline: >-
+  Because of AI, Fraser Health says clinicians in a pilot cut the time to
+  complete a discharge summary from about 12.5 minutes to 5.5 minutes per
+  patient.
+impact: "Discharge summary time cut from about 12.5 to 5.5 minutes"
+impact_number: "5.5 min"
+impact_label: "per discharge summary, down from about 12.5 minutes"
+summary: >-
+  A March 2026 Fraser Health (British Columbia) news story says an AI tool in
+  MEDITECH Expanse that drafts a hospital-stay summary for the clinician to edit
+  reduced the time to complete discharge summaries from about 12.5 minutes to 5.5
+  minutes per patient among the medical staff in the pilot.
+caveat: >-
+  The health authority's own account of a pilot with about 60 users: no period,
+  discharge count or measurement method is given, and the time figures may be
+  clinician-reported.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: only-path
+  window: null
+comparison: "Time to complete a discharge summary with the AI-drafted summary against the time before using the tool"
+effect:
+  relative: null
+  absolute: "Time to complete discharge summaries fell from about 12.5 minutes to 5.5 minutes per patient"
+reach: "About 60 Fraser Health medical staff using MEDITECH Expanse in the pilot"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-03-09
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Fraser Health: How AI-driven discharge summaries save physicians' time and improve workflow and patient transitions"
+    url: https://www.fraserhealth.ca/news/2026/Mar/How-AI-driven-discharge-summaries-save-physicians-time-and-improve-workflow-and-patient-transitions
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Fraser Health's own news post about its own pilot of a tool from
+  its electronic-health-record vendor MEDITECH, which also issued a press release
+  on the result. Not independently audited.
+what_would_change: "The pilot period, the number of discharges timed, and how time was measured, or an independent evaluation."
+notes: >-
+  verify: the post gives no period for the 12.5 to 5.5 minute change, so dates
+  and the window grade are left empty.
+  verify: the post does not say whether the times were measured from system logs
+  or reported by clinicians.
+history:
+  - date: 2026-12-05
+    note: "Added by the backfill run."
+rationale: The tool drafts the summary that the clinician would otherwise write from the record, so the time change has one direct cause, but the post gives no comparison group or measurement method.
+receipts:
+  - field: headline
+    quote: "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient"
+    locator: Paragraph 5
+    source: 0
+  - field: impact
+    quote: "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient"
+    locator: Paragraph 5
+    source: 0
+  - field: impact_number
+    quote: "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient"
+    locator: Paragraph 5
+    source: 0
+  - field: effect.absolute
+    quote: "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient"
+    locator: Paragraph 5
+    source: 0
+  - field: reach
+    quote: "accessible to the approximately 60 medical staff using MEDITECH Expanse who joined the pilot"
+    locator: Paragraph 3
+    source: 0
