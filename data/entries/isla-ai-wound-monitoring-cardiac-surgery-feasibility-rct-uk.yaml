@@ -80,3 +80,22 @@ receipts:
     quote: Recruitment ran from 01 August 2024 until 31 January 2025
     locator: Results, Recruitment and attrition
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 65a9dbe64ac2be67888fb9c103f8ceb29c159fb86b6f7debc89085f65d44c28f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: isla-ai-wound-monitoring-cardiac-surgery-feasibility-rct-uk/2026-12-05.json
+  confidence: reasonable
+  relaxed:
+    - "The two checkers disagreed on evidence: the drafter said B and the verifier said A. The entry shows the more cautious of the two, B."

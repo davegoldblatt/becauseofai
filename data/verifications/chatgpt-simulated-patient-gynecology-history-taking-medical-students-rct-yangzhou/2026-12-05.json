@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou",
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "entry_sha256": "beca78c6512aec53ec3b9a1a5f05b4a1ae59df6454756fce49f0fb990e19fc16",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s12909-026-09219-2",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-05T14:52:38.118Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13285479/fullTextXML",
+      "sha256": "ff83cb759a867e78f7c2ef57b1e47b3b4ee6dcfa0d85d07d28c769e30491dcc2",
+      "chars": 32186,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "93.07 ± 3.93 vs. 88.98 ± 4.05",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 40 medical students were recruited and randomly assigned",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "93.07 ± 3.93 vs. 88.98 ± 4.05",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "93.07 ± 3.93 vs. 88.98 ± 4.05",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "3.05 ± 1.73 in the AI group, whereas the control group missed an average of 4.85 ± 1.78",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "89.43 ± 3.76 vs. 85.38 ± 3.62",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 40 medical students were recruited and randomly assigned",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-05",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "The headline assigns the AI result to 40 students, whereas the source reports 20 AI students and 40 participants overall."
+        },
+        {
+          "field": "headline",
+          "status": "unsupported",
+          "note": "The quote establishes 40 participants overall, not 40 students receiving the AI intervention."
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "Randomized groups received identical theoretical instruction and case scripts, comparing an AI simulated patient with an instructor playing the patient.",
+      "achieved_dates": {
+        "from": "not-found",
+        "conflicting": false,
+        "note": "Methods give a model access date of 2026-01-23 but no dates for the intervention or outcome assessments; the entry's achieved dates are null."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The source declares no competing interests and reports university research funding, with no vendor funding, employment, equity, patent, or licence disclosed."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Outcome dates cannot be established from the model access date alone; the small randomized trial without a documented preregistered endpoint also fits none of the specified evidence grades."
+      },
+      "summary": "The source supports higher checklist completion and OSCE scores among 20 AI students compared with 20 controls. It does not support 40 AI recipients or establish when the measured benefits occurred."
+    },
+    "error": null,
+    "tokens": {
+      "input": 18595,
+      "output": 865,
+      "total": 19460,
+      "cached": 0,
+      "reasoning": 290
+    },
+    "duration_ms": 22227
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, The headline assigns the AI result to 40 students, whereas the source reports 20 AI students and 40 participants overall.; headline (receipt 2): unsupported, The quote establishes 40 participants overall, not 40 students receiving the AI intervention.."
+  }
+}

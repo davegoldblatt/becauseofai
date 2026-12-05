@@ -83,3 +83,24 @@ receipts:
     quote: post-AI phase (March 4, 2025 to May 31, 2025)
     locator: Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 854a9ffe004fd6d0e53182d1a3c6fcf99ec4d2aabb70c296175ff935963cfe39
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: fail
+  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-05.json
+held:
+  reason: ungrounded
+  since: 2026-12-05
+  detail: "headline (receipt 1): contradicted, Although the small-lesion numbers match, Results gives biopsy rates of 16.2% to 9.7%, conflicting with the headline's 13.8% to 8.5%.; impact (receipt 3): contradicted, The abstract and table support 13.8% to 8.5%, but Results reports 16.2% to 9.7%.; impact_number (receipt 4): contradicted, The abstract and table support 13.8% to 8.5%, but Results reports 16.2% to 9.7%.; effect.absolute (receipt 6): contradicted, Results reports biopsy rates of 16.2% to 9.7%, conflicting with 13.8% to 8.5%; the malignancy figures match.."
+  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-05.json

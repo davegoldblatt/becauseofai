@@ -75,3 +75,24 @@ receipts:
     quote: A total of 40 medical students were recruited and randomly assigned
     locator: Results, Baseline characteristics
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: beca78c6512aec53ec3b9a1a5f05b4a1ae59df6454756fce49f0fb990e19fc16
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: fail
+  record: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-05.json
+held:
+  reason: ungrounded
+  since: 2026-12-05
+  detail: "headline (receipt 1): contradicted, The headline assigns the AI result to 40 students, whereas the source reports 20 AI students and 40 participants overall.; headline (receipt 2): unsupported, The quote establishes 40 participants overall, not 40 students receiving the AI intervention.."
+  record: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-05.json
