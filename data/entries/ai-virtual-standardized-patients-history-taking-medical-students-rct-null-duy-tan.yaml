@@ -1,0 +1,77 @@
+id: ai-virtual-standardized-patients-history-taking-medical-students-rct-null-duy-tan
+section: not-because
+rank: 40
+headline: >-
+  Third-year medical students in Vietnam who practised history-taking with an AI virtual standardized patient scored
+  6.5 on the OSCE against 6.3 for students who practised with trained human standardized patients, a difference that was
+  not significant, in a randomized trial of 67 students.
+impact: "No difference from human patients (RCT)"
+impact_number: "6.5 vs 6.3"
+impact_label: "OSCE history-taking score out of 10, AI virtual patient vs human standardized patient, not significant"
+summary: >-
+  Four existing classes at Duy Tan University were randomized to practise history-taking with an AI-powered virtual
+  patient or with conventional trained standardized patients, then sat the same OSCE.
+caveat: >-
+  Small trial of 67 students randomized by class, registered retrospectively; a null on exam scores against human patients,
+  with no patient outcomes, so it shows AI matched but did not beat the conventional method.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Practice with an AI-powered virtual standardized patient (Geeky Medics platform) vs practice with conventional trained human standardized patients"
+effect:
+  relative: null
+  absolute: "Mean OSCE score 6.5 ± 1.5 (AI virtual patient) vs 6.3 ± 1.7 (standardized patient)"
+reach: "67 third-year medical students (34 AI, 33 standardized patients)"
+dates:
+  achieved_start: 2025-04
+  achieved_end: 2025-10
+  published: 2026-04-30
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Artificial intelligence-powered virtual standardized patients in teaching history-taking skills to medical students: a randomized controlled trial (BMC Medical Education)"
+    url: https://doi.org/10.1186/s12909-026-09305-5
+    type: primary
+conflicts: "The authors declare no competing interests and no external funding; the virtual patients were integrated from the commercial Geeky Medics platform and the cases were designed by the research team."
+what_would_change: null
+notes: >-
+  verify: the trial was registered (TCTR20251202012) on 20/11/2025, after the study ran, so evidence is B rather than A.
+  verify: students were randomized at class level (four classes), not individually.
+  verify: the outcome is exam scores and satisfaction, not patient outcomes.
+related: []
+history:
+  - date: 2026-12-05
+    note: Added by the backfill run.
+rationale: Classes were randomized to AI virtual-patient practice or human standardized-patient practice within the same course and examined on the same OSCE, so the arms differ only by the practice partner.
+receipts:
+  - field: headline
+    quote: The mean OSCE scores were 6.5 ± 1.5 for the AI-VSP group and 6.3 ± 1.7 for the SP group
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: A total of 67 medical students were included, comprising 34 in the AI-VSP group and 33 in the SP group.
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: The mean OSCE scores were 6.5 ± 1.5 for the AI-VSP group and 6.3 ± 1.7 for the SP group
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: The mean OSCE scores were 6.5 ± 1.5 for the AI-VSP group and 6.3 ± 1.7 for the SP group
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A total of 67 medical students were included, comprising 34 in the AI-VSP group and 33 in the SP group.
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: The study took place from April 2025 to October 2025.
+    locator: Methods, Study design
+    source: 0
+  - field: dates.achieved_end
+    quote: The study took place from April 2025 to October 2025.
+    locator: Methods, Study design
+    source: 0

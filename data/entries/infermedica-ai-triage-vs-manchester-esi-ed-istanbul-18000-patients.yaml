@@ -1,0 +1,86 @@
+id: infermedica-ai-triage-vs-manchester-esi-ed-istanbul-18000-patients
+section: because
+rank: 206
+headline: >-
+  Because nurses triaged with the Infermedica AI system, 4.42% of 6,000 emergency patients had complications against
+  10.25% under the Manchester Triage System, in a single-hospital Istanbul study that allocated 18,000 patients across
+  three triage methods.
+impact: "Fewer ED complications (allocated comparison)"
+impact_number: "4.42% vs 10.25%"
+impact_label: "ED complication rate, AI-supported triage vs Manchester Triage System"
+summary: >-
+  At one high-volume Turkish emergency department, 18,000 adult patients were allocated in equal thirds to nurse triage
+  supported by Infermedica, the Emergency Severity Index, or the Manchester Triage System, and outcomes were compared.
+caveat: >-
+  The abstract says randomized but the methods describe random selection from routine data and the authors say causality
+  cannot be inferred; red-zone patients were excluded, the data cover about three weeks, and no trial registration is stated.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Nurse triage supported by the Infermedica AI system vs nurse triage with the Emergency Severity Index and with the Manchester Triage System"
+effect:
+  relative: "In-ED mortality odds ratio 0.39 (95% CI 0.32–0.47) vs Manchester Triage System"
+  absolute: "Complication rate 4.42% vs 10.25% (Manchester) and 7.15% (ESI)"
+reach: "18,000 adult emergency department patients, 6,000 per triage method"
+dates:
+  achieved_start: 2024-10-10
+  achieved_end: 2024-11-01
+  published: 2026-02-27
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Impact of Artificial Intelligence-supported Triage Systems on Emergency Department Management: A Comparison of Infermedica, Emergency Severity Index, and Manchester Triage System (Western Journal of Emergency Medicine)"
+    url: https://doi.org/10.5811/westjem.48989
+    type: primary
+conflicts: "The author reports no financial or professional ties to the triage system developers and no funding."
+what_would_change: null
+notes: >-
+  verify: the abstract calls the study randomized but the Discussion and Methods describe an observational comparison of routinely collected data and say causality cannot be inferred; evidence is graded B, not A.
+  verify: no trial registration is stated and no multiple-comparison correction was applied.
+  verify: the paper gives a three-week data period (October 10 to November 1, 2024) while the abstract's wording elsewhere refers to one month.
+  verify: the effect sizes are large for a triage tool and may reflect staff attention to the new system.
+related: []
+history:
+  - date: 2026-12-05
+    note: Added by the backfill run.
+rationale: Patients were allocated to nurse triage using the AI system or one of two standard systems, so the comparison tests the whole triage method including training and workflow, and attribution is bundled.
+receipts:
+  - field: headline
+    quote: "Of 6,000 patients triaged with Infermedica, 265 experienced complications (4.42%), compared to 429 patients (7.15%) triaged using the ESI"
+    locator: Results, complications
+    source: 0
+  - field: headline
+    quote: "In this prospective study, 18,000 adult patients were randomized equally to one of the three triage systems."
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: "lower in-ED mortality (OR 0.39, 95% CI, 0.32–0.47; P < .001) and lower complication rates (4.42% vs 10.25%)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "lower in-ED mortality (OR 0.39, 95% CI, 0.32–0.47; P < .001)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "lower complication rates (4.42% vs 10.25%)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "Of 6,000 patients triaged with Infermedica, 265 experienced complications (4.42%), compared to 429 patients (7.15%) triaged using the ESI"
+    locator: Results, complications
+    source: 0
+  - field: reach
+    quote: "In this prospective study, 18,000 adult patients were randomized equally to one of the three triage systems."
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: "the clinical data covered a three-week period (October 10–November 1, 2024)"
+    locator: Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: "the clinical data covered a three-week period (October 10–November 1, 2024)"
+    locator: Methods
+    source: 0

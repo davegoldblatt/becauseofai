@@ -1019,3 +1019,20 @@ Read and rejected:
 - CSSD AI agent root cause (medRxiv, read): retrospective case simulation. PCP-Bot multilingual (medRxiv, read): role-played patients, synthetic cases.
 - NCT02346734, NCT05937646 (registry, read): no AI in the record. AIBAN bronchoscopy, adolescent suicide-risk ML (abstracts): model development. BJA letter: NOT READ.
 - Remaining candidates are model development, reviews, or protocols judged from titles.
+
+## 2026-12-05, slice 60: papers and trial results, 2026-04-27 to 2026-05-04
+
+Drafted (5):
+- ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan: 140 patients, 70%+ PAR reduction 82.9% vs 50.0% (PLoS One, full text; retrospectively registered, AI bundled with printed brackets and monitoring, dates left empty).
+- ai-virtual-standardized-patients-history-taking-medical-students-rct-null-duy-tan: 67 students, OSCE 6.5 vs 6.3 against human standardized patients, not significant (BMC Med Educ, full text; not-because).
+- medguard-uz-ai-clinical-decision-support-medication-errors-rct-tashkent: 2,384 inpatients, medication errors 3.47 vs 6.83 per 1,000 patient-days (abstract only, results cut off; developer is the author).
+- infermedica-ai-triage-vs-manchester-esi-ed-istanbul-18000-patients: complications 4.42% vs 10.25% vs Manchester, 18,000 patients, three weeks Oct-Nov 2024 (WestJEM, full text; "randomized" in abstract but paper says causality unproven).
+- one-stop-simulation-free-ai-adaptive-lung-sbrt-single-fraction-washu: 8 of 10 patients completed AI-adapted simulation-free lung SBRT (ClinicalTrials.gov results; single arm, no comparison, Varian collaborator).
+
+Looked at and rejected:
+- TB community chest X-ray CAD (medRxiv, read): sensitivity and specificity only.
+- Bitewing caries training, Prague (Int Dent J, read): student annotation accuracy, comparable across methods; sensitivity numbers only.
+- Paediatric AI stethoscope (PubMed stub, NOT READ). Early nintedanib COVID ILD registry record: no AI in the intervention.
+- CSSD AI agent, VITA vs ChatGPT physician evaluation, ALEX, NSCLC metastasis extraction: no patients reached or retrospective.
+- mPROVEN protocol, reviews, meta-analyses, and model-development or benchmark preprints: skipped from titles.
+- Seven candidates read of 89; short of fifteen because most were model development, reviews, or protocols.

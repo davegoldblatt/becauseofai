@@ -1,0 +1,78 @@
+id: ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan
+section: because
+rank: 204
+headline: >-
+  Because of an AI-assisted digital orthodontic workflow, 82.9% of 12-to-35-year-old patients with Class I malocclusion
+  reached a 70% or greater reduction in their PAR occlusion score, against 50.0% with conventional fixed appliances, in a
+  randomized trial of 140 patients.
+impact: "More patients with a 70%+ PAR reduction (RCT)"
+impact_number: "82.9% vs 50.0%"
+impact_label: "of patients reached a 70%+ PAR reduction, AI-assisted digital workflow vs conventional braces"
+summary: >-
+  Patients at a Chinese hospital stomatology department were randomized to braces planned and monitored with AI-assisted
+  3D planning software and a remote-monitoring platform, or to conventional fixed appliances, and occlusion was scored
+  with the PAR index when treatment finished.
+caveat: >-
+  Single centre, registered after enrolment began; the digital arm bundled AI planning, 3D-printed brackets and remote
+  monitoring, so the AI's own share cannot be separated, and only short-term occlusion was measured, not patient-reported outcomes.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "AI-assisted digital orthodontic workflow (AI planning tools, 3D-printed brackets, AI remote monitoring) vs conventional fixed-appliance orthodontics"
+effect:
+  relative: "Relative risk of a 70%+ PAR reduction 1.66 (95% CI 1.27–2.17)"
+  absolute: "Mean PAR score after treatment 4.88 ± 0.45 vs 7.81 ± 0.70; 82.9% vs 50.0% reached a 70%+ PAR reduction"
+reach: "140 patients aged 12–35 years with Angle Class I malocclusion"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-04
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Randomized controlled trial comparing AI-assisted digital and conventional orthodontics: Superior PAR reduction and occlusal outcomes (PLOS One)"
+    url: https://doi.org/10.1371/journal.pone.0347499
+    type: primary
+conflicts: "The authors declare no conflicts of interest and no specific funding; the digital arm used commercial products (3Shape, DentalMonitoring, Formlabs) and the paper states Management and Science University supported publication."
+what_would_change: null
+notes: >-
+  verify: the trial was registered (ChiCTR2500108499) after enrolment began, so evidence is B rather than A.
+  verify: the paper gives a recruitment window of September 2023 to June 2025 but not the treatment period, so achieved dates and the window are left empty.
+  verify: the paper states the independent contribution of AI planning, CAD/CAM brackets and AI remote monitoring cannot be isolated.
+related: []
+history:
+  - date: 2026-12-05
+    note: Added by the backfill run.
+rationale: Patients were randomized to a digital workflow that bundled AI planning, 3D-printed brackets and AI remote monitoring or to conventional braces, so the trial tests the whole package and attribution is bundled.
+receipts:
+  - field: headline
+    quote: A higher proportion of patients in the Digital and AI group achieved ≥70% PAR reduction (82.9% vs 50.0%
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: 140 patients aged 12–35 years with Angle Class I malocclusion were randomized
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: achieved ≥70% PAR reduction (82.9% vs 50.0%
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "RR = 1.66, 95% CI: 1.27–2.17"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: lower mean PAR scores (4.88 ± 0.45) than the Conventional group (7.81 ± 0.70
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: achieved ≥70% PAR reduction (82.9% vs 50.0%
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 140 patients aged 12–35 years with Angle Class I malocclusion were randomized
+    locator: Abstract, Methods
+    source: 0

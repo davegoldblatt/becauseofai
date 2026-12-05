@@ -1,0 +1,76 @@
+id: medguard-uz-ai-clinical-decision-support-medication-errors-rct-tashkent
+section: because
+rank: 205
+headline: >-
+  Because of an AI-enhanced clinical decision support system, medication errors fell 49.2% (3.47 vs 6.83 per 1,000
+  patient-days) among 2,384 adult inpatients randomized in four teaching hospitals in Tashkent, Uzbekistan.
+impact: "Fewer medication errors (RCT)"
+impact_number: "3.47 vs 6.83"
+impact_label: "medication errors per 1,000 patient-days, AI decision support vs standard care"
+summary: >-
+  Adult inpatients at four tertiary teaching hospitals were randomized to care supported by an EHR-integrated AI decision
+  support system (MedGuard-UZ) or to standard care, and medication error rates were compared.
+caveat: >-
+  Only the abstract could be read, and its results are cut off after the headline figure; the system was developed by the
+  paper's single author, and the adverse-drug-event result was not legible.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Care supported by the AI-enhanced, EHR-integrated clinical decision support system MedGuard-UZ v1.3 vs standard care without it"
+effect:
+  relative: "49.2% reduction in medication error rate"
+  absolute: "3.47 vs 6.83 medication errors per 1,000 patient-days"
+reach: "2,384 randomized adult inpatients in four tertiary-care teaching hospitals in Tashkent, Uzbekistan"
+dates:
+  achieved_start: 2022-01
+  achieved_end: 2023-08
+  published: 2026-04-25
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Ai-enhanced clinical decision support reduces medication errors and adverse drug events in a multicenter teaching hospital network: A prospective randomized controlled trial (International Journal of Medical Informatics), abstract via Europe PMC"
+    url: https://doi.org/10.1016/j.ijmedinf.2026.106457
+    type: primary
+conflicts: "The abstract names a single author who publishes the MedGuard-UZ project materials on their own GitHub repository, so the evaluator appears to be the system's developer; funding and registration are not stated in the abstract."
+what_would_change: null
+notes: >-
+  verify: only the abstract was read and the reader printed it with the results cut off after the 49.2% figure, so the p-value and adverse-drug-event result are not quoted.
+  verify: trial registration is not stated in the abstract, so evidence is B rather than A.
+  verify: the 49.2% relative reduction is stated in the abstract; the absolute rates are from the same sentence.
+related: []
+history:
+  - date: 2026-12-05
+    note: Added by the backfill run.
+rationale: Inpatients were randomized 1:1 to care with the AI decision support system or standard care, so the arms differ only by the system.
+receipts:
+  - field: headline
+    quote: "Among 2,384 randomized patients, the CDSS group demonstrated a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: "Among 2,384 randomized patients, the CDSS group demonstrated a 49.2% reduction"
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: "four tertiary-care teaching hospitals in Tashkent, Uzbekistan (January 2022 - August 2023)"
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: "four tertiary-care teaching hospitals in Tashkent, Uzbekistan (January 2022 - August 2023)"
+    locator: Abstract, Methods
+    source: 0
