@@ -58,30 +58,51 @@ history:
 rationale: The comparison is each clinician's own same-day completion at baseline against six months of use, with no unequipped control group and other changes over the period possible, so the scribe's share is not isolated.
 receipts:
   - field: headline
-    quote: "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months"
+    quote: Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months
     locator: Section "Reducing Burden and Supporting Better Workflows", paragraph 2
     source: 0
   - field: impact
-    quote: "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months"
+    quote: Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months
     locator: Section "Reducing Burden and Supporting Better Workflows", paragraph 2
     source: 0
   - field: impact_number
-    quote: "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months"
+    quote: Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months
     locator: Section "Reducing Burden and Supporting Better Workflows", paragraph 2
     source: 0
   - field: effect.absolute
-    quote: "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months"
+    quote: Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months
     locator: Section "Reducing Burden and Supporting Better Workflows", paragraph 2
     source: 0
   - field: reach
-    quote: "The evaluation included 12,019 primary care clinicians enrolled in"
+    quote: The evaluation included 12,019 primary care clinicians enrolled in
     locator: Paragraph 3
     source: 0
   - field: dates.achieved_start
-    quote: "across Canada between June 2025 and February 2026"
+    quote: across Canada between June 2025 and February 2026
     locator: Paragraph 3
     source: 0
   - field: dates.achieved_end
-    quote: "across Canada between June 2025 and February 2026"
+    quote: across Canada between June 2025 and February 2026
     locator: Paragraph 3
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 1fdc6f39d584cdd1bace3868fa52b9a1427a6834f9df97ca5935b42e3cb89a8f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: infoway-national-ai-scribe-program-primary-care-same-day-notes/2026-12-05.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - The achieved dates come from the press release.
+    - "The two checkers disagreed on window: the drafter said pre and the verifier said ongoing. The entry shows the more cautious of the two, pre."

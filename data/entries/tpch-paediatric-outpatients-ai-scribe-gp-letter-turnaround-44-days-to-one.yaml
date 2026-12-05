@@ -55,18 +55,39 @@ history:
 rationale: The scribe drafts the documentation that previously had to be written by hand, so the faster letters have one direct cause, though the page gives no comparison group and other clinic changes are not ruled out.
 receipts:
   - field: headline
-    quote: "has reduced the average letter turnaround back to referring GPs from 44 days to within one day"
+    quote: has reduced the average letter turnaround back to referring GPs from 44 days to within one day
     locator: Paragraph 2
     source: 0
   - field: impact
-    quote: "has reduced the average letter turnaround back to referring GPs from 44 days to within one day"
+    quote: has reduced the average letter turnaround back to referring GPs from 44 days to within one day
     locator: Paragraph 2
     source: 0
   - field: impact_number
-    quote: "has reduced the average letter turnaround back to referring GPs from 44 days to within one day"
+    quote: has reduced the average letter turnaround back to referring GPs from 44 days to within one day
     locator: Paragraph 2
     source: 0
   - field: effect.absolute
-    quote: "has reduced the average letter turnaround back to referring GPs from 44 days to within one day"
+    quote: has reduced the average letter turnaround back to referring GPs from 44 days to within one day
     locator: Paragraph 2
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 87c5b23695a23bae24edb3d1e8ee0b01c5a7e26834eacd7f18f9e9322b353339
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one/2026-12-05.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the six-month pilot has no stated calendar dates.).
+    - "The two checkers disagreed on attribution: the drafter said only-path and the verifier said isolated. The entry shows the drafter's grade, only-path; treat that grade as unsettled."

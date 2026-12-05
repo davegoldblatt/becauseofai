@@ -55,26 +55,47 @@ history:
 rationale: The voice agents answered and routed calls that staff were failing to reach, but staffing and other call-centre changes over the same weeks are not ruled out and no comparison group is given.
 receipts:
   - field: headline
-    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    quote: with daily call abandonment declining by 56%, from 34% to 14.9%
     locator: Paragraph 4
     source: 0
   - field: impact
-    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    quote: with daily call abandonment declining by 56%, from 34% to 14.9%
     locator: Paragraph 4
     source: 0
   - field: impact_number
-    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    quote: with daily call abandonment declining by 56%, from 34% to 14.9%
     locator: Paragraph 4
     source: 0
   - field: effect.relative
-    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    quote: with daily call abandonment declining by 56%, from 34% to 14.9%
     locator: Paragraph 4
     source: 0
   - field: effect.absolute
-    quote: "with daily call abandonment declining by 56%, from 34% to 14.9%"
+    quote: with daily call abandonment declining by 56%, from 34% to 14.9%
     locator: Paragraph 4
     source: 0
   - field: reach
-    quote: "TGH is a 1,529-bed, not-for-profit academic health system"
+    quote: TGH is a 1,529-bed, not-for-profit academic health system
     locator: Paragraph 6
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 8d96812e86e525f0a6ad7cbcbb48eb1c283270d363e2c80edbe73929388a6ca4
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: fail
+  record: tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent/2026-12-05.json
+held:
+  reason: grade-split
+  since: 2026-12-05
+  detail: "window: drafter no grade, verifier pre."
+  record: tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent/2026-12-05.json

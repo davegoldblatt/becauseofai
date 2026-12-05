@@ -55,30 +55,52 @@ history:
 rationale: The comparison is the clinicians' own time in notes with the tool against their time without it in an internal vendor-reported analysis, and the tool was rolled out with training and coaching, so the tool's share cannot be separated out.
 receipts:
   - field: headline
-    quote: "have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot"
+    quote: have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot
     locator: Impact section, paragraph 2
     source: 0
   - field: impact
-    quote: "have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot"
+    quote: have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot
     locator: Impact section, paragraph 2
     source: 0
   - field: impact_number
-    quote: "have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot"
+    quote: have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot
     locator: Impact section, paragraph 2
     source: 0
   - field: effect.relative
-    quote: "have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot"
+    quote: have experienced a 27% reduction in time in notes per appointment when using Dragon Copilot
     locator: Impact section, paragraph 2
     source: 0
   - field: reach
-    quote: "2,285 clinicians who have used Dragon Copilot with 10 or more encounters"
+    quote: 2,285 clinicians who have used Dragon Copilot with 10 or more encounters
     locator: Impact section, paragraph 2
     source: 0
   - field: dates.achieved_start
-    quote: "From a view of their Epic Signal data between April 2024 and December 2025"
+    quote: From a view of their Epic Signal data between April 2024 and December 2025
     locator: Impact section, paragraph 2
     source: 0
   - field: dates.achieved_end
-    quote: "From a view of their Epic Signal data between April 2024 and December 2025"
+    quote: From a view of their Epic Signal data between April 2024 and December 2025
     locator: Impact section, paragraph 2
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 95d95f4103c7fe77b95de201853fdcc0d5eb43daeb641408fd7380ecdd23c155
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal/2026-12-05.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - The achieved dates come from the press release.
+    - Not measured against something yet (The source reports a percentage reduction but does not identify its comparator, so the entry's specific same-clinician use-versus-nonuse comparison cannot be established.).
+    - "The two checkers disagreed on window: the drafter said pre and the verifier said ongoing. The entry shows the more cautious of the two, pre."

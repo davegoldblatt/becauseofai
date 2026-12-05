@@ -55,22 +55,43 @@ history:
 rationale: The tool drafts the summary that the clinician would otherwise write from the record, so the time change has one direct cause, but the post gives no comparison group or measurement method.
 receipts:
   - field: headline
-    quote: "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient"
+    quote: reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient
     locator: Paragraph 5
     source: 0
   - field: impact
-    quote: "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient"
+    quote: reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient
     locator: Paragraph 5
     source: 0
   - field: impact_number
-    quote: "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient"
+    quote: reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient
     locator: Paragraph 5
     source: 0
   - field: effect.absolute
-    quote: "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient"
+    quote: reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient
     locator: Paragraph 5
     source: 0
   - field: reach
-    quote: "accessible to the approximately 60 medical staff using MEDITECH Expanse who joined the pilot"
+    quote: accessible to the approximately 60 medical staff using MEDITECH Expanse who joined the pilot
     locator: Paragraph 3
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 7d5efd08fa6ca7e46b4286899e50303c0b481876e6fdbecbb6603ec36a7681f0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: fraser-health-meditech-ai-discharge-summary-time-12-5-to-5-5-minutes/2026-12-05.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the measurement period is not given; publication and current availability do not establish when the reported reduction occurred.).
+    - "The two checkers disagreed on attribution: the drafter said only-path and the verifier said isolated. The entry shows the drafter's grade, only-path; treat that grade as unsettled."

@@ -55,22 +55,42 @@ history:
 rationale: The fall is credited to the risk scores together with staff phone calls and double-booking decisions on top of existing reminders, so the model's own share cannot be separated out.
 receipts:
   - field: headline
-    quote: "lowering our no-show rate from about 7% to 3% since using the solution"
+    quote: lowering our no-show rate from about 7% to 3% since using the solution
     locator: Section "Proactive outreach that reduces missed appointments"
     source: 0
   - field: impact
-    quote: "lowering our no-show rate from about 7% to 3% since using the solution"
+    quote: lowering our no-show rate from about 7% to 3% since using the solution
     locator: Section "Proactive outreach that reduces missed appointments"
     source: 0
   - field: impact_number
-    quote: "lowering our no-show rate from about 7% to 3% since using the solution"
+    quote: lowering our no-show rate from about 7% to 3% since using the solution
     locator: Section "Proactive outreach that reduces missed appointments"
     source: 0
   - field: effect.absolute
-    quote: "lowering our no-show rate from about 7% to 3% since using the solution"
+    quote: lowering our no-show rate from about 7% to 3% since using the solution
     locator: Section "Proactive outreach that reduces missed appointments"
     source: 0
   - field: reach
-    quote: "In December 2025, our teams generated more than 96,000 appointment predictions"
+    quote: In December 2025, our teams generated more than 96,000 appointment predictions
     locator: Section "Turning insight into action with predictive modeling"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 2567f4e8e43cdaf6ba64331d20e7b1018e784c06b85382308c555f7fe3087f4f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: boone-health-meditech-predictive-no-show-rate-7-to-3-percent/2026-12-05.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the source does not establish when the reported no-show reduction occurred.).

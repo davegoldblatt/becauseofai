@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "fraser-health-meditech-ai-discharge-summary-time-12-5-to-5-5-minutes",
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "entry_sha256": "7d5efd08fa6ca7e46b4286899e50303c0b481876e6fdbecbb6603ec36a7681f0",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.fraserhealth.ca/news/2026/Mar/How-AI-driven-discharge-summaries-save-physicians-time-and-improve-workflow-and-patient-transitions",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-05T02:38:31.286Z",
+      "final_url": "https://www.fraserhealth.ca/news/2026/Mar/How-AI-driven-discharge-summaries-save-physicians-time-and-improve-workflow-and-patient-transitions",
+      "sha256": "f3cd69fcbec88ab924132d24369ce46ab3fbcdf2156917128544b8dc43303fcc",
+      "chars": 5481,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "reduced the time it takes to complete discharge summaries from about 12.5 minutes to 5.5 minutes per patient",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "accessible to the approximately 60 medical staff using MEDITECH Expanse who joined the pilot",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-05",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The reported comparison is clinicians' discharge-summary time before and after using the AI drafting tool, with no additional intervention described.",
+      "achieved_dates": {
+        "from": "not-found",
+        "conflicting": false,
+        "note": "The article gives its publication date and describes current use, but does not date the pilot or the measured time reduction."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Fraser Health reports results from its own pilot, as disclosed in the entry; the supplied text does not establish vendor funding or the separate vendor press release."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the measurement period is not given; publication and current availability do not establish when the reported reduction occurred."
+      },
+      "summary": "Fraser Health reports discharge-summary completion times falling from about 12.5 to 5.5 minutes and approximately 60 pilot participants. The article provides no measurement method, independent evaluation, or dates for the measured benefit."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13190,
+      "output": 654,
+      "total": 13844,
+      "cached": 0,
+      "reasoning": 173
+    },
+    "duration_ms": 19373
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "Fraser Health reports discharge-summary completion times falling from about 12.5 to 5.5 minutes and approximately 60 pilot participants. The article provides no measurement method, independent evaluation, or dates for the measured benefit.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a news, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because the measurement period is not given; publication and current availability do not establish when the reported reduction occurred.).",
+      "The two checkers disagreed on attribution: the drafter said only-path and the verifier said isolated. The entry shows the drafter's grade, only-path; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "only-path",
+        "verifier": "isolated"
+      }
+    ]
+  }
+}
