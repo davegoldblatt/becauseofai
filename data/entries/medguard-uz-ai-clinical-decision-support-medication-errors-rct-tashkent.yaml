@@ -47,30 +47,51 @@ history:
 rationale: Inpatients were randomized 1:1 to care with the AI decision support system or standard care, so the arms differ only by the system.
 receipts:
   - field: headline
-    quote: "Among 2,384 randomized patients, the CDSS group demonstrated a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days"
+    quote: Among 2,384 randomized patients, the CDSS group demonstrated a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days"
+    quote: a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days"
+    quote: a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days"
+    quote: a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "Among 2,384 randomized patients, the CDSS group demonstrated a 49.2% reduction"
+    quote: Among 2,384 randomized patients, the CDSS group demonstrated a 49.2% reduction
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "four tertiary-care teaching hospitals in Tashkent, Uzbekistan (January 2022 - August 2023)"
+    quote: four tertiary-care teaching hospitals in Tashkent, Uzbekistan (January 2022 - August 2023)
     locator: Abstract, Methods
     source: 0
   - field: dates.achieved_end
-    quote: "four tertiary-care teaching hospitals in Tashkent, Uzbekistan (January 2022 - August 2023)"
+    quote: four tertiary-care teaching hospitals in Tashkent, Uzbekistan (January 2022 - August 2023)
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 1f5447e38c21e60113cc7b6a2478fc91cf371c2cb97ac632b4b874f9e73c9673
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: fail
+  record: medguard-uz-ai-clinical-decision-support-medication-errors-rct-tashkent/2026-12-05.json
+held:
+  reason: grade-split
+  since: 2026-12-05
+  detail: "evidence: drafter B, verifier could not grade."
+  record: medguard-uz-ai-clinical-decision-support-medication-errors-rct-tashkent/2026-12-05.json

@@ -76,3 +76,13 @@ receipts:
     quote: 140 patients aged 12–35 years with Angle Class I malocclusion were randomized
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: b7ced8fa8a822e828935ae6e7fa24abc305bfc41253ac14d811fee2c57acd5db
+held:
+  reason: ungrounded
+  since: 2026-12-05
+  detail: No receipt for impact.
+  record: ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan/2026-12-05.json

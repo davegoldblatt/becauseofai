@@ -75,3 +75,24 @@ receipts:
     quote: '"date": "2025-05-15"'
     locator: Status module, primaryCompletionDateStruct
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 2430bca97ac409284e92481c297d8796003e4e27d84a5dc31bc03a363f900df6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: fail
+  record: one-stop-simulation-free-ai-adaptive-lung-sbrt-single-fraction-washu/2026-12-05.json
+held:
+  reason: grade-split
+  since: 2026-12-05
+  detail: "evidence: drafter D, verifier could not grade."
+  record: one-stop-simulation-free-ai-adaptive-lung-sbrt-single-fraction-washu/2026-12-05.json
