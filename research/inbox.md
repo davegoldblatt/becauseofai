@@ -597,3 +597,19 @@ Sources that errored: 77 Crossref lookups returned 429 (rate limited).
 - fortell-ai-hearing-aids: same stale window (achieved 2025-11).
 
 Sources that errored: OSF preprint servers (500) and several Crossref lookups (429).
+
+## 2026-12-05
+
+112 candidates, 10 flagged randomized, 13 announcements. No entry drafted: nothing read passed the four tests with a comparison and dates. Leads:
+
+- AI-assisted screening echocardiography by community health representatives, White Mountain Apache Tribe. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.01.26369449v1). Reached people (407 studies by two CHRs who passed AI image-quality checks); missing a comparison, and the achieved dates; this is a training report, so the benefit versus usual care is unmeasured.
+- Teledermatology plus AI skin-cancer support in general practice, feasibility study, Australia. [AJGP](https://doi.org/10.31128/AJGP-02-26-8011). Abstract only; 111 lesions from five GPs; feasibility outcomes, no patient outcome.
+- AI fall prediction and physiotherapists' predictions, long-term care. [JMIR Aging](https://doi.org/10.2196/91740). Abstract only; vignette-style with 5 residents, so likely fails "reached people"; drop unless full text shows otherwise.
+- Hong Kong LC-SHIELD AI-assisted CT screening: already logged on an earlier day; still needs the ESMO Asia abstract or a paper.
+
+### Alerts
+
+- columbia-star-birth: window is "in" but achieved date 2025-11 falls before the 12-month window starting 2025-12-05; re-grade or re-verify.
+- fortell-ai-hearing-aids: same stale window (achieved 2025-11).
+
+Sources that errored: 105 errors, mostly OSF preprint servers and Crossref lookups.
