@@ -1002,3 +1002,20 @@ Read and rejected:
 - Fierce Abridge ROI (read, Oct 2025) and NHS England and DSIT AI forecasting pages (read): vendor benchmark of unnamed periods, or no outcome number.
 - Not read (HTTP 403 or empty): JMIR Singapore chest X-ray triage, Becker's, HealthcareIT News (Corewell, Nebraska Medicine), NHS England July 2026 page, Digital Health.
 - About 35 queries and 24 pages read.
+
+## 2026-12-05, slice 58: papers and trial results, 2026-05-04 to 2026-05-11
+
+Drafted (3):
+- isla-ai-wound-monitoring-cardiac-surgery-feasibility-rct-uk: unplanned wound care 47% vs 60%, 120 patients (J Hosp Infect, full text; not powered, vendor co-founder an author).
+- mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city: biopsy rate 13.8% to 8.5%, small-lesion detection 18.0% to 19.8% (Clin Endosc, full text; vendor employees authors).
+- chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou: checklist completion 93.07% vs 88.98%, 40 students (BMC Med Educ; no period given, dates and window left empty).
+
+Read and rejected:
+- AI-assisted digital orthodontics RCT (PLoS One, read): AI bundled with CAD/CAM printing and monitoring, authors say the AI's effect cannot be isolated.
+- Cervical cytology DL crossover (npj Digit Med, read): readers reading digitised slides, sensitivity and reading time of readers, not a patient outcome.
+- SmartAlert Stanford (medRxiv, read): abstract has no number.
+- Needle-tracking anaesthesia training pilot (BMC Anesthesiol, read): trainee prototype, no safety gain, not patients.
+- Piano AI platform (JoVE, abstract): a protocol with example results, no period.
+- CSSD AI agent root cause (medRxiv, read): retrospective case simulation. PCP-Bot multilingual (medRxiv, read): role-played patients, synthetic cases.
+- NCT02346734, NCT05937646 (registry, read): no AI in the record. AIBAN bronchoscopy, adolescent suicide-risk ML (abstracts): model development. BJA letter: NOT READ.
+- Remaining candidates are model development, reviews, or protocols judged from titles.

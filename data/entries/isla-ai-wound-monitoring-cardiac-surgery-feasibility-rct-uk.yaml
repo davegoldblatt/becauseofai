@@ -1,0 +1,101 @@
+id: isla-ai-wound-monitoring-cardiac-surgery-feasibility-rct-uk
+section: because
+rank: 201
+headline: >-
+  Because of an AI wound-monitoring platform after cardiac surgery, 47% of patients had unplanned wound-related care in the first
+  30 days versus 60% with usual care, in a UK feasibility trial not powered to test effectiveness.
+impact: "47% vs 60% needed unplanned wound care"
+impact_number: "47%"
+impact_label: "of patients had unplanned wound-related care with AI wound monitoring, versus 60% with usual care"
+summary: >-
+  A randomised feasibility trial at two UK hospitals gave adults having cardiac surgery either the Isla-AI smartphone wound
+  monitoring platform plus usual care or usual care alone. The platform's AI flagged wound photos for clinician review.
+  Unplanned wound-related care and antibiotic prescribing were lower in the AI arm.
+caveat: >-
+  The trial was a feasibility study not powered for effectiveness, so the resource-use figures are descriptive; the AI arm was
+  also more costly because of one long re-admission.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Isla-AI smartphone wound photos with AI priority flags plus usual care vs usual care alone, randomised, after cardiac surgery"
+effect:
+  relative: "Unplanned wound-related care in 47% of patients with AI monitoring vs 60% with usual care"
+  absolute: "19% of patients with AI monitoring were prescribed antibiotics for their wound vs 28% with usual care"
+reach: "120 patients having cardiac surgery were randomised and participated (62 AI monitoring, 58 usual care)"
+dates:
+  achieved_start: 2024-08-01
+  achieved_end: 2025-01-31
+  published: 2026-08-01
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "AI-enabled digital wound monitoring after cardiac surgery: a randomised controlled feasibility, safety, and acceptability trial (Journal of Hospital Infection, full text via Europe PMC)"
+    url: https://doi.org/10.1016/j.jhin.2026.04.020
+    doi: 10.1016/j.jhin.2026.04.020
+    type: primary
+conflicts: "One author co-founded Isla Care Ltd, the maker of the platform, and the lead hospital trust has a collaborative agreement with Isla Care Ltd. The trial was funded by NIHR."
+what_would_change: "A large definitive multi-centre effectiveness trial showing the same reduction in unplanned care and antibiotic use, or showing no difference."
+notes: >-
+  verify: the recruitment dates are used as the achieved period; each patient was followed for 30 to 60 days after surgery, so the last outcomes fall after 2025-01-31.
+  verify: published date is the journal issue month (August 2026) as printed in the source; the online date was not shown.
+  verify: SSI at 30 days was 11.5% vs 16%; not used as a headline because the trial was not powered for it.
+related: []
+history:
+  - date: 2026-12-05
+    note: Added by the backfill run.
+rationale: Patients were randomised to the platform plus usual care or usual care alone, but the arm bundled photo submission, clinician review and AI flags, so the AI's own contribution is not isolated.
+receipts:
+  - field: headline
+    quote: a smaller proportion of patients in the Isla-AI group (47%) compared with 60% of patients in the UC group
+    locator: Results, Resource use
+    source: 0
+  - field: impact
+    quote: a smaller proportion of patients in the Isla-AI group (47%) compared with 60% of patients in the UC group
+    locator: Results, Resource use
+    source: 0
+  - field: impact_number
+    quote: a smaller proportion of patients in the Isla-AI group (47%) compared with 60% of patients in the UC group
+    locator: Results, Resource use
+    source: 0
+  - field: effect.relative
+    quote: a smaller proportion of patients in the Isla-AI group (47%) compared with 60% of patients in the UC group
+    locator: Results, Resource use
+    source: 0
+  - field: effect.absolute
+    quote: 19% of patients in the Isla-AI group were prescribed antibiotics for their wound compared with 28% in the UC group
+    locator: Results, Resource use
+    source: 0
+  - field: reach
+    quote: 120 patients were randomised and participated (Isla-AI N = 62; UC N = 58)
+    locator: Summary, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Recruitment ran from 01 August 2024 until 31 January 2025
+    locator: Results, Recruitment and attrition
+    source: 0
+  - field: dates.achieved_end
+    quote: Recruitment ran from 01 August 2024 until 31 January 2025
+    locator: Results, Recruitment and attrition
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 65a9dbe64ac2be67888fb9c103f8ceb29c159fb86b6f7debc89085f65d44c28f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: isla-ai-wound-monitoring-cardiac-surgery-feasibility-rct-uk/2026-12-05.json
+  confidence: reasonable
+  relaxed:
+    - "The two checkers disagreed on evidence: the drafter said B and the verifier said A. The entry shows the more cautious of the two, B."

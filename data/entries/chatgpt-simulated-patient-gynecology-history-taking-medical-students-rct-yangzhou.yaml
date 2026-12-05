@@ -1,0 +1,98 @@
+id: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou
+section: because
+rank: 203
+headline: >-
+  Because of a ChatGPT-based simulated patient, 40 medical students in a gynecology clerkship completed 93.07% of a history-taking
+  checklist versus 88.98% for students who practised with an instructor playing the patient.
+impact: "93.07% vs 88.98% history-taking checklist completion"
+impact_number: "93.07%"
+impact_label: "history-taking checklist completion with an AI simulated patient, versus 88.98% with an instructor-played patient"
+summary: >-
+  In a single-centre randomised trial, fourth-year medical students practised gynecological history taking either with a large
+  language model configured as a patient or with an instructor acting as a standardised patient. Examiners scored a checklist,
+  an OSCE station and the mini-CEX. The AI group scored higher on completeness and organisation, with no difference on
+  professionalism or clinical judgment.
+caveat: >-
+  Twenty students per arm at one hospital, examiners could not be blinded to the arm, and no trial registration was made.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Practice interviews with a ChatGPT-5.2 simulated patient vs instructor-led standardised patient, same theory lectures, 20 students per arm"
+effect:
+  relative: "Missed key history items averaged 3.05 with the AI simulated patient vs 4.85 with the instructor-led patient"
+  absolute: "Total OSCE score was 89.43 vs 85.38"
+reach: "40 fourth-year medical students on a gynecology clerkship, 20 per arm"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-04
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Utilizing generative artificial intelligence to create simulated patient for history taking in gynecology (BMC Medical Education, full text via Europe PMC)"
+    url: https://doi.org/10.1186/s12909-026-09219-2
+    doi: 10.1186/s12909-026-09219-2
+    type: primary
+conflicts: "The authors declare no competing interests. The AI was the general-purpose ChatGPT-5.2 web interface. The work was funded by the Yangzhou University Medical Education Research Project on integrating generative AI into obstetrics and gynecology simulation training."
+what_would_change: "A larger multi-centre trial with blinded examiners and a registered protocol showing the same gain, or a trial linking it to behaviour with real patients."
+notes: >-
+  verify: the source gives no period for the trial; the only date is the AI access date of 2026-01-23. Achieved dates and window are left empty.
+  verify: "Clinical trial number: not applicable" so the trial was not registered; evidence graded B rather than A.
+related: []
+history:
+  - date: 2026-12-05
+    note: Added by the backfill run.
+rationale: Students were randomly assigned to practise with an AI simulated patient or an instructor-played simulated patient on the same case scripts, so the arms differ only by who or what played the patient.
+receipts:
+  - field: headline
+    quote: 93.07 ± 3.93 vs. 88.98 ± 4.05
+    locator: Results, Performance on history-taking content checklist
+    source: 0
+  - field: headline
+    quote: A total of 40 medical students were recruited and randomly assigned
+    locator: Results, Baseline characteristics
+    source: 0
+  - field: impact
+    quote: 93.07 ± 3.93 vs. 88.98 ± 4.05
+    locator: Results, Performance on history-taking content checklist
+    source: 0
+  - field: impact_number
+    quote: 93.07 ± 3.93 vs. 88.98 ± 4.05
+    locator: Results, Performance on history-taking content checklist
+    source: 0
+  - field: effect.relative
+    quote: 3.05 ± 1.73 in the AI group, whereas the control group missed an average of 4.85 ± 1.78
+    locator: Results, Performance on history-taking content checklist
+    source: 0
+  - field: effect.absolute
+    quote: 89.43 ± 3.76 vs. 85.38 ± 3.62
+    locator: Results, Performance on OSCE scores
+    source: 0
+  - field: reach
+    quote: A total of 40 medical students were recruited and randomly assigned
+    locator: Results, Baseline characteristics
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: beca78c6512aec53ec3b9a1a5f05b4a1ae59df6454756fce49f0fb990e19fc16
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: fail
+  record: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-05.json
+held:
+  reason: ungrounded
+  since: 2026-12-05
+  detail: "headline (receipt 1): contradicted, The headline assigns the AI result to 40 students, whereas the source reports 20 AI students and 40 participants overall.; headline (receipt 2): unsupported, The quote establishes 40 participants overall, not 40 students receiving the AI intervention.."
+  record: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-05.json
