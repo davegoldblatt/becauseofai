@@ -1,0 +1,98 @@
+id: one-stop-simulation-free-ai-adaptive-lung-sbrt-single-fraction-washu
+section: because
+rank: 207
+headline: >-
+  Because an AI treatment-planning system adapted each plan on the table, 8 of 10 patients with small lung tumours
+  completed one-fraction radiotherapy through a simulation-free workflow at Washington University.
+impact: "Simulation-free one-visit lung radiotherapy (single-arm)"
+impact_number: "8 of 10"
+impact_label: "lung SBRT patients completed the simulation-free, AI-adapted workflow"
+summary: >-
+  A registered feasibility trial treated small peripheral lung tumours with one-fraction stereotactic radiotherapy on an
+  Ethos system whose AI planning adapts the plan to the day's anatomy, replacing the usual separate CT simulation
+  appointment, and reported how many patients completed the workflow.
+caveat: >-
+  Ten patients, one arm, no randomized comparison: standard simulation ran in parallel only for comparison, the
+  70% feasibility goal was the only outcome, and the registry gives no time saved; the result is a feasibility count.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: pre
+comparison: null
+effect:
+  relative: null
+  absolute: "8 of 10 enrolled patients completed the ONE STOP workflow through treatment delivery"
+reach: "10 patients with small, peripheral primary or oligometastatic lung tumours"
+dates:
+  achieved_start: 2024-02-26
+  achieved_end: 2025-05-15
+  published: 2026-05-01
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "One Fraction Simulation-Free Treatment With CT-Guided Stereotactic Adaptive Radiotherapy for Patients With Oligometastatic and Primary Lung Tumors (ONE STOP), ClinicalTrials.gov results record NCT06236516"
+    url: https://clinicaltrials.gov/study/NCT06236516
+    type: primary
+conflicts: "Varian Medical Systems, which makes the HyperSight imaging and Ethos planning platform used in the trial, is listed as a collaborator; the sponsor is Washington University and the record states the principal investigator is a sponsor employee."
+what_would_change: null
+notes: >-
+  verify: single-arm feasibility study of 10 patients with no randomized or concurrent control, so there is no comparison and the level is likely speculative.
+  verify: the record's stated aim of cutting time to cure from two to three weeks to two to three hours is a potential, not a measured result, and is not used as a number.
+  verify: achieved end date is the primary completion date; the study completion date is later (2025-08-05).
+related: []
+history:
+  - date: 2026-12-05
+    note: Added by the backfill run.
+rationale: The trial has one arm with no comparator, and the AI planning system is bundled with new imaging hardware and a changed workflow, so the AI's own contribution cannot be separated.
+receipts:
+  - field: headline
+    quote: '"numSubjects": "8"'
+    locator: Participant flow, COMPLETED milestone
+    source: 0
+  - field: headline
+    quote: '"count": 10,'
+    locator: Design module, enrollmentInfo
+    source: 0
+  - field: impact_number
+    quote: '"value": "8"'
+    locator: Outcome measures, primary outcome, successful completion count
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "8"'
+    locator: Outcome measures, primary outcome, successful completion count
+    source: 0
+  - field: reach
+    quote: '"count": 10,'
+    locator: Design module, enrollmentInfo
+    source: 0
+  - field: dates.achieved_start
+    quote: '"date": "2024-02-26"'
+    locator: Status module, startDateStruct
+    source: 0
+  - field: dates.achieved_end
+    quote: '"date": "2025-05-15"'
+    locator: Status module, primaryCompletionDateStruct
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 2430bca97ac409284e92481c297d8796003e4e27d84a5dc31bc03a363f900df6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: fail
+  record: one-stop-simulation-free-ai-adaptive-lung-sbrt-single-fraction-washu/2026-12-05.json
+held:
+  reason: grade-split
+  since: 2026-12-05
+  detail: "evidence: drafter D, verifier could not grade."
+  record: one-stop-simulation-free-ai-adaptive-lung-sbrt-single-fraction-washu/2026-12-05.json

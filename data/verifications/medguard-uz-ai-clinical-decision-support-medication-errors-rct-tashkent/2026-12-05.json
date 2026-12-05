@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "medguard-uz-ai-clinical-decision-support-medication-errors-rct-tashkent",
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "entry_sha256": "1f5447e38c21e60113cc7b6a2478fc91cf371c2cb97ac632b4b874f9e73c9673",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.ijmedinf.2026.106457",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-05T22:35:36.020Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.ijmedinf.2026.106457%22&format=json&resultType=core",
+      "sha256": "5a6f85520025681c23e4e156fa18a6ff075cff3fa18bffc8c6160bcc91446dd0",
+      "chars": 2321,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Among 2,384 randomized patients, the CDSS group demonstrated a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "a 49.2% reduction in medication error rates (3.47 vs. 6.83 per 1,000 patient-days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Among 2,384 randomized patients, the CDSS group demonstrated a 49.2% reduction",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "four tertiary-care teaching hospitals in Tashkent, Uzbekistan (January 2022 - August 2023)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "four tertiary-care teaching hospitals in Tashkent, Uzbekistan (January 2022 - August 2023)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-05",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Patients were randomized to AI-enhanced CDSS-assisted care or standard care without the system.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract's Methods give January 2022 through August 2023."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry discloses inferred developer involvement, but the source's project repository link does not explicitly establish authorship of the system or a financial conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The truncated abstract supports the reported medication-error reduction, randomized inpatient population, comparison, and study dates. Preregistration is not established, so evidence grade A cannot be assigned; B does not describe this randomized study."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12711,
+      "output": 573,
+      "total": 13284,
+      "cached": 8448,
+      "reasoning": 122
+    },
+    "duration_ms": 14303
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

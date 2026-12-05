@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan",
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "entry_sha256": "b7ced8fa8a822e828935ae6e7fa24abc305bfc41253ac14d811fee2c57acd5db",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1371/journal.pone.0347499",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-05T22:34:12.109Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13138670/fullTextXML",
+      "sha256": "a555be55e3da0ca08bae7e337a39416a9e4b57b847ee3d966aa7360135ca487e",
+      "chars": 51709,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A higher proportion of patients in the Digital and AI group achieved ≥70% PAR reduction (82.9% vs 50.0%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "140 patients aged 12–35 years with Angle Class I malocclusion were randomized",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "achieved ≥70% PAR reduction (82.9% vs 50.0%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "RR = 1.66, 95% CI: 1.27–2.17",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "lower mean PAR scores (4.88 ± 0.45) than the Conventional group (7.81 ± 0.70",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "achieved ≥70% PAR reduction (82.9% vs 50.0%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "140 patients aged 12–35 years with Angle Class I malocclusion were randomized",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for impact."
+  }
+}
