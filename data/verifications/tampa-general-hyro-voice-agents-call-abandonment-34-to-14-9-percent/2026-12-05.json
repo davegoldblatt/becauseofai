@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent",
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "entry_sha256": "8d96812e86e525f0a6ad7cbcbb48eb1c283270d363e2c80edbe73929388a6ca4",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/how-tampa-general-hospital-and-startup-hyro-rolled-out-ai-voice-agents-3",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-05T02:39:29.543Z",
+      "final_url": "https://www.fiercehealthcare.com/ai-and-machine-learning/how-tampa-general-hospital-and-startup-hyro-rolled-out-ai-voice-agents-3",
+      "sha256": "f5314eb35ad51312f1fd2eed4295190a17319f38e45e47a760f2c6f99229bda1",
+      "chars": 5822,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "with daily call abandonment declining by 56%, from 34% to 14.9%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "with daily call abandonment declining by 56%, from 34% to 14.9%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "with daily call abandonment declining by 56%, from 34% to 14.9%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "with daily call abandonment declining by 56%, from 34% to 14.9%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "with daily call abandonment declining by 56%, from 34% to 14.9%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "TGH is a 1,529-bed, not-for-profit academic health system",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-05",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The reported before-and-after comparison evaluates the AI deployment together with workflow optimization and implementation changes.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the article places go-live in late September 2025 and the benefit within two weeks afterward, before the assessment window."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The results come from the hospital and vendor's own deployment account, which the entry discloses."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The article supports the reported abandonment reduction from 34% to 14.9% following the AI deployment in fall 2025. It provides no independent evaluation or comparison isolating AI from accompanying workflow changes."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13238,
+      "output": 635,
+      "total": 13873,
+      "cached": 0,
+      "reasoning": 165
+    },
+    "duration_ms": 15586
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

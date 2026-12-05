@@ -1,0 +1,93 @@
+id: tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one
+section: because
+rank: 197
+headline: >-
+  Because of AI, The Prince Charles Hospital says its paediatric outpatient
+  clinic cut the average time to send letters to referring GPs from 44 days to
+  within one day, using an AI scribe.
+impact: "GP letters in 1 day, down from 44 days"
+impact_number: "44 → 1 day"
+impact_label: "average turnaround of letters back to referring GPs"
+summary: >-
+  A May 2026 Metro North Health story says a pilot of an AI scribe in the
+  paediatric outpatient department of The Prince Charles Hospital reduced the
+  average letter turnaround back to referring GPs from 44 days to within one
+  day, with most letters now sent the same day.
+caveat: >-
+  The health service's own account of its own pilot, with no stated period,
+  patient count or comparison group, no vendor named, and doctor-reported
+  time savings that were not independently measured.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: only-path
+  window: null
+comparison: "Average letter turnaround to referring GPs during the AI scribe pilot against the turnaround before it"
+effect:
+  relative: null
+  absolute: "Average letter turnaround to referring GPs fell from 44 days to within one day"
+reach: "The Prince Charles Hospital paediatric outpatient department, Metro North Health, Queensland"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-20
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Metro North Health: AI scribe pilot supporting patient-centred care"
+    url: https://metronorth.health.qld.gov.au/quality-of-care-2025/ai-scribe-pilot
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the hospital service's own page about its own pilot, which also
+  announces an award to the staff member who led it. The AI scribe vendor is not
+  named and the figures were not independently audited.
+what_would_change: "A published evaluation giving the pilot dates, the number of letters, and a comparison period, or a wider rollout with the same measure."
+notes: >-
+  verify: the page gives no start or end dates for the pilot beyond calling it
+  six months, so dates and the window grade are left empty.
+  verify: the page does not say how the 44-day average was measured or over how
+  many letters.
+history:
+  - date: 2026-12-05
+    note: "Added by the backfill run."
+rationale: The scribe drafts the documentation that previously had to be written by hand, so the faster letters have one direct cause, though the page gives no comparison group and other clinic changes are not ruled out.
+receipts:
+  - field: headline
+    quote: has reduced the average letter turnaround back to referring GPs from 44 days to within one day
+    locator: Paragraph 2
+    source: 0
+  - field: impact
+    quote: has reduced the average letter turnaround back to referring GPs from 44 days to within one day
+    locator: Paragraph 2
+    source: 0
+  - field: impact_number
+    quote: has reduced the average letter turnaround back to referring GPs from 44 days to within one day
+    locator: Paragraph 2
+    source: 0
+  - field: effect.absolute
+    quote: has reduced the average letter turnaround back to referring GPs from 44 days to within one day
+    locator: Paragraph 2
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 87c5b23695a23bae24edb3d1e8ee0b01c5a7e26834eacd7f18f9e9322b353339
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one/2026-12-05.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the six-month pilot has no stated calendar dates.).
+    - "The two checkers disagreed on attribution: the drafter said only-path and the verifier said isolated. The entry shows the drafter's grade, only-path; treat that grade as unsettled."

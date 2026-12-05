@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "infoway-national-ai-scribe-program-primary-care-same-day-notes",
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "entry_sha256": "1fdc6f39d584cdd1bace3868fa52b9a1427a6834f9df97ca5935b42e3cb89a8f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.infoway-inforoute.ca/en/news-events/announcements/news/2026-announcements/canada-health-infoway-releases-results-of-national-ai-scribe-program-demonstrating-meaningful-benefits-for-primary-care-clinicians",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-05T02:38:51.508Z",
+      "final_url": "https://www.infoway-inforoute.ca/en/news-events/announcements/news/2026-announcements/canada-health-infoway-releases-results-of-national-ai-scribe-program-demonstrating-meaningful-benefits-for-primary-care-clinicians",
+      "sha256": "42230ae5b89a8291e811b050d05aca1d8fdcf38b87004408af3c7f465a205812",
+      "chars": 8585,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The evaluation included 12,019 primary care clinicians enrolled in",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "across Canada between June 2025 and February 2026",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "across Canada between June 2025 and February 2026",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-05",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "ongoing"
+      },
+      "attribution_rationale": "The comparison is baseline versus six months within a program combining AI scribe licences, implementation pathways, vendor prequalification and monitoring.",
+      "achieved_dates": {
+        "from": "press-release",
+        "conflicting": false,
+        "note": "June 2025–February 2026 is the reported enrollment and evaluation period; individual six-month outcome dates are not supplied."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Infoway reports results of the program it developed, delivered and supplied with funded licences; the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The complete press release supports the reported documentation percentages and enrollment count, with baseline comparison in an AI scribe program. It provides no untreated comparison group or detailed evaluation methods, and its February 2026 data make the entry's pre-window grade inappropriate."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13906,
+      "output": 657,
+      "total": 14563,
+      "cached": 0,
+      "reasoning": 140
+    },
+    "duration_ms": 16034
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The complete press release supports the reported documentation percentages and enrollment count, with baseline comparison in an AI scribe program. It provides no untreated comparison group or detailed evaluation methods, and its February 2026 data make the entry's pre-window grade inappropriate.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a press release, not a study, a registry record, or an official report.",
+      "The achieved dates come from the press release.",
+      "The two checkers disagreed on window: the drafter said pre and the verifier said ongoing. The entry shows the more cautious of the two, pre."
+    ],
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": "pre",
+        "verifier": "ongoing"
+      }
+    ]
+  }
+}

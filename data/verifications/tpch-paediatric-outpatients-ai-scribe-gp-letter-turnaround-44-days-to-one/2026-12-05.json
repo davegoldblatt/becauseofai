@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one",
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "entry_sha256": "87c5b23695a23bae24edb3d1e8ee0b01c5a7e26834eacd7f18f9e9322b353339",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://metronorth.health.qld.gov.au/quality-of-care-2025/ai-scribe-pilot",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-05T02:39:46.505Z",
+      "final_url": "https://metronorth.health.qld.gov.au/quality-of-care-2025/ai-scribe-pilot",
+      "sha256": "0682ae8b96cc310e7f0d56aff216a3b84f6b10a54d680a1c453567b80ee2d3a1",
+      "chars": 3497,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "has reduced the average letter turnaround back to referring GPs from 44 days to within one day",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "has reduced the average letter turnaround back to referring GPs from 44 days to within one day",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "has reduced the average letter turnaround back to referring GPs from 44 days to within one day",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "has reduced the average letter turnaround back to referring GPs from 44 days to within one day",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-05",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The reported comparison is letter turnaround before and during AI scribe use, with no accompanying intervention described and an existing conventional documentation pathway.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source describes a six-month pilot without calendar dates, so publication timing cannot establish the benefit window."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The health service reports results from its own pilot and highlights an award to its lead; the entry discloses this institutional interest."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the six-month pilot has no stated calendar dates."
+      },
+      "summary": "The source supports a reported reduction in average GP-letter turnaround from 44 days to within one day in an actual outpatient clinic. It supplies neither calendar dates for the pilot nor an independently controlled evaluation."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12711,
+      "output": 597,
+      "total": 13308,
+      "cached": 8448,
+      "reasoning": 149
+    },
+    "duration_ms": 15673
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The source supports a reported reduction in average GP-letter turnaround from 44 days to within one day in an actual outpatient clinic. It supplies neither calendar dates for the pilot nor an independently controlled evaluation.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because the six-month pilot has no stated calendar dates.).",
+      "The two checkers disagreed on attribution: the drafter said only-path and the verifier said isolated. The entry shows the drafter's grade, only-path; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "only-path",
+        "verifier": "isolated"
+      }
+    ]
+  }
+}

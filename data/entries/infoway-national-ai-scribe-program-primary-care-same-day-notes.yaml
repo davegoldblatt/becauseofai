@@ -1,0 +1,108 @@
+id: infoway-national-ai-scribe-program-primary-care-same-day-notes
+section: because
+rank: 198
+headline: >-
+  Because of AI scribes, Canada Health Infoway says same-day note completion
+  among primary care clinicians rose from 55.9% at baseline to nearly 75% after
+  six months.
+impact: "Same-day notes up from 55.9% to nearly 75%"
+impact_number: "~75%"
+impact_label: "of notes completed the same day, up from 55.9% at baseline"
+summary: >-
+  In June 2026 Canada Health Infoway released six-month results of its national
+  AI Scribe Program, evaluated independently by a Women's College Hospital
+  institute across 12,019 primary care clinicians. Same-day note completion rose
+  from 55.9% at baseline to nearly 75%, and delayed documentation fell from 9.8%
+  to under 3%.
+caveat: >-
+  Reported in the funder's press release; the full evaluation report could not be
+  read, there is no comparison group of clinicians without scribes, and the
+  time-saving and burden findings are survey self-reports from respondents.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "Same-day note completion at six months of use against each clinician's baseline before the AI scribe, with no clinicians left without a scribe as a comparison"
+effect:
+  relative: null
+  absolute: "Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months"
+reach: "12,019 primary care clinicians enrolled in the national programme across Canada"
+dates:
+  achieved_start: 2025-06
+  achieved_end: 2026-02
+  published: 2026-06-23
+  added: 2026-12-05
+  updated: 2026-12-05
+sources:
+  - title: "Canada Health Infoway: Releases Results of National AI Scribe Program, Demonstrating Meaningful Benefits for Primary Care Clinicians"
+    url: https://www.infoway-inforoute.ca/en/news-events/announcements/news/2026-announcements/canada-health-infoway-releases-results-of-national-ai-scribe-program-demonstrating-meaningful-benefits-for-primary-care-clinicians
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Infoway's own press release about a programme it ran and funded
+  with provinces and territories, which provided fully funded one-year licences
+  for the scribe tools. The evaluation was done by an independent institute, but
+  the figures were read here only as Infoway reports them.
+what_would_change: "The full evaluation report read in detail, or a comparison against clinicians who did not receive a scribe."
+notes: >-
+  verify: the press release does not say which AI scribe tools or vendors the
+  12,019 clinicians used, only that they were pre-qualified.
+  verify: the baseline period for the 55.9% figure is not stated.
+  verify: the page gives the programme period (June 2025 to February 2026), not
+  the exact months of the same-day completion measurement.
+history:
+  - date: 2026-12-05
+    note: "Added by the backfill run."
+rationale: The comparison is each clinician's own same-day completion at baseline against six months of use, with no unequipped control group and other changes over the period possible, so the scribe's share is not isolated.
+receipts:
+  - field: headline
+    quote: Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months
+    locator: Section "Reducing Burden and Supporting Better Workflows", paragraph 2
+    source: 0
+  - field: impact
+    quote: Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months
+    locator: Section "Reducing Burden and Supporting Better Workflows", paragraph 2
+    source: 0
+  - field: impact_number
+    quote: Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months
+    locator: Section "Reducing Burden and Supporting Better Workflows", paragraph 2
+    source: 0
+  - field: effect.absolute
+    quote: Same-day note completion increased from 55.9 per cent at baseline to nearly 75 per cent by six months
+    locator: Section "Reducing Burden and Supporting Better Workflows", paragraph 2
+    source: 0
+  - field: reach
+    quote: The evaluation included 12,019 primary care clinicians enrolled in
+    locator: Paragraph 3
+    source: 0
+  - field: dates.achieved_start
+    quote: across Canada between June 2025 and February 2026
+    locator: Paragraph 3
+    source: 0
+  - field: dates.achieved_end
+    quote: across Canada between June 2025 and February 2026
+    locator: Paragraph 3
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-05
+  content: 1fdc6f39d584cdd1bace3868fa52b9a1427a6834f9df97ca5935b42e3cb89a8f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-05
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-05
+    verdict: pass
+  record: infoway-national-ai-scribe-program-primary-care-same-day-notes/2026-12-05.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - The achieved dates come from the press release.
+    - "The two checkers disagreed on window: the drafter said pre and the verifier said ongoing. The entry shows the more cautious of the two, pre."

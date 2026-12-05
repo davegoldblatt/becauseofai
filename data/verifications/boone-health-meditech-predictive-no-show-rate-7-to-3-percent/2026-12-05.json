@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "boone-health-meditech-predictive-no-show-rate-7-to-3-percent",
+  "date": "2026-12-05",
+  "as_of": "2026-12-05",
+  "entry_sha256": "2567f4e8e43cdaf6ba64331d20e7b1018e784c06b85382308c555f7fe3087f4f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-05"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://blog.meditech.com/how-boone-health-is-using-predictive-no-show-modeling-to-improve-access-and-outcomes",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-05T02:38:15.814Z",
+      "final_url": "https://blog.meditech.com/how-boone-health-is-using-predictive-no-show-modeling-to-improve-access-and-outcomes",
+      "sha256": "e0d863be868e803e44bc59ab59a4bab99db343554521dcfe507bbc9eb11539d6",
+      "chars": 10880,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "lowering our no-show rate from about 7% to 3% since using the solution",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "lowering our no-show rate from about 7% to 3% since using the solution",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "lowering our no-show rate from about 7% to 3% since using the solution",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "lowering our no-show rate from about 7% to 3% since using the solution",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "In December 2025, our teams generated more than 96,000 appointment predictions",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-05",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The reported before-and-after comparison evaluates predictive scores together with targeted staff outreach added to existing automated reminders.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; December 2025 dates prediction volume, but no period is given for the no-show reduction."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "A Boone Health director reports her organization's results on the MEDITECH vendor blog, as disclosed in the entry."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the source does not establish when the reported no-show reduction occurred."
+      },
+      "summary": "The source reports a no-show rate reduction from about 7% to 3% with predictive scoring and targeted outreach, and more than 96,000 predictions in December 2025. It provides no dated outcome period or independent comparison that isolates the AI contribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14127,
+      "output": 516,
+      "total": 14643,
+      "cached": 0,
+      "reasoning": 69
+    },
+    "duration_ms": 13857
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The source reports a no-show rate reduction from about 7% to 3% with predictive scoring and targeted outreach, and more than 96,000 predictions in December 2025. It provides no dated outcome period or independent comparison that isolates the AI contribution.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because the source does not establish when the reported no-show reduction occurred.)."
+    ]
+  }
+}
