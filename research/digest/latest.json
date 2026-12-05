@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T14:11:51.015Z",
-  "since": "2026-12-03T14:11:51Z",
+  "generated_at": "2026-12-05T14:11:09.820Z",
+  "since": "2026-12-04T14:11:09Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 103,
-    "held": 128,
+    "published": 109,
+    "held": 135,
     "counts": {
       "because": 29,
       "not-because": 9,
@@ -12,40 +12,96 @@
     },
     "lower_levels": {
       "reasonable": 7,
-      "speculative": 53
+      "speculative": 59
     },
     "changed": [
       {
-        "id": "adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis",
-        "headline": "Because of Viz.ai stroke-alert software, Adventist Health Rideout in California cut the average door-in-door-out time for stroke transfers to UC Davis Health from 202 minutes in 2023 to 109 minutes, the hospital says.",
+        "id": "boone-health-meditech-predictive-no-show-rate-7-to-3-percent",
+        "headline": "Because of AI, Boone Health says its appointment no-show rate fell from about 7% to 3% after it began calling patients its predictive model flagged as high risk.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/boone-health-meditech-predictive-no-show-rate-7-to-3-percent"
+      },
+      {
+        "id": "fraser-health-meditech-ai-discharge-summary-time-12-5-to-5-5-minutes",
+        "headline": "Because of AI, Fraser Health says clinicians in a pilot cut the time to complete a discharge summary from about 12.5 minutes to 5.5 minutes per patient.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/fraser-health-meditech-ai-discharge-summary-time-12-5-to-5-5-minutes"
+      },
+      {
+        "id": "infoway-national-ai-scribe-program-primary-care-same-day-notes",
+        "headline": "Because of AI scribes, Canada Health Infoway says same-day note completion among primary care clinicians rose from 55.9% at baseline to nearly 75% after six months.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/infoway-national-ai-scribe-program-primary-care-same-day-notes"
+      },
+      {
+        "id": "intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal",
+        "headline": "Because of AI, Intermountain Health says clinicians who used Microsoft Dragon Copilot cut their time in notes per appointment by 27%.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal"
+      },
+      {
+        "id": "tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent",
+        "headline": "Because of AI voice agents, Tampa General Hospital says daily call abandonment at its contact centre fell 56%, from 34% to 14.9%, within two weeks of go-live.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership",
-        "headline": "Because of Qure.ai chest X-ray AI in a government partnership in Karnataka, over 6,400 TB cases were found incidentally, alongside high-risk lung nodules, in a single AI-driven workflow, the vendor says.",
+        "id": "tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one",
+        "headline": "Because of AI, The Prince Charles Hospital says its paediatric outpatient clinic cut the average time to send letters to referring GPs from 44 days to within one day, using an AI scribe.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one"
+      },
+      {
+        "id": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian",
+        "headline": "Because of AI, fourth-year medical imaging students who practised PET/CT interpretation on an AI-assisted platform scored higher on an unaided case examination than students who used a conventional viewing workstation, in a randomized trial of 68 students.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection",
-        "headline": "Because of Qure.ai chest X-ray AI used for incidental screening in Maharashtra, TB detection rose by an estimated 35%, including among patients with no symptoms, the vendor says.",
+        "id": "colorado-springs-police-sarah-ai-non-emergency-wait-over-30-seconds-to-almost-none",
+        "headline": "Because of an AI call-taker, Colorado Springs police say the wait on their non-emergency line fell from more than 30 seconds to almost none.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/colorado-springs-police-sarah-ai-non-emergency-wait-over-30-seconds-to-almost-none"
+      },
+      {
+        "id": "givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak",
+        "headline": "Because of AI flood forecasts, GiveDirectly sent early cash to 3,250 people in flood-prone Kogi, Nigeria, weeks before the October 2024 flood peak.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled",
+        "headline": "Because of an AI call agent, La Crosse County, Wisconsin says its system has handled more than 40,000 non-emergency calls without putting callers on hold.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer",
-        "headline": "Because of AI nodule-detection software on every chest CT, six European hospitals found 10 early-stage lung cancers among 619 patients with incidental nodules tracked in a virtual nodule clinic.",
+        "id": "monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction",
+        "headline": "Because of AI call handling, NTIA reports that non-emergency call volume at Monterey County's emergency communications department fell 36% on average.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed",
-        "headline": "Because of AI-read thermal breast screening across Punjab, India, 15,069 women were screened and 27 breast cancers were confirmed by biopsy, an incidence of 120.94 per lakh against 38-48 in the national programme.",
+        "id": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds",
+        "headline": "Because of an AI assistant on its non-emergency line, Richmond, Virginia says dispatchers answered 92.9% of 911 calls in under 15 seconds in January 2026, up from 84.9% a year earlier.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month",
+        "headline": "Because of an AI call-diversion tool, Virginia Beach says 36% of calls to its non-emergency line were handled by the system or sent to the right department in its first month.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
@@ -93,6 +149,13 @@
         "reason": "grade-split",
         "since": "2026-11-15",
         "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
+        "id": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian",
+        "headline": "Because of AI, fourth-year medical imaging students who practised PET/CT interpretation on an AI-assisted platform scored higher on an unaided case examination than students who used a conventional viewing workstation, in a randomized trial of 68 students.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier isolated; window: drafter no grade, verifier pre."
       },
       {
         "id": "ai-reconstruction-ultra-low-dose-ctpa-rct",
@@ -375,6 +438,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak",
+        "headline": "Because of AI flood forecasts, GiveDirectly sent early cash to 3,250 people in flood-prone Kogi, Nigeria, weeks before the October 2024 flood peak.",
+        "reason": "ungrounded",
+        "since": "2026-12-04",
+        "detail": "headline (receipt 1): contradicted, The body supports 3,250 early recipients, but the summary inconsistently says over 4,600 individuals received payments before the flood peak.; impact (receipt 2): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak.; impact_number (receipt 3): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak.; effect.absolute (receipt 4): contradicted, The body supports the stated count and dates, but the summary inconsistently gives over 4,600 recipients before the peak.."
+      },
+      {
         "id": "gleamer-boneview-paediatric-ed-fracture-exclusion",
         "headline": "Because of an AI fracture-detection second read, children sent home from a paediatric emergency department without an orthopaedic consultation stayed 1.78 hours instead of 2.25.",
         "reason": "grade-split",
@@ -487,6 +557,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled",
+        "headline": "Because of an AI call agent, La Crosse County, Wisconsin says its system has handled more than 40,000 non-emergency calls without putting callers on hold.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
         "id": "latent-ai-ecg-af-null",
         "headline": "An AI-ECG screen of 14,665 adults at a Taiwanese hospital did not significantly increase atrial fibrillation diagnoses (0.3% vs 0.2%) or the start of antiarrhythmic treatment, compared with usual care.",
         "reason": "grade-split",
@@ -562,6 +639,13 @@
         "reason": "grade-split",
         "since": "2026-11-18",
         "detail": "evidence: drafter C, verifier could not grade."
+      },
+      {
+        "id": "monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction",
+        "headline": "Because of AI call handling, NTIA reports that non-emergency call volume at Monterey County's emergency communications department fell 36% on average.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre."
       },
       {
         "id": "montpellier-ai-discharge-docs-null",
@@ -739,6 +823,13 @@
         "detail": "No primary source could be read in full (source 0: fetch failed: The operation was aborted due to timeout)."
       },
       {
+        "id": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds",
+        "headline": "Because of an AI assistant on its non-emergency line, Richmond, Virginia says dispatchers answered 92.9% of 911 calls in under 15 seconds in January 2026, up from 84.9% a year earlier.",
+        "reason": "ungrounded",
+        "since": "2026-12-04",
+        "detail": "No receipt for reach."
+      },
+      {
         "id": "rosie-chatbot-maternal-null",
         "headline": "A generative-AI maternal health chatbot did not reduce anxiety or depression over 12 months among 400 pregnant and postpartum people, compared with a monthly children's book club.",
         "reason": "no-full-text",
@@ -837,6 +928,13 @@
         "detail": "evidence: drafter D, verifier could not grade."
       },
       {
+        "id": "tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent",
+        "headline": "Because of AI voice agents, Tampa General Hospital says daily call abandonment at its contact centre fell 56%, from 34% to 14.9%, within two weeks of go-live.",
+        "reason": "grade-split",
+        "since": "2026-12-05",
+        "detail": "window: drafter no grade, verifier pre."
+      },
+      {
         "id": "tongji-ai-nutrition-gi-surgery-rct",
         "headline": "Because of AI-drafted, dietitian-reviewed guidance, 66.7% of gastric and colorectal cancer surgery patients at one Wuhan hospital ate enough energy 30 days after discharge, against 40.0% given standard advice.",
         "reason": "grade-split",
@@ -891,6 +989,13 @@
         "reason": "grade-split",
         "since": "2026-11-11",
         "detail": "attribution: drafter bundled, verifier isolated."
+      },
+      {
+        "id": "virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month",
+        "headline": "Because of an AI call-diversion tool, Virginia Beach says 36% of calls to its non-emergency line were handled by the system or sent to the right department in its first month.",
+        "reason": "grade-split",
+        "since": "2026-12-04",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre."
       },
       {
         "id": "weber-911-ai-agent-non-emergency-calls-10-percent",
@@ -960,12 +1065,60 @@
       "record": "adventist-health-rideout-vizai-lvo-stroke-door-in-door-out-uc-davis/2026-12-04.json"
     },
     {
-      "id": "atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment",
-      "date": "2026-12-03",
+      "id": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian",
+      "date": "2026-12-04",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier isolated; window: drafter no grade, verifier pre.",
+      "record": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian/2026-12-04.json"
+    },
+    {
+      "id": "boone-health-meditech-predictive-no-show-rate-7-to-3-percent",
+      "date": "2026-12-05",
       "result": "published",
       "reason": null,
-      "detail": "The abstract supports the reported participant counts and a median 1.55-point improvement among ATLAS users with paired scores, alongside no significant change among controls. It provides associational evidence, but no calendar dates for the benefit or disclosures establishing conflicts of interest.",
-      "record": "atlas-genai-patient-avatars-pharmacy-undergraduates-osce-communication-quasi-experiment/2026-12-03.json"
+      "detail": "The source reports a no-show rate reduction from about 7% to 3% with predictive scoring and targeted outreach, and more than 96,000 predictions in December 2025. It provides no dated outcome period or independent comparison that isolates the AI contribution.",
+      "record": "boone-health-meditech-predictive-no-show-rate-7-to-3-percent/2026-12-05.json"
+    },
+    {
+      "id": "colorado-springs-police-sarah-ai-non-emergency-wait-over-30-seconds-to-almost-none",
+      "date": "2026-12-04",
+      "result": "published",
+      "reason": null,
+      "detail": "The complete news article supports the police-reported comparison of waits exceeding 30 seconds before deployment with almost no wait afterward. It provides no independent verification, quantified post-deployment wait, or unambiguous achieved date.",
+      "record": "colorado-springs-police-sarah-ai-non-emergency-wait-over-30-seconds-to-almost-none/2026-12-04.json"
+    },
+    {
+      "id": "fraser-health-meditech-ai-discharge-summary-time-12-5-to-5-5-minutes",
+      "date": "2026-12-05",
+      "result": "published",
+      "reason": null,
+      "detail": "Fraser Health reports discharge-summary completion times falling from about 12.5 to 5.5 minutes and approximately 60 pilot participants. The article provides no measurement method, independent evaluation, or dates for the measured benefit.",
+      "record": "fraser-health-meditech-ai-discharge-summary-time-12-5-to-5-5-minutes/2026-12-05.json"
+    },
+    {
+      "id": "givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak",
+      "date": "2026-12-04",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "headline (receipt 1): contradicted, The body supports 3,250 early recipients, but the summary inconsistently says over 4,600 individuals received payments before the flood peak.; impact (receipt 2): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,6",
+      "record": "givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak/2026-12-04.json"
+    },
+    {
+      "id": "infoway-national-ai-scribe-program-primary-care-same-day-notes",
+      "date": "2026-12-05",
+      "result": "published",
+      "reason": null,
+      "detail": "The complete press release supports the reported documentation percentages and enrollment count, with baseline comparison in an AI scribe program. It provides no untreated comparison group or detailed evaluation methods, and its February 2026 data make the entry's pre-window grade inappropriate.",
+      "record": "infoway-national-ai-scribe-program-primary-care-same-day-notes/2026-12-05.json"
+    },
+    {
+      "id": "intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal",
+      "date": "2026-12-05",
+      "result": "published",
+      "reason": null,
+      "detail": "The complete vendor story reports a 27% reduction for 2,285 clinicians using Dragon Copilot in at least 10 encounters, based on data through December 2025. It does not specify the comparison underlying that reduction or isolate AI from implementation support.",
+      "record": "intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal/2026-12-05.json"
     },
     {
       "id": "karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership",
@@ -976,6 +1129,14 @@
       "record": "karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership/2026-12-04.json"
     },
     {
+      "id": "la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled",
+      "date": "2026-12-04",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "la-crosse-county-aurelian-ai-non-emergency-calls-40000-handled/2026-12-04.json"
+    },
+    {
       "id": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection",
       "date": "2026-12-04",
       "result": "held",
@@ -984,12 +1145,12 @@
       "record": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection/2026-12-04.json"
     },
     {
-      "id": "opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang",
-      "date": "2026-12-03",
+      "id": "monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction",
+      "date": "2026-12-04",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "opbot-llm-chatbot-osteoporosis-self-management-education-formative-rct-zhanjiang/2026-12-03.json"
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre.",
+      "record": "monterey-county-ecd-ai-non-emergency-calls-36-percent-average-reduction/2026-12-04.json"
     },
     {
       "id": "pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer",
@@ -1006,27 +1167,50 @@
       "reason": "grade-split",
       "detail": "window: drafter no grade, verifier pre.",
       "record": "punjab-thermalytix-ai-breast-screening-15069-women-27-cancers-confirmed/2026-12-04.json"
-    }
-  ],
-  "announced": [
+    },
     {
-      "id": "rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china",
-      "date": "2026-12-02",
-      "url": "https://becauseofai.org/entry/rtid-ml-guided-selective-ileostomy-rectal-cancer-rct-china"
+      "id": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds",
+      "date": "2026-12-04",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "No receipt for reach.",
+      "record": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds/2026-12-04.json"
+    },
+    {
+      "id": "tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent",
+      "date": "2026-12-05",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent/2026-12-05.json"
+    },
+    {
+      "id": "tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one",
+      "date": "2026-12-05",
+      "result": "published",
+      "reason": null,
+      "detail": "The source supports a reported reduction in average GP-letter turnaround from 44 days to within one day in an actual outpatient clinic. It supplies neither calendar dates for the pilot nor an independently controlled evaluation.",
+      "record": "tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one/2026-12-05.json"
+    },
+    {
+      "id": "virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month",
+      "date": "2026-12-04",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre.",
+      "record": "virginia-beach-amazon-connect-ai-non-emergency-calls-36-percent-first-month/2026-12-04.json"
     }
   ],
+  "announced": [],
   "leads_added": [
-    "Generative AI in colorectal surgery clinical teaching, exploratory cluster-randomized trial. [Int J Colorectal Dis](https://doi.org/10.1007/s00384-026-05231-6). Missing: full text, trial dates, absolute scores, what the AI did that teaching would not otherwise have done.",
-    "AI-assisted PET/CT analysis platform and image interpretation skill, RCT. [JMIR Med Educ](https://doi.org/10.2196/100375). Missing: whether learners are real trainees, dates, absolute effect.",
-    "Generative AI feedback on business English request emails, randomized study. [JoVE](https://doi.org/10.3791/75967). Education outcome; missing: dates, comparison details, full text.",
-    "AI-supported discussion and industry feedback in tourism management education, randomized study. [JoVE](https://doi.org/10.3791/75352). Missing: dates, effect sizes, full text.",
-    "Thyroid ultrasound report quality before and after AI-assisted draft reporting, 164,529 reports. [JACR](https://doi.org/10.1016/j.jacr.2026.11.020). Real-world before/after; the reader timed out. Missing: full text, dates, absolute figures.",
-    "Barts Health extends AI lung cancer pilot to breast cancer. [HTN](https://htn.co.uk/2026/12/03/barts-health-to-extend-ai-lung-cancer-pilot-to-breast-cancer-cases/). Announcement; find the trust's own page and any number about patients.",
-    "Vituity AI agents at the urgent care front door. [PR Newswire](https://www.prnewswire.com/news-releases/vituity-puts-ai-agents-at-the-urgent-care-front-door-to-improve-patient-communications-302956634.html). Launch; no result number seen yet.",
+    "AI-assisted low-dose CT screening of never-smokers with a family history, LC-SHIELD, Hong Kong, ESMO Asia 2026. [Medical Xpress](https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html). Baseline result: 34 cancers in 1,788 people, 31 stage I. Missing: the ESMO abstract or paper (the page is a rewrite), a comparison, dates.",
+    "Out-of-hospital cardiac arrest detection with smartwatches, BECA-S1. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.11.30.26369301v1). Missing: whether it reached people and what happened versus usual care.",
+    "ECG-AI chest pain pathway, counterfactual evaluation. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.11.30.26369345v1). Counterfactual, so likely fails \"reached people\"; check.",
+    "Prognostic value of AI-enabled ECG for mortality. [JMIR](https://doi.org/10.2196/105695). Prognostic accuracy; probably drop.",
     "AEA registry trial 17749, expertise and tasks with a purpose-built AI system, ongoing to 2027-03. [AEA](https://www.socialscienceregistry.org/trials/17749). Watch for results.",
-    "columbia-star-birth: stale window (achieved 2025-11 before the 12-month window starting 2025-12-03); re-grade or re-verify.",
-    "fortell-ai-hearing-aids: same stale window (achieved 2025-11).",
-    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed."
+    "NHS approval of CaRi-Heart. [IBTimes](https://www.ibtimes.sg/what-cari-heart-nhs-approves-ai-tool-detect-hidden-heart-attack-risks-96946). Approval, no result; find NHS or Caristo page for any measured outcome.",
+    "columbia-star-birth: window is \"in\" but the achieved date 2025-11 falls before the 12-month window starting 2025-12-04; re-grade or re-verify.",
+    "fortell-ai-hearing-aids: same stale window (achieved 2025-11)."
   ],
   "x": {
     "username": "bcuz_of_ai",
@@ -1037,7 +1221,7 @@
         "url": "https://x.com/bcuz_of_ai/status/2128123162647028026",
         "text": "Because of AI, a machine learning leak-risk model cut temporary ileostomy use in rectal cancer surgery to 18.6% of patients against 40.5% with surgeon discretion, with anastomotic leakage…\n\nhttps://t.co/AP5OcL1skw https://t.co/0uJbvUNXQo",
         "created_at": "2026-12-02T13:44:35.000Z",
-        "impressions": 23,
+        "impressions": 26,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1049,7 +1233,7 @@
         "url": "https://x.com/bcuz_of_ai/status/2127170146280104177",
         "text": "AI fracture detection (Gleamer BoneView) on night shifts without an on-site radiologist did not significantly cut patient recalls at a Milan orthopaedic emergency…\n\nhttps://t.co/ov0qUcyPep https://t.co/3HNSACFywv",
         "created_at": "2026-11-29T22:37:38.000Z",
-        "impressions": 7,
+        "impressions": 8,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1072,28 +1256,16 @@
     "mentions": []
   },
   "traffic": {
-    "day": "2026-12-03",
-    "pageviews": 41,
-    "visits": 36,
+    "day": "2026-12-04",
+    "pageviews": 27,
+    "visits": 23,
     "top_paths": [
       {
         "path": "/",
-        "views": 15
+        "views": 17
       },
       {
-        "path": "/entry/trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint",
-        "views": 3
-      },
-      {
-        "path": "/entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time",
-        "views": 2
-      },
-      {
-        "path": "/entry/alertcalifornia-ai-cameras-before-911",
-        "views": 1
-      },
-      {
-        "path": "/entry/ai-micro-tese-nonobstructive-azoospermia",
+        "path": "/about",
         "views": 1
       },
       {
@@ -1101,11 +1273,23 @@
         "views": 1
       },
       {
-        "path": "/entry/waymo-injury-crashes",
+        "path": "/entry/ambient-scribes-nejm-ai",
         "views": 1
       },
       {
-        "path": "/entry/rwjbarnabas-ai-rapid-response",
+        "path": "/entry/alertcalifornia-ai-cameras-before-911",
+        "views": 1
+      },
+      {
+        "path": "/entry/rentosertib-phase-3",
+        "views": 1
+      },
+      {
+        "path": "/entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower",
+        "views": 1
+      },
+      {
+        "path": "/entry/hurricane-melissa-2025",
         "views": 1
       }
     ]
