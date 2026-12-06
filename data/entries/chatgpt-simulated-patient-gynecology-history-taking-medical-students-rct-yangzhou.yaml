@@ -2,8 +2,9 @@ id: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yan
 section: because
 rank: 203
 headline: >-
-  Because of a ChatGPT-based simulated patient, 40 medical students in a gynecology clerkship completed 93.07% of a history-taking
-  checklist versus 88.98% for students who practised with an instructor playing the patient.
+  Because of a ChatGPT-based simulated patient, the 20 medical students in a gynecology clerkship who practised with it
+  completed 93.07% of a history-taking checklist, against 88.98% for the 20 who practised with an instructor playing the
+  patient, in a randomized trial of 40.
 impact: "93.07% vs 88.98% history-taking checklist completion"
 impact_number: "93.07%"
 impact_label: "history-taking checklist completion with an AI simulated patient, versus 88.98% with an instructor-played patient"
@@ -30,7 +31,7 @@ dates:
   achieved_end: null
   published: 2026-05-04
   added: 2026-12-05
-  updated: 2026-12-05
+  updated: 2026-12-06
 sources:
   - title: "Utilizing generative artificial intelligence to create simulated patient for history taking in gynecology (BMC Medical Education, full text via Europe PMC)"
     url: https://doi.org/10.1186/s12909-026-09219-2
@@ -45,6 +46,8 @@ related: []
 history:
   - date: 2026-12-05
     note: Added by the backfill run.
+  - date: 2026-12-06
+    note: "Corrected the headline: 20 students practised with the AI simulated patient, out of 40 randomized (it read as 40 in the AI arm). Added a receipt for the 20 per arm."
 rationale: Students were randomly assigned to practise with an AI simulated patient or an instructor-played simulated patient on the same case scripts, so the arms differ only by who or what played the patient.
 receipts:
   - field: headline
@@ -75,24 +78,28 @@ receipts:
     quote: A total of 40 medical students were recruited and randomly assigned
     locator: Results, Baseline characteristics
     source: 0
+  - field: headline
+    quote: randomly assigned to either the AI-simulated patient group ( n  = 20) or the control group ( n  = 20)
+    locator: Results, Baseline characteristics
+    source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-05
-  content: beca78c6512aec53ec3b9a1a5f05b4a1ae59df6454756fce49f0fb990e19fc16
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: e391b38e3ffe2a32823c3d2a0e28a132c47b478ddd785fde1b1b89e77c44f6ef
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-05
+    model: claude-opus-5-5
+    date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-05
+    date: 2026-12-06
     verdict: fail
-  record: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-05.json
+  record: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-06.json
 held:
-  reason: ungrounded
-  since: 2026-12-05
-  detail: "headline (receipt 1): contradicted, The headline assigns the AI result to 40 students, whereas the source reports 20 AI students and 40 participants overall.; headline (receipt 2): unsupported, The quote establishes 40 participants overall, not 40 students receiving the AI intervention.."
-  record: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-05.json
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter B, verifier could not grade."
+  record: chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-06.json

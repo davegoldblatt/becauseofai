@@ -2,7 +2,7 @@ id: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timiso
 section: because
 rank: 210
 headline: >-
-  In a single-arm study in Timișoara, 29 women with long-lasting gut symptoms
+  In a single-arm study in Timișoara, 29 women with persistent gut symptoms
   after cancer treatment followed AI-generated diet, supplement and lifestyle
   plans for three months, and their stool frequency fell from 4.69 to 2.07
   episodes a day.
@@ -10,7 +10,7 @@ impact: "Fewer daily stools after AI-guided plans (no control group)"
 impact_number: "4.69 → 2.07"
 impact_label: "stool episodes per day before and after three months of AI-guided microbiome plans, 29 oncology patients"
 summary: >-
-  Oncology patients with gastrointestinal symptoms lasting three months or more
+  Oncology patients with persistent gastrointestinal symptoms
   after treatment received individualised dietary, supplement and lifestyle
   recommendations from an AI-guided platform built from their shotgun-sequenced
   gut microbiome and blood biomarkers. Stool frequency, the primary endpoint,
@@ -18,7 +18,8 @@ summary: >-
 caveat: >-
   Single-arm, open-label, 29 patients, no control group, and the study dates are
   not given in the text; improvement may reflect natural recovery or other
-  changes, and a company co-founder is an author.
+  changes, and a company co-founder is an author. The paper's Methods require
+  symptoms lasting three months or more, but its Table 1 gives a range of 0 to 18 months.
 domain: medicine
 ai_type: classic-ml
 grades:
@@ -29,7 +30,7 @@ comparison: "Intra-individual change from baseline to three months in 29 patient
 effect:
   relative: "Stool frequency fell from 4.69 ± 2.41 to 2.07 ± 1.19 episodes per day (p < 0.0001)"
   absolute: "Stool frequency 4.69 episodes per day at baseline vs 2.07 after three months; energy score 4.00 vs 7.24"
-reach: "29 adult female oncology patients with gastrointestinal symptoms lasting three months or more, Timișoara, Romania"
+reach: "29 adult female oncology patients with persistent gastrointestinal symptoms, Timișoara, Romania"
 dates:
   achieved_start: null
   achieved_end: null
@@ -53,15 +54,13 @@ notes: >-
 history:
   - date: 2026-12-06
     note: "Added by the backfill run."
+  - date: 2026-12-06
+    note: "Corrected: dropped the three-months-or-more symptom duration from the headline, summary and reach, because the paper's Table 1 gives 0 to 18 months against its own Methods; the discrepancy is now in the caveat and the receipts quote the Results count of 29."
 rationale: There is no control group, and the AI platform's output was a package of dietary, supplement and lifestyle advice, so the result reflects the bundled programme and not the AI alone (bundled).
 receipts:
   - field: headline
     quote: stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)
     locator: Abstract, Results
-    source: 0
-  - field: headline
-    quote: including 29 adult female oncology patients with persistent GI symptoms lasting ≥3 months
-    locator: Abstract, Methods
     source: 0
   - field: impact_number
     quote: stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)
@@ -79,28 +78,32 @@ receipts:
     quote: a marked increase in energy levels (4.00 ± 1.04 to 7.24 ± 1.12; p < 0.0001)
     locator: Abstract, Results
     source: 0
+  - field: headline
+    quote: The study included 29 female oncology patients
+    locator: Results, baseline characteristics
+    source: 0
   - field: reach
-    quote: including 29 adult female oncology patients with persistent GI symptoms lasting ≥3 months
-    locator: Abstract, Methods
+    quote: The study included 29 female oncology patients
+    locator: Results, baseline characteristics
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
+  model: claude-opus-5-5
   date: 2026-12-06
-  content: 1dc429a39d5ef40f6f02fbf2f6e390da08292240f7fe40775cb1fc1972343fd9
+  content: 6c0509b2d9704959f71e8575d34b8e9eebdd200194c33a9c3a22dbdbad3ca9d5
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
+    model: claude-opus-5-5
     date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
     date: 2026-12-06
     verdict: fail
-  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06.json
+  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06-2.json
 held:
-  reason: ungrounded
+  reason: grade-split
   since: 2026-12-06
-  detail: "headline (receipt 1): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the headline's minimum of three months.; reach (receipt 7): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the claimed minimum of three months.."
-  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06.json
+  detail: "evidence: drafter D, verifier could not grade."
+  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06-2.json

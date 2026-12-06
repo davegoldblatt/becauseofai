@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "adapt2quit-ml-text-messages-disadvantaged-smokers-rct-null",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "70b09537be2a355836c0dadfc8fb32db46c59fba7d130062fe1634b65b74f00c",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://clinicaltrials.gov/study/NCT04720625",
+      "ok": true,
+      "method": "clinicaltrials",
+      "fetched_at": "2026-12-06T21:29:09.290Z",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT04720625?format=json",
+      "sha256": "aad6d9bd91685bb6f4cce198a640e0bc0f183648eaf7aee58c7913b5d31e3d03",
+      "chars": 24701,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "\"count\": 757,",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "\"paramValue\": \"1.11\",",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "\"paramValue\": \"1.11\",",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "\"count\": 757,",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "\"date\": \"2021-06-28\",",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "\"date\": \"2024-10-10\",",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Number of Participants With Biochemically Verified 7-Day Point Prevalence Tobacco Abstinence at 6 Months",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "\"count\": 757,",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "registry-record",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "registry-record",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison adds both motivational messages and their ML selection to quitline-facilitation texts, so it tests that package rather than isolating ML selection.",
+      "achieved_dates": {
+        "from": "registry",
+        "conflicting": false,
+        "note": "Actual start and primary completion are 2021-06-28 and 2024-10-10; overall completion on 2025-03-31 is a distinct milestone."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The record identifies academic sponsorship and NIH funding but no vendor involvement, equity, patent, or licence conflict; the entry discloses sponsorship and funding."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The registry supports a randomized trial of 757 smokers and reports verified-abstinence OR 1.11 with a 95% interval of 0.72–1.74. Its p-value contradicts that interval's significance implication, and the comparison does not isolate ML selection from the added motivational messages."
+    },
+    "error": null,
+    "tokens": {
+      "input": 18750,
+      "output": 650,
+      "total": 19400,
+      "cached": 8448,
+      "reasoning": 126
+    },
+    "duration_ms": 17537
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The registry supports a randomized trial of 757 smokers and reports verified-abstinence OR 1.11 with a 95% interval of 0.72–1.74. Its p-value contradicts that interval's significance implication, and the comparison does not isolate ML selection from the added motivational messages.",
+    "confidence": "speculative",
+    "relaxed": [
+      "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "bundled"
+      }
+    ]
+  }
+}

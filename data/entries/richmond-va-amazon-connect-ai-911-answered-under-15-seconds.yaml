@@ -32,7 +32,7 @@ dates:
   achieved_end: null
   published: 2026-03-01
   added: 2026-12-04
-  updated: 2026-12-04
+  updated: 2026-12-06
 sources:
   - title: "StateTech Magazine: Richmond Reclaims 'Precious Seconds' in 911 Calls With Amazon Connect, March 2026"
     url: https://statetechmagazine.com/article/2026/03/richmond-reclaims-precious-seconds-911-calls-amazon-connect
@@ -51,6 +51,8 @@ notes: >-
 history:
   - date: 2026-12-04
     note: "Added by the backfill run."
+  - date: 2026-12-06
+    note: "Corrected: added the missing receipt for reach (the 911 line the article describes). No value changed."
 rationale: The grade is bundled because the answer-time gain is a one-month comparison with the same month a year earlier, credited by the city to the AI assistant alongside other changes, with no control group.
 receipts:
   - field: headline
@@ -69,13 +71,28 @@ receipts:
     quote: dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year
     locator: Section "How Richmond Measures the Benefits of the 911 Upgrade"
     source: 0
+  - field: reach
+    quote: dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year
+    locator: Section "How Richmond Measures the Benefits of the 911 Upgrade"
+    source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-04
-  content: d2d00157f83282fbdad137466898a4347d45ff1f59e4a2c47839d4496de9b91e
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: b51817127d1e848f7a4b5b7b65dabfd1b3bc9f12804eefbb165ab8c9d7e54c61
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: richmond-va-amazon-connect-ai-911-answered-under-15-seconds/2026-12-06.json
 held:
-  reason: ungrounded
-  since: 2026-12-04
-  detail: No receipt for reach.
-  record: richmond-va-amazon-connect-ai-911-answered-under-15-seconds/2026-12-04.json
+  reason: grade-split
+  since: 2026-12-06
+  detail: "window: drafter no grade, verifier in."
+  record: richmond-va-amazon-connect-ai-911-answered-under-15-seconds/2026-12-06.json

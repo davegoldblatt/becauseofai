@@ -1,37 +1,38 @@
-# Last research run — 2026-11-29
+# Last research run — 2026-12-06
 
-Window: 2025-11-29 to 2026-11-29. Inputs: `npm run validate` (113 held before this run), `.scout/candidates.json` (237 candidates over 2026-11-21 to 2026-11-29: 17 flagged randomized, 14 announcements, 0 alerts, 91 source errors, mostly Crossref 429s), the inbox, and the existing entries. I checked every receipt I wrote or touched against the reader's text with the gate's own `findQuote`.
+Window: 2025-12-06 to 2026-12-06. Inputs: `npm run validate` (148 held before this run), `.scout/candidates.json` (228 candidates over 2026-11-28 to 2026-12-06: 13 flagged randomized, 13 announcements, 2 alerts, 115 source errors, mostly Crossref 429s), the inbox, and the existing entries. Every receipt I wrote or touched was checked against the reader's text with the gate's own `findQuote`.
 
 ## Added (0)
-None of this week's candidates cleared the bar. The three I read in full or in part are under Rejected.
+The daily scouts had already drafted this week's few qualifying candidates. The three I read in full or in part are below: one was already an entry, and two are rejected.
 
-## Held list worked (7 entry files changed; no rank changed, no grade changed)
-- **dublin** (held: unstated conflict): the full text is now readable through Europe PMC (PMC13778334). The entry now states one author's payments from Boston Scientific, Actelion, Bayer, Sanofi and Daiichi-Sankyo, and that no author declares ties to Aidoc. It names the tool (Aidoc, February 2023) and gives the counts behind the rates: 17 of 4,888 against 35 of 5,523, and segmental 4 against 23. The receipts now quote the Results sentence instead of the abstract's p-value, because the abstract gives P = .0389 and the Results give P = .04. The caveat now carries the 40 of 52 management changes.
-- **albano** (contradicted p-value): the paper gives p = 0.42 in its Abstract and Results and p = 0.36 in its Discussion for the same recall comparison. I removed the p-value from the headline and effect fields and stated the discrepancy in the caveat. The recall counts are unchanged.
-- **young-cade** (receipts not found): the Results sentence puts a dash right before "100 patients", so the matcher could not find the quote. Both receipts now quote the abstract's sentence instead.
-- **Missing receipts, no value changed**: aitriage (impact), chatgpt4-vs-human-coach (impact), mit-campus (reach: building NW23), nyu-ml MAGE (headline: the six-month assessment).
-- **catalyze-ai**: every receipt matches today. The 2026-11-23 failure was the reader being unavailable, not the quotes. I did not edit the file, so the gate needs a manual re-run (`node scripts/verify.ts --entry catalyze-ai-methinks-tele-stroke-transfer-decision-quasi-experimental-null`).
-- **concern-ews**: I considered downgrading evidence from A after the RAND/Cedars-Sinai critique (medRxiv, 24 Nov), which raises ICU-bed spillover, EWS-driven exclusions and pre-trial unit imbalance. I kept A: the design still meets the rubric, and the entry already cites the critique in its caveat, sources and conflicts. The hold is the verifier's "could not grade".
-- Most other holds are "verifier could not grade" on evidence or window. That outcome belongs to the gate, so I left those entries alone.
+## Changed (14 entry files; no rank changed; one grade set)
+- **ai-pet-ct … dalian** (deep-verified, the strongest candidate): the Methods place the trial in the 2024-2025 academic year, so I re-graded window from ungraded to **pre**. The paper declares no conflicts, so I removed the caveat's unsupported claim that the vendor supplied the platform. Attribution stays bundled (a whole commercial platform against a plain workstation). The verifier said isolated, which now publishes at speculative rather than holding.
+- **Missing receipts, no value changed**: adapt2quit (impact; the headline's 6-month quote did not match the registry JSON, so it now quotes the primary outcome title), ai-assisted-digital-orthodontics (impact), ai-computer-vision rotator cuff (impact), t2coach (impact), richmond-va (reach), screentrustmri (headline, impact).
+- **Wrong arm sizes in headlines**: chatgpt-simulated-patient Yangzhou (20 per arm, not 40 in the AI arm) and llm discharge summaries Wuppertal (64 per arm, not 128).
+- **nyu-ml MAGE**: reach is now 41 started and 38 completed in the personalized arm (the registry's participant flow). The note's arm sizes were also wrong.
+- **nostra-biome**: dropped "three months or more", because Table 1 gives 0–18 months against the paper's own Methods. The caveat now states the discrepancy.
+- **mdga300**: the biopsy rate is now 16.2% → 9.7% of examinations (was 13.8% → 8.5%). The counts 242/1,491 and 81/838 give 16.2% and 9.7%, so the abstract's figures use another denominator. The caveat says so.
+- **givedirectly-kogi**: 3,250 is unchanged. The caveat now says the page's summary line ("over 4,600 … before the flood peak") contradicts its own body: 1,400 of those were paid on 24 October, after the 21 October peak.
+- **numi**: the poster number and headline are now the arm rates 40.2% vs 37.0%. The paper gives the difference as 0.032 in its tables and 3.1 points in its text, and the effect line states both.
 
 ## Placed below strict, and what would raise them
-- aitriage reads only an accepted-article abstract and has no study period. Its registry, NCT07074808 (2022-11 to 2025-11, 1,120 enrolled), does not match the 560-patient pilot, so the achieved dates stay empty. The full paper would settle the dates.
-- mit-campus stays speculative: it is the institution's own announcement, with no baseline and no period.
-- dublin could reach strict now that the full text is read, but the gate decides that.
+- ai-pet-ct dalian: unregistered, and the outcome is an exam score, so evidence stays B with window pre. Nothing in the paper would raise it.
+- richmond-va, givedirectly-kogi: these are an organisation's own pages, so they stay speculative. An independent evaluation would raise them.
+- nostra-biome: single-arm with no dates, so it stays speculative.
 
 ## Rejected (reached humans · measured against something · AI made the difference · we know when)
-- **AI assistant vs case manager for home BP monitoring** (Hypertension Research, 27 Nov): non-inferiority only against a post hoc margin, and the BP result is an interim analysis of 292 patients. It fails **AI made the difference**. The trial dates (August–December 2024 in the abstract, a 2025-09 start in the registry) also fail **we know when**. Inbox.
-- **CAD EYE procedure-order secondary analysis** (Life, São Paulo): it reports no overall AI effect, so it fails **measured against something** for this question. The parent RCT goes to the inbox.
-- **CONCERN-EWS critique**: a commentary on an existing entry, not a new benefit.
-- BECA smartwatch loss-of-pulse, ECG amyloid prioritisation, LLM vignette comparisons, RoB-BERT and the other model-development or validation papers fail **reached humans**. The AEA registrations (AI search essays, Gemini causal reasoning, employer AI training) are protocols or lab experiments.
-- Announcements fail **measured against something**: the EDITH trial launch (inbox), Lampsy funding, consumer surveys, and SAP and TIDAL news.
+- **RADAR kidney-cancer CT** (Nature Health; "100% of cancers" in the press): a retrospective read of Yorkshire Kidney Screening Trial scans. It fails **reached humans**. Inbox.
+- **GenAI colorectal surgery teaching** (Int J Colorectal Dis): four clusters, and the cluster-level analysis is null (P = 0.333). The AI arm was a blended model, so it fails **AI made the difference**. Pre-window (June–September 2025). Inbox.
+- **Thyroid ultrasound AI draft reporting** (JACR, 164,529 reports): abstract only, with no periods and a process measure only. It fails **we know when**, and benefit to patients is unshown. Inbox.
+- The NBER "Jeeves" inflation-advice experiment, scoping reviews, protocols (the medRxiv MBC depression trial, the AEA Haiti registration), and model-development papers fail **reached humans**. Announcements (Scripps charting 31%, the CaRi-Heart approval, GCC hospitals, surveys) fail **measured against something** or are not primary.
 
 ## Searched, empty
-- Not-yet checks: **FireSat**: no documented detection with an agency response since launch. **Flood Hub**: no independent evaluation of flash-flood alerts. The Bihar 30% medical-cost study concerns river floods and is already in the inbox. **Every Cure**: an OpenEvidence partnership (17 Nov), but no patient outcome from a MATRIX match. **GB-0895** (NCT07276724, NCT07359846) and **rentosertib Phase III** (NCT07687459): still recruiting, with no results.
-- **Waymo**: the hub still runs through June 2026 (271.3M miles), so there is no new quarter to add.
+- Not-yet checks: **FireSat** has no documented detection with an agency response. **Every Cure** has no patient outcome from a MATRIX match; the OpenEvidence partnership is for trial recruitment. **Flood Hub** has no independent alert-level evaluation. **GB-0895** and **rentosertib Phase III** have no readouts.
+- **Waymo**: the hub is still at June 2026 (271.3M miles), so there is no new quarter.
 - Nulls: none of the candidates was a clean null that reached patients.
 
 ## Needs a human
-- **catalyze-ai**: re-run the gate on it (see above).
-- **dublin**: confirm that the readable full text and the stated conflict clear the hold when the gate re-runs.
-- Carried over: the waymo-injury-crashes `achieved_start` receipt (neither the hub nor the September post gives a 2019 start), rosie (403), oman (no primary source), the link-hf2 16-vs-17 choice, the 19-universities "enrollments" wording, the Crossref alert on the jordan nursing entry, and the 15 published entries still lacking receipts.
+- **Stale window, columbia-star-birth and fortell-ai-hearing-aids**: both are graded `in` with achieved 2025-11, which is now before the window. Both are legacy-grandfathered, and any edit ends the grandfathering. Columbia's only primary source (the Lancet letter) returns 403, so re-grading it to `pre` would hold the flagship entry. Decide whether to re-grade now and accept the hold, or add a readable primary first.
+- **young-cade** is still held: the paper's Table 3 (adjusted IRR 0.79) and abstract (control ADR 55.8%) disagree with its own Results prose. This needs a reading of the full table before any value changes.
+- **pdftotext** was missing on this runner until installed mid-run. If the gate runner lacks it, every PDF source (numi and others) reads as NOT READ.
+- Carried over: catalyze-ai gate re-run, waymo `achieved_start` receipt, rosie (403), oman (no primary), link-hf2 16-vs-17, and the 15 legacy entries without receipts.

@@ -2,9 +2,9 @@ id: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal
 section: because
 rank: 178
 headline: >-
-  Because of AI, 128 internal-medicine inpatients at a German university hospital who got a GPT-4o-written
-  patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than those who got the
-  standard summary.
+  Because of AI, the 64 internal-medicine inpatients at a German university hospital who got a GPT-4o-written
+  patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than the 64 who got the
+  standard summary, in a randomized trial of 128.
 impact: "Higher patient activation at discharge"
 impact_number: "+9.6 pts"
 impact_label: "patient activation (PAM-13) at discharge with an LLM-written patient summary, vs the standard summary"
@@ -31,7 +31,7 @@ dates:
   achieved_end: 2025-02-05
   published: 2026-06-01
   added: 2026-12-02
-  updated: 2026-12-02
+  updated: 2026-12-06
 sources:
   - title: "The Lancet Digital Health: Effects of large language model-generated, patient-oriented discharge summaries on patient activation (Rust et al.), abstract via the Fraunhofer repository"
     url: https://doi.org/10.1016/j.landig.2026.100991
@@ -52,6 +52,8 @@ related: [ai-infocare-lay-summaries-rct]
 history:
   - date: 2026-12-02
     note: Added by the backfill run.
+  - date: 2026-12-06
+    note: "Corrected the headline: 64 patients got the AI summary and 64 the standard one, out of 128 randomized (it read as 128 in the AI arm). The existing receipt already quotes the 64/64 split."
 rationale: The arms differed only in whether the discharge summary was the standard one or an LLM-generated patient-oriented one, so the comparison isolates the AI output.
 receipts:
   - field: headline
@@ -88,22 +90,22 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-02
-  content: 992c2ef5d772871327d2eeaaa859c3a73e6d46d23a94dc10736b5acba9ae3df1
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: f4fcaf0ebe5a81246c20049338ceb5811f22340a10f46920f9faa32283fe6d05
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-02
+    model: claude-opus-5-5
+    date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-02
+    date: 2026-12-06
     verdict: fail
-  record: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-02.json
+  record: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-06.json
 held:
-  reason: ungrounded
-  since: 2026-12-02
-  detail: "headline (receipt 1): contradicted, The headline says 128 patients received the AI summary, but the source reports 64 intervention patients and 128 total participants.."
-  record: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-02.json
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter A, verifier could not grade."
+  record: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-06.json

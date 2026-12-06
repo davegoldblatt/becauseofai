@@ -31,7 +31,7 @@ dates:
   achieved_end: null
   published: 2026-05-04
   added: 2026-12-05
-  updated: 2026-12-05
+  updated: 2026-12-06
 sources:
   - title: "Randomized controlled trial comparing AI-assisted digital and conventional orthodontics: Superior PAR reduction and occlusal outcomes (PLOS One)"
     url: https://doi.org/10.1371/journal.pone.0347499
@@ -46,6 +46,8 @@ related: []
 history:
   - date: 2026-12-05
     note: Added by the backfill run.
+  - date: 2026-12-06
+    note: "Corrected: added the missing receipt for impact (the 70% PAR-reduction threshold). No value changed."
 rationale: Patients were randomized to a digital workflow that bundled AI planning, 3D-printed brackets and AI remote monitoring or to conventional braces, so the trial tests the whole package and attribution is bundled.
 receipts:
   - field: headline
@@ -76,13 +78,28 @@ receipts:
     quote: 140 patients aged 12–35 years with Angle Class I malocclusion were randomized
     locator: Abstract, Methods
     source: 0
+  - field: impact
+    quote: achieved ≥70% PAR reduction (82.9% vs 50.0%
+    locator: Abstract, Results
+    source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-05
-  content: b7ced8fa8a822e828935ae6e7fa24abc305bfc41253ac14d811fee2c57acd5db
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: cbd7e48adf660c8791d3a476794a7e863df2302a20638ca7e03d2c8d99402a6e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan/2026-12-06.json
 held:
-  reason: ungrounded
-  since: 2026-12-05
-  detail: No receipt for impact.
-  record: ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan/2026-12-05.json
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre."
+  record: ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan/2026-12-06.json

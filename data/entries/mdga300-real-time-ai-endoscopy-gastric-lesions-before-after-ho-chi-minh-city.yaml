@@ -3,17 +3,18 @@ section: because
 rank: 202
 headline: >-
   Because of real-time AI lesion detection during upper endoscopy in Ho Chi Minh City, detection of gastric lesions of 0.5 cm or
-  smaller rose from 18.0% to 19.8% and the biopsy rate fell from 13.8% to 8.5%, in a before-and-after study.
-impact: "Biopsy rate fell from 13.8% to 8.5%"
-impact_number: "13.8% → 8.5%"
+  smaller rose from 18.0% to 19.8% and the share of examinations ending in a biopsy fell from 16.2% to 9.7%, in a
+  before-and-after study.
+impact: "Biopsy rate fell from 16.2% to 9.7% of examinations"
+impact_number: "16.2% → 9.7%"
 impact_label: "of upper endoscopies ended in biopsy after real-time AI detection was added"
 summary: >-
   A single Vietnamese tertiary hospital added the MD-GA-300 real-time detection software to routine upper endoscopy by one
   endoscopist using a low-definition platform, and compared patients before and after. Small-lesion detection rose modestly,
   biopsies fell and the malignancy detection rate did not change.
 caveat: >-
-  A single-centre pre-post comparison with one endoscopist, so time trends are not ruled out; the abstract and body report
-  slightly different biopsy rates.
+  A single-centre pre-post comparison with one endoscopist, so time trends are not ruled out. The abstract gives the biopsy
+  rate as 13.8% to 8.5%; the Results give 16.2% to 9.7% of examinations, which matches the counts (242 of 1,491 and 81 of 838).
 domain: medicine
 ai_type: classic-ml
 grades:
@@ -23,14 +24,14 @@ grades:
 comparison: "Upper endoscopies in the 838-patient post-AI period with MD-GA-300 real-time detection vs 1,491 patients in the pre-AI period, same endoscopist and endoscopy platform"
 effect:
   relative: "Detection of lesions of 0.5 cm or smaller increased from 18.0% to 19.8%"
-  absolute: "The biopsy rate decreased from 13.8% to 8.5%, while the malignancy detection rate stayed at 1.5% vs 1.0% (p = 0.32)"
+  absolute: "Examinations with a biopsy fell from 242 of 1,491 (16.2%) to 81 of 838 (9.7%), while the malignancy detection rate stayed at 1.5% vs 1.0% (p = 0.32)"
 reach: "2,329 patients had upper endoscopy (1,491 before AI, 838 after)"
 dates:
   achieved_start: 2025-03-04
   achieved_end: 2025-05-31
   published: 2026-05-01
   added: 2026-12-05
-  updated: 2026-12-05
+  updated: 2026-12-06
 sources:
   - title: "Impact of real-time artificial intelligence integration on detection of gastric lesions: an exploratory single-center before-and-after study using low-definition routine endoscopy (Clinical Endoscopy, full text via Europe PMC)"
     url: https://doi.org/10.5946/ce.2025.272
@@ -45,30 +46,16 @@ related: []
 history:
   - date: 2026-12-05
     note: Added by the backfill run.
+  - date: 2026-12-06
+    note: "Corrected the biopsy rate to 16.2% to 9.7% of examinations (was 13.8% to 8.5%): the Results text and the counts (242 of 1,491, 81 of 838) give 16.2% and 9.7%; the abstract's figures use a different denominator, and the caveat now says so. Receipts replaced."
 rationale: The same endoscopist and endoscopy system were used before and after the AI was switched on, so the AI is the only stated change, though a pre-post design cannot rule out time trends.
 receipts:
   - field: headline
     quote: Detection of lesions ≤0.5 cm increased from 18.0% to 19.8%
     locator: Abstract, Results
     source: 0
-  - field: headline
-    quote: The biopsy rate decreased from 13.8% to 8.5%
-    locator: Abstract, Results
-    source: 0
-  - field: impact
-    quote: The biopsy rate decreased from 13.8% to 8.5%
-    locator: Abstract, Results
-    source: 0
-  - field: impact_number
-    quote: The biopsy rate decreased from 13.8% to 8.5%
-    locator: Abstract, Results
-    source: 0
   - field: effect.relative
     quote: Detection of lesions ≤0.5 cm increased from 18.0% to 19.8%
-    locator: Abstract, Results
-    source: 0
-  - field: effect.absolute
-    quote: The biopsy rate decreased from 13.8% to 8.5%
     locator: Abstract, Results
     source: 0
   - field: reach
@@ -83,24 +70,48 @@ receipts:
     quote: post-AI phase (March 4, 2025 to May 31, 2025)
     locator: Methods
     source: 0
+  - field: headline
+    quote: The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%
+    locator: Results, biopsy
+    source: 0
+  - field: impact
+    quote: The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%
+    locator: Results, biopsy
+    source: 0
+  - field: impact_number
+    quote: The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%
+    locator: Results, biopsy
+    source: 0
+  - field: effect.absolute
+    quote: The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%
+    locator: Results, biopsy
+    source: 0
+  - field: effect.absolute
+    quote: Biopsy performed ( n , %)	242 (13.8)	81 (8.5)
+    locator: Table, biopsy performed (counts)
+    source: 0
+  - field: effect.absolute
+    quote: whereas MDR remained unchanged (1.5% vs. 1.0%, p =0.32)
+    locator: Results, biopsy
+    source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-05
-  content: 854a9ffe004fd6d0e53182d1a3c6fcf99ec4d2aabb70c296175ff935963cfe39
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: 18a916f0999cd99e3bd4b7bd8942b4b755c7f187350c92c0b3c13f5983fe412b
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-05
+    model: claude-opus-5-5
+    date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-05
+    date: 2026-12-06
     verdict: fail
-  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-05.json
+  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-06.json
 held:
   reason: ungrounded
   since: 2026-12-05
-  detail: "headline (receipt 1): contradicted, Although the small-lesion numbers match, Results gives biopsy rates of 16.2% to 9.7%, conflicting with the headline's 13.8% to 8.5%.; impact (receipt 3): contradicted, The abstract and table support 13.8% to 8.5%, but Results reports 16.2% to 9.7%.; impact_number (receipt 4): contradicted, The abstract and table support 13.8% to 8.5%, but Results reports 16.2% to 9.7%.; effect.absolute (receipt 6): contradicted, Results reports biopsy rates of 16.2% to 9.7%, conflicting with 13.8% to 8.5%; the malignancy figures match.."
-  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-05.json
+  detail: "headline (receipt 1): contradicted, The abstract and Table 1 give biopsy rates of 13.8% and 8.5%, conflicting with the headline's 16.2% and 9.7%, although the Results support those values.; impact (receipt 7): contradicted, The Results support 16.2% to 9.7%, but the abstract and Table 1 instead report 13.8% to 8.5%.; impact_number (receipt 8): contradicted, The Results support 16.2% to 9.7%, but the abstract and Table 1 instead report 13.8% to 8.5%.; effect.absolute (receipt 9): contradicted, The Results support the stated biopsy percentages, but the abstract and Table 1 give conflicting values of 13.8% and 8.5%.; effect.absolute (receipt 10): contradicted, The table supports biopsy counts of 242 and 81 but gives percentages of 13.8% and 8.5%, rather than 16.2% and 9.7%.."
+  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-06.json
