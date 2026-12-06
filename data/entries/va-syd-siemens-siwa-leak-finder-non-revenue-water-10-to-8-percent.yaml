@@ -68,3 +68,24 @@ receipts:
     quote: Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.
     locator: Body, section "Simulation approach for improved data"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 7983e7d4c7efcf3030ba816dae8d23886ea1412c1167af262db94f9e279093f3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json
+held:
+  reason: ungrounded
+  since: 2026-12-06
+  detail: "headline (receipt 1): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact (receipt 2): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact_number (receipt 3): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; effect.relative (receipt 4): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.."
+  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json

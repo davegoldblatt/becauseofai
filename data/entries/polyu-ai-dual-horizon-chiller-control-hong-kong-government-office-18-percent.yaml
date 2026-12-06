@@ -71,3 +71,24 @@ receipts:
     quote: Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls
     locator: Body, paragraph beginning "The performance of the AI-enabled control strategy"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: d4b89011b0cc1c752360585c15027582e44f7b0eb367338be9f078c03a88670c
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: pass
+  record: polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent/2026-12-06.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the six-week deployment has no identifiable calendar dates or year.).
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."

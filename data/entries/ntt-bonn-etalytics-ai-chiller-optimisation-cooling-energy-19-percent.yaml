@@ -69,3 +69,13 @@ receipts:
     quote: Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.
     locator: Body, section "From one pilot project to data centers everywhere"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: bef7a50da99ab7fb1fb97b285c171c7bf815b910b549a723c1b15ec465a4148a
+held:
+  reason: ungrounded
+  since: 2026-12-06
+  detail: No receipt for reach.
+  record: ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent/2026-12-06.json

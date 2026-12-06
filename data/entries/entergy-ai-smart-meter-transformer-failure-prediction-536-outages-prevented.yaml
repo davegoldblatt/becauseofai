@@ -67,3 +67,24 @@ receipts:
     quote: In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.
     locator: Body, paragraph beginning "Since deploying the AI application"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 995b9cbe1bf2bf08d080c9d16c133a628df786150145a6fd5d756bc1ba8db7df
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented/2026-12-06.json
+held:
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter D, verifier C; window: drafter no grade, verifier pre."
+  record: entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented/2026-12-06.json
