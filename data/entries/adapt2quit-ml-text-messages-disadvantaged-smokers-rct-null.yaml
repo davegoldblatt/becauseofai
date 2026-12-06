@@ -34,7 +34,7 @@ dates:
   achieved_end: 2024-10-10
   published: 2026-07-31
   added: 2026-11-23
-  updated: 2026-11-23
+  updated: 2026-12-06
 sources:
   - title: "ClinicalTrials.gov NCT04720625: Adapt2Quit - A Machine-Learning, Adaptive Motivational System: RCT for Socio-Economically Disadvantaged Smokers (results posted 31 July 2026)"
     url: https://clinicaltrials.gov/study/NCT04720625
@@ -55,15 +55,13 @@ notes: >-
 history:
   - date: 2026-11-23
     note: "Added by the backfill run."
+  - date: 2026-12-06
+    note: "Corrected: added the missing receipt for impact (757 enrolled) and replaced the headline's 6-month receipt with the primary outcome's title, which the reader matches. No value changed."
 rationale: Both arms received the same quitline-facilitation texts and differed only in the machine-learning-selected motivational messages, so the comparison isolates the AI's message selection (isolated).
 receipts:
   - field: headline
     quote: '"count": 757,'
     locator: designModule, enrollmentInfo
-    source: 0
-  - field: headline
-    quote: The 6-month study compares an adaptive, personalized motivational messaging intervention
-    locator: descriptionModule, detailedDescription
     source: 0
   - field: impact_number
     quote: '"paramValue": "1.11",'
@@ -84,6 +82,14 @@ receipts:
   - field: dates.achieved_end
     quote: '"date": "2024-10-10",'
     locator: statusModule, primaryCompletionDateStruct
+    source: 0
+  - field: headline
+    quote: "Number of Participants With Biochemically Verified 7-Day Point Prevalence Tobacco Abstinence at 6 Months"
+    locator: "resultsSection, outcomeMeasures, primary outcome title"
+    source: 0
+  - field: impact
+    quote: "\"count\": 757,"
+    locator: "designModule, enrollmentInfo"
     source: 0
 drafted:
   vendor: anthropic

@@ -2,9 +2,9 @@ id: llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal
 section: because
 rank: 178
 headline: >-
-  Because of AI, 128 internal-medicine inpatients at a German university hospital who got a GPT-4o-written
-  patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than those who got the
-  standard summary.
+  Because of AI, the 64 internal-medicine inpatients at a German university hospital who got a GPT-4o-written
+  patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than the 64 who got the
+  standard summary, in a randomized trial of 128.
 impact: "Higher patient activation at discharge"
 impact_number: "+9.6 pts"
 impact_label: "patient activation (PAM-13) at discharge with an LLM-written patient summary, vs the standard summary"
@@ -31,7 +31,7 @@ dates:
   achieved_end: 2025-02-05
   published: 2026-06-01
   added: 2026-12-02
-  updated: 2026-12-02
+  updated: 2026-12-06
 sources:
   - title: "The Lancet Digital Health: Effects of large language model-generated, patient-oriented discharge summaries on patient activation (Rust et al.), abstract via the Fraunhofer repository"
     url: https://doi.org/10.1016/j.landig.2026.100991
@@ -52,6 +52,8 @@ related: [ai-infocare-lay-summaries-rct]
 history:
   - date: 2026-12-02
     note: Added by the backfill run.
+  - date: 2026-12-06
+    note: "Corrected the headline: 64 patients got the AI summary and 64 the standard one, out of 128 randomized (it read as 128 in the AI arm). The existing receipt already quotes the 64/64 split."
 rationale: The arms differed only in whether the discharge summary was the standard one or an LLM-generated patient-oriented one, so the comparison isolates the AI output.
 receipts:
   - field: headline

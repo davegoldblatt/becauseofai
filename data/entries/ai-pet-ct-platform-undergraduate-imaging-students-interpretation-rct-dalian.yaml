@@ -14,13 +14,13 @@ summary: >-
   the same examination afterwards.
 caveat: >-
   The outcome is a short-term examination score in one university's students, not patient care; the trial
-  gives no calendar dates beyond an academic year, and the platform's maker supplied the product.
+  was not registered, and the paper places it only in the 2024-2025 academic year, before this registry's window.
 domain: education
 ai_type: classic-ml
 grades:
   evidence: B
   attribution: bundled
-  window: null
+  window: pre
 comparison: "AI-assisted PET/CT analysis platform (uAI Discover-PET/CT Oncology System) vs conventional image-viewing workstation without AI, same content, cases, duration and instructors"
 effect:
   relative: null
@@ -31,21 +31,24 @@ dates:
   achieved_end: null
   published: 2026-12-02
   added: 2026-12-04
-  updated: 2026-12-04
+  updated: 2026-12-06
 sources:
   - title: "Effect of an AI-Assisted PET/CT Analysis Platform on Image Interpretation Skills Among Undergraduate Medical Imaging Students: Randomized Controlled Trial (JMIR Medical Education), full text via Europe PMC"
     url: https://doi.org/10.2196/100375
     type: primary
-conflicts: "The paper's conflict statement was not checked against the platform vendor; the training used a commercial product from Shanghai United Imaging Intelligence."
+conflicts: "The authors declare no conflicts of interest. The AI arm used a commercial product, the uAI Discover-PET/CT Oncology System from Shanghai United Imaging Intelligence; the study was funded by university and provincial teaching-reform grants."
 what_would_change: null
 notes: >-
-  verify: the paper says only that the study ran during the 2024-2025 academic year, so achieved dates are empty and the window is not graded.
+  The paper says the study ran in the second semester of the fourth year during the 2024-2025 academic year, so the
+  benefit predates the window (pre). Achieved dates stay empty because the paper gives no months.
   verify: no trial registration was found in the text read, so evidence is B rather than A.
   verify: the outcome is an examination score taken without AI; no patient outcomes were measured.
 related: []
 history:
   - date: 2026-12-04
     note: Added by the daily scout.
+  - date: 2026-12-06
+    note: "Re-graded window to pre (was ungraded): the Methods place the trial in the 2024-2025 academic year. Corrected the conflicts line to the paper's own statement (none declared) and removed the unsupported claim that the vendor supplied the product. Attribution stays bundled: the AI arm used a whole commercial platform against a conventional workstation."
 rationale: Students were randomized to the AI-assisted platform or a conventional workstation with identical content, so the comparison tests the whole platform-based training against usual practice and attribution is bundled.
 receipts:
   - field: impact_number

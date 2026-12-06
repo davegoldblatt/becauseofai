@@ -34,7 +34,7 @@ dates:
   achieved_end: null
   published: 2026-07-27
   added: 2026-11-23
-  updated: 2026-11-23
+  updated: 2026-12-06
 sources:
   - title: "Musculoskeletal Science & Practice: Effectiveness of an AI-based home exercise app for rehabilitation of rotator cuff-related shoulder pain: A randomized controlled trial (Villar-Alises et al.), abstract via Europe PMC"
     url: https://doi.org/10.1016/j.msksp.2026.103626
@@ -52,6 +52,8 @@ notes: >-
 history:
   - date: 2026-11-23
     note: "Added by the backfill run."
+  - date: 2026-12-06
+    note: "Corrected: added the missing receipt for impact (3 vs 10 needing further care). No value changed."
 rationale: The app group received the whole digital rehabilitation program (exercise guidance, monitoring and computer-vision feedback) on top of physiotherapy, so the trial tests the package against physiotherapy alone (bundled).
 receipts:
   - field: headline
@@ -77,6 +79,10 @@ receipts:
   - field: reach
     quote: Forty-six adults (mean age 59 years) with rotator cuff-related shoulder pain were randomized
     locator: Abstract, Method
+    source: 0
+  - field: impact
+    quote: "Fewer participants in the experimental group required post-intervention healthcare (3 vs 10; p = 0.02)"
+    locator: "Abstract, Results"
     source: 0
 drafted:
   vendor: anthropic

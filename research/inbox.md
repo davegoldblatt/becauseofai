@@ -630,3 +630,9 @@ Sources that errored: 105 errors, mostly OSF preprint servers and Crossref looku
 - fortell-ai-hearing-aids: same stale window (achieved 2025-11).
 
 Sources that errored: 110 errors, mostly OSF preprint servers and Crossref lookups (429).
+
+## 2026-12-06 (weekly run)
+
+- AI-assisted thyroid ultrasound draft reporting, pre-post across 164,529 reports, 129 radiologists, 13 US practices; TI-RADS concordance 43.2% to 91.7% in final signed reports. [JACR](https://doi.org/10.1016/j.jacr.2026.11.020). Abstract only. Missing: the study periods, the authors' ties to the reporting vendor, and any patient-level effect (biopsy or follow-up recommendations), without which report completeness is a process measure.
+- RADAR deep learning on non-contrast CT in the Yorkshire Kidney Screening Trial, all 13 confirmed cancers flagged, specificity 93.4%. [Nature Health, doi 10.1038/s44360-026-00223-w](https://doi.org/10.1038/s44360-026-00223-w); [press coverage](https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html). Rejected: a retrospective read of trial scans, so it fails reached people. Revisit if it is used prospectively in a screening programme.
+- Generative AI in colorectal surgery internship teaching, Qilu Hospital, four groups of 30 interns, June to September 2025. [Int J Colorectal Dis](https://doi.org/10.1007/s00384-026-05231-6). Read in full and rejected: the student-level gain of 10.08 points vanishes at the cluster level (exact P = 0.333, CI −0.19 to 20.45) with only four clusters, and the arm was a blended teaching model, so it fails AI made the difference.

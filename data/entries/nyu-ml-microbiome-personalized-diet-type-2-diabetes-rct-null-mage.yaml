@@ -23,13 +23,13 @@ comparison: "Mediterranean-diet counseling with gut-microbiome machine-learning 
 effect:
   relative: null
   absolute: "Month 6 mean MAGE in mg/dL: 75.91843677 personalized, 75.49766632 standardized counseling, 80.60152023 usual care"
-reach: "38 adults with early-stage type 2 diabetes randomized to the personalized arm, New York City area"
+reach: "41 adults with early-stage type 2 diabetes started in the personalized arm (38 completed), New York City area"
 dates:
   achieved_start: 2021-12-14
   achieved_end: 2025-05-22
   published: 2026-06-18
   added: 2026-11-28
-  updated: 2026-11-29
+  updated: 2026-12-06
 sources:
   - title: "ClinicalTrials.gov NCT05046886: Personalized Dietary Management in Type 2 Diabetes (DiaTeleMed), results posted"
     url: https://clinicaltrials.gov/study/NCT05046886
@@ -38,7 +38,8 @@ conflicts: "Sponsored by NYU Langone Health and funded by the National Institute
 what_would_change: "A published analysis with a between-group test and the full planned sample showing a personalized-diet effect on glucose variability or HbA1c."
 notes: >-
   verify: the registry posts group means at months 3 and 6 but no between-group comparison; the personalized arm was
-  enrolled in the first phase only, so it has 38 randomized against 52 in usual care and 56 in standardized counseling.
+  enrolled in the first phase only. Participant flow: 41 started and 38 completed in the personalized arm, against
+  59 started and 52 completed in usual care and 61 started and 56 completed in standardized counseling.
   verify: start date is the registry's actual study start; end date is the registry's actual primary completion date.
 related: [fasikl-felix-neuroai-wristband-essential-tremor-tranquil-sham-rct]
 history:
@@ -46,6 +47,8 @@ history:
     note: Added by the backfill run.
   - date: 2026-11-29
     note: "Corrected: added the missing receipt for the headline (the six-month MAGE assessment). No value changed."
+  - date: 2026-12-06
+    note: "Corrected reach to 41 started and 38 completed in the personalized arm (it said 38 randomized); the registry's participant flow gives 41 started. Corrected the note's arm sizes the same way."
 rationale: Participants were randomized to the same Mediterranean-diet counseling with or without the machine-learning personalization, so the personalized and standardized arms differ only by the algorithm.
 receipts:
   - field: headline
@@ -64,10 +67,6 @@ receipts:
     quote: "80.60152023"
     locator: Outcome measure 2 (primary, Month 6), Usual Care Control group OG000
     source: 0
-  - field: reach
-    quote: and 36 (of 38) in the Personalized arm were analyzed.
-    locator: Outcome measure 1 (primary, Month 3), populationDescription
-    source: 0
   - field: dates.achieved_start
     quote: 2021-12-14
     locator: Status module, startDateStruct
@@ -75,6 +74,14 @@ receipts:
   - field: dates.achieved_end
     quote: 2025-05-22
     locator: Status module, primaryCompletionDateStruct
+    source: 0
+  - field: reach
+    quote: "\"numSubjects\": \"41\""
+    locator: "resultsSection, participantFlowModule, Overall Study, STARTED, FG002 (Personalized)"
+    source: 0
+  - field: reach
+    quote: "and 36 (of 38) in the Personalized arm were analyzed."
+    locator: "Outcome measure 1 (primary, Month 3), populationDescription"
     source: 0
 drafted:
   vendor: anthropic

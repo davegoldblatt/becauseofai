@@ -32,7 +32,7 @@ dates:
   achieved_end: null
   published: 2026-03-01
   added: 2026-12-04
-  updated: 2026-12-04
+  updated: 2026-12-06
 sources:
   - title: "StateTech Magazine: Richmond Reclaims 'Precious Seconds' in 911 Calls With Amazon Connect, March 2026"
     url: https://statetechmagazine.com/article/2026/03/richmond-reclaims-precious-seconds-911-calls-amazon-connect
@@ -51,6 +51,8 @@ notes: >-
 history:
   - date: 2026-12-04
     note: "Added by the backfill run."
+  - date: 2026-12-06
+    note: "Corrected: added the missing receipt for reach (the 911 line the article describes). No value changed."
 rationale: The grade is bundled because the answer-time gain is a one-month comparison with the same month a year earlier, credited by the city to the AI assistant alongside other changes, with no control group.
 receipts:
   - field: headline
@@ -68,6 +70,10 @@ receipts:
   - field: effect.absolute
     quote: dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year
     locator: Section "How Richmond Measures the Benefits of the 911 Upgrade"
+    source: 0
+  - field: reach
+    quote: "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year"
+    locator: "Section \"How Richmond Measures the Benefits of the 911 Upgrade\""
     source: 0
 drafted:
   vendor: anthropic

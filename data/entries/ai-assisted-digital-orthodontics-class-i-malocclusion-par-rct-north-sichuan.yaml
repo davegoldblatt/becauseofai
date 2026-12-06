@@ -31,7 +31,7 @@ dates:
   achieved_end: null
   published: 2026-05-04
   added: 2026-12-05
-  updated: 2026-12-05
+  updated: 2026-12-06
 sources:
   - title: "Randomized controlled trial comparing AI-assisted digital and conventional orthodontics: Superior PAR reduction and occlusal outcomes (PLOS One)"
     url: https://doi.org/10.1371/journal.pone.0347499
@@ -46,6 +46,8 @@ related: []
 history:
   - date: 2026-12-05
     note: Added by the backfill run.
+  - date: 2026-12-06
+    note: "Corrected: added the missing receipt for impact (the 70% PAR-reduction threshold). No value changed."
 rationale: Patients were randomized to a digital workflow that bundled AI planning, 3D-printed brackets and AI remote monitoring or to conventional braces, so the trial tests the whole package and attribution is bundled.
 receipts:
   - field: headline
@@ -75,6 +77,10 @@ receipts:
   - field: reach
     quote: 140 patients aged 12–35 years with Angle Class I malocclusion were randomized
     locator: Abstract, Methods
+    source: 0
+  - field: impact
+    quote: "achieved ≥70% PAR reduction (82.9% vs 50.0%"
+    locator: "Abstract, Results"
     source: 0
 drafted:
   vendor: anthropic

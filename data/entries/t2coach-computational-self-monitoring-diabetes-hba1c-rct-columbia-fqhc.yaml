@@ -57,6 +57,8 @@ notes: >-
 history:
   - date: 2026-12-06
     note: "Added by the backfill run."
+  - date: 2026-12-06
+    note: "Corrected: added the missing receipt for impact (the HbA1c outcome at 12 months). No value changed."
 rationale: Both arms received the same standard diabetes education and differed by the T2.coach app that analyses self-monitoring data, but the app arm was also asked to use the app for six months, so the package was tested (bundled).
 receipts:
   - field: headline
@@ -94,6 +96,10 @@ receipts:
   - field: dates.achieved_end
     quote: '"date": "2025-03-30"'
     locator: Status module, completion date
+    source: 0
+  - field: impact
+    quote: "The main outcome is the mean Hemoglobin A1c at 12 months."
+    locator: "resultsSection, outcomeMeasures, primary outcome description"
     source: 0
 drafted:
   vendor: anthropic
