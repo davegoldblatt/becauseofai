@@ -1,0 +1,107 @@
+id: t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc
+section: because
+rank: 209
+headline: >-
+  Adults with type 2 diabetes at community health centers who used T2.coach, an
+  app that analyses their self-monitoring data to set personal goals, had HbA1c
+  0.61 percentage points lower than usual-care patients at 12 months in a
+  300-person randomized trial.
+impact: "Lower HbA1c with the app (RCT, health-centre patients)"
+impact_number: "−0.61"
+impact_label: "HbA1c percentage points vs usual care at 12 months, T2.coach app"
+summary: >-
+  Columbia University ran a two-arm randomized trial in Federally Qualified Health
+  Centers. Both arms received standard diabetes education; one also used T2.coach,
+  a mobile app that uses computational analysis of self-monitoring data to find
+  behaviour patterns tied to poor glucose control and propose personal goals. The
+  registry record posts a lower HbA1c at 12 months in the app arm.
+caveat: >-
+  Results are posted on the registry record with no paper yet; baseline HbA1c
+  differed between arms, and the record itself calls the method "computational
+  analysis" rather than AI, so the AI test rests on that description.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: bundled
+  window: pre
+comparison: "T2.coach app plus standard diabetes education vs standard diabetes education alone, randomized, Federally Qualified Health Centers, 12 months"
+effect:
+  relative: "Mean HbA1c difference at 12 months of −0.61 percentage points in favour of T2.coach (p = 0.0085)"
+  absolute: "Between-group difference at 12 months: −0.61 percentage points HbA1c"
+reach: "300 adults with type 2 diabetes enrolled from Federally Qualified Health Centers in the Clinical Directors Network"
+dates:
+  achieved_start: 2020-01-17
+  achieved_end: 2025-03-30
+  published: 2026-05-13
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "ClinicalTrials.gov NCT04226027: Dynamically Tailored Behavioral Interventions in Diabetes (T2.coach), results posted"
+    url: https://clinicaltrials.gov/study/NCT04226027
+    type: primary
+conflicts: >-
+  Investigator-led at Columbia University and funded by an NIH grant
+  (R01DK113189); the intervention was built by the study team, and the record
+  carries no outside review of the results.
+what_would_change: "A peer-reviewed analysis confirming the 12-month difference, or one showing it came from baseline imbalance, would settle the size of the effect."
+notes: >-
+  Window pre: the registry gives start 2020-01-17 and completion 2025-03-30.
+  Attribution bundled: the app arm also asked participants to use the app for 6
+  months on top of standard care; the control arm in the results section also lists a
+  Fitbit.
+  verify: the registry describes the method as computational analysis of
+  self-monitoring data; whether this meets the AI test is the verifier's call.
+  verify: baseline HbA1c differed between arms (9.84 vs 10.17) and the registry
+  lists the comparison as a mixed-model final-value difference.
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: Both arms received the same standard diabetes education and differed by the T2.coach app that analyses self-monitoring data, but the app arm was also asked to use the app for six months, so the package was tested (bundled).
+receipts:
+  - field: headline
+    quote: '"paramValue": "-0.61"'
+    locator: Outcome measures, primary, analysis
+    source: 0
+  - field: headline
+    quote: '"count": 300'
+    locator: Design, enrollment
+    source: 0
+  - field: impact_number
+    quote: '"paramValue": "-0.61"'
+    locator: Outcome measures, primary, analysis
+    source: 0
+  - field: effect.relative
+    quote: '"paramValue": "-0.61"'
+    locator: Outcome measures, primary, analysis
+    source: 0
+  - field: effect.relative
+    quote: '"pValue": "0.0085"'
+    locator: Outcome measures, primary, analysis
+    source: 0
+  - field: effect.absolute
+    quote: '"paramValue": "-0.61"'
+    locator: Outcome measures, primary, analysis
+    source: 0
+  - field: reach
+    quote: '"count": 300'
+    locator: Design, enrollment
+    source: 0
+  - field: dates.achieved_start
+    quote: '"date": "2020-01-17"'
+    locator: Status module, start date
+    source: 0
+  - field: dates.achieved_end
+    quote: '"date": "2025-03-30"'
+    locator: Status module, completion date
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 05e1426c41a25d7bdbb88442e42fbae87e84ac6f601f2195683d6983cdd3b2dd
+held:
+  reason: ungrounded
+  since: 2026-12-06
+  detail: No receipt for impact.
+  record: t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc/2026-12-06.json

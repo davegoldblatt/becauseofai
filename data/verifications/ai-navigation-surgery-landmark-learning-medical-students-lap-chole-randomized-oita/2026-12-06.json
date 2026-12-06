@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "ddb602b56c554cca493a5178d37cc05fd8ea8d04d63c3d459b6f1d2b59f48af4",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1002/ags3.70149",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-06T03:39:08.414Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13178291/fullTextXML",
+      "sha256": "c90707947d7f9f34a2f7885d1b8742f7dcb02a6fc5a32f8f192bec490b460770",
+      "chars": 24586,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The overall Dice coefficients for the surgeon‐guided, self‐learning, and AI‐learning groups were 0.450 ± 0.025, 0.351 ± 0.057, and 0.432 ± 0.038, respectively.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The overall Dice coefficients for the surgeon‐guided, self‐learning, and AI‐learning groups were 0.450 ± 0.025, 0.351 ± 0.057, and 0.432 ± 0.038, respectively.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "significantly better learning outcomes in comparison to the self‐learning group ( p  = 0.00006)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "no significant difference was observed between the surgeon‐guided and AI‐learning groups ( p  = 0.65)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The overall Dice coefficients for the surgeon‐guided, self‐learning, and AI‐learning groups were 0.450 ± 0.025, 0.351 ± 0.057, and 0.432 ± 0.038, respectively.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The study included 30 fifth‐year medical students.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The AI-learning and self-learning groups followed the same annotation and video-learning sequence, with AI guidance and feedback added in the AI group.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the source does not report when student training or testing occurred."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The entry discloses institutional development of the AI and the author's reported financial conflicts and editorial role."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Study dates are absent; evidence grading is null because this small randomized study has no reported preregistered primary endpoint and fits none of the other defined evidence categories."
+      },
+      "summary": "The source supports the reported Dice scores and improved landmark annotation among actual students compared with self-learning. It provides no achieved dates or preregistered primary endpoint, and a nonsignificant difference from surgeon teaching does not establish equivalence."
+    },
+    "error": null,
+    "tokens": {
+      "input": 17903,
+      "output": 651,
+      "total": 18554,
+      "cached": 0,
+      "reasoning": 146
+    },
+    "duration_ms": 16271
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

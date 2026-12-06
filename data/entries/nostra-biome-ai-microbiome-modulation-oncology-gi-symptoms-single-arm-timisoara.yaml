@@ -1,0 +1,106 @@
+id: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara
+section: because
+rank: 210
+headline: >-
+  In a single-arm study in Timișoara, 29 women with long-lasting gut symptoms
+  after cancer treatment followed AI-generated diet, supplement and lifestyle
+  plans for three months, and their stool frequency fell from 4.69 to 2.07
+  episodes a day.
+impact: "Fewer daily stools after AI-guided plans (no control group)"
+impact_number: "4.69 → 2.07"
+impact_label: "stool episodes per day before and after three months of AI-guided microbiome plans, 29 oncology patients"
+summary: >-
+  Oncology patients with gastrointestinal symptoms lasting three months or more
+  after treatment received individualised dietary, supplement and lifestyle
+  recommendations from an AI-guided platform built from their shotgun-sequenced
+  gut microbiome and blood biomarkers. Stool frequency, the primary endpoint,
+  fell and self-reported energy rose over three months.
+caveat: >-
+  Single-arm, open-label, 29 patients, no control group, and the study dates are
+  not given in the text; improvement may reflect natural recovery or other
+  changes, and a company co-founder is an author.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Intra-individual change from baseline to three months in 29 patients receiving AI-guided microbiome modulation; no control group"
+effect:
+  relative: "Stool frequency fell from 4.69 ± 2.41 to 2.07 ± 1.19 episodes per day (p < 0.0001)"
+  absolute: "Stool frequency 4.69 episodes per day at baseline vs 2.07 after three months; energy score 4.00 vs 7.24"
+reach: "29 adult female oncology patients with gastrointestinal symptoms lasting three months or more, Timișoara, Romania"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-01
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "Cancers: Artificial Intelligence-Guided Personalized Gut Microbiome Modulation for Persistent Secondary Gastrointestinal Symptoms in Oncology Patients (Dragomir et al.)"
+    url: https://doi.org/10.3390/cancers18091453
+    doi: 10.3390/cancers18091453
+    type: primary
+conflicts: >-
+  Author Radu-Dumitru Dragomir is a co-founder of Nostra:Biome, which developed
+  the technology used in the study.
+what_would_change: "A randomized trial against standard supportive care showing the same fall in stool frequency would support the result; no difference there would move it to not-because."
+notes: >-
+  Pre-post, single-arm design: speculative at best. Attribution bundled because
+  the AI platform's output was a package of diet, supplements and lifestyle advice.
+  verify: the text read gives no enrolment or study dates, so the window is left
+  empty.
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: There is no control group, and the AI platform's output was a package of dietary, supplement and lifestyle advice, so the result reflects the bundled programme and not the AI alone (bundled).
+receipts:
+  - field: headline
+    quote: stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: including 29 adult female oncology patients with persistent GI symptoms lasting ≥3 months
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: a marked increase in energy levels (4.00 ± 1.04 to 7.24 ± 1.12; p < 0.0001)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: including 29 adult female oncology patients with persistent GI symptoms lasting ≥3 months
+    locator: Abstract, Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 1dc429a39d5ef40f6f02fbf2f6e390da08292240f7fe40775cb1fc1972343fd9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06.json
+held:
+  reason: ungrounded
+  since: 2026-12-06
+  detail: "headline (receipt 1): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the headline's minimum of three months.; reach (receipt 7): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the claimed minimum of three months.."
+  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06.json

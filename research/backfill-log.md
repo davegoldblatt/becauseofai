@@ -1036,3 +1036,23 @@ Looked at and rejected:
 - CSSD AI agent, VITA vs ChatGPT physician evaluation, ALEX, NSCLC metastasis extraction: no patients reached or retrospective.
 - mPROVEN protocol, reviews, meta-analyses, and model-development or benchmark preprints: skipped from titles.
 - Seven candidates read of 89; short of fifteen because most were model development, reviews, or protocols.
+
+## 2026-12-06, slice 56: papers and trial results, 2026-05-11 to 2026-05-18
+
+Drafted (6):
+- prima-ai-ehr-graft-loss-risk-kidney-transplant-shared-decision-rct-null-charite: 76 recipients, treatment-option conversations 39% vs 40% (npj Digit Med, full text; not-because; study end date not given, window empty).
+- ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea: 70 older adults, K-MMSE2 of 27 or more in 93.9% vs 0% (Front Neurol, full text; no-intervention control, group sizes differ between abstract and text).
+- t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc: 300 adults, HbA1c difference -0.61 at 12 months (ClinicalTrials.gov results; record says "computational analysis", not AI).
+- nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara: 29 patients, stool frequency 4.69 to 2.07 a day (Cancers, full text; single arm, author co-founded the vendor, no dates).
+- penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint: red flags -14% vs +6% (medRxiv abstract; exploratory analysis, no dates).
+- ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita: 30 students, Dice 0.432 vs 0.351 self-learning (Ann Gastroenterol Surg, full text; no dates).
+
+Read and rejected:
+- WhatsApp chatbot hemodialysis nurses (J Nurs Manag, read): scripted bot, self-reported scores, F statistics only.
+- PE detection in 30,000 CTPAs (Radiol AI, abstract): radiologist-AI concordance, no patient outcome.
+- Neurosurgery voice history taking (J Clin Neurosci, abstract): 16 patients, satisfaction only, no comparison.
+- Otitis media classifier (IJPORL, abstract): sensitivity and specificity only.
+- Piano AI platform (JoVE, abstract): a protocol with example results, no period.
+- NCT05173922 (registry, read): no AI in the record.
+- NHS Advice and Guidance LLM pilot (medRxiv, read): rater comparison of answers, no patients.
+- Remaining candidates (reviews, meta-analyses, model development, surveys) judged from titles. Ten candidates read of 60.

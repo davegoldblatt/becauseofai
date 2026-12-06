@@ -1,0 +1,100 @@
+id: ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita
+section: because
+rank: 212
+headline: >-
+  Fifth-year medical students at Oita University who learned bile-duct landmarks
+  with AI navigation videos matched those taught by a surgeon (overall Dice
+  0.432 vs 0.450) and beat students who learned alone (0.351).
+impact: "Landmark recognition as good as surgeon teaching (randomized)"
+impact_number: "0.432 vs 0.351"
+impact_label: "overlap with expert annotation (Dice), AI-learning group vs self-learning group, medical students"
+summary: >-
+  Thirty fifth-year medical students were randomly assigned to surgeon-guided
+  teaching, self-learning, or learning with a deep-learning segmentation model
+  that showed anatomical landmarks in laparoscopic cholecystectomy videos. After
+  20 training cases they annotated 10 test images, scored against a board-certified
+  surgeon's annotations.
+caveat: >-
+  Thirty students, not blinded, no registration reported, and the test is
+  annotating still images, not operating; the AI group did not report better
+  understanding on the questionnaire than the self-learning group.
+domain: education
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "AI-navigation video learning vs self-learning vs surgeon-guided learning, randomized, annotation scored against an expert (Dice coefficient)"
+effect:
+  relative: "AI-learning and surgeon-guided groups both scored higher than self-learning (p = 0.00006); AI-learning vs surgeon-guided not different (p = 0.65)"
+  absolute: "Mean overall Dice 0.432 (AI-learning), 0.450 (surgeon-guided), 0.351 (self-learning)"
+reach: "30 fifth-year medical students at Oita University, Japan"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-16
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "Annals of Gastroenterological Surgery: Educational Impact of Artificial Intelligence-Navigation Surgery on Anatomical Landmark Recognition in Medical Students (Ninomiya et al.)"
+    url: https://doi.org/10.1002/ags3.70149
+    doi: 10.1002/ags3.70149
+    type: primary
+conflicts: >-
+  The AI system was developed at the authors' own institution; one author
+  reports financial conflicts with Olympus, SB Kawasumi and Aderance and sits on
+  the journal's editorial board; no funding was reported.
+what_would_change: "A larger, registered trial with a delayed retention test or operating-room performance would show whether the gain lasts and transfers."
+notes: >-
+  Evidence B: randomized but small and no registration reported in the text.
+  verify: the text gives no study dates, so the window is left empty.
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: The AI-learning and self-learning groups annotated the same cases and differed by the AI-navigation videos and feedback, so the comparison isolates the AI contribution (isolated).
+receipts:
+  - field: headline
+    quote: The overall Dice coefficients for the surgeon‐guided, self‐learning, and AI‐learning groups were 0.450 ± 0.025, 0.351 ± 0.057, and 0.432 ± 0.038, respectively.
+    locator: Results 3.1
+    source: 0
+  - field: impact_number
+    quote: The overall Dice coefficients for the surgeon‐guided, self‐learning, and AI‐learning groups were 0.450 ± 0.025, 0.351 ± 0.057, and 0.432 ± 0.038, respectively.
+    locator: Results 3.1
+    source: 0
+  - field: effect.relative
+    quote: significantly better learning outcomes in comparison to the self‐learning group ( p  = 0.00006)
+    locator: Results 3.1
+    source: 0
+  - field: effect.relative
+    quote: no significant difference was observed between the surgeon‐guided and AI‐learning groups ( p  = 0.65)
+    locator: Results 3.1
+    source: 0
+  - field: effect.absolute
+    quote: The overall Dice coefficients for the surgeon‐guided, self‐learning, and AI‐learning groups were 0.450 ± 0.025, 0.351 ± 0.057, and 0.432 ± 0.038, respectively.
+    locator: Results 3.1
+    source: 0
+  - field: reach
+    quote: The study included 30 fifth‐year medical students.
+    locator: Methods 2.1
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: ddb602b56c554cca493a5178d37cc05fd8ea8d04d63c3d459b6f1d2b59f48af4
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita/2026-12-06.json
+held:
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter B, verifier could not grade."
+  record: ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita/2026-12-06.json

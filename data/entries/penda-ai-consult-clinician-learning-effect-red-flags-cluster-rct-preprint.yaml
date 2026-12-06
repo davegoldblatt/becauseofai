@@ -1,0 +1,95 @@
+id: penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint
+section: because
+rank: 211
+headline: >-
+  Over several months in a cluster-randomised trial in Kenyan primary care,
+  clinicians with the AI Consult tool produced 14% fewer red flags for critical
+  risk of harm, while clinicians without it produced 6% more.
+impact: "Fewer critical-risk flags over time with AI Consult (cluster RCT, exploratory)"
+impact_number: "−14%"
+impact_label: "red (critical-risk) flags raised on clinicians' decisions over several months, with AI Consult vs +6% without"
+summary: >-
+  A preprint from the Penda Health cluster-randomised trial looked at what
+  clinicians did over time. AI Consult read clinicians' notes as they wrote them and
+  raised green, yellow or red flags for no, potential or critical risk of harm.
+  Clinicians with the tool had fewer red and yellow flags over several months;
+  those without it did not.
+caveat: >-
+  An exploratory analysis run in parallel to the trial's main statistical plan,
+  read from the abstract only; the flags are the tool's own ratings of clinician
+  decisions, and the patient-outcome result of the same trial was null.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Clinicians with access to the AI Consult tool vs clinicians without it, cluster-randomised, change in red and yellow flags over several months"
+effect:
+  relative: "Red flags fell 14% (p = 0.032) with the tool vs a 6% increase (p = 0.383) without; yellow flags fell 6.8% (p = 0.005) vs a 3% increase (p = 0.231)"
+  absolute: null
+reach: "Clinicians at Penda Health clinics in Kenya in the AI Consult cluster-randomised trial; patient count not stated in the abstract"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-15
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "medRxiv: Learning Effects from A GenAI-based Clinical Decision Support System in Primary Healthcare (Mateen et al.), preprint"
+    url: https://www.medrxiv.org/content/10.64898/2026.05.11.26352964v1
+    type: primary
+conflicts: >-
+  One author holds stock options in Penda Health, which built AI Consult;
+  OpenAI, whose model underlies the tool, gave Penda Health in-kind cloud
+  credits and guidance; funded by the Gates Foundation, which had no role in the
+  study.
+what_would_change: "Evidence that fewer flags lead to fewer harmful decisions or better patient outcomes would strengthen the claim; the main trial's null on treatment failure already limits it."
+notes: >-
+  Preprint; related to the main trial entry. Attribution isolated: control
+  clinicians worked without the tool.
+  verify: the abstract gives no trial dates or patient numbers, so the window and
+  absolute effect are left empty.
+related: [kenya-ai-consult-null]
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: Control clinicians in the same trial worked in the same clinics without the tool, so the comparison isolates AI Consult's effect on flag rates (isolated).
+receipts:
+  - field: headline
+    quote: "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383"
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383"
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383"
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: "Intervention: 6.8% reduction, p = 0.005 vs. Control: 3% increase, p = 0.231"
+    locator: Abstract
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: e0e0b79915583501f1ea4950f05ff45c70745713e810408ea175029c07f51964
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint/2026-12-06.json
+held:
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter B, verifier could not grade."
+  record: penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint/2026-12-06.json

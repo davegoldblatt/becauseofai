@@ -1,0 +1,115 @@
+id: ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea
+section: because
+rank: 208
+headline: >-
+  A home cognitive-training programme that used an AI algorithm to adjust
+  difficulty raised global cognition in older adults with mild cognitive
+  impairment in Incheon, Korea: 93.9% of the intervention group reached the
+  clinical-success score vs 0% of the control group after five weeks.
+impact: "Higher cognition scores in mild cognitive impairment (RCT)"
+impact_number: "93.9% vs 0%"
+impact_label: "reaching a K-MMSE2 score of 27 or more after five weeks, AI telerehabilitation vs no intervention"
+summary: >-
+  In a delayed-treatment randomized trial at International St Mary's Hospital,
+  older adults with mild cognitive impairment did a five-week, 24-session home
+  programme in which an AI algorithm adjusted the difficulty on its own. After
+  period one the intervention group had a median Korean Mini-Mental State
+  Examination-2 score of 28.0 against 26.0 in the control group, and the gain
+  appeared only in the periods when each group used the programme.
+caveat: >-
+  Single hospital, 70 people, a no-intervention control rather than a sham
+  programme, and no difference in the domain-specific cognitive tests; the
+  abstract's group sizes (35 and 35) differ from the 33 and 29 analysed in the
+  results text.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: bundled
+  window: pre
+comparison: "Five-week AI-adjusted home cognitive training vs a control group that received no intervention in the first period, randomized delayed-treatment crossover, one hospital"
+effect:
+  relative: "Median K-MMSE2 score 28.0 vs 26.0 at the end of period one (p < 0.001)"
+  absolute: "Clinical success (K-MMSE2 of 27 or more) in 93.9% of the intervention group vs 0% of the control group"
+reach: "70 older adults aged 65 or older with mild cognitive impairment recruited at International St Mary's Hospital, Incheon, Korea; 62 analysed"
+dates:
+  achieved_start: 2023-11-22
+  achieved_end: 2025-06-20
+  published: 2026-05-13
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "Frontiers in Neurology: AI-driven telerehabilitation for older adults with mild cognitive impairment: a randomized controlled trial (Kim et al.)"
+    url: https://doi.org/10.3389/fneur.2026.1813694
+    doi: 10.3389/fneur.2026.1813694
+    type: primary
+conflicts: >-
+  Funded by the Korean Health Technology R&D Project (KHIDI, Ministry of Health and
+  Welfare, grant RS-2023-00263587); the authors declare no commercial or
+  financial conflicts.
+what_would_change: "A sham-controlled or independently replicated trial with longer follow-up and gains on the domain-specific tests would strengthen the result; a null there would weaken it."
+notes: >-
+  Window pre: recruitment began 22 November 2023 and main-outcome data
+  collection ended 20 June 2025, before the last twelve months.
+  Attribution bundled: the comparison is the whole programme against no
+  intervention, not the AI adjustment against a fixed-difficulty version.
+  verify: the abstract and results give different group sizes (35 and 35 vs 33
+  and 29 analysed).
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: The control group received no intervention in period one, so the comparison tests the whole AI-adjusted home programme and not the AI adjustment alone (bundled).
+receipts:
+  - field: headline
+    quote: Clinical success (K-MMSE2 ≥27) was achieved by 93.9% of the intervention group vs. 0% of the control.
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: Clinical success (K-MMSE2 ≥27) was achieved by 93.9% of the intervention group vs. 0% of the control.
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: median 28.0 vs. 26.0; p < 0.001
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Clinical success (K-MMSE2 ≥27) was achieved by 93.9% of the intervention group vs. 0% of the control.
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A total of 70 older adults (aged 65 years or older) with MCI
+    locator: Abstract, Methods
+    source: 0
+  - field: reach
+    quote: Sixty-two participants were included in the final analysis
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Participant recruitment commenced on November 22, 2023
+    locator: Results 3.1
+    source: 0
+  - field: dates.achieved_end
+    quote: data collection for main outcomes was finalized by June 20, 2025
+    locator: Results 3.1
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: a453530a917c98137c2a6be21dd1a8d3e7dc65d100cb6227b8c2b05cce5f22ff
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea/2026-12-06.json
+held:
+  reason: fails-test
+  since: 2026-12-06
+  detail: "The source shows a conflict of interest the entry does not state: The acknowledgments identify vendor Mindhub as a funding-scheme partner providing administrative and initial data-categorization assistance; the entry omits this involvement."
+  record: ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea/2026-12-06.json
