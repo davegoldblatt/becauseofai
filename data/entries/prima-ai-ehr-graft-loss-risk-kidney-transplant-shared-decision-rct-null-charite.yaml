@@ -1,0 +1,87 @@
+id: prima-ai-ehr-graft-loss-risk-kidney-transplant-shared-decision-rct-null-charite
+section: not-because
+rank: 41
+headline: >-
+  Showing an AI graft-loss risk estimate in the health record of 76 kidney
+  transplant recipients at Charité Berlin did not change how often patients
+  discussed treatment options after graft loss: 14/36 (39%) with the AI estimate
+  vs 16/40 (40%) with usual care.
+impact: "No more treatment-option conversations (RCT)"
+impact_number: "39% vs 40%"
+impact_label: "patients reporting conversations about options after graft loss, AI risk estimate vs usual care, not significant"
+summary: >-
+  In the single-centre PRIMA-AI randomized trial, kidney transplant recipients with
+  low kidney function received usual care or usual care plus an electronic health
+  record-integrated machine-learning estimate of one-year graft loss risk. The
+  share of patients who reported conversations about treatment options after graft
+  loss was the same in both arms, and no secondary outcome differed.
+caveat: >-
+  Small trial (76 patients) with 10 withdrawals; the authors report low and
+  variable use of the tool, so it shows that passive availability did not help,
+  not that the prediction is useless.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: null
+comparison: "Usual post-transplant care plus an EHR-integrated machine-learning graft-loss risk estimate vs usual care alone, 1:1 randomized, single centre, 12 months"
+effect:
+  relative: "No significant difference in the primary outcome: 39% vs 40% (14/36 vs 16/40)"
+  absolute: "Conversations about treatment options after graft loss: 14/36 (39%) with the AI risk estimate vs 16/40 (40%) with usual care"
+reach: "76 kidney transplant recipients with impaired graft function randomized at Charité, Berlin"
+dates:
+  achieved_start: 2024-01-24
+  achieved_end: null
+  published: 2026-05-14
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "npj Digital Medicine: Randomized trial of electronic health record implemented AI risk prediction in kidney transplant care (Osmanodja et al., PRIMA-AI)"
+    url: https://doi.org/10.1038/s41746-026-02757-5
+    doi: 10.1038/s41746-026-02757-5
+    type: primary
+conflicts: >-
+  The authors declare no competing interests; the risk model was built by the
+  study team, and the paper reports Open Access funding by Projekt DEAL only.
+what_would_change: "A design that builds the risk estimate into a workflow that prompts the conversation, showing more patients discussing options after graft loss."
+notes: >-
+  Filed under not-because: no difference on the primary or secondary outcomes.
+  verify: the paper gives enrolment dates (January 24 to September 18, 2024) and
+  a 12-month follow-up but no end date for the study, so the end and the window
+  are left empty.
+  verify: the abstract gives the registration as NCT0605651 (as printed), which looks
+  one digit short; the registry id was not checked.
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: Both arms had usual post-transplant care and differed only in whether the AI graft-loss risk estimate was visible in the health record, so the comparison isolates the AI tool (isolated).
+receipts:
+  - field: headline
+    quote: In the single-center PRIMA-AI trial, 76 kidney transplant recipients
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: intervention 14/36 [39%] vs control 16/40 [40%]
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: intervention 14/36 [39%] vs control 16/40 [40%]
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: intervention 14/36 [39%] vs control 16/40 [40%]
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: intervention 14/36 [39%] vs control 16/40 [40%]
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: In the single-center PRIMA-AI trial, 76 kidney transplant recipients
+    locator: Abstract
+    source: 0
+  - field: dates.achieved_start
+    quote: 76 patients were included and randomized between January 24, 2024, and September 18, 2024
+    locator: Results, first paragraph
+    source: 0
