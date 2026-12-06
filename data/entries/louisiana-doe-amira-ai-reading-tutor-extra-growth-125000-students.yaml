@@ -1,0 +1,72 @@
+id: louisiana-doe-amira-ai-reading-tutor-extra-growth-125000-students
+section: because
+rank: 213
+headline: >-
+  Louisiana's education department says students who used the Amira AI reading tutor
+  in 2025-2026 showed 28% extra growth versus a typical year's growth.
+impact: "More reading growth than a typical year among students using an AI reading tutor (state data, via TV)"
+impact_number: "28%"
+impact_label: "extra reading growth versus a typical year among Amira users"
+summary: >-
+  A WDSU report says the Louisiana Department of Education counted 125,000 students
+  using the Amira AI reading tutor in the 2025-2026 school year, and that state data
+  shows those students with 28% extra growth versus a typical year's growth. The
+  report gives no method for the comparison.
+caveat: >-
+  A news report relaying the state's figure; no method, no control group, and no
+  definition of "typical year" or "growth" is given. Users may differ from non-users.
+domain: education
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Amira users' growth compared with a typical year's growth, as stated in the report"
+effect:
+  relative: "State data reports that students using Amira show 28% extra growth versus a typical year's growth"
+  absolute: "At one school, Johnson Gretna Park, proficiency among Amira students grew by 43 percent the previous year"
+reach: "125,000 Louisiana students used Amira during the 2025-2026 school year"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-11-10
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "WDSU: Louisiana students use AI to build literacy skills"
+    url: https://www.wdsu.com/article/louisiana-students-use-ai-to-strengthen-literacy-skills/74357963
+    type: primary
+    announcement: true
+conflicts: >-
+  The figure is the Louisiana Department of Education's own, about a programme it
+  runs (funded by federal grant dollars) with a vendor, Amira Learning, relayed by a
+  TV station. No independent analysis is shown.
+what_would_change: "A published state or independent evaluation with a comparison group and a stated method."
+notes: >-
+  verify: the report says the 2025-2026 school year for use but gives no period for the growth measure, so dates and window are left empty.
+  verify: the WDSU page is a news report; the state's own release was not readable.
+history:
+  - date: 2026-12-06
+    note: Added by the backfill run.
+rationale: The only comparison is users' growth against an undefined typical year, with no non-user group, so the effect cannot be separated from other changes.
+receipts:
+  - field: headline
+    quote: State data reports that students using Amira show 28% extra growth versus a typical year's growth.
+    locator: Article body, paragraph 5
+    source: 0
+  - field: impact_number
+    quote: students using Amira show 28% extra growth versus a typical year's growth
+    locator: Article body, paragraph 5
+    source: 0
+  - field: effect.relative
+    quote: State data reports that students using Amira show 28% extra growth versus a typical year's growth.
+    locator: Article body, paragraph 5
+    source: 0
+  - field: effect.absolute
+    quote: Last year, at Johnson Gretna Park, proficiency among Amira students grew by 43 percent.
+    locator: Article body, paragraph 4
+    source: 0
+  - field: reach
+    quote: 125,000 Louisiana students used Amira during the 2025-2026 school year
+    locator: Article body, paragraph 5
+    source: 0
