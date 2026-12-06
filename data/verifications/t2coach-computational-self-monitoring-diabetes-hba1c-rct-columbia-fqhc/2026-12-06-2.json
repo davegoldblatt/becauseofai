@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "39e6d3341a5c2d466f49aa44ad4feb1668471355c6efeb592eac78d9b7e6a0bf",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://clinicaltrials.gov/study/NCT04226027",
+      "ok": true,
+      "method": "clinicaltrials",
+      "fetched_at": "2026-12-06T21:36:18.552Z",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT04226027?format=json",
+      "sha256": "1b769073133eeee75dc2107d1a5904d85c1803a88f692e86e960965c9015d026",
+      "chars": 39802,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "\"paramValue\": \"-0.61\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "\"count\": 300",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "\"paramValue\": \"-0.61\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "\"paramValue\": \"-0.61\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "\"pValue\": \"0.0085\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "\"paramValue\": \"-0.61\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "\"count\": 300",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "\"date\": \"2020-01-17\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "\"date\": \"2025-03-30\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The main outcome is the mean Hemoglobin A1c at 12 months.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "registry-record",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "registry-record",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "unsupported",
+          "note": "The impact field contains no numeric claim for this quote to establish."
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized comparison tests the complete T2.coach package, including machine learning, an expert system, data capture and chatbot support, against standard care rather than an otherwise identical app without AI.",
+      "achieved_dates": {
+        "from": "registry",
+        "conflicting": false,
+        "note": "The registry gives actual study start on 2020-01-17 and actual primary and study completion on 2025-03-30."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Columbia sponsorship and NIH support are disclosed, but the text shows no vendor funding, commercial employment, equity, patent or licence."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The registry supports a 300-person randomized trial reporting a model-estimated HbA1c difference of −0.61 percentage points at 12 months (p = 0.0085), completed before the window. It explicitly identifies machine learning and an expert system, but does not isolate their contribution from the app package; some results descriptions also specify a Fitbit in the control arm."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22982,
+      "output": 752,
+      "total": 23734,
+      "cached": 0,
+      "reasoning": 109
+    },
+    "duration_ms": 17682
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "impact (receipt 10): unsupported, The impact field contains no numeric claim for this quote to establish.."
+  }
+}

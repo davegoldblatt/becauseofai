@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "3c65d921f106f1b2a962c9481046668bb9d9769f33e3252326a3103c072692ad",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/S0140-6736(26)01728-9",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-06T21:35:55.610Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2FS0140-6736(26)01728-9%22&format=json&resultType=core",
+      "sha256": "810d06862a5f7072605cd91ec59b44b15c08eec8bee9af0283c10eacaee16bdd",
+      "chars": 3428,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "4·8 (95% CI 1·0 to 13·9) per 1000 women in the supplemental MRI group and 26·1 (15·3 to 41·4)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Among women in the high-risk group, 1315 agreed to participate; 663 were assigned to supplemental MRI, of whom 559 (84%) underwent MRI",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "We screened 59 810 women between April 1, 2021, and April 7, 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "We screened 59 810 women between April 1, 2021, and April 7, 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "4·8 (95% CI 1·0 to 13·9) per 1000 women in the supplemental MRI group and 26·1 (15·3 to 41·4)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "ai-vs-ai",
+        "window": "pre"
+      },
+      "attribution_rationale": "Both groups underwent the same AI risk selection; randomisation compared supplemental MRI with no MRI.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "April 2021–April 2023 dates screening and recruitment; outcomes were assessed within 27 months."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract lists funding but establishes no vendor relationship; it provides no declaration supporting the entry's claim of no company ties."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the numerical receipts and a benefit of supplemental MRI among AI-selected women, but does not compare AI selection with conventional selection. Randomisation and trial registration are stated, but primary-endpoint preregistration cannot be verified, so evidence grade A cannot be established."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13149,
+      "output": 811,
+      "total": 13960,
+      "cached": 8448,
+      "reasoning": 329
+    },
+    "duration_ms": 22871
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter A, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "A",
+        "verifier": null
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "ai-vs-ai"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "18a916f0999cd99e3bd4b7bd8942b4b755c7f187350c92c0b3c13f5983fe412b",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.5946/ce.2025.272",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-06T21:33:27.646Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13254767/fullTextXML",
+      "sha256": "aaeaa9d885c226f2c0f4693e47b4fe6c47b471f4fa4d1477bc9f4914238878f0",
+      "chars": 31635,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Detection of lesions ≤0.5 cm increased from 18.0% to 19.8%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Detection of lesions ≤0.5 cm increased from 18.0% to 19.8%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 2,329 patients were included (1,491 pre-AI, 838 post-AI)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "post-AI phase (March 4, 2025 to May 31, 2025)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "post-AI phase (March 4, 2025 to May 31, 2025)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Biopsy performed ( n , %)\t242 (13.8)\t81 (8.5)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "whereas MDR remained unchanged (1.5% vs. 1.0%, p =0.32)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "The abstract and Table 1 give biopsy rates of 13.8% and 8.5%, conflicting with the headline's 16.2% and 9.7%, although the Results support those values."
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "contradicted",
+          "note": "The Results support 16.2% to 9.7%, but the abstract and Table 1 instead report 13.8% to 8.5%."
+        },
+        {
+          "field": "impact_number",
+          "status": "contradicted",
+          "note": "The Results support 16.2% to 9.7%, but the abstract and Table 1 instead report 13.8% to 8.5%."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "contradicted",
+          "note": "The Results support the stated biopsy percentages, but the abstract and Table 1 give conflicting values of 13.8% and 8.5%."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "contradicted",
+          "note": "The table supports biopsy counts of 242 and 81 but gives percentages of 13.8% and 8.5%, rather than 16.2% and 9.7%."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison uses the same endoscopist and endoscopy platform before and after adding AI, although temporal confounding remains possible.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods explicitly date the post-AI phase from March 4 through May 31, 2025."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Three authors are MedInTech employees and developers of the tested software, as disclosed in the entry."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The observational comparison of 2,329 patients supports increased small-lesion detection and fewer biopsies during the dated post-AI period. Biopsy percentages conflict within the paper, and the before-and-after design cannot exclude temporal confounding."
+    },
+    "error": null,
+    "tokens": {
+      "input": 19764,
+      "output": 1033,
+      "total": 20797,
+      "cached": 0,
+      "reasoning": 242
+    },
+    "duration_ms": 23938
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, The abstract and Table 1 give biopsy rates of 13.8% and 8.5%, conflicting with the headline's 16.2% and 9.7%, although the Results support those values.; impact (receipt 7): contradicted, The Results support 16.2% to 9.7%, but the abstract and Table 1 instead report 13.8% to 8.5%.; impact_number (receipt 8): contradicted, The Results support 16.2% to 9.7%, but the abstract and Table 1 instead report 13.8% to 8.5%.; effect.absolute (receipt 9): contradicted, The Results support the stated biopsy percentages, but the abstract and Table 1 give conflicting values of 13.8% and 8.5%.; effect.absolute (receipt 10): contradicted, The table supports biopsy counts of 242 and 81 but gives percentages of 13.8% and 8.5%, rather than 16.2% and 9.7%.."
+  }
+}

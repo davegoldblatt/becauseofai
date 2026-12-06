@@ -86,47 +86,47 @@ receipts:
     locator: Section 3.1 Setting
     source: 0
   - field: headline
-    quote: "Students assigned to AI answered 40.2 percent"
-    locator: "Section 5.5"
+    quote: Students assigned to AI answered 40.2 percent
+    locator: Section 5.5
     source: 0
   - field: headline
-    quote: "Among mastery students, CAL-only students answered 37.0 percent of the practiced"
-    locator: "Section 5.5"
+    quote: Among mastery students, CAL-only students answered 37.0 percent of the practiced
+    locator: Section 5.5
     source: 0
   - field: impact_number
-    quote: "Students assigned to AI answered 40.2 percent"
-    locator: "Section 5.5"
+    quote: Students assigned to AI answered 40.2 percent
+    locator: Section 5.5
     source: 0
   - field: impact_number
-    quote: "Among mastery students, CAL-only students answered 37.0 percent of the practiced"
-    locator: "Section 5.5"
+    quote: Among mastery students, CAL-only students answered 37.0 percent of the practiced
+    locator: Section 5.5
     source: 0
   - field: effect.absolute
-    quote: "All mastery students 0.370 0.402 0.032* 0.017 0.065 3,209"
-    locator: "Table A2, Panel A"
+    quote: All mastery students 0.370 0.402 0.032* 0.017 0.065 3,209
+    locator: Table A2, Panel A
     source: 0
   - field: effect.absolute
-    quote: "correctly, a difference of 3.1 percentage points."
-    locator: "Section 5.5"
+    quote: correctly, a difference of 3.1 percentage points.
+    locator: Section 5.5
     source: 0
 drafted:
   vendor: anthropic
   model: claude-opus-5-5
-  date: 2026-11-22
-  content: 742f968f5a59dfd607df3b3383b1332fbeb810218194111881a278fa264b3153
+  date: 2026-12-06
+  content: 4b6f35848f3ce415da9e001782f9acc38c33d5fad8d0db49142c9dca0566426b
 verification:
   drafter:
     vendor: anthropic
     model: claude-opus-5-5
-    date: 2026-11-22
+    date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-11-22
+    date: 2026-12-06
     verdict: fail
-  record: numi-ai-math-tutoring-hamilton-county/2026-11-22.json
+  record: numi-ai-math-tutoring-hamilton-county/2026-12-06.json
 held:
-  reason: ungrounded
-  since: 2026-11-13
-  detail: "impact_number (receipt 1): contradicted, Tables report 3.2 percentage points, but Section 5.5 twice gives 3.1 percentage points for the same effect.; effect.absolute (receipt 4): contradicted, Tables report 3.2 percentage points, but Section 5.5 gives 3.1 percentage points for the same delayed-test effect.; headline (receipt 9): contradicted, Table A3 reports 3.2 percentage points, but Section 5.5 gives 3.1 percentage points for the same effect.."
-  record: numi-ai-math-tutoring-hamilton-county/2026-11-22.json
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter A, verifier could not grade."
+  record: numi-ai-math-tutoring-hamilton-county/2026-12-06.json

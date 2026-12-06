@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "b51817127d1e848f7a4b5b7b65dabfd1b3bc9f12804eefbb165ab8c9d7e54c61",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://statetechmagazine.com/article/2026/03/richmond-reclaims-precious-seconds-911-calls-amazon-connect",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-06T21:35:07.705Z",
+      "final_url": "https://statetechmagazine.com/article/2026/03/richmond-reclaims-precious-seconds-911-calls-amazon-connect",
+      "sha256": "e8a3d313f6787c5461fc943bc3b5502b070f55cc3137c8a194d756366c42f359",
+      "chars": 6800,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "dispatchers answered 92.9% of 911 calls in under 15 seconds, compared with 84.9% in the same month of the previous year",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "in"
+      },
+      "attribution_rationale": "The comparison is January 2026 versus January 2025 after deployment of the AI contact-center system with routing changes and safeguards, without isolating AI from the package.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the article body dates the measured outcome to January 2026 and the comparison to January 2025."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The figures are city-reported, and the article identifies CDW Government as the deployment partner and CDW LLC as its copyright holder."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The article supports the city's reported improvement from 84.9% to 92.9% of 911 calls answered within 15 seconds in January 2026 versus January 2025. It provides no independent verification or comparison isolating AI's contribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13581,
+      "output": 589,
+      "total": 14170,
+      "cached": 0,
+      "reasoning": 113
+    },
+    "duration_ms": 14613
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier in.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "in"
+      }
+    ]
+  }
+}

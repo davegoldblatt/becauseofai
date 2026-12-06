@@ -77,20 +77,31 @@ receipts:
     locator: Abstract, Findings
     source: 0
   - field: headline
-    quote: "4·8 (95% CI 1·0 to 13·9) per 1000 women in the supplemental MRI group and 26·1 (15·3 to 41·4)"
-    locator: "Abstract, Findings"
+    quote: 4·8 (95% CI 1·0 to 13·9) per 1000 women in the supplemental MRI group and 26·1 (15·3 to 41·4)
+    locator: Abstract, Findings
     source: 0
   - field: impact
-    quote: "yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women"
-    locator: "Abstract, Findings"
+    quote: yielding an absolute risk difference of -21·3 (-34·9 to -7·7; p=0·0021) per 1000 women
+    locator: Abstract, Findings
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-02
-  content: 8986d30ddd46afc7b4eb2923d274016512ac7ce5c34cfdb292796cf1ceb49a27
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: 3c65d921f106f1b2a962c9481046668bb9d9769f33e3252326a3103c072692ad
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska/2026-12-06.json
 held:
-  reason: ungrounded
-  since: 2026-12-02
-  detail: No receipt for headline, impact.
-  record: screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska/2026-12-02.json
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter A, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai."
+  record: screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska/2026-12-06.json

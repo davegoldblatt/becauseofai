@@ -83,27 +83,27 @@ receipts:
     locator: Section "Our hyper-accurate flood model told us when to trigger payments"
     source: 0
   - field: effect.absolute
-    quote: "another 1,400 people received cash on October 24 — bringing the total number of individuals paid to over 4,600."
-    locator: "Section on paused payments in two wards"
+    quote: another 1,400 people received cash on October 24 — bringing the total number of individuals paid to over 4,600.
+    locator: Section on paused payments in two wards
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-04
-  content: 48c86716bdfdb356589881196f9700f80fd52bc3c04059fdcaf493e083ef4de0
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: 6c9736386a6dc0e888b48348ce4fd1bf2856b1b91b8a2efde506b65c70500430
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-04
+    model: claude-opus-5-5
+    date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-04
+    date: 2026-12-06
     verdict: fail
-  record: givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak/2026-12-04.json
+  record: givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak/2026-12-06.json
 held:
   reason: ungrounded
   since: 2026-12-04
-  detail: "headline (receipt 1): contradicted, The body supports 3,250 early recipients, but the summary inconsistently says over 4,600 individuals received payments before the flood peak.; impact (receipt 2): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak.; impact_number (receipt 3): contradicted, The body supports 3,250 early recipients, but the summary inconsistently gives over 4,600 before the peak.; effect.absolute (receipt 4): contradicted, The body supports the stated count and dates, but the summary inconsistently gives over 4,600 recipients before the peak.."
-  record: givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak/2026-12-04.json
+  detail: "effect.absolute (receipt 7): unsupported, This quote describes later payments to 1,400 people and establishes none of the numbers in the field.."
+  record: givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak/2026-12-06.json

@@ -84,20 +84,29 @@ receipts:
     locator: statusModule, primaryCompletionDateStruct
     source: 0
   - field: headline
-    quote: "Number of Participants With Biochemically Verified 7-Day Point Prevalence Tobacco Abstinence at 6 Months"
-    locator: "resultsSection, outcomeMeasures, primary outcome title"
+    quote: Number of Participants With Biochemically Verified 7-Day Point Prevalence Tobacco Abstinence at 6 Months
+    locator: resultsSection, outcomeMeasures, primary outcome title
     source: 0
   - field: impact
-    quote: "\"count\": 757,"
-    locator: "designModule, enrollmentInfo"
+    quote: '"count": 757,'
+    locator: designModule, enrollmentInfo
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-11-23
-  content: 955c01ac7dbc4c1d5dcaa25da36d2f2aabc2eba1555279f77cd522f7238829ab
-held:
-  reason: ungrounded
-  since: 2026-11-23
-  detail: No receipt for impact.
-  record: adapt2quit-ml-text-messages-disadvantaged-smokers-rct-null/2026-11-23.json
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: 70b09537be2a355836c0dadfc8fb32db46c59fba7d130062fe1634b65b74f00c
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: pass
+  record: adapt2quit-ml-text-messages-disadvantaged-smokers-rct-null/2026-12-06.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."

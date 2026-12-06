@@ -71,47 +71,47 @@ receipts:
     locator: Methods
     source: 0
   - field: headline
-    quote: "The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%"
-    locator: "Results, biopsy"
+    quote: The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%
+    locator: Results, biopsy
     source: 0
   - field: impact
-    quote: "The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%"
-    locator: "Results, biopsy"
+    quote: The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%
+    locator: Results, biopsy
     source: 0
   - field: impact_number
-    quote: "The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%"
-    locator: "Results, biopsy"
+    quote: The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%
+    locator: Results, biopsy
     source: 0
   - field: effect.absolute
-    quote: "The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%"
-    locator: "Results, biopsy"
+    quote: The proportion of examinations in which a biopsy was performed decreased significantly after AI deployment from 16.2% to 9.7%
+    locator: Results, biopsy
     source: 0
   - field: effect.absolute
-    quote: "Biopsy performed ( n , %)\t242 (13.8)\t81 (8.5)"
-    locator: "Table, biopsy performed (counts)"
+    quote: Biopsy performed ( n , %)	242 (13.8)	81 (8.5)
+    locator: Table, biopsy performed (counts)
     source: 0
   - field: effect.absolute
-    quote: "whereas MDR remained unchanged (1.5% vs. 1.0%, p =0.32)"
-    locator: "Results, biopsy"
+    quote: whereas MDR remained unchanged (1.5% vs. 1.0%, p =0.32)
+    locator: Results, biopsy
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-05
-  content: 854a9ffe004fd6d0e53182d1a3c6fcf99ec4d2aabb70c296175ff935963cfe39
+  model: claude-opus-5-5
+  date: 2026-12-06
+  content: 18a916f0999cd99e3bd4b7bd8942b4b755c7f187350c92c0b3c13f5983fe412b
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-05
+    model: claude-opus-5-5
+    date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-05
+    date: 2026-12-06
     verdict: fail
-  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-05.json
+  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-06.json
 held:
   reason: ungrounded
   since: 2026-12-05
-  detail: "headline (receipt 1): contradicted, Although the small-lesion numbers match, Results gives biopsy rates of 16.2% to 9.7%, conflicting with the headline's 13.8% to 8.5%.; impact (receipt 3): contradicted, The abstract and table support 13.8% to 8.5%, but Results reports 16.2% to 9.7%.; impact_number (receipt 4): contradicted, The abstract and table support 13.8% to 8.5%, but Results reports 16.2% to 9.7%.; effect.absolute (receipt 6): contradicted, Results reports biopsy rates of 16.2% to 9.7%, conflicting with 13.8% to 8.5%; the malignancy figures match.."
-  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-05.json
+  detail: "headline (receipt 1): contradicted, The abstract and Table 1 give biopsy rates of 13.8% and 8.5%, conflicting with the headline's 16.2% and 9.7%, although the Results support those values.; impact (receipt 7): contradicted, The Results support 16.2% to 9.7%, but the abstract and Table 1 instead report 13.8% to 8.5%.; impact_number (receipt 8): contradicted, The Results support 16.2% to 9.7%, but the abstract and Table 1 instead report 13.8% to 8.5%.; effect.absolute (receipt 9): contradicted, The Results support the stated biopsy percentages, but the abstract and Table 1 give conflicting values of 13.8% and 8.5%.; effect.absolute (receipt 10): contradicted, The table supports biopsy counts of 242 and 81 but gives percentages of 13.8% and 8.5%, rather than 16.2% and 9.7%.."
+  record: mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-06.json

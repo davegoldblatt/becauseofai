@@ -76,31 +76,27 @@ receipts:
     locator: Status module, primaryCompletionDateStruct
     source: 0
   - field: reach
-    quote: "\"numSubjects\": \"41\""
-    locator: "resultsSection, participantFlowModule, Overall Study, STARTED, FG002 (Personalized)"
+    quote: '"numSubjects": "41"'
+    locator: resultsSection, participantFlowModule, Overall Study, STARTED, FG002 (Personalized)
     source: 0
   - field: reach
-    quote: "and 36 (of 38) in the Personalized arm were analyzed."
-    locator: "Outcome measure 1 (primary, Month 3), populationDescription"
+    quote: and 36 (of 38) in the Personalized arm were analyzed.
+    locator: Outcome measure 1 (primary, Month 3), populationDescription
     source: 0
 drafted:
   vendor: anthropic
   model: claude-opus-5-5
-  date: 2026-11-29
-  content: 5fa9f988e012c620100e5649df173fbb6c4dff4d7ef44b3081126b67d1e0fda7
+  date: 2026-12-06
+  content: c56790e058d6789f05cd530deb249b0d991ace693f5b11cb252f4ebba2e33645
 verification:
   drafter:
     vendor: anthropic
     model: claude-opus-5-5
-    date: 2026-11-29
+    date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-11-29
-    verdict: fail
-  record: nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-11-29.json
-held:
-  reason: ungrounded
-  since: 2026-11-28
-  detail: "reach (receipt 5): contradicted, Participant flow and baseline data report 41 personalized-arm participants; 38 completed, rather than 38 randomized.."
-  record: nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-11-29.json
+    date: 2026-12-06
+    verdict: pass
+  record: nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-12-06.json
+  confidence: strict

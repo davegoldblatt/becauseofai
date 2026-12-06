@@ -79,31 +79,31 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "The study included 29 female oncology patients"
-    locator: "Results, baseline characteristics"
+    quote: The study included 29 female oncology patients
+    locator: Results, baseline characteristics
     source: 0
   - field: reach
-    quote: "The study included 29 female oncology patients"
-    locator: "Results, baseline characteristics"
+    quote: The study included 29 female oncology patients
+    locator: Results, baseline characteristics
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
+  model: claude-opus-5-5
   date: 2026-12-06
-  content: 1dc429a39d5ef40f6f02fbf2f6e390da08292240f7fe40775cb1fc1972343fd9
+  content: 6c0509b2d9704959f71e8575d34b8e9eebdd200194c33a9c3a22dbdbad3ca9d5
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
+    model: claude-opus-5-5
     date: 2026-12-06
   verifier:
     vendor: openai
     model: gpt-6.1-sol
     date: 2026-12-06
     verdict: fail
-  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06.json
+  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06-2.json
 held:
-  reason: ungrounded
+  reason: grade-split
   since: 2026-12-06
-  detail: "headline (receipt 1): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the headline's minimum of three months.; reach (receipt 7): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the claimed minimum of three months.."
-  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06.json
+  detail: "evidence: drafter D, verifier could not grade."
+  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06-2.json

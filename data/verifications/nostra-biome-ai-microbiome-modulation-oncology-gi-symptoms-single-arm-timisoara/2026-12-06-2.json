@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "6c0509b2d9704959f71e8575d34b8e9eebdd200194c33a9c3a22dbdbad3ca9d5",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3390/cancers18091453",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-06T21:34:09.842Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13162745/fullTextXML",
+      "sha256": "04cdcf47bf1dd134fa67115b9752fbb55a94aa52d2e39e735593870a22516b54",
+      "chars": 68008,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "a marked increase in energy levels (4.00 ± 1.04 to 7.24 ± 1.12; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The study included 29 female oncology patients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The study included 29 female oncology patients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "Baseline versus three-month outcomes compare an individualized package of AI-generated dietary, supplement and lifestyle recommendations without isolating AI's contribution.",
+      "achieved_dates": {
+        "from": "not-found",
+        "conflicting": false,
+        "note": "Only relative baseline and Month 3 assessments are given; the February 2025 ethics approval does not establish intervention dates."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The paper and entry disclose that author Radu-Dumitru Dragomir co-founded Nostra:Biome, which developed the technology."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Calendar dates of benefit cannot be established from the text."
+      },
+      "summary": "The paper supports the reported before-and-after stool frequency and energy measurements in 29 women receiving the AI-guided intervention package. It does not establish causality or calendar dates, and this small uncontrolled prospective study does not fit the supplied evidence-grade definitions."
+    },
+    "error": null,
+    "tokens": {
+      "input": 25129,
+      "output": 753,
+      "total": 25882,
+      "cached": 8448,
+      "reasoning": 278
+    },
+    "duration_ms": 20456
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": null
+      }
+    ]
+  }
+}
