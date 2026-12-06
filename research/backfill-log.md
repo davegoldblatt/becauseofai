@@ -1073,3 +1073,19 @@ Rejected:
 - Glendale Elementary Khanmigo: board summaries give no tutoring-specific figure.
 - Duolingo, Speak, Squirrel AI, El Salvador, Estonia, Korea, Italy trial: vendor claims, a social post, or no outcome numbers.
 - Short of the floor: about 13 searches and 8 pages read; ended with three entries.
+
+## 2026-12-06, slice 63: announcements: water, power, and buildings, 2026-02-11 to 2026-05-13
+
+Drafted (4, all speculative; organisations' or vendors' own pages):
+- entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented: 536 unplanned outages prevented, 48,000+ minutes avoided in one year (Entergy blog, Jul 2024; year not named).
+- ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent: chillers 19.1% less energy in first months (NTT DATA blog; no dates, baseline not described).
+- polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent: 18.4% average saving vs rule-based control, six-week test (PolyU release; paper itself not readable).
+- va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent: non-revenue water 10% to 8% (Siemens case study, 2021; scope of the figure unclear).
+
+Looked at and rejected:
+- Thames Water Origin Orbit, R-Zero children's hospital, MIT building pilot, Veolia France aeration, FLUIX TenHats: already entries.
+- Veolia Institute PDF and National Grid/Emerald AI data-centre trial: HTTP 403, not read.
+- Dublin Aganova trunk-main leak detection (read): method description, no result number.
+- Greenville Water 71M gallons (sponsored page): HTTP 404. SES Water, Northumbrian Water: aims or trials, no result.
+- Searches with no usable result: grid congestion and curtailment (simulations or unsourced), CenterPoint, National Grid/AiDash and Rhizome vendor claims (not read), pipe-break prediction (no outcome data), Penn State data-centre cooling (simulation).
+- About 9 searches and 11 pages read; well short of the floor, as the sector is mostly already covered.
