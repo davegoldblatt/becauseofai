@@ -1,0 +1,94 @@
+id: polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent
+section: because
+rank: 218
+headline: >-
+  Because of AI chiller control, a Hong Kong government office tower saved 18.4%
+  of cooling energy against rule-based controls in a six-week on-site test.
+impact: "18.4% average cooling energy saving"
+impact_number: "18.4%"
+impact_label: "average energy saving from AI chiller-plant control in a Hong Kong office tower"
+summary: >-
+  A PolyU team deployed an AI control strategy, using day-ahead and hour-ahead
+  cooling-load predictions, on the chiller plant of a high-rise government office
+  building in Hong Kong through a cloud link to its existing building management
+  system. In a six-week on-site test it averaged 18.4% energy saving against
+  conventional rule-based controls.
+caveat: >-
+  The university's own news release about its own research. Daily savings ranged
+  from 1.1% to nearly 40%, the test covered only a transition season and early
+  summer, and no calendar dates are given.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Chiller energy under the AI strategy against conventional rule-based controls in the same building during a six-week on-site test"
+effect:
+  relative: "18.4% average energy saving against rule-based controls"
+  absolute: null
+reach: "A high-rise government office building in Hong Kong"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-07-15
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "EurekAlert / PolyU news release: Revolutionising building cooling: PolyU's award-winning AI delivers major energy savings"
+    url: https://www.eurekalert.org/news-releases/1136785
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the Hong Kong Polytechnic University's own news release about its
+  own professor's system; the project was supported by Hong Kong's Electrical and
+  Mechanical Services Department. The underlying paper (Energy and Buildings,
+  doi 10.1016/j.enbuild.2025.115352) could not be read by the reader.
+what_would_change: "The paper's measured test-period data with weather and load matched between AI and rule-based days, read in full."
+notes: >-
+  verify: the release gives "a six-week on-site test during the transition season
+  and early summer" but no calendar dates, so dates and the window grade are left
+  empty. The published date is taken from the original PolyU URL (2026-07-15).
+  The benefit is building energy, not individual people.
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: Bundled because the 18.4% compares AI days with rule-based control in one building over six weeks, with weather and load not shown to be matched.
+receipts:
+  - field: headline
+    quote: Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls
+    locator: Body, paragraph beginning "The performance of the AI-enabled control strategy"
+    source: 0
+  - field: impact
+    quote: Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls
+    locator: Body, paragraph beginning "The performance of the AI-enabled control strategy"
+    source: 0
+  - field: impact_number
+    quote: Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls
+    locator: Body, paragraph beginning "The performance of the AI-enabled control strategy"
+    source: 0
+  - field: effect.relative
+    quote: Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls
+    locator: Body, paragraph beginning "The performance of the AI-enabled control strategy"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: d4b89011b0cc1c752360585c15027582e44f7b0eb367338be9f078c03a88670c
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: pass
+  record: polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent/2026-12-06.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the six-week deployment has no identifiable calendar dates or year.).
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."

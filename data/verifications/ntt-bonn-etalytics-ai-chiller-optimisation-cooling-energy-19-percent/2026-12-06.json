@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "bef7a50da99ab7fb1fb97b285c171c7bf815b910b549a723c1b15ec465a4148a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.nttdata.com/en-gb/insights/blog/ai-in-action-saving-energy-cutting-costs-and-keeping-data-centers-cool",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-06T22:32:49.624Z",
+      "final_url": "https://www.nttdata.com/en-gb/insights/blog/ai-in-action-saving-energy-cutting-costs-and-keeping-data-centers-cool",
+      "sha256": "f44e2f03b196b01abe7e7cd5935fab16d5d9cd0c301066e623a96c524a2ac937",
+      "chars": 6114,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for reach."
+  }
+}

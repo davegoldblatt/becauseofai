@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "d4b89011b0cc1c752360585c15027582e44f7b0eb367338be9f078c03a88670c",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.eurekalert.org/news-releases/1136785",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-06T22:32:50.415Z",
+      "final_url": "https://www.eurekalert.org/news-releases/1136785",
+      "sha256": "dc009fee6feef860d275074180ebe9122ad58bf95a3c1d4d75e6fd2561983a5b",
+      "chars": 7828,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Achieving an average energy saving of 18.4%, the system outperformed conventional rule-based controls",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The reported comparison is AI control versus conventional rule-based control in the same existing cooling plant, with no separate substantive intervention described.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source gives a six-week duration and seasons but no calendar year or dates for the test."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "PolyU reports results for its own researchers' system, with EMSD support; the entry discloses both."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the six-week deployment has no identifiable calendar dates or year."
+      },
+      "summary": "The complete university press release reports 18.4% average energy savings against rule-based controls during an actual office-building deployment. It does not establish when the test occurred or provide sufficient comparison methods for stronger evidence grading."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13454,
+      "output": 580,
+      "total": 14034,
+      "cached": 8448,
+      "reasoning": 133
+    },
+    "duration_ms": 14212
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The complete university press release reports 18.4% average energy savings against rule-based controls during an actual office-building deployment. It does not establish when the test occurred or provide sufficient comparison methods for stronger evidence grading.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a press release, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because the six-week deployment has no identifiable calendar dates or year.).",
+      "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "isolated"
+      }
+    ]
+  }
+}

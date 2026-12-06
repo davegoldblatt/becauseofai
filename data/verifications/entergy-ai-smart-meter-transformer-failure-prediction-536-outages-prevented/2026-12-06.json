@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "995b9cbe1bf2bf08d080c9d16c133a628df786150145a6fd5d756bc1ba8db7df",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.entergy.com/blog/we-re-taking-steps-advance-reliability-across-our-region",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-06T22:32:33.815Z",
+      "final_url": "https://www.entergy.com/blog/we-re-taking-steps-advance-reliability-across-our-region",
+      "sha256": "c7fc532e10480b093e6c587ebc49a9cfa13ff771693d5e2b2edb75cd2394294d",
+      "chars": 4473,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "No comparison is reported; the claimed results concern AI combined with smart-meter infrastructure and proactive maintenance, so its contribution is bundled.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source describes an unnamed year preceding its July 2024 publication, without calendar boundaries."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Entergy reports results from its own operational programme, and the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No control, prior-period baseline, or other benchmark is given, and the reported year has no calendar dates."
+      },
+      "summary": "Entergy reports 536 unplanned outages prevented and over 48,000 outage minutes avoided through its AI-enabled maintenance programme. The source supplies neither a comparison nor calendar dates for the reported year."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12813,
+      "output": 612,
+      "total": 13425,
+      "cached": 0,
+      "reasoning": 167
+    },
+    "duration_ms": 15319
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

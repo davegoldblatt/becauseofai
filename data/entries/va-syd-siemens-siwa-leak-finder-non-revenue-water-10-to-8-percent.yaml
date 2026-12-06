@@ -1,0 +1,91 @@
+id: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent
+section: because
+rank: 219
+headline: >-
+  Because of AI leak detection, Swedish utility VA SYD brought non-revenue water
+  down from 10% to 8%, Siemens reports.
+impact: "Non-revenue water 10% to 8%"
+impact_number: "10% → 8%"
+impact_label: "non-revenue water at a Swedish utility after AI leak detection"
+summary: >-
+  VA SYD, which supplies more than 546,000 customers around Malmö and Lund, ran
+  Siemens' AI-based SIWA Leak Finder on its flow and pressure data. The case
+  study says non-revenue water in its drinking-water network fell from 10% to
+  8%, and that the system detected leaks as small as 0.5 litres per second.
+caveat: >-
+  A vendor case study first published in 2021. The proof of concept covered a
+  small section of the network, the source does not say which area the 10% to 8%
+  refers to, and its own summary says "under 8%".
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Non-revenue water before the AI leak detection against after, per the utility (previous solution could not detect small leaks)"
+effect:
+  relative: "Non-revenue water down from 10% to 8%"
+  absolute: null
+reach: "Drinking-water customers of VA SYD around Malmö and Lund, Sweden"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2021-05
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "Siemens: A case for AI: Water pipeline leaks (VA SYD case study)"
+    url: https://www.siemens.com/en-gb/company/insights/va-syd-water-artificial-intelligence/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Siemens' own case study of its own product, SIWA Leak Finder,
+  with quotes from the customer's engineers. Nothing was audited by anyone else.
+what_would_change: "VA SYD's published annual non-revenue-water figures by year and area, with the dates the system went live."
+notes: >-
+  verify: the page is dated "May 2021; updated February 2024" and gives no dates
+  for the benefit, so dates and the window grade are left empty. The page's
+  summary says "under 8%" while the body says 8%. The body does not say whether
+  10% to 8% is the proof-of-concept section or the whole network.
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: Bundled because the before-and-after non-revenue-water figures are the utility's own, with no control and other leakage work not ruled out.
+receipts:
+  - field: headline
+    quote: Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.
+    locator: Body, section "Simulation approach for improved data"
+    source: 0
+  - field: impact
+    quote: Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.
+    locator: Body, section "Simulation approach for improved data"
+    source: 0
+  - field: impact_number
+    quote: Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.
+    locator: Body, section "Simulation approach for improved data"
+    source: 0
+  - field: effect.relative
+    quote: Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.
+    locator: Body, section "Simulation approach for improved data"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 7983e7d4c7efcf3030ba816dae8d23886ea1412c1167af262db94f9e279093f3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json
+held:
+  reason: ungrounded
+  since: 2026-12-06
+  detail: "headline (receipt 1): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact (receipt 2): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact_number (receipt 3): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; effect.relative (receipt 4): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.."
+  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json

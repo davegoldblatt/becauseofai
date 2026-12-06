@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "7983e7d4c7efcf3030ba816dae8d23886ea1412c1167af262db94f9e279093f3",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.siemens.com/en-gb/company/insights/va-syd-water-artificial-intelligence/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-06T22:33:05.321Z",
+      "final_url": "https://www.siemens.com/en-gb/company/insights/va-syd-water-artificial-intelligence/",
+      "sha256": "2b79650d29fa9b4664940ced982dc7498af49a1f00d96f23e8d4ebe7f60e3ac8",
+      "chars": 6432,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "The body reports 8%, but the source's opening summary gives a different endpoint, under 8%."
+        },
+        {
+          "field": "impact",
+          "status": "contradicted",
+          "note": "The body reports 8%, but the source's opening summary gives a different endpoint, under 8%."
+        },
+        {
+          "field": "impact_number",
+          "status": "contradicted",
+          "note": "The body reports 8%, but the source's opening summary gives a different endpoint, under 8%."
+        },
+        {
+          "field": "effect.relative",
+          "status": "contradicted",
+          "note": "The body reports 8%, but the source's opening summary gives a different endpoint, under 8%."
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The reported before-and-after comparison covers AI leak detection together with refined hydraulic models and integrated metering data, without separately measuring the AI contribution.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; May 2021 and February 2024 identify publication and update dates, not when the reduction occurred."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Siemens reports benefits from its own SIWA Leak Finder product, and the entry discloses this vendor conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The source reports an operational reduction against a prior 10% level, but gives no achievement dates."
+      },
+      "summary": "The vendor case study reports reduced non-revenue water following a package incorporating AI leak detection, with no independent comparison. It inconsistently states the endpoint as 8% and under 8%, and does not establish when the reduction occurred."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13329,
+      "output": 797,
+      "total": 14126,
+      "cached": 8448,
+      "reasoning": 240
+    },
+    "duration_ms": 18779
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact (receipt 2): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact_number (receipt 3): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; effect.relative (receipt 4): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.."
+  }
+}

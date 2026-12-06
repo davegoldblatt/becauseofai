@@ -1,0 +1,90 @@
+id: entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented
+section: because
+rank: 216
+headline: >-
+  Because of AI on smart-meter data, Entergy says it prevented 536 unplanned
+  outages and avoided over 48,000 outage minutes in one year.
+impact: "536 unplanned outages prevented, 48,000+ outage minutes avoided"
+impact_number: "536"
+impact_label: "unplanned power outages prevented in a year by AI transformer-failure prediction"
+summary: >-
+  Entergy applies AI to smart-meter data to predict when distribution
+  transformers are likely to fail, so crews can do proactive maintenance. The
+  utility says that in one year this prevented 536 unplanned outages and avoided
+  over 48,000 outage minutes.
+caveat: >-
+  The utility's own blog post about its own system. It gives no baseline, no
+  control group and no calendar dates for the year, and does not say how an
+  outage "prevented" was counted.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: null
+effect:
+  relative: null
+  absolute: "Prevented 536 unplanned outages and avoided over 48,000 outage minutes in one year"
+reach: "Entergy electric customers served by the utility's smart-meter (AMI) network"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2024-07-16
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "Entergy: We're taking steps to advance reliability across our region (company blog)"
+    url: https://www.entergy.com/blog/we-re-taking-steps-advance-reliability-across-our-region
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Entergy's own blog post about its own AI programme; no vendor is
+  named and nothing was audited by anyone else.
+what_would_change: "A regulator filing or reliability report showing transformer-related outages and minutes with and without the AI list, for named years."
+notes: >-
+  verify: the post says "in just one year" without naming the year; dates and the
+  window grade are left empty. The published date is the page's own timestamp
+  (2024-07-16).
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: Bundled because the figure is an internal count of outages said to be prevented, with no comparison group or baseline year stated.
+receipts:
+  - field: headline
+    quote: In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.
+    locator: Body, paragraph beginning "Since deploying the AI application"
+    source: 0
+  - field: impact
+    quote: In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.
+    locator: Body, paragraph beginning "Since deploying the AI application"
+    source: 0
+  - field: impact_number
+    quote: In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.
+    locator: Body, paragraph beginning "Since deploying the AI application"
+    source: 0
+  - field: effect.absolute
+    quote: In just one year, this initiative has prevented 536 unplanned outages and avoided over 48,000 outage minutes.
+    locator: Body, paragraph beginning "Since deploying the AI application"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 995b9cbe1bf2bf08d080c9d16c133a628df786150145a6fd5d756bc1ba8db7df
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented/2026-12-06.json
+held:
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter D, verifier C; window: drafter no grade, verifier pre."
+  record: entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented/2026-12-06.json

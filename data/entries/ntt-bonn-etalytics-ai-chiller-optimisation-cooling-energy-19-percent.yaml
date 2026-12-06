@@ -1,0 +1,81 @@
+id: ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent
+section: because
+rank: 217
+headline: >-
+  Because of AI cooling optimisation, NTT says chillers at its Bonn data centre
+  used 19.1% less energy in the pilot's first months.
+impact: "19.1% less chiller energy"
+impact_number: "19.1%"
+impact_label: "less chiller energy at a data centre under AI cooling optimisation"
+summary: >-
+  NTT Global Data Centers ran etalytics' hybrid AI optimiser on the water-glycol
+  cooling circuit of its Rhine-Ruhr 1 data centre in Bonn, Germany. It reports
+  that within the ambient temperature range covered in the first few months its
+  chillers consumed 19.1% less energy.
+caveat: >-
+  The operator's own blog about its own pilot. The saving covers only the
+  ambient temperatures seen so far, the baseline is not described, and the
+  25% full-year figure is an expectation.
+domain: infrastructure
+ai_type: hybrid
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Chiller energy under AI-driven optimisation against the site's earlier static cooling controls (baseline method not described)"
+effect:
+  relative: "19.1% less chiller energy within the ambient temperature range covered"
+  absolute: null
+reach: "Rhine-Ruhr 1 data centre, Bonn, Germany, run by NTT Global Data Centers for a public-sector client"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "NTT DATA blog: AI in action, saving energy, cutting costs and keeping data centers cool"
+    url: https://www.nttdata.com/en-gb/insights/blog/ai-in-action-saving-energy-cutting-costs-and-keeping-data-centers-cool
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is NTT's own blog about its own data centre pilot and its software
+  partner etalytics; the rollout was requested and supported by a public-sector
+  client. No independent measurement.
+what_would_change: "Metered chiller energy for matched periods before and after, covering a full year, published by someone other than NTT or etalytics."
+notes: >-
+  verify: the page gives no publication date or pilot dates; the published month
+  (2025-11) is from search-result metadata, not the page text. Dates and the
+  window grade are left empty. The benefit is facility energy, not individual
+  people.
+history:
+  - date: 2026-12-06
+    note: "Added by the backfill run."
+rationale: Bundled because the saving compares AI-controlled chillers with earlier operation at one site, with ambient temperature and load not separated from the AI's effect.
+receipts:
+  - field: headline
+    quote: Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.
+    locator: Body, section "From one pilot project to data centers everywhere"
+    source: 0
+  - field: impact
+    quote: Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.
+    locator: Body, section "From one pilot project to data centers everywhere"
+    source: 0
+  - field: impact_number
+    quote: Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.
+    locator: Body, section "From one pilot project to data centers everywhere"
+    source: 0
+  - field: effect.relative
+    quote: Within the ambient temperature range covered during this time, our chillers have consumed 19.1% less energy.
+    locator: Body, section "From one pilot project to data centers everywhere"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: bef7a50da99ab7fb1fb97b285c171c7bf815b910b549a723c1b15ec465a4148a
+held:
+  reason: ungrounded
+  since: 2026-12-06
+  detail: No receipt for reach.
+  record: ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent/2026-12-06.json
