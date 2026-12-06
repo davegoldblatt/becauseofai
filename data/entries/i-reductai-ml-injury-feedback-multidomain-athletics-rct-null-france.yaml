@@ -1,0 +1,95 @@
+id: i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france
+section: not-because
+rank: 42
+headline: >-
+  A web app combining education, exercises, stress techniques and machine-learning injury-risk feedback did not reduce
+  injuries in French track-and-field athletes: 643 were randomized and the hazard ratio was 1.58 (95% CI 0.78 to 3.20).
+impact: "No difference in time to injury versus usual practice"
+impact_number: "1.58"
+impact_label: "hazard ratio for time to injury complaint, 95% CI 0.78 to 3.20, not significant"
+summary: >-
+  Licensed French athletics athletes were randomized to an unsupervised web app (videos, neuromuscular exercises,
+  stress techniques and a daily machine-learning injury-risk feedback) or to usual practice for a 20-week season.
+caveat: >-
+  The machine-learning feedback was one of four bundled components, so the trial cannot say what the model alone did;
+  adherence fell over the season, 243 of 643 provided enough data for the primary analysis, and the trial reached 82%
+  of its intended sample.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: bundled
+  window: pre
+comparison: "Unsupervised multidomain web-app intervention including machine-learning injury prognostic feedback vs usual athletics practice, two-arm randomized trial"
+effect:
+  relative: "Hazard ratio 1.58 (95% CI 0.78 to 3.20) for time to injury complaint leading to participation restriction"
+  absolute: "Mean 9.7 vs 13.6 new injury complaints per 1000 h of exposure (intervention vs control), a difference the trial could not distinguish from chance"
+reach: "643 licensed athletes aged 18 to 45 randomized; 243 analysed for the primary outcome"
+dates:
+  achieved_start: 2025-03-03
+  achieved_end: 2025-07-20
+  published: 2026-12-05
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "Effect of an Unsupervised Multidomain Intervention Integrating Education, Neuromuscular Exercises, Psychological Techniques, and Injury Prognostic Feedback Through Machine Learning, on Injury Risk Reduction in Athletics (Track-and-Field): Results of a Nation-Wide Randomised Controlled Trial (I-ReductAI), Sports Medicine - Open"
+    url: https://doi.org/10.1186/s40798-026-01146-2
+    doi: 10.1186/s40798-026-01146-2
+    type: primary
+conflicts: "None stated in the text read."
+what_would_change: "A trial with the intended sample and better adherence, or one that tests the machine-learning feedback on its own, showing fewer injuries than usual practice."
+notes: >-
+  verify: the paper concludes no evidence of superiority and says the point estimates favour the control group; check the direction of the hazard ratio against the paper's own definition.
+  verify: the injury-rate figures are descriptive means from the 14-week analysis period, not an adjusted comparison; the adjusted incidence RR was 1.31 (95% CI 0.63 to 2.71).
+  verify: registered as NCT06805162; injuries were self-reported daily.
+related: []
+history:
+  - date: 2026-12-06
+    note: Added by the daily scout.
+rationale: Athletes were randomized to the bundled web-app intervention or to usual practice, so the comparison tests the whole package, not the machine-learning feedback alone.
+receipts:
+  - field: headline
+    quote: Out of 643 allocated athletes, 243 providing injury data at baseline and at 6 weeks were analysed for the primary objective.
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: hazard ratio = 1.58 [95% confidence interval 0.78–3.20]
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: hazard ratio = 1.58 [95% confidence interval 0.78–3.20]
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: The mean incidence was 9.7 (95% CI 5.7–14.4) and 13.6 (95% CI 5.5–26) new ICPR per 1000 h
+    locator: Results, Injuries
+    source: 0
+  - field: reach
+    quote: we randomly allocated 643 athletes who fulfilled all inclusion criteria and accepted to participate in the study
+    locator: Results, Participants
+    source: 0
+  - field: dates.achieved_start
+    quote: During the 20-week follow-up (from 3/3/2025 to 20/7/2025)
+    locator: Methods, Data Collection
+    source: 0
+  - field: dates.achieved_end
+    quote: During the 20-week follow-up (from 3/3/2025 to 20/7/2025)
+    locator: Methods, Data Collection
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 61f8e567810757b94de816f9ca52b0f6a0b3402e82fa0208ba3a6e67180a0266
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: pass
+  record: i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france/2026-12-06.json
+  confidence: strict

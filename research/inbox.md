@@ -613,3 +613,20 @@ Sources that errored: OSF preprint servers (500) and several Crossref lookups (4
 - fortell-ai-hearing-aids: same stale window (achieved 2025-11).
 
 Sources that errored: 105 errors, mostly OSF preprint servers and Crossref lookups.
+
+## 2026-12-06
+
+94 candidates, 4 flagged randomized, 14 announcements. One entry drafted (I-ReductAI, a null result). Leads:
+
+- Scripps Green nurses' AI charting pilot, reported 31% time cut. [Hoodline](https://hoodline.com/2026/12/scripps-green-nurses-ai-charting-pilot-reports-31-time-cut/). Missing: Scripps' own announcement, the comparison, dates.
+- Cambridge AI tool and kidney cancer screening trial, reported 100% of cases identified. [Yahoo](https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html). Likely accuracy only; find the paper and check whether it reached people.
+- Deep learning lung auscultation for tuberculosis screening. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.02.26369522v1). Diagnostic accuracy; probably drop unless it changed care.
+- AI-augmented patient education at a community health fair, single-arm pilot. [Digital Health](https://doi.org/10.1177/20552076261513257). No comparison; check for a reach number.
+- Hong Kong LC-SHIELD AI-assisted CT screening: already logged; still needs the ESMO Asia abstract or a paper.
+
+### Alerts
+
+- columbia-star-birth: window is "in" but achieved date 2025-11 falls before the 12-month window starting 2025-12-06; re-grade or re-verify.
+- fortell-ai-hearing-aids: same stale window (achieved 2025-11).
+
+Sources that errored: 110 errors, mostly OSF preprint servers and Crossref lookups (429).
