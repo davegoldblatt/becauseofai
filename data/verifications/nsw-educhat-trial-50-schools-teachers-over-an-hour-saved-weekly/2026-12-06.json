@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "eb3153c75e49cb5a1ef204c22f6f7e616b1d8022345ca27c25fe15940b61c3e6",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.nsw.gov.au/media-releases/expansion-of-ai-education-tool-trial-delivers-more-time-for-teachers-our-classrooms",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-06T14:45:05.599Z",
+      "final_url": "https://www.nsw.gov.au/media-releases/expansion-of-ai-education-tool-trial-delivers-more-time-for-teachers-our-classrooms",
+      "sha256": "12f9b7b3ceb22ea6220dac66f843805d487ccab19d259b3f40c3fc8563a0a56d",
+      "chars": 4323,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Some teachers involved in the NSWEduChat trial have reported saving over an hour per week on producing various lesson resources.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "saving over an hour per week on producing various lesson resources",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Some teachers involved in the NSWEduChat trial have reported saving over an hour per week on producing various lesson resources.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "saving over an hour per week on producing various lesson resources",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The trial began in 16 schools at the start of 2024 and initially expanded to 50 schools in Term 2.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": "pre"
+      },
+      "attribution_rationale": "No explicit comparison design is described, so the text cannot establish whether the app's contribution was isolated or evaluated within a defined package.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the release places the trial and reported savings in 2024, before publication on 16 September."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The government announces results for an app developed and rolled out by its own Department of Education."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "No explicit baseline, control, or comparative measurement is reported; teachers' statements of time saved imply a comparison but do not establish how it was measured."
+      },
+      "summary": "The release supports self-reported savings exceeding one hour weekly for some teachers in a 50-school trial in 2024. It provides no explicit comparative measurement or design establishing causal attribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12846,
+      "output": 666,
+      "total": 13512,
+      "cached": 8448,
+      "reasoning": 192
+    },
+    "duration_ms": 16365
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

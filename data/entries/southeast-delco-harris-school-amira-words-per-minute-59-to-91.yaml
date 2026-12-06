@@ -1,0 +1,90 @@
+id: southeast-delco-harris-school-amira-words-per-minute-59-to-91
+section: because
+rank: 214
+headline: >-
+  A principal at Harris School in Southeast Delco, Pennsylvania, says students using
+  the Amira AI reading tutor went from 59 to 91 words per minute over the school year.
+impact: "Faster oral reading among early-grade students using an AI reading tutor (principal's account, one school)"
+impact_number: "59 → 91"
+impact_label: "average words per minute, start of year to now, at one school using Amira"
+summary: >-
+  CBS Philadelphia reports that Amira, an AI reading tutor, is used by first- to
+  third-graders in Southeast Delco School District for 15 to 20 minutes a day, and
+  that the principal says average reading rose from 59 to 91 words per minute.
+caveat: >-
+  A principal's figure relayed by a TV station: one school, no control group, no
+  stated measure or dates, and children also receive ordinary teaching.
+domain: education
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Average words per minute at the start of the school year versus later in the year, same school"
+effect:
+  relative: "Average reading speed rose from 59 to 91 words per minute"
+  absolute: "59 words per minute at the beginning of the school year; 91 words per minute now"
+reach: "Students in first, second and third grade in the Southeast Delco School District; Harris School students spend 15 to 20 minutes a day with Amira"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-06
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "CBS Philadelphia: AI tool helping this Delaware County school district boost early reading skills"
+    url: https://www.cbsnews.com/philadelphia/news/ai-early-reading-skills-southeast-delco-school-district/
+    type: primary
+    announcement: true
+conflicts: >-
+  The figure comes from the school's own principal about a tool the district
+  bought (Amira Learning), as reported by a TV station. No independent analysis.
+what_would_change: "A comparison with similar students not using the tool, or the district's own data report."
+notes: >-
+  verify: the report gives no publication date in the printed text; the published date is set to the date of this run and should be checked.
+  verify: no calendar dates for the period are given ("beginning of the school year" to "now"), so dates and window are left empty.
+history:
+  - date: 2026-12-06
+    note: Added by the backfill run.
+rationale: The only comparison is the same students' speed earlier and later in the year, so ordinary growth over a school year cannot be separated from the tool.
+receipts:
+  - field: headline
+    quote: students were reading an average of 59 words per minute at the beginning of the school year
+    locator: Article body, near the end
+    source: 0
+  - field: impact_number
+    quote: 59 words per minute at the beginning of the school year. That average has now increased to 91 words per minute
+    locator: Article body, near the end
+    source: 0
+  - field: effect.relative
+    quote: That average has now increased to 91 words per minute.
+    locator: Article body, near the end
+    source: 0
+  - field: effect.absolute
+    quote: students were reading an average of 59 words per minute at the beginning of the school year
+    locator: Article body, near the end
+    source: 0
+  - field: reach
+    quote: students spend 15 to 20 minutes a day with Amira
+    locator: Article body, paragraph 3
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: a5006ac0ade1d1afc9dea9d6b4a0e438fca74d3b32340a11e8910f9de86a4d24
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: pass
+  record: southeast-delco-harris-school-amira-words-per-minute-59-to-91/2026-12-06.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the reported gains are described only as beginning of the school year versus now, without an unambiguous measurement period.).

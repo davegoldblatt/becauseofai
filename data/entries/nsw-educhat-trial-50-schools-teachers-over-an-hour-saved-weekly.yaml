@@ -1,0 +1,92 @@
+id: nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly
+section: because
+rank: 215
+headline: >-
+  The NSW Department of Education says some teachers in a 50-school trial of its
+  NSWEduChat AI app reported saving over an hour per week producing lesson resources.
+impact: "Teacher time saved on lesson resources in a state AI-app trial (self-reported, some teachers)"
+impact_number: "1+ hour"
+impact_label: "saved per week by some teachers on lesson resources using NSWEduChat"
+summary: >-
+  A NSW Government media release says feedback from a trial of the department's
+  NSWEduChat generative AI app, begun in 16 schools and expanded to 50, showed time
+  saved, with some teachers reporting over an hour per week saved producing lesson
+  resources.
+caveat: >-
+  Self-reported by some teachers, no number of teachers given, no control group, no
+  audit; the release is the government's own announcement and gives no student
+  outcome.
+domain: education
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None stated; teachers' own report of time saved against their usual preparation"
+effect:
+  relative: "Some teachers involved in the NSWEduChat trial have reported saving over an hour per week on producing various lesson resources"
+  absolute: "Over an hour per week on producing various lesson resources, for some teachers"
+reach: "A trial in 50 schools, initially 16 schools at the start of 2024"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2024-09-16
+  added: 2026-12-06
+  updated: 2026-12-06
+sources:
+  - title: "NSW Government: Expansion of AI education tool trial delivers more time for teachers in our classrooms"
+    url: https://www.nsw.gov.au/media-releases/expansion-of-ai-education-tool-trial-delivers-more-time-for-teachers-our-classrooms
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the NSW Government's own announcement about a tool its Department of
+  Education built and is rolling out. No independent analysis.
+what_would_change: "A measured time-use comparison across teachers using and not using the app."
+notes: >-
+  verify: the release is dated 16 September 2024, outside the backfill window; the benefit was reported from the 2024 trial, but the release gives no calendar period for the time saved, so dates and window are left empty.
+history:
+  - date: 2026-12-06
+    note: Added by the backfill run.
+rationale: The source is an announcement of what some teachers said, with no comparison group, so the time saved cannot be separated from other changes.
+receipts:
+  - field: headline
+    quote: Some teachers involved in the NSWEduChat trial have reported saving over an hour per week on producing various lesson resources.
+    locator: Release body, list of trial feedback
+    source: 0
+  - field: impact_number
+    quote: saving over an hour per week on producing various lesson resources
+    locator: Release body, list of trial feedback
+    source: 0
+  - field: effect.relative
+    quote: Some teachers involved in the NSWEduChat trial have reported saving over an hour per week on producing various lesson resources.
+    locator: Release body, list of trial feedback
+    source: 0
+  - field: effect.absolute
+    quote: saving over an hour per week on producing various lesson resources
+    locator: Release body, list of trial feedback
+    source: 0
+  - field: reach
+    quote: The trial began in 16 schools at the start of 2024 and initially expanded to 50 schools in Term 2.
+    locator: Release body, paragraph 2
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: eb3153c75e49cb5a1ef204c22f6f7e616b1d8022345ca27c25fe15940b61c3e6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly/2026-12-06.json
+held:
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre."
+  record: nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly/2026-12-06.json

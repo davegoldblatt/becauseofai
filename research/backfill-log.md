@@ -1056,3 +1056,20 @@ Read and rejected:
 - NCT05173922 (registry, read): no AI in the record.
 - NHS Advice and Guidance LLM pilot (medRxiv, read): rater comparison of answers, no patients.
 - Remaining candidates (reviews, meta-analyses, model development, surveys) judged from titles. Ten candidates read of 60.
+
+## 2026-12-06, slice 61: announcements: schools and tutoring, 2026-02-11 to 2026-05-13
+
+Drafted (3):
+- louisiana-doe-amira-ai-reading-tutor-extra-growth-125000-students: WDSU on state data, 125,000 Amira users with 28% extra growth vs a typical year (speculative; no method, no dates).
+- southeast-delco-harris-school-amira-words-per-minute-59-to-91: CBS Philadelphia, principal says 59 to 91 words per minute at one school (speculative; no control, undated page, published date set to run date, flagged verify).
+- nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly: NSW Government release, some teachers saved over an hour a week (self-reported; release is from Sept 2024).
+
+Rejected:
+- Khanmigo two-year Tennessee trial (EdWorkingPaper 26-1551), Maryland AI tutor, Mitchell SD, North Dakota Amira, Eedi/Google: already entries.
+- Stanford EdWorkingPaper 26-1451: human support is the tested variable, null.
+- Broward Powered by AI August report (read): adoption and safety counts only, no outcome.
+- SFUSD Amira (SF Standard, read): usage and 47% to 49% state proficiency, not attributable; no outcome for the tool.
+- Iowa Amira (Axios) and PRWeb Louisiana release: HTTP 403, not read. BESE citizenportal page: 403.
+- Glendale Elementary Khanmigo: board summaries give no tutoring-specific figure.
+- Duolingo, Speak, Squirrel AI, El Salvador, Estonia, Korea, Italy trial: vendor claims, a social post, or no outcome numbers.
+- Short of the floor: about 13 searches and 8 pages read; ended with three entries.
