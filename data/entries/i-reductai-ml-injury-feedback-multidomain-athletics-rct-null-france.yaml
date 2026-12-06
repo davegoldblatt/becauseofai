@@ -76,3 +76,20 @@ receipts:
     quote: During the 20-week follow-up (from 3/3/2025 to 20/7/2025)
     locator: Methods, Data Collection
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 61f8e567810757b94de816f9ca52b0f6a0b3402e82fa0208ba3a6e67180a0266
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: pass
+  record: i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france/2026-12-06.json
+  confidence: strict
