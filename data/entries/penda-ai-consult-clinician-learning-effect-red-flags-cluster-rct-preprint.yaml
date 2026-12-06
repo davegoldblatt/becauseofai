@@ -57,18 +57,39 @@ history:
 rationale: Control clinicians in the same trial worked in the same clinics without the tool, so the comparison isolates AI Consult's effect on flag rates (isolated).
 receipts:
   - field: headline
-    quote: 'Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383'
+    quote: "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383"
     locator: Abstract
     source: 0
   - field: impact_number
-    quote: 'Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383'
+    quote: "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383"
     locator: Abstract
     source: 0
   - field: effect.relative
-    quote: 'Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383'
+    quote: "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383"
     locator: Abstract
     source: 0
   - field: effect.relative
-    quote: 'Intervention: 6.8% reduction, p = 0.005 vs. Control: 3% increase, p = 0.231'
+    quote: "Intervention: 6.8% reduction, p = 0.005 vs. Control: 3% increase, p = 0.231"
     locator: Abstract
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: e0e0b79915583501f1ea4950f05ff45c70745713e810408ea175029c07f51964
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint/2026-12-06.json
+held:
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter B, verifier could not grade."
+  record: penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint/2026-12-06.json

@@ -92,3 +92,24 @@ receipts:
     quote: data collection for main outcomes was finalized by June 20, 2025
     locator: Results 3.1
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: a453530a917c98137c2a6be21dd1a8d3e7dc65d100cb6227b8c2b05cce5f22ff
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea/2026-12-06.json
+held:
+  reason: fails-test
+  since: 2026-12-06
+  detail: "The source shows a conflict of interest the entry does not state: The acknowledgments identify vendor Mindhub as a funding-scheme partner providing administrative and initial data-categorization assistance; the entry omits this involvement."
+  record: ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea/2026-12-06.json

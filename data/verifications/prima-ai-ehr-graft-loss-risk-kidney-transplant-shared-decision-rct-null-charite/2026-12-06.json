@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "prima-ai-ehr-graft-loss-risk-kidney-transplant-shared-decision-rct-null-charite",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "3ab115a323bb100cf9b5c36c8170bc14cc72e73ff3ebceb3c2dc096dfd026a4e",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1038/s41746-026-02757-5",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-06T03:40:27.346Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13176338/fullTextXML",
+      "sha256": "05272bfeff7ac08e3ff4f036c3214210f2eb11f6204445ee4e60117554283f6a",
+      "chars": 45662,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In the single-center PRIMA-AI trial, 76 kidney transplant recipients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "intervention 14/36 [39%] vs control 16/40 [40%]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "intervention 14/36 [39%] vs control 16/40 [40%]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "intervention 14/36 [39%] vs control 16/40 [40%]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "intervention 14/36 [39%] vs control 16/40 [40%]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "In the single-center PRIMA-AI trial, 76 kidney transplant recipients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "76 patients were included and randomized between January 24, 2024, and September 18, 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized arms compared usual care plus access to the EHR-integrated AI risk estimate with usual care alone.",
+      "achieved_dates": {
+        "from": "results",
+        "conflicting": false,
+        "note": "Enrollment ran January 24–September 18, 2024, with 12-month follow-up, placing study outcomes before the window; AI access began at month 3."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "No vendor, equity, patent, or licence conflict is disclosed; authors declare no competing interests, and acknowledgements report federal research grants in addition to Projekt DEAL publication funding."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The preregistered randomized trial supports the reported null comparison: 14/36 (39%) versus 16/40 (40%) reporting treatment-option conversations. Outcomes predate the window, and low uptake and limited precision prevent concluding that AI prediction cannot help under other implementations."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22205,
+      "output": 614,
+      "total": 22819,
+      "cached": 0,
+      "reasoning": 82
+    },
+    "duration_ms": 14692
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

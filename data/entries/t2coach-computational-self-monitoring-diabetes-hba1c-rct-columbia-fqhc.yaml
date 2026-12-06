@@ -95,3 +95,13 @@ receipts:
     quote: '"date": "2025-03-30"'
     locator: Status module, completion date
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 05e1426c41a25d7bdbb88442e42fbae87e84ac6f601f2195683d6983cdd3b2dd
+held:
+  reason: ungrounded
+  since: 2026-12-06
+  detail: No receipt for impact.
+  record: t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc/2026-12-06.json

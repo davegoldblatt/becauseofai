@@ -83,3 +83,24 @@ receipts:
     quote: including 29 adult female oncology patients with persistent GI symptoms lasting ≥3 months
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 1dc429a39d5ef40f6f02fbf2f6e390da08292240f7fe40775cb1fc1972343fd9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06.json
+held:
+  reason: ungrounded
+  since: 2026-12-06
+  detail: "headline (receipt 1): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the headline's minimum of three months.; reach (receipt 7): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the claimed minimum of three months.."
+  record: nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06.json

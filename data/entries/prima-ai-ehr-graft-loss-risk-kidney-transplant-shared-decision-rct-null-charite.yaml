@@ -85,3 +85,24 @@ receipts:
     quote: 76 patients were included and randomized between January 24, 2024, and September 18, 2024
     locator: Results, first paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: 3ab115a323bb100cf9b5c36c8170bc14cc72e73ff3ebceb3c2dc096dfd026a4e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: prima-ai-ehr-graft-loss-risk-kidney-transplant-shared-decision-rct-null-charite/2026-12-06.json
+held:
+  reason: grade-split
+  since: 2026-12-06
+  detail: "window: drafter no grade, verifier pre."
+  record: prima-ai-ehr-graft-loss-risk-kidney-transplant-shared-decision-rct-null-charite/2026-12-06.json

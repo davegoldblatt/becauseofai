@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "e0e0b79915583501f1ea4950f05ff45c70745713e810408ea175029c07f51964",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.05.11.26352964v1",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-06T03:40:04.504Z",
+      "final_url": "https://www.medrxiv.org/content/10.64898/2026.05.11.26352964v1",
+      "sha256": "ccc469bb0bbd4431fbcc5b57b4a2fbc7da097c4f6706852a9ab89b80a3e98ad2",
+      "chars": 10358,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Intervention: 14% reduction, p = 0.032 vs. Control: 6% increase, p = 0.383",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Intervention: 6.8% reduction, p = 0.005 vs. Control: 3% increase, p = 0.231",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The cluster-randomised comparison contrasts clinicians with access to AI Consult against clinicians without access.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source says only 'over several months' and supplies a publication date."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The entry discloses the author's Penda Health stock options and OpenAI's in-kind development support."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The clinical deployment involved actual clinicians and patient encounters, but the study dates cannot be established. The exploratory randomised analysis lacks an established preregistered primary endpoint and does not fit the other evidence grades."
+      },
+      "summary": "The abstract supports the reported reductions and increases in AI-generated risk flags during actual clinical encounters. It does not establish achieved dates, a preregistered primary endpoint for this analysis, or improved patient outcomes."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14444,
+      "output": 567,
+      "total": 15011,
+      "cached": 0,
+      "reasoning": 111
+    },
+    "duration_ms": 14999
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

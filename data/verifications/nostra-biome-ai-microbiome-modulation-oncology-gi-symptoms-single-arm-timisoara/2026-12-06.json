@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "1dc429a39d5ef40f6f02fbf2f6e390da08292240f7fe40775cb1fc1972343fd9",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3390/cancers18091453",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-06T03:39:45.399Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13162745/fullTextXML",
+      "sha256": "04cdcf47bf1dd134fa67115b9752fbb55a94aa52d2e39e735593870a22516b54",
+      "chars": 68008,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "including 29 adult female oncology patients with persistent GI symptoms lasting ≥3 months",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "stool frequency significantly decreased (4.69 ± 2.41 to 2.07 ± 1.19 episodes/day; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "a marked increase in energy levels (4.00 ± 1.04 to 7.24 ± 1.12; p < 0.0001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "including 29 adult female oncology patients with persistent GI symptoms lasting ≥3 months",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-06",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "Table 1 reports symptom duration ranging from 0–18 months, conflicting with the headline's minimum of three months."
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "contradicted",
+          "note": "Table 1 reports symptom duration ranging from 0–18 months, conflicting with the claimed minimum of three months."
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "Baseline versus three-month outcomes compare an individualized package of AI-generated dietary, supplement, and lifestyle recommendations without isolating AI's contribution.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the paper gives a three-month intervention duration but no calendar dates for participation or outcomes, and ethics approval does not establish them."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The paper and entry disclose that Radu-Dumitru Dragomir co-founded Nostra:Biome, which developed the technology."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Calendar dates of benefit cannot be established; the small prospective uncontrolled cohort also falls outside the supplied evidence-grade definitions."
+      },
+      "summary": "The paper supports the reported stool-frequency and energy changes in 29 women receiving the bundled intervention, compared with baseline. It does not establish calendar dates or causal efficacy, and its symptom-duration range conflicts with its eligibility criterion."
+    },
+    "error": null,
+    "tokens": {
+      "input": 25123,
+      "output": 766,
+      "total": 25889,
+      "cached": 8448,
+      "reasoning": 184
+    },
+    "duration_ms": 18348
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the headline's minimum of three months.; reach (receipt 7): contradicted, Table 1 reports symptom duration ranging from 0–18 months, conflicting with the claimed minimum of three months.."
+  }
+}

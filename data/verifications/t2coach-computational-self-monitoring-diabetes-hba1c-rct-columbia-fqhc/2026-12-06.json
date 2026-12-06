@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
+  "date": "2026-12-06",
+  "as_of": "2026-12-06",
+  "entry_sha256": "05e1426c41a25d7bdbb88442e42fbae87e84ac6f601f2195683d6983cdd3b2dd",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-06"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://clinicaltrials.gov/study/NCT04226027",
+      "ok": true,
+      "method": "clinicaltrials",
+      "fetched_at": "2026-12-06T03:40:42.131Z",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT04226027?format=json",
+      "sha256": "1b769073133eeee75dc2107d1a5904d85c1803a88f692e86e960965c9015d026",
+      "chars": 39802,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "\"paramValue\": \"-0.61\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "\"count\": 300",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "\"paramValue\": \"-0.61\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "\"paramValue\": \"-0.61\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "\"pValue\": \"0.0085\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "\"paramValue\": \"-0.61\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "\"count\": 300",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "\"date\": \"2020-01-17\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "\"date\": \"2025-03-30\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for impact."
+  }
+}
