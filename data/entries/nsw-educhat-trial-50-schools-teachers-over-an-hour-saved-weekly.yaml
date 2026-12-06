@@ -69,3 +69,24 @@ receipts:
     quote: The trial began in 16 schools at the start of 2024 and initially expanded to 50 schools in Term 2.
     locator: Release body, paragraph 2
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: eb3153c75e49cb5a1ef204c22f6f7e616b1d8022345ca27c25fe15940b61c3e6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: fail
+  record: nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly/2026-12-06.json
+held:
+  reason: grade-split
+  since: 2026-12-06
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre."
+  record: nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly/2026-12-06.json

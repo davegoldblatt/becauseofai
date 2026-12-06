@@ -68,3 +68,23 @@ receipts:
     quote: students spend 15 to 20 minutes a day with Amira
     locator: Article body, paragraph 3
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-06
+  content: a5006ac0ade1d1afc9dea9d6b4a0e438fca74d3b32340a11e8910f9de86a4d24
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-06
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-06
+    verdict: pass
+  record: southeast-delco-harris-school-amira-words-per-minute-59-to-91/2026-12-06.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the reported gains are described only as beginning of the school year versus now, without an unambiguous measurement period.).
