@@ -1089,3 +1089,21 @@ Looked at and rejected:
 - Greenville Water 71M gallons (sponsored page): HTTP 404. SES Water, Northumbrian Water: aims or trials, no result.
 - Searches with no usable result: grid congestion and curtailment (simulations or unsourced), CenterPoint, National Grid/AiDash and Rhizome vendor claims (not read), pipe-break prediction (no outcome data), Penn State data-centre cooling (simulation).
 - About 9 searches and 11 pages read; well short of the floor, as the sector is mostly already covered.
+
+## 2026-12-07, slice 59: announcements: roads, vehicles, rail, and aviation, 2026-02-11 to 2026-05-13
+
+Drafted (5, all speculative; organisations' own pages or news reports of them):
+- lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line: 19 overhead line defects removed in 12 months (LNER newsroom, Apr 2026; no calendar dates).
+- city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs: 4,547 of 12,896 potholes repaired in six months found by AI (council release, Feb 2026).
+- aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026: zero collisions in 250,000 driverless miles (Carrier Management, Mar 2026; Aurora's own claim, no fault definition).
+- dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent: travel times 10-20% better (Gulf News quoting RTA, Sep 2025; no dates).
+- mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent: security waits down 15% (CO/AI summary of CIO, Jun 2025; secondary).
+
+Looked at and rejected:
+- Waymo, IIHS Waymo, Boston/Google Green Light, San Jose LYT, FAA SMART, Coach USA, Bellevue, West Allis: already entries.
+- ITA Airways SITA OptiFlight (read): fuel and CO2 "on track" projection, no people outcome.
+- Tesla FSD safety page, ITS DOT San Anselmo, Global Railway Review, PIB, Businesswire Aurora: HTTP 403, not read.
+- Aurora Q1 2026 release (read): no safety number. Indian Railways elephant AI (read): coverage km only, no outcome.
+- Transdev Voyago, Nashville signals: page text not usable or 404. Sussex and West Midlands AI cameras: offence counts, no benefit to people.
+- Baidu Apollo Go, Zoox, Pony.ai, WeRide, Network Rail trackside, airline predictive maintenance: no sourced result in the window.
+- About 17 searches and 16 pages read; short of the floor on searches.

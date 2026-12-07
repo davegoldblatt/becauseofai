@@ -1,0 +1,70 @@
+id: lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line
+section: because
+rank: 220
+headline: >-
+  Because of AI monitoring on LNER trains, Network Rail engineers removed 19 overhead line
+  defects that might otherwise have gone unseen on the East Coast Main Line, LNER says.
+impact: "19 overhead line defects removed"
+impact_number: "19"
+impact_label: "overhead line defects removed before they caused disruption, LNER says"
+summary: >-
+  LNER and Network Rail say that in the last 12 months an AI and machine-learning system
+  on LNER trains (PANDAS) drove the removal of 19 overhead line defects that may otherwise
+  have gone unseen. A second system (AIVR) flagged a track fault near Retford in January
+  2026 that was repaired overnight with zero delay minutes.
+caveat: >-
+  The operators' own account. The count of defects is reported, but the claim that they
+  would have caused at least four significant incidents is Network Rail engineers' belief,
+  not an observed outcome, and there is no comparison line.
+domain: transport
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "None shown"
+effect:
+  relative: null
+  absolute: "19 overhead line defects removed in 12 months that may otherwise have gone unseen"
+reach: "Passengers on LNER Azuma and InterCity 225 services on the East Coast Main Line"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-04-09
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "LNER newsroom: Keeping customers moving: The technology helping LNER and Network Rail run an on-time railway (9 April 2026)"
+    url: https://www.lner.co.uk/news/keeping-customers-moving-the-technology-helping-lner-and-network-rail-run-an/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is LNER's own announcement, made jointly with Network Rail, about equipment
+  the two companies installed and operate. No independent audit.
+what_would_change: "Fault and delay-minute records for the same routes before and after the equipment, from Network Rail performance data."
+notes: >-
+  verify: the page says "In the last 12 months" without calendar dates, so achieved dates
+  and the window grade are left empty. verify: the page says the defects "may have
+  otherwise gone unseen", so the defect count is a detection count, not a measured
+  reduction in delay.
+history:
+  - date: 2026-12-07
+    note: "Added by the backfill run."
+rationale: Bundled because the defects were found by AI-assisted monitoring and then fixed by engineers, with no comparison route or period.
+receipts:
+  - field: headline
+    quote: In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.
+    locator: Body, paragraph beginning "Both systems are already delivering results"
+    source: 0
+  - field: impact
+    quote: In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.
+    locator: Body, paragraph beginning "Both systems are already delivering results"
+    source: 0
+  - field: impact_number
+    quote: In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.
+    locator: Body, paragraph beginning "Both systems are already delivering results"
+    source: 0
+  - field: effect.absolute
+    quote: In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.
+    locator: Body, paragraph beginning "Both systems are already delivering results"
+    source: 0

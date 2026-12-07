@@ -1,0 +1,67 @@
+id: aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026
+section: because
+rank: 222
+headline: >-
+  Aurora says its Aurora Driver hauled freight for 250,000 driverless miles with zero
+  collisions as of January 2026.
+impact: "Zero collisions in 250,000 driverless miles"
+impact_number: "0"
+impact_label: "collisions in 250,000 driverless freight miles, Aurora says"
+summary: >-
+  Aurora Innovation, which runs driverless trucks on Texas freight routes, says it had
+  recorded zero collisions over 250,000 driverless miles as of January 2026, as relayed
+  by an insurance trade outlet.
+caveat: >-
+  Aurora's own claim, relayed second-hand. No comparison with human-driven trucks, no
+  definition of "collision", and no fault attribution is given in the article.
+domain: transport
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None shown"
+effect:
+  relative: null
+  absolute: "Zero collisions over 250,000 driverless miles"
+reach: "Freight customers of Aurora's driverless trucks on Texas routes"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-03-09
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "Carrier Management: Tech Firm Expands Driverless Freight Operations Across Sun Belt (9 March 2026)"
+    url: https://www.carriermanagement.com/news/2026/03/09/285448.htm
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a trade report of Aurora Innovation's own claim about its own driverless
+  trucks, which it sells. No independent audit.
+what_would_change: "Crash records for the same driverless miles, per mile against human-driven trucks on the same lanes, from regulator or insurer data."
+notes: >-
+  verify: the article says "as of January 2026" with no start date, so achieved dates and
+  the window grade are left empty. verify: the article says only "zero collisions"; Aurora
+  elsewhere says "Aurora Driver-attributed", which this source does not state.
+history:
+  - date: 2026-12-07
+    note: "Added by the backfill run."
+rationale: Bundled because the driverless system, its validation process, and the company's route choices all contribute and there is no comparison fleet.
+receipts:
+  - field: headline
+    quote: The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.
+    locator: Body, paragraph beginning "The autonomous tech company boasts"
+    source: 0
+  - field: impact
+    quote: The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.
+    locator: Body, paragraph beginning "The autonomous tech company boasts"
+    source: 0
+  - field: impact_number
+    quote: The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.
+    locator: Body, paragraph beginning "The autonomous tech company boasts"
+    source: 0
+  - field: effect.absolute
+    quote: The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.
+    locator: Body, paragraph beginning "The autonomous tech company boasts"
+    source: 0
