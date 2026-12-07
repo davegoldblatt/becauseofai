@@ -1,0 +1,85 @@
+id: massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time
+section: because
+rank: 227
+headline: >-
+  Because of AI, screening a cancer patient for clinical trials took about 30 minutes in a 3,804-patient prospective evaluation of
+  Massive Bio's multi-agent system, against a median of 120 minutes for manual review, with oncologists confirming 17,912 matches.
+impact: "Screening 120 → ~30 min per patient"
+impact_number: "~30 min"
+impact_label: "per-patient trial screening with a multi-agent AI plus clinician review, against a median 120 minutes by hand"
+summary: >-
+  The authors screened 3,804 consecutive patients with metastatic or progressive cancer over 12 months with a multi-agent AI
+  platform whose matches oncologists reviewed, and report the screening time and the confirmed patient-trial matches.
+caveat: >-
+  The 120-minute manual figure is described as typical screening time, not measured in a concurrent control group, and the
+  authors co-founded and work for the company that built the system.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Per-patient screening time with the AI platform plus clinician review vs manual chart review of ~120 minutes per patient (median)"
+effect:
+  relative: null
+  absolute: "Median per-patient screening time fell from 120 minutes (manual review) to about 30 minutes (15 automated plus 15 clinical review); 17,912 oncologist-confirmed matches"
+reach: "3,804 consecutive patients with metastatic or progressive cancer screened over 12 months"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-04-07
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "Loaiza-Bonilla et al., Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI: a prospective evaluation in 3804 patients, ESMO Real World Data and Digital Oncology"
+    url: https://doi.org/10.1016/j.esmorw.2026.100706
+    type: primary
+conflicts: >-
+  Two authors co-founded Massive Bio, Inc., the company that built the platform, and hold equity; three more are its employees.
+  The paper states that no funding source influenced the study.
+what_would_change: "An independent evaluation with a concurrent manual-screening arm measuring the time and the number of patients actually enrolled in trials."
+notes: >-
+  verify: the source gives the evaluation as a 12-month period but no calendar dates, so the dates and the window grade are left empty.
+  verify: the 120-minute manual figure is stated in the introduction as typical screening time; the abstract presents it as the manual review median and no manual-screening arm was found in the text read.
+  verify: the outcome is time and oncologist-confirmed matches, not enrolment into trials.
+history:
+  - date: 2026-12-07
+    note: Added by the backfill run.
+rationale: The comparison is the platform's screening time against a typical manual figure without a concurrent control, and the clinicians reviewed every match, so the attribution is bundled.
+receipts:
+  - field: headline
+    quote: "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total"
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: "Consecutive patients [ N = 3804;"
+    locator: Abstract, Methods
+    source: 0
+  - field: headline
+    quote: "produced 17 912 oncologist-confirmed matches"
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "produced 17 912 oncologist-confirmed matches"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: "Consecutive patients [ N = 3804;"
+    locator: Abstract, Methods
+    source: 0
+  - field: reach
+    quote: "were screened across a 12-month period"
+    locator: Abstract, Methods
+    source: 0
