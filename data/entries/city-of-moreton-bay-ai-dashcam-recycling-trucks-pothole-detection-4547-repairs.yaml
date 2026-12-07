@@ -69,3 +69,24 @@ receipts:
     quote: We are responsible for more than 3,800km of roads across City of Moreton Bay
     locator: Mayor's quote
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: ac99c16d1dc77f3dc03940f38f19c0a27e92b49733f368c2584b123a8b59dce4
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "window: drafter no grade, verifier ongoing."
+  record: city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs/2026-12-07.json

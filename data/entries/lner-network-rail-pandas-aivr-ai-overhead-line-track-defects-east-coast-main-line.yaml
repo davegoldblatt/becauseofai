@@ -68,3 +68,13 @@ receipts:
     quote: In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.
     locator: Body, paragraph beginning "Both systems are already delivering results"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: 67ec738a599976a1ab54d47e908e5608e39b9638c5878982df37a3c9dc7cc4f4
+held:
+  reason: ungrounded
+  since: 2026-12-07
+  detail: No receipt for reach.
+  record: lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line/2026-12-07.json

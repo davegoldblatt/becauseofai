@@ -65,3 +65,24 @@ receipts:
     quote: has reduced security wait times by 15% and customs wait times by 20%
     locator: Body, first paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: d05b7adbbf2bb507e82e6ea05cc2d65386be73f2af9529931e7ddd52cd524b02
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "window: drafter no grade, verifier pre."
+  record: mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent/2026-12-07.json

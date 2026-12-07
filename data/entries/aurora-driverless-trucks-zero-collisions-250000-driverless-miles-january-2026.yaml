@@ -65,3 +65,24 @@ receipts:
     quote: The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.
     locator: Body, paragraph beginning "The autonomous tech company boasts"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: 5de42948ef624346d424a04151c26aa54eb436a777ddabe820fb47efd0e7928b
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier ongoing."
+  record: aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026/2026-12-07.json

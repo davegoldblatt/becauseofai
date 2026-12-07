@@ -67,3 +67,24 @@ receipts:
     quote: Overall travel times improved by 10–20%
     locator: Body, quote from Mohammed Al Ali
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: 7775bbb5b0275759fa99e8c1c45ec30662065102b25a58554d432c44773b581d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "window: drafter no grade, verifier pre."
+  record: dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent/2026-12-07.json
