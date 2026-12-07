@@ -1,0 +1,88 @@
+id: mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent
+section: because
+rank: 224
+headline: >-
+  Because of its in-house Queue Hub AI platform, the Metropolitan Washington Airports
+  Authority reports security wait times at Dulles and Reagan down 15%.
+impact: "15% shorter security waits"
+impact_number: "15%"
+impact_label: "shorter security wait times at Dulles and Reagan, MWAA says"
+summary: >-
+  A trade report says MWAA's Queue Hub, which uses machine learning and computer vision
+  to match staffing to demand at Dulles and Reagan, has cut security wait times by 15%
+  and customs wait times by 20%.
+caveat: >-
+  A secondary report of the authority's own figures. No baseline period or method for the
+  15% is given, and other changes at the airports are not ruled out.
+domain: transport
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "None shown"
+effect:
+  relative: "Security wait times reduced by 15% and customs wait times by 20%"
+  absolute: null
+reach: "Passengers at Dulles and Reagan airports"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-06-13
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "CO/AI: DC airports cut wait times 20% with homegrown AI system Queue Hub (13 June 2025, summarising CIO)"
+    url: https://getcoai.com/news/dc-airports-cut-wait-times-20-with-homegrown-ai-system/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a newsletter summary of an interview with MWAA's own executive about its
+  own system. No independent audit.
+what_would_change: "Measured wait times before and after, from TSA and CBP queue data, over dated periods."
+notes: >-
+  verify: the report gives no dates for the reduction, so achieved dates and the window
+  grade are left empty. verify: the article is a secondary summary of a CIO piece; the
+  original was not read.
+history:
+  - date: 2026-12-07
+    note: "Added by the backfill run."
+rationale: Bundled because the platform directs staffing together with other operational changes and no comparison period is given.
+receipts:
+  - field: headline
+    quote: has reduced security wait times by 15% and customs wait times by 20%
+    locator: Body, first paragraph
+    source: 0
+  - field: impact
+    quote: has reduced security wait times by 15% and customs wait times by 20%
+    locator: Body, first paragraph
+    source: 0
+  - field: impact_number
+    quote: has reduced security wait times by 15% and customs wait times by 20%
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.relative
+    quote: has reduced security wait times by 15% and customs wait times by 20%
+    locator: Body, first paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: d05b7adbbf2bb507e82e6ea05cc2d65386be73f2af9529931e7ddd52cd524b02
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "window: drafter no grade, verifier pre."
+  record: mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent/2026-12-07.json

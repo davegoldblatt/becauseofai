@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
+  "date": "2026-12-07",
+  "as_of": "2026-12-07",
+  "entry_sha256": "67ec738a599976a1ab54d47e908e5608e39b9638c5878982df37a3c9dc7cc4f4",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-07"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.lner.co.uk/news/keeping-customers-moving-the-technology-helping-lner-and-network-rail-run-an/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-07T03:53:35.737Z",
+      "final_url": "https://www.lner.co.uk/news/keeping-customers-moving-the-technology-helping-lner-and-network-rail-run-an/",
+      "sha256": "e91bbded1d75ba7e8315252fe17bfb42e412355de159ffcbdce68b8e39b87869",
+      "chars": 4915,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for reach."
+  }
+}

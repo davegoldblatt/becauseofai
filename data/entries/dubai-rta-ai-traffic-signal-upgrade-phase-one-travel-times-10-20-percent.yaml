@@ -1,0 +1,90 @@
+id: dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent
+section: because
+rank: 223
+headline: >-
+  Because of an AI-based signal system, Dubai's Roads and Transport Authority says overall
+  travel times improved by 10–20% at the first upgraded intersections.
+impact: "10–20% shorter travel times"
+impact_number: "10–20%"
+impact_label: "shorter travel times at upgraded Dubai intersections, RTA says"
+summary: >-
+  Dubai's RTA says Phase One of its signal upgrade to a system using AI, predictive
+  analytics and digital twin simulation improved overall travel times by 10–20%, with
+  larger gains at specific intersections.
+caveat: >-
+  The authority's own figures as relayed by a newspaper. No baseline period, intersection
+  count, or comparison is given, and the gains are credited to a system upgrade and
+  signal alignment works together.
+domain: transport
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "None shown"
+effect:
+  relative: "Overall travel times improved by 10–20%"
+  absolute: null
+reach: "Drivers, bus passengers, cyclists and pedestrians at upgraded Dubai intersections"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-09-04
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "Gulf News: Easing congestion: RTA's AI signal upgrade boosts traffic flow in Dubai (4 September 2025)"
+    url: https://gulfnews.com/amp/story/uae/transport/easing-congestion-rtas-ai-signal-upgrade-boosts-traffic-flow-in-dubai-1.500256771
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a news report of the RTA's own statement about its own programme. The
+  system is described as "upgrade and alignment works", not AI alone. No independent
+  audit.
+what_would_change: "Measured travel times before and after, by intersection and period, from an independent traffic audit."
+notes: >-
+  verify: the article gives no dates for the measurement, so achieved dates and the window
+  grade are left empty. verify: the "AI" in the system is described in one sentence
+  alongside predictive analytics and digital twin simulation.
+history:
+  - date: 2026-12-07
+    note: "Added by the backfill run."
+rationale: Bundled because the upgrade combines AI signal timing with alignment works and digital twin planning, with no comparison group.
+receipts:
+  - field: headline
+    quote: Overall travel times improved by 10–20%
+    locator: Body, quote from Mohammed Al Ali
+    source: 0
+  - field: impact
+    quote: Overall travel times improved by 10–20%
+    locator: Body, quote from Mohammed Al Ali
+    source: 0
+  - field: impact_number
+    quote: Overall travel times improved by 10–20%
+    locator: Body, quote from Mohammed Al Ali
+    source: 0
+  - field: effect.relative
+    quote: Overall travel times improved by 10–20%
+    locator: Body, quote from Mohammed Al Ali
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: 7775bbb5b0275759fa99e8c1c45ec30662065102b25a58554d432c44773b581d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "window: drafter no grade, verifier pre."
+  record: dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent/2026-12-07.json

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026",
+  "date": "2026-12-07",
+  "as_of": "2026-12-07",
+  "entry_sha256": "5de42948ef624346d424a04151c26aa54eb436a777ddabe820fb47efd0e7928b",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-07"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.carriermanagement.com/news/2026/03/09/285448.htm",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-07T03:52:42.662Z",
+      "final_url": "https://www.carriermanagement.com/news/2026/03/09/285448.htm",
+      "sha256": "61e1ab64890f6cfad540f53ac61e14d87080f00ba968c672c78b509aa91f8ce0",
+      "chars": 3870,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The autonomous tech company boasts zero collisions over the 250,000 driverless miles recorded as of January 2026.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-07",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": "ongoing"
+      },
+      "attribution_rationale": "No collision comparison is provided, so the source cannot establish an attribution grade.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the article reports cumulative performance as of January 2026 and deployment beginning in April 2025."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Aurora reports its own commercial fleet's performance, and the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The collision claim has no comparator; the article's separate transit-time comparison does not establish a collision benefit."
+      },
+      "summary": "The complete news article supports Aurora's reported zero collisions over 250,000 driverless miles as of January 2026. It provides no collision benchmark establishing a measured safety improvement."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12706,
+      "output": 676,
+      "total": 13382,
+      "cached": 0,
+      "reasoning": 248
+    },
+    "duration_ms": 16351
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier ongoing.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "ongoing"
+      }
+    ]
+  }
+}

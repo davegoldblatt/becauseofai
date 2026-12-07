@@ -1,0 +1,92 @@
+id: city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs
+section: because
+rank: 221
+headline: >-
+  Because of AI that reads dashcam video from its recycling trucks, City of Moreton Bay
+  found 4,547 potholes that were then repaired in six months.
+impact: "4,547 potholes found by AI and repaired"
+impact_number: "4,547"
+impact_label: "potholes identified by AI and repaired in six months, council says"
+summary: >-
+  City of Moreton Bay, Queensland, says 12,896 potholes were patched in the six months to
+  February 2026, and that AI analysing dashcam footage from its recycling trucks
+  identified 4,547 of them.
+caveat: >-
+  The council's own figures. It does not say how long these potholes would have taken to
+  find without the AI, or how many would have been reported by residents anyway.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "None shown"
+effect:
+  relative: null
+  absolute: "4,547 potholes identified by AI technology among those repaired in six months"
+reach: "Road users on the council's more than 3,800 km of roads"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-17
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "City of Moreton Bay: Extensive pothole repairs underway with a little help from AI (17 February 2026)"
+    url: https://www.moretonbay.qld.gov.au/News/Media/pothole-works-in-City-of-Moreton-Bay
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the council's own media release about its own programme. No independent
+  audit.
+what_would_change: "Repair times and defect counts before and after the AI system, or against routes not covered by the trucks."
+notes: >-
+  verify: the release says "the past six months" and gives no calendar dates, so achieved
+  dates and the window grade are left empty. The 12,896 potholes in the summary is the
+  release's total for all sources, not an AI result.
+history:
+  - date: 2026-12-07
+    note: "Added by the backfill run."
+rationale: Bundled because the AI identifies defects but crews repair them and residents also report potholes, with no comparison area.
+receipts:
+  - field: headline
+    quote: Artificial intelligence (AI) is helping to fast-track pothole identification, accounting for 4,547 of these repairs.
+    locator: Body, second paragraph
+    source: 0
+  - field: impact
+    quote: Artificial intelligence (AI) is helping to fast-track pothole identification, accounting for 4,547 of these repairs.
+    locator: Body, second paragraph
+    source: 0
+  - field: impact_number
+    quote: Artificial intelligence (AI) is helping to fast-track pothole identification, accounting for 4,547 of these repairs.
+    locator: Body, second paragraph
+    source: 0
+  - field: effect.absolute
+    quote: Artificial intelligence (AI) is helping to fast-track pothole identification, accounting for 4,547 of these repairs.
+    locator: Body, second paragraph
+    source: 0
+  - field: reach
+    quote: We are responsible for more than 3,800km of roads across City of Moreton Bay
+    locator: Mayor's quote
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: ac99c16d1dc77f3dc03940f38f19c0a27e92b49733f368c2584b123a8b59dce4
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "window: drafter no grade, verifier ongoing."
+  record: city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs/2026-12-07.json

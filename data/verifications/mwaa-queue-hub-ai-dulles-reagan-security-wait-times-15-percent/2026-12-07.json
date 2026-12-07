@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent",
+  "date": "2026-12-07",
+  "as_of": "2026-12-07",
+  "entry_sha256": "d05b7adbbf2bb507e82e6ea05cc2d65386be73f2af9529931e7ddd52cd524b02",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-07"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://getcoai.com/news/dc-airports-cut-wait-times-20-with-homegrown-ai-system/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-07T03:53:36.006Z",
+      "final_url": "https://getcoai.com/news/dc-airports-cut-wait-times-20-with-homegrown-ai-system/",
+      "sha256": "8580ff9f5b52b7460be084ddff9ee2cfc1f3fcbd951adecf8241bed5eb85b60d",
+      "chars": 7758,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "has reduced security wait times by 15% and customs wait times by 20%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "has reduced security wait times by 15% and customs wait times by 20%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "has reduced security wait times by 15% and customs wait times by 20%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "has reduced security wait times by 15% and customs wait times by 20%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-07",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The reported comparison is before versus since implementation of Queue Hub, which combines AI, sensors, system integrations, and staff allocation.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the source supplies no implementation date or measurement period."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The authority reports results for its own in-house platform through its executive, as the entry discloses."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The source implies a prior-period comparison through reductions since implementation, but gives no dated measurement period; publication only establishes that the reported benefit predates the window."
+      },
+      "summary": "The complete news article reports 15% shorter security waits and 20% shorter customs waits from an AI-containing operational package. It supplies neither dated measurement periods nor an independent comparison isolating AI."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13347,
+      "output": 568,
+      "total": 13915,
+      "cached": 0,
+      "reasoning": 122
+    },
+    "duration_ms": 14106
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}
