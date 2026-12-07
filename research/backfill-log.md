@@ -1107,3 +1107,21 @@ Looked at and rejected:
 - Transdev Voyago, Nashville signals: page text not usable or 404. Sussex and West Midlands AI cameras: offence counts, no benefit to people.
 - Baidu Apollo Go, Zoox, Pony.ai, WeRide, Network Rail trackside, airline predictive maintenance: no sourced result in the window.
 - About 17 searches and 16 pages read; short of the floor on searches.
+
+## 2026-12-07, slice 64: papers and trial results, 2026-04-13 to 2026-04-20
+
+Drafted (4):
+- kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel: JAMA Netw Open RCT, 995 students, anxiety −2.15 vs waitlist (authors hold equity in the vendor).
+- ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara: not-because, adherence 73% vs 71%, 159 patients.
+- ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan: decisional conflict −3.77, 367 men (registered 2020, after enrolment).
+- massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time: ~30 vs 120 min screening, 3,804 patients (vendor authors; no dates).
+
+Looked at and rejected (13 read of 68 candidates; the rest were models, reviews, protocols or bench work):
+- Rehab students AI scenarios RCT: attitude and self-efficacy scores, no benefit number for people.
+- VITAL-AF risk-guided screening (abstract only): post-hoc subgroup, AI scored risk but did not do the screening.
+- Consumer skin-concerns tool (JAMA Derm): survey on retrospective cases, not real use.
+- AI-assisted piano RCT (abstract only): no numbers in the abstract.
+- NCT05707247 pain software: single-arm feasibility, agreement 51 of 54 with a nurse, accuracy only.
+- Symptom checker formats: hypothetical scenario, online panel. ED adaptive tablet: social media analysis, no patients.
+- Cryoablation touch-up model, nationwide no-show model, ED triage forecasting (MIMIC): model scores only.
+- Not read, plainly protocols or model work: two protocols, HCC identification, LVOT, glaucoma, DR screening, and the rest.

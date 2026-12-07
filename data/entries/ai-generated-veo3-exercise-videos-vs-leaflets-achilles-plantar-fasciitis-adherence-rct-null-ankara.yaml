@@ -1,0 +1,104 @@
+id: ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara
+section: not-because
+rank: 43
+headline: >-
+  Not because of AI: patients with Achilles tendinitis or plantar fasciitis given AI-generated exercise videos did no better on
+  exercise adherence than those given paper leaflets, 73% against 71%, in a randomized trial in Ankara.
+impact: "Adherence 73% vs 71%, no difference"
+impact_number: "73% vs 71%"
+impact_label: "exercise adherence with AI-generated videos vs paper leaflets, not significantly different"
+summary: >-
+  A randomized trial at a Turkish training hospital gave patients stretching instructions as Google Veo 3 AI-generated videos or
+  as standard leaflets and measured adherence and exercise accuracy at a 15-day follow-up.
+caveat: >-
+  Only 103 of 159 randomized patients came to follow-up and the analysis was complete-case, follow-up was 15 days, and adherence
+  was self-recorded; the videos did score higher on accuracy of one complex exercise.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Exercise instructions as Google Veo 3 AI-generated videos vs standard AAOS/OrthoInfo paper leaflets, 159 patients randomized 1:1, 103 analysed at 15 days"
+effect:
+  relative: null
+  absolute: "Overall exercise adherence 71% with leaflets vs 73% with AI videos (P = .276); Towel Curls accuracy score 2.82 with AI videos vs 2.23 with leaflets (P < .001)"
+reach: "159 patients with Achilles tendinitis or plantar fasciitis randomized; 103 completed follow-up (47 leaflet, 56 AI video)"
+dates:
+  achieved_start: 2025-06-01
+  achieved_end: 2025-07-15
+  published: 2026-04-15
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "Ülgen et al., AI-Generated Exercise Videos vs Traditional Leaflets: Home Exercise Education in Achilles Tendinitis and Plantar Fasciitis: A Randomized Controlled Trial, Foot & Ankle Orthopaedics"
+    url: https://doi.org/10.1177/24730114261436388
+    type: primary
+conflicts: "none found; the authors declared no conflicts of interest and no funding."
+what_would_change: "A larger trial with longer follow-up and less loss to follow-up showing a difference in adherence or in clinical outcomes."
+notes: >-
+  verify: no trial registration was found in the text read, so evidence is B rather than A.
+  verify: the dates are the enrolment period stated in the methods (June 1 to July 15, 2025); follow-up was 15 days after each patient's visit.
+  verify: the trial's primary outcome (EARS adherence) showed no difference; this entry sits in not-because for that reason, though the secondary accuracy outcome favoured the AI videos.
+history:
+  - date: 2026-12-07
+    note: Added by the backfill run.
+rationale: Arms differed only in whether the exercise instructions were AI-generated videos or standard leaflets, so the comparison isolates the AI-made content.
+receipts:
+  - field: headline
+    quote: There was no significant difference between the groups in overall exercise adherence rates (71% vs 73%, P  = .276).
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: overall exercise adherence rates (71% vs 73%, P  = .276)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: overall exercise adherence rates (71% vs 73%, P  = .276)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: overall exercise adherence rates (71% vs 73%, P  = .276)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Towel Curls (2.82 ± 0.27 vs 2.23 ± 0.31, P  < .001)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 159 patients diagnosed with Achilles tendinitis or plantar fasciitis were randomized into 2 groups
+    locator: Abstract, Methods
+    source: 0
+  - field: reach
+    quote: with 103 completing the study in the paper exercise group (n = 47) and video exercise group (n = 56)
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: Between June 1, 2025, and July 15, 2025, patients diagnosed with Achilles tendinitis or plantar fasciitis
+    locator: Materials and Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: Between June 1, 2025, and July 15, 2025, patients diagnosed with Achilles tendinitis or plantar fasciitis
+    locator: Materials and Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: 63564f70ea8a8b8d660ea27c921f97070f8a067f4e5d8b88e359564c91e3d9f3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
+  record: ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara/2026-12-07.json

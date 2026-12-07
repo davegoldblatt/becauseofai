@@ -1,0 +1,110 @@
+id: kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel
+section: because
+rank: 225
+headline: >-
+  Because of AI, Israeli university students in psychological distress who used Kai, a conversational AI platform, for 12 weeks
+  had a generalized anxiety score 2.15 points lower than a waiting-list control, in a three-arm randomized trial of 995 students.
+impact: "Anxiety −2.15 points vs waitlist"
+impact_number: "2.15 points"
+impact_label: "lower anxiety score after 12 weeks with a conversational AI platform than on a waiting list"
+summary: >-
+  A three-arm randomized trial at Reichman University randomized distressed students to the Kai conversational AI platform,
+  face-to-face group therapy, or a waiting list, and measured anxiety, depression and well-being at the end of 12 weeks.
+caveat: >-
+  The comparison with the waiting list does not separate the AI from receiving any support, masking was not possible, outcomes
+  were self-reported questionnaires, and two of the authors have a financial tie to the platform's company.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "12 weeks of the Kai conversational AI platform vs 12 weekly sessions of face-to-face group therapy vs a waiting-list control, students randomized 1:1:1"
+effect:
+  relative: null
+  absolute: "Anxiety (GAD-7) mean difference vs waiting-list control −2.15 (95% CI −2.65 to −1.65) and vs group therapy −2.17 (95% CI −2.67 to −1.67); no difference in PTSD symptoms"
+reach: "995 university students in Israel randomized: 336 to the AI platform, 331 to group therapy, 328 to the waiting list"
+dates:
+  achieved_start: 2025-04-01
+  achieved_end: 2025-10-27
+  published: 2026-04-14
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "Shoshani et al., Efficacy of a Conversational AI Agent for Psychiatric Symptoms and Digital Therapeutic Alliance: A Randomized Clinical Trial, JAMA Network Open"
+    url: https://doi.org/10.1001/jamanetworkopen.2026.6713
+    type: primary
+conflicts: >-
+  Dr Shoshani reported personal fees and stock options in KAI.AI Ltd, the company behind the platform, and Dr Gurfinkel is
+  employed by KAI.AI Ltd; the platform was provided by KAI.AI Inc.
+what_would_change: "An independent replication, or a comparison against a non-AI digital support arm, would show how much of the effect is the AI itself."
+notes: >-
+  verify: the ISRCTN registration date was not in the text read, so the evidence grade is B rather than A.
+  verify: the dates are the trial period stated in the methods (April 1 to October 27, 2025), which includes the 3-month follow-up; the 12-week interventions started between April 1 and April 25, 2025.
+  verify: the AI arm did not differ from group therapy on depression or life satisfaction, and PTSD symptoms did not differ among groups.
+history:
+  - date: 2026-12-07
+    note: Added by the backfill run.
+rationale: Students were randomized to the AI platform, group therapy or a waiting list, but the AI arm bundled a CBT-based programme with daily prompts and clinician safety monitoring, so the attribution is bundled.
+receipts:
+  - field: headline
+    quote: or control (MD, −2.15 [95% CI, −2.65 to −1.65])
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: In total, 995 participants (mean [SD] age, 23.1 [2.4] years;
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: or control (MD, −2.15 [95% CI, −2.65 to −1.65])
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: or control (MD, −2.15 [95% CI, −2.65 to −1.65])
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: or control (MD, −2.15 [95% CI, −2.65 to −1.65])
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: group therapy (mean difference [MD], −2.17 [95% CI, −2.67 to −1.67])
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: In total, 995 participants (mean [SD] age, 23.1 [2.4] years;
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 336 randomized to the AI intervention, 331 to group therapy, and 328 to waiting list control
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: conducted in Israel between April 1 and October 27, 2025
+    locator: Methods, Trial Design and Participants
+    source: 0
+  - field: dates.achieved_end
+    quote: conducted in Israel between April 1 and October 27, 2025
+    locator: Methods, Trial Design and Participants
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: edd0a27c502673e2b809c5c891eba405534a8f24597409db2312b5105c73fda7
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "evidence: drafter B, verifier could not grade."
+  record: kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel/2026-12-07.json

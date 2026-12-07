@@ -1,0 +1,89 @@
+id: ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan
+section: because
+rank: 226
+headline: >-
+  Because of AI, men aged 50 and over deciding about PSA screening at a Taiwan hospital who were shown a machine-learning
+  recommendation reported decisional conflict 3.77 points lower than men given the same counselling without it.
+impact: "Decisional conflict −3.77 points"
+impact_number: "−3.77 points"
+impact_label: "on the Decisional Conflict Scale for men shown a machine-learning PSA screening recommendation"
+summary: >-
+  A randomized trial at St. Joseph Hospital in Taiwan gave men the same video education, counselling and values clarification, and
+  added a machine-learning "second opinion" on PSA screening for half of them, then measured decisional conflict.
+caveat: >-
+  Outcomes are self-reported decision scores, not cancer detection or health outcomes; the trial was registered in 2020 after
+  enrolment in 2017 to 2018; the recommendation also steered which choice men made.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Video education, counselling and values clarification plus a machine-learning PSA screening recommendation vs the same without it, men randomized 1:1"
+effect:
+  relative: null
+  absolute: "Total Decisional Conflict Scale mean difference −3.77 (95% CI −5.55 to −1.99, P<.001) in favour of the recommendation group"
+reach: "367 men (mean age 64.34 years) analysed in the randomized trial: 185 in the machine-learning group and 182 in the control group"
+dates:
+  achieved_start: 2017-10
+  achieved_end: 2018-04
+  published: 2026-04-13
+  added: 2026-12-07
+  updated: 2026-12-07
+sources:
+  - title: "Lin et al., Web-Based Personalized Machine Learning Recommendations to Enhance Shared Decision-Making in PSA Screening: Randomized Controlled Trial, JMIR Aging"
+    url: https://doi.org/10.2196/83238
+    type: primary
+conflicts: "Funded by St. Joseph Hospital, where the trial was run, and Taiwan's National Science and Technology Council; the authors developed the model and declared no conflicts of interest."
+what_would_change: "A trial that follows men to what they chose and what happened afterwards, rather than how they felt about the decision."
+notes: >-
+  verify: the trial was registered in the Chinese Clinical Trial Registry (ChiCTR2000034126) in 2020, after the 2017 to 2018 enrolment, so the evidence grade is B rather than A.
+  verify: the dates are the enrolment period stated in the methods for the whole study (model development and trial); the trial arm's own dates were not given separately.
+  verify: total anxiety scores did not differ between groups; men told "not now" were less likely to choose screening than controls.
+history:
+  - date: 2026-12-07
+    note: Added by the backfill run.
+rationale: Both arms received the same video education, counselling and values clarification, and only the intervention arm saw the machine-learning recommendation, so the comparison isolates the AI.
+receipts:
+  - field: headline
+    quote: mean difference [MD] –3.77, 95% CI –5.55 to −1.99
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: mean difference [MD] –3.77, 95% CI –5.55 to −1.99
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: mean difference [MD] –3.77, 95% CI –5.55 to −1.99
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: mean difference [MD] –3.77, 95% CI –5.55 to −1.99
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: a randomized controlled trial was conducted with 367 participants (mean age 64.34, SD 10.30 years)
+    locator: Abstract, Methods
+    source: 0
+  - field: reach
+    quote: ML suggestion group (MLSG; n=185) or the control group (CG; n=182)
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: presented for routine care between October 2017 and April 2018
+    locator: Methods, Participants Recruitment
+    source: 0
+  - field: dates.achieved_end
+    quote: presented for routine care between October 2017 and April 2018
+    locator: Methods, Participants Recruitment
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: 709a20dc59ac191caf6713786ed45344d34b1a1c3cff34ba49d4f800dc030f2d
+held:
+  reason: ungrounded
+  since: 2026-12-07
+  detail: "reach: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  record: ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan/2026-12-07.json

@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan",
+  "date": "2026-12-07",
+  "as_of": "2026-12-07",
+  "entry_sha256": "709a20dc59ac191caf6713786ed45344d34b1a1c3cff34ba49d4f800dc030f2d",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-07"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/83238",
+      "ok": true,
+      "method": "unpaywall:pdf",
+      "fetched_at": "2026-12-07T18:26:25.647Z",
+      "final_url": "https://www.jmir.org/api/download?alt_name=aging_v9i1e83238_app13.pdf&filename=bccaca61-3764-11f1-8dc0-3d260ea0250b.pdf",
+      "sha256": "b91c415a7dd66d12efb1df9311e35532f42df9551162db766c83947aca1f2aec",
+      "chars": 147833,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "mean difference [MD] –3.77, 95% CI –5.55 to −1.99",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "mean difference [MD] –3.77, 95% CI –5.55 to −1.99",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "mean difference [MD] –3.77, 95% CI –5.55 to −1.99",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "mean difference [MD] –3.77, 95% CI –5.55 to −1.99",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "a randomized controlled trial was conducted with 367 participants (mean age 64.34, SD 10.30 years)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "ML suggestion group (MLSG; n=185) or the control group (CG; n=182)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "presented for routine care between October 2017 and April 2018",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "presented for routine care between October 2017 and April 2018",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "reach: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  }
+}
