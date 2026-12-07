@@ -48,42 +48,63 @@ history:
 rationale: Students were randomized to the AI platform, group therapy or a waiting list, but the AI arm bundled a CBT-based programme with daily prompts and clinician safety monitoring, so the attribution is bundled.
 receipts:
   - field: headline
-    quote: "or control (MD, −2.15 [95% CI, −2.65 to −1.65])"
+    quote: or control (MD, −2.15 [95% CI, −2.65 to −1.65])
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "In total, 995 participants (mean [SD] age, 23.1 [2.4] years;"
+    quote: In total, 995 participants (mean [SD] age, 23.1 [2.4] years;
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "or control (MD, −2.15 [95% CI, −2.65 to −1.65])"
+    quote: or control (MD, −2.15 [95% CI, −2.65 to −1.65])
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "or control (MD, −2.15 [95% CI, −2.65 to −1.65])"
+    quote: or control (MD, −2.15 [95% CI, −2.65 to −1.65])
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "or control (MD, −2.15 [95% CI, −2.65 to −1.65])"
+    quote: or control (MD, −2.15 [95% CI, −2.65 to −1.65])
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "group therapy (mean difference [MD], −2.17 [95% CI, −2.67 to −1.67])"
+    quote: group therapy (mean difference [MD], −2.17 [95% CI, −2.67 to −1.67])
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "In total, 995 participants (mean [SD] age, 23.1 [2.4] years;"
+    quote: In total, 995 participants (mean [SD] age, 23.1 [2.4] years;
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "336 randomized to the AI intervention, 331 to group therapy, and 328 to waiting list control"
+    quote: 336 randomized to the AI intervention, 331 to group therapy, and 328 to waiting list control
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "conducted in Israel between April 1 and October 27, 2025"
+    quote: conducted in Israel between April 1 and October 27, 2025
     locator: Methods, Trial Design and Participants
     source: 0
   - field: dates.achieved_end
-    quote: "conducted in Israel between April 1 and October 27, 2025"
+    quote: conducted in Israel between April 1 and October 27, 2025
     locator: Methods, Trial Design and Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: edd0a27c502673e2b809c5c891eba405534a8f24597409db2312b5105c73fda7
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "evidence: drafter B, verifier could not grade."
+  record: kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel/2026-12-07.json

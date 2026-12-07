@@ -48,38 +48,59 @@ history:
 rationale: The comparison is the platform's screening time against a typical manual figure without a concurrent control, and the clinicians reviewed every match, so the attribution is bundled.
 receipts:
   - field: headline
-    quote: "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total"
+    quote: Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "Consecutive patients [ N = 3804;"
+    quote: Consecutive patients [ N = 3804;
     locator: Abstract, Methods
     source: 0
   - field: headline
-    quote: "produced 17 912 oncologist-confirmed matches"
+    quote: produced 17 912 oncologist-confirmed matches
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total"
+    quote: Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total"
+    quote: Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total"
+    quote: Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "produced 17 912 oncologist-confirmed matches"
+    quote: produced 17 912 oncologist-confirmed matches
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "Consecutive patients [ N = 3804;"
+    quote: Consecutive patients [ N = 3804;
     locator: Abstract, Methods
     source: 0
   - field: reach
-    quote: "were screened across a 12-month period"
+    quote: were screened across a 12-month period
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: 5584705faac13483975c071a7dcf3655fe6f8404f16084394626037d8d327b4b
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-07
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-07
+    verdict: fail
+  record: massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time/2026-12-07.json
+held:
+  reason: grade-split
+  since: 2026-12-07
+  detail: "window: drafter no grade, verifier pre."
+  record: massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time/2026-12-07.json

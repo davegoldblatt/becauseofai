@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time",
+  "date": "2026-12-07",
+  "as_of": "2026-12-07",
+  "entry_sha256": "5584705faac13483975c071a7dcf3655fe6f8404f16084394626037d8d327b4b",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-07"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.esmorw.2026.100706",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-07T18:22:59.937Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13091143/fullTextXML",
+      "sha256": "6ca342a71336e33df48f94bd6f5004dadb05e7b821a603cc8070ebe126cc7333",
+      "chars": 41666,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Consecutive patients [ N = 3804;",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "produced 17 912 oncologist-confirmed matches",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Per-patient screening time decreased from a median of 120 min (manual review) to ∼30 min total",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "produced 17 912 oncologist-confirmed matches",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Consecutive patients [ N = 3804;",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "were screened across a 12-month period",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-07",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The timing comparison evaluates the combined LLM, knowledge graph, workflow, and clinician-review package against a manual-screening reference.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry leaves achieved dates null, although Methods explicitly dates the prospective evaluation to January–December 2024."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The source discloses two Massive Bio co-founders with equity and three employee authors, as stated in the entry."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The paper supports screening 3,804 patients, 17,912 confirmed matches, and approximately 30-minute screening against a 120-minute manual reference during January–December 2024. It provides no concurrent manual control or downstream enrollment benefit, and the results predate the registry window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20528,
+      "output": 686,
+      "total": 21214,
+      "cached": 0,
+      "reasoning": 183
+    },
+    "duration_ms": 16790
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

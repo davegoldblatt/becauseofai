@@ -46,34 +46,44 @@ history:
 rationale: Both arms received the same video education, counselling and values clarification, and only the intervention arm saw the machine-learning recommendation, so the comparison isolates the AI.
 receipts:
   - field: headline
-    quote: "mean difference [MD] –3.77, 95% CI –5.55 to −1.99"
+    quote: mean difference [MD] –3.77, 95% CI –5.55 to −1.99
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "mean difference [MD] –3.77, 95% CI –5.55 to −1.99"
+    quote: mean difference [MD] –3.77, 95% CI –5.55 to −1.99
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "mean difference [MD] –3.77, 95% CI –5.55 to −1.99"
+    quote: mean difference [MD] –3.77, 95% CI –5.55 to −1.99
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "mean difference [MD] –3.77, 95% CI –5.55 to −1.99"
+    quote: mean difference [MD] –3.77, 95% CI –5.55 to −1.99
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "a randomized controlled trial was conducted with 367 participants (mean age 64.34, SD 10.30 years)"
+    quote: a randomized controlled trial was conducted with 367 participants (mean age 64.34, SD 10.30 years)
     locator: Abstract, Methods
     source: 0
   - field: reach
-    quote: "ML suggestion group (MLSG; n=185) or the control group (CG; n=182)"
+    quote: ML suggestion group (MLSG; n=185) or the control group (CG; n=182)
     locator: Abstract, Methods
     source: 0
   - field: dates.achieved_start
-    quote: "presented for routine care between October 2017 and April 2018"
+    quote: presented for routine care between October 2017 and April 2018
     locator: Methods, Participants Recruitment
     source: 0
   - field: dates.achieved_end
-    quote: "presented for routine care between October 2017 and April 2018"
+    quote: presented for routine care between October 2017 and April 2018
     locator: Methods, Participants Recruitment
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-07
+  content: 709a20dc59ac191caf6713786ed45344d34b1a1c3cff34ba49d4f800dc030f2d
+held:
+  reason: ungrounded
+  since: 2026-12-07
+  detail: "reach: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  record: ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan/2026-12-07.json
