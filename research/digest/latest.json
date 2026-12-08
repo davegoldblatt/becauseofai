@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T14:11:56.360Z",
-  "since": "2026-12-06T14:11:56Z",
+  "generated_at": "2026-12-08T14:11:15.315Z",
+  "since": "2026-12-07T14:11:15Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 117,
-    "held": 154,
+    "published": 118,
+    "held": 159,
     "counts": {
       "because": 30,
-      "not-because": 11,
+      "not-because": 12,
       "not-yet": 5
     },
     "lower_levels": {
@@ -16,193 +16,46 @@
     },
     "changed": [
       {
-        "id": "aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026",
-        "headline": "Aurora says its Aurora Driver hauled freight for 250,000 driverless miles with zero collisions as of January 2026.",
+        "id": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil",
+        "headline": "AI-assisted linked color imaging did not significantly raise the adenoma detection rate over linked color imaging alone (52.6% vs 48.0%) among 622 colonoscopy patients in Brazil.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs",
-        "headline": "Because of AI that reads dashcam video from its recycling trucks, City of Moreton Bay found 4,547 potholes that were then repaired in six months.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent",
-        "headline": "Because of an AI-based signal system, Dubai's Roads and Transport Authority says overall travel times improved by 10–20% at the first upgraded intersections.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
-        "headline": "Because of AI monitoring on LNER trains, Network Rail engineers removed 19 overhead line defects that might otherwise have gone unseen on the East Coast Main Line, LNER says.",
-        "change": "added",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent",
-        "headline": "Because of its in-house Queue Hub AI platform, the Metropolitan Washington Airports Authority reports security wait times at Dulles and Reagan down 15%.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented",
-        "headline": "Because of AI on smart-meter data, Entergy says it prevented 536 unplanned outages and avoided over 48,000 outage minutes in one year.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent",
-        "headline": "Because of AI cooling optimisation, NTT says chillers at its Bonn data centre used 19.1% less energy in the pilot's first months.",
-        "change": "added",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent",
-        "headline": "Because of AI chiller control, a Hong Kong government office tower saved 18.4% of cooling energy against rule-based controls in a six-week on-site test.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent"
-      },
-      {
-        "id": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent",
-        "headline": "Because of AI leak detection, Swedish utility VA SYD brought non-revenue water down from 10% to 8%, Siemens reports.",
-        "change": "added",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "adapt2quit-ml-text-messages-disadvantaged-smokers-rct-null",
-        "headline": "A machine-learning system that chose motivational text messages did not significantly raise biochemically verified quitting at 6 months among 757 socioeconomically disadvantaged US smokers, against quitline-facilitation texts alone.",
-        "change": "changed",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/adapt2quit-ml-text-messages-disadvantaged-smokers-rct-null"
-      },
-      {
-        "id": "ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan",
-        "headline": "Because of an AI-assisted digital orthodontic workflow, 82.9% of 12-to-35-year-old patients with Class I malocclusion reached a 70% or greater reduction in their PAR occlusion score, against 50.0% with conventional fixed appliances, in a randomized trial of 140 patients.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "ai-computer-vision-home-exercise-app-rotator-cuff-pain-rct-spain",
-        "headline": "Because of AI, fewer adults with rotator cuff-related shoulder pain needed further healthcare after physiotherapy (3 vs 10 participants) when an AI home-exercise app with real-time computer-vision feedback was added, in a randomized trial of 46.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian",
-        "headline": "Because of AI, fourth-year medical imaging students who practised PET/CT interpretation on an AI-assisted platform scored higher on an unaided case examination than students who used a conventional viewing workstation, in a randomized trial of 68 students.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou",
-        "headline": "Because of a ChatGPT-based simulated patient, the 20 medical students in a gynecology clerkship who practised with it completed 93.07% of a history-taking checklist, against 88.98% for the 20 who practised with an instructor playing the patient, in a randomized trial of 40.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak",
-        "headline": "Because of AI flood forecasts, GiveDirectly sent early cash to 3,250 people in flood-prone Kogi, Nigeria, weeks before the October 2024 flood peak.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal",
-        "headline": "Because of AI, the 64 internal-medicine inpatients at a German university hospital who got a GPT-4o-written patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than the 64 who got the standard summary, in a randomized trial of 128.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city",
-        "headline": "Because of real-time AI lesion detection during upper endoscopy in Ho Chi Minh City, detection of gastric lesions of 0.5 cm or smaller rose from 18.0% to 19.8% and the share of examinations ending in a biopsy fell from 16.2% to 9.7%, in a before-and-after study.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara",
-        "headline": "In a single-arm study in Timișoara, 29 women with persistent gut symptoms after cancer treatment followed AI-generated diet, supplement and lifestyle plans for three months, and their stool frequency fell from 4.69 to 2.07 episodes a day.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "numi-ai-math-tutoring-hamilton-county",
-        "headline": "An LLM math tutor given to middle-school students in Hamilton County, Tennessee helped them recover from mistakes and, inside a mastery workflow, answered 40.2% of practiced delayed-test questions correctly against 37.0% with practice alone, a suggestive result.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage",
-        "headline": "A machine-learning diet tool that predicted each patient's blood-sugar response to meals did not lower glucose swings at six months compared with the same counseling without it, in a randomized trial in New York City adults with early type 2 diabetes.",
-        "change": "changed",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage"
-      },
-      {
-        "id": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds",
-        "headline": "Because of an AI assistant on its non-emergency line, Richmond, Virginia says dispatchers answered 92.9% of 911 calls in under 15 seconds in January 2026, up from 84.9% a year earlier.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
-        "headline": "Because AI picked out women at high risk after a negative mammogram, a supplemental MRI could be offered to them, and early detection failure fell from 26.1 to 4.8 per 1,000 women in a Swedish randomised trial.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
-        "headline": "Adults with type 2 diabetes at community health centers who used T2.coach, an app that analyses their self-monitoring data to set personal goals, had HbA1c 0.61 percentage points lower than usual-care patients at 12 months in a 300-person randomized trial.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france",
-        "headline": "A web app combining education, exercises, stress techniques and machine-learning injury-risk feedback did not reduce injuries in French track-and-field athletes: 643 were randomized and the hazard ratio was 1.58 (95% CI 0.78 to 3.20).",
+        "id": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island",
+        "headline": "Giving Rhode Island health officials neighbourhood-level overdose predictions did not lower overdoses: 43.5 per 10,000 residents in intervention municipalities vs 37.1 in control municipalities.",
         "change": "added",
         "state": "published",
-        "url": "https://becauseofai.org/entry/i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france"
+        "url": "https://becauseofai.org/entry/provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island"
       },
       {
-        "id": "louisiana-doe-amira-ai-reading-tutor-extra-growth-125000-students",
-        "headline": "Louisiana's education department says students who used the Amira AI reading tutor in 2025-2026 showed 28% extra growth versus a typical year's growth.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/louisiana-doe-amira-ai-reading-tutor-extra-growth-125000-students"
-      },
-      {
-        "id": "nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly",
-        "headline": "The NSW Department of Education says some teachers in a 50-school trial of its NSWEduChat AI app reported saving over an hour per week producing lesson resources.",
+        "id": "ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara",
+        "headline": "Not because of AI: patients with Achilles tendinitis or plantar fasciitis given AI-generated exercise videos did no better on exercise adherence than those given paper leaflets, 73% against 71%, in a randomized trial in Ankara.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "southeast-delco-harris-school-amira-words-per-minute-59-to-91",
-        "headline": "A principal at Harris School in Southeast Delco, Pennsylvania, says students using the Amira AI reading tutor went from 59 to 91 words per minute over the school year.",
+        "id": "kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel",
+        "headline": "Because of AI, Israeli university students in psychological distress who used Kai, a conversational AI platform, for 12 weeks had a generalized anxiety score 2.15 points lower than a waiting-list control, in a three-arm randomized trial of 995 students.",
         "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/southeast-delco-harris-school-amira-words-per-minute-59-to-91"
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time",
+        "headline": "Because of AI, screening a cancer patient for clinical trials took about 30 minutes in a 3,804-patient prospective evaluation of Massive Bio's multi-agent system, against a median of 120 minutes for manual review, with oncologists confirming 17,912 matches.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan",
+        "headline": "Because of AI, men aged 50 and over deciding about PSA screening at a Taiwan hospital who were shown a machine-learning recommendation reported decisional conflict 3.77 points lower than men given the same counselling without it.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
       }
     ],
     "held_list": [
@@ -254,6 +107,20 @@
         "reason": "grade-split",
         "since": "2026-11-15",
         "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
+        "id": "ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara",
+        "headline": "Not because of AI: patients with Achilles tendinitis or plantar fasciitis given AI-generated exercise videos did no better on exercise adherence than those given paper leaflets, 73% against 71%, in a randomized trial in Ankara.",
+        "reason": "grade-split",
+        "since": "2026-12-07",
+        "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
+      },
+      {
+        "id": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil",
+        "headline": "AI-assisted linked color imaging did not significantly raise the adenoma detection rate over linked color imaging alone (52.6% vs 48.0%) among 622 colonoscopy patients in Brazil.",
+        "reason": "grade-split",
+        "since": "2026-12-08",
+        "detail": "evidence: drafter B, verifier could not grade."
       },
       {
         "id": "ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita",
@@ -669,6 +536,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel",
+        "headline": "Because of AI, Israeli university students in psychological distress who used Kai, a conversational AI platform, for 12 weeks had a generalized anxiety score 2.15 points lower than a waiting-list control, in a three-arm randomized trial of 995 students.",
+        "reason": "grade-split",
+        "since": "2026-12-07",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
         "id": "kanyakumari-ai-assisted-learning-medical-students-retention",
         "headline": "Second-year medical students in Tamil Nadu who studied a drug class with generative AI remembered 61.4% of it after one month, against 35.9% for the class they studied from textbooks.",
         "reason": "grade-split",
@@ -767,6 +641,13 @@
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
       },
       {
+        "id": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time",
+        "headline": "Because of AI, screening a cancer patient for clinical trials took about 30 minutes in a 3,804-patient prospective evaluation of Massive Bio's multi-agent system, against a median of 120 minutes for manual review, with oncologists confirming 17,912 matches.",
+        "reason": "grade-split",
+        "since": "2026-12-07",
+        "detail": "window: drafter no grade, verifier pre."
+      },
+      {
         "id": "mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city",
         "headline": "Because of real-time AI lesion detection during upper endoscopy in Ho Chi Minh City, detection of gastric lesions of 0.5 cm or smaller rose from 18.0% to 19.8% and the share of examinations ending in a biopsy fell from 16.2% to 9.7%, in a before-and-after study.",
         "reason": "ungrounded",
@@ -807,6 +688,13 @@
         "reason": "grade-split",
         "since": "2026-11-24",
         "detail": "evidence: drafter D, verifier C; window: drafter no grade, verifier in."
+      },
+      {
+        "id": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan",
+        "headline": "Because of AI, men aged 50 and over deciding about PSA screening at a Taiwan hospital who were shown a machine-learning recommendation reported decisional conflict 3.77 points lower than men given the same counselling without it.",
+        "reason": "ungrounded",
+        "since": "2026-12-07",
+        "detail": "reach: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
       },
       {
         "id": "mobilio-ai-smartphone-navigation-blind-outdoor-path",
@@ -1288,52 +1176,20 @@
   },
   "verifications": [
     {
-      "id": "adapt2quit-ml-text-messages-disadvantaged-smokers-rct-null",
-      "date": "2026-12-06",
-      "result": "published",
-      "reason": null,
-      "detail": "The registry supports a randomized trial of 757 smokers and reports verified-abstinence OR 1.11 with a 95% interval of 0.72–1.74. Its p-value contradicts that interval's significance implication, and the comparison does not isolate ML selection from the added motivational messages.",
-      "record": "adapt2quit-ml-text-messages-disadvantaged-smokers-rct-null/2026-12-06.json"
-    },
-    {
-      "id": "ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "fails-test",
-      "detail": "The source shows a conflict of interest the entry does not state: The acknowledgments identify vendor Mindhub as a funding-scheme partner providing administrative and initial data-categorization assistance; the entry omits this involvement.",
-      "record": "ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea/2026-12-06.json"
-    },
-    {
-      "id": "ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan",
-      "date": "2026-12-06",
+      "id": "ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara",
+      "date": "2026-12-07",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre.",
-      "record": "ai-assisted-digital-orthodontics-class-i-malocclusion-par-rct-north-sichuan/2026-12-06.json"
+      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.",
+      "record": "ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara/2026-12-07.json"
     },
     {
-      "id": "ai-computer-vision-home-exercise-app-rotator-cuff-pain-rct-spain",
-      "date": "2026-12-06",
+      "id": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil",
+      "date": "2026-12-08",
       "result": "held",
       "reason": "grade-split",
       "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "ai-computer-vision-home-exercise-app-rotator-cuff-pain-rct-spain/2026-12-06.json"
-    },
-    {
-      "id": "ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita/2026-12-06.json"
-    },
-    {
-      "id": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier isolated.",
-      "record": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian/2026-12-06.json"
+      "record": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil/2026-12-08.json"
     },
     {
       "id": "aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026",
@@ -1342,14 +1198,6 @@
       "reason": "grade-split",
       "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier ongoing.",
       "record": "aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026/2026-12-07.json"
-    },
-    {
-      "id": "chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "chatgpt-simulated-patient-gynecology-history-taking-medical-students-rct-yangzhou/2026-12-06.json"
     },
     {
       "id": "city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs",
@@ -1368,36 +1216,12 @@
       "record": "dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent/2026-12-07.json"
     },
     {
-      "id": "entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented",
-      "date": "2026-12-06",
+      "id": "kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel",
+      "date": "2026-12-07",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; window: drafter no grade, verifier pre.",
-      "record": "entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented/2026-12-06.json"
-    },
-    {
-      "id": "givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "effect.absolute (receipt 7): unsupported, This quote describes later payments to 1,400 people and establishes none of the numbers in the field..",
-      "record": "givedirectly-kogi-nigeria-ai-flood-forecast-early-cash-3250-before-peak/2026-12-06.json"
-    },
-    {
-      "id": "i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france",
-      "date": "2026-12-06",
-      "result": "published",
-      "reason": null,
-      "detail": "The prospectively registered randomized trial supports the reported numbers and found no statistically significant superiority of the bundled intervention over usual practice. It cannot establish the machine-learning component's separate effect or equivalence between groups.",
-      "record": "i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france/2026-12-06.json"
-    },
-    {
-      "id": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal/2026-12-06.json"
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel/2026-12-07.json"
     },
     {
       "id": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
@@ -1408,20 +1232,20 @@
       "record": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line/2026-12-07.json"
     },
     {
-      "id": "louisiana-doe-amira-ai-reading-tutor-extra-growth-125000-students",
-      "date": "2026-12-06",
-      "result": "published",
-      "reason": null,
-      "detail": "The complete news article supports the reported 28% extra growth, 43% local proficiency growth and 125,000 users. It supplies neither evaluation methods nor a clear observation period for the statewide growth result.",
-      "record": "louisiana-doe-amira-ai-reading-tutor-extra-growth-125000-students/2026-12-06.json"
+      "id": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time",
+      "date": "2026-12-07",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time/2026-12-07.json"
     },
     {
-      "id": "mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city",
-      "date": "2026-12-06",
+      "id": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan",
+      "date": "2026-12-07",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "headline (receipt 1): contradicted, The abstract and Table 1 give biopsy rates of 13.8% and 8.5%, conflicting with the headline's 16.2% and 9.7%, although the Results support those values.; impact (receipt 7): contradicted, The Results support 16.2% to 9.7%, but the abstract and Table 1 instead repo",
-      "record": "mdga300-real-time-ai-endoscopy-gastric-lesions-before-after-ho-chi-minh-city/2026-12-06.json"
+      "detail": "reach: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text).",
+      "record": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan/2026-12-07.json"
     },
     {
       "id": "mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent",
@@ -1432,116 +1256,15 @@
       "record": "mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent/2026-12-07.json"
     },
     {
-      "id": "nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier could not grade.",
-      "record": "nostra-biome-ai-microbiome-modulation-oncology-gi-symptoms-single-arm-timisoara/2026-12-06-2.json"
-    },
-    {
-      "id": "nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre.",
-      "record": "nsw-educhat-trial-50-schools-teachers-over-an-hour-saved-weekly/2026-12-06.json"
-    },
-    {
-      "id": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "No receipt for reach.",
-      "record": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent/2026-12-06.json"
-    },
-    {
-      "id": "numi-ai-math-tutoring-hamilton-county",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "numi-ai-math-tutoring-hamilton-county/2026-12-06.json"
-    },
-    {
-      "id": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage",
-      "date": "2026-12-06",
+      "id": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island",
+      "date": "2026-12-08",
       "result": "published",
       "reason": null,
-      "detail": "The registry supports a randomized comparison in actual patients, the reported six-month MAGE means, participant counts, and achieved dates. It provides no between-group statistical test establishing a null effect.",
-      "record": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage/2026-12-06.json"
-    },
-    {
-      "id": "penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint/2026-12-06.json"
-    },
-    {
-      "id": "polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent",
-      "date": "2026-12-06",
-      "result": "published",
-      "reason": null,
-      "detail": "The complete university press release reports 18.4% average energy savings against rule-based controls during an actual office-building deployment. It does not establish when the test occurred or provide sufficient comparison methods for stronger evidence grading.",
-      "record": "polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent/2026-12-06.json"
-    },
-    {
-      "id": "prima-ai-ehr-graft-loss-risk-kidney-transplant-shared-decision-rct-null-charite",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier pre.",
-      "record": "prima-ai-ehr-graft-loss-risk-kidney-transplant-shared-decision-rct-null-charite/2026-12-06.json"
-    },
-    {
-      "id": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier in.",
-      "record": "richmond-va-amazon-connect-ai-911-answered-under-15-seconds/2026-12-06.json"
-    },
-    {
-      "id": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai.",
-      "record": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska/2026-12-06.json"
-    },
-    {
-      "id": "southeast-delco-harris-school-amira-words-per-minute-59-to-91",
-      "date": "2026-12-06",
-      "result": "published",
-      "reason": null,
-      "detail": "The article supports the principal's reported rise from 59 to 91 words per minute and students' daily use of Amira. It provides no independent comparison, isolated AI effect or clear dates for those gains.",
-      "record": "southeast-delco-harris-school-amira-words-per-minute-59-to-91/2026-12-06.json"
-    },
-    {
-      "id": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "impact (receipt 10): unsupported, The impact field contains no numeric claim for this quote to establish..",
-      "record": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc/2026-12-06-2.json"
-    },
-    {
-      "id": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent",
-      "date": "2026-12-06",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "headline (receipt 1): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact (receipt 2): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact_number (receipt 3): contradicted, The",
-      "record": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json"
+      "detail": "The complete registry record reports 43.5 versus 37.1 overdoses per 10,000 residents across 39 randomized municipalities in a trial completed in 2024. Without confidence intervals or a statistical comparison, these descriptive values do not establish a statistically supported null effect or harm.",
+      "record": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island/2026-12-08.json"
     }
   ],
   "announced": [
-    {
-      "id": "infermedica-ai-triage-vs-manchester-esi-ed-istanbul-18000-patients",
-      "date": "2026-12-05",
-      "url": "https://becauseofai.org/entry/infermedica-ai-triage-vs-manchester-esi-ed-istanbul-18000-patients"
-    },
     {
       "id": "i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france",
       "date": "2026-12-06",
@@ -1554,15 +1277,11 @@
     }
   ],
   "leads_added": [
-    "AI-assisted thyroid ultrasound draft reporting, pre-post across 164,529 reports, 129 radiologists, 13 US practices; TI-RADS concordance 43.2% to 91.7% in final signed reports. [JACR](https://doi.org/10.1016/j.jacr.2026.11.020). Abstract only. Missing: the study periods, the authors' ties to the reporting vendor, and any patient-level effect (biopsy or follow-up recommendations), without which report completeness is a process measure.",
-    "RADAR deep learning on non-contrast CT in the Yorkshire Kidney Screening Trial, all 13 confirmed cancers flagged, specificity 93.4%. [Nature Health, doi 10.1038/s44360-026-00223-w](https://doi.org/10.1038/s44360-026-00223-w); [press coverage](https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html). Rejected: a retrospective read of trial scans, so it fails reached people. Revisit if it is used prospectively in a screening programme.",
-    "Generative AI in colorectal surgery internship teaching, Qilu Hospital, four groups of 30 interns, June to September 2025. [Int J Colorectal Dis](https://doi.org/10.1007/s00384-026-05231-6). Read in full and rejected: the student-level gain of 10.08 points vanishes at the cluster level (exact P = 0.333, CI −0.19 to 20.45) with only four clusters, and the arm was a blended teaching model, so it fails AI made the difference.",
-    "Scripps Green nurses' AI charting pilot, reported 31% time cut. [Hoodline](https://hoodline.com/2026/12/scripps-green-nurses-ai-charting-pilot-reports-31-time-cut/). Missing: Scripps' own announcement, the comparison, dates.",
-    "Cambridge AI tool and kidney cancer screening trial, reported 100% of cases identified. [Yahoo](https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html). Likely accuracy only; find the paper and check whether it reached people.",
-    "Deep learning lung auscultation for tuberculosis screening. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.02.26369522v1). Diagnostic accuracy; probably drop unless it changed care.",
-    "AI-augmented patient education at a community health fair, single-arm pilot. [Digital Health](https://doi.org/10.1177/20552076261513257). No comparison; check for a reach number.",
-    "Hong Kong LC-SHIELD AI-assisted CT screening: already logged; still needs the ESMO Asia abstract or a paper.",
-    "columbia-star-birth: window is \"in\" but achieved date 2025-11 falls before the 12-month window starting 2025-12-06; re-grade or re-verify.",
+    "Machine-learned antibiotic treatment rules for children with watery diarrhea, Emory. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.04.26369672v1). Read: a secondary analysis estimating the impact of rules on existing trial data, not applied to people. Rejected for reached-people; revisit if the rules are used prospectively.",
+    "AEA RCT 17030, The Impact of Generative AI on Research Productivity, China, completed 2025-10-20 to 2025-12-31. [AEA registry](https://www.socialscienceregistry.org/trials/17030). Registration only. Missing: results or a working paper (search for it), comparison, absolute numbers.",
+    "I-ReductAI (injury risk, track-and-field), already logged on 2026-12-06 as a drafted null; not repeated.",
+    "Cambridge RADAR kidney screening, LC-SHIELD Hong Kong: already logged; no new source.",
+    "columbia-star-birth: window is \"in\" but achieved date 2025-11 falls before the 12-month window starting 2025-12-08; re-grade or re-verify.",
     "fortell-ai-hearing-aids: same stale window (achieved 2025-11)."
   ],
   "x": {
@@ -1574,7 +1293,7 @@
         "url": "https://x.com/bcuz_of_ai/status/2129708707378245945",
         "text": "A machine-learning diet tool that predicted each patient's blood-sugar response to meals did not lower glucose swings at six months compared with the same counseling without it, in…\n\nhttps://t.co/sMkA4YxOOG https://t.co/4oyUzCpir9",
         "created_at": "2026-12-06T22:44:58.000Z",
-        "impressions": 8,
+        "impressions": 11,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1586,7 +1305,7 @@
         "url": "https://x.com/bcuz_of_ai/status/2129708526003994702",
         "text": "A web app combining education, exercises, stress techniques and machine-learning injury-risk feedback did not reduce injuries in French track-and-field athletes: 643 were…\n\nhttps://t.co/6K2u9hULH3 https://t.co/r6SH1rIJKz",
         "created_at": "2026-12-06T22:44:15.000Z",
-        "impressions": 13,
+        "impressions": 14,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1621,32 +1340,36 @@
     "mentions": []
   },
   "traffic": {
-    "day": "2026-12-06",
-    "pageviews": 60,
-    "visits": 58,
+    "day": "2026-12-07",
+    "pageviews": 22,
+    "visits": 18,
     "top_paths": [
       {
         "path": "/",
-        "views": 52
+        "views": 14
       },
       {
-        "path": "/changelog",
-        "views": 3
-      },
-      {
-        "path": "/not-yet",
+        "path": "/entry/intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal",
         "views": 2
       },
       {
-        "path": "/not-because-of-ai",
+        "path": "/changelog",
+        "views": 2
+      },
+      {
+        "path": "/entry/estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026",
         "views": 1
       },
       {
-        "path": "/entry/trialgpt2-uic-precision-oncology-tumor-board-trial-recommendations-preprint",
+        "path": "/entry/prea-chatbot-specialist-referral-rct",
         "views": 1
       },
       {
-        "path": "/method",
+        "path": "/entry/boone-health-meditech-predictive-no-show-rate-7-to-3-percent",
+        "views": 1
+      },
+      {
+        "path": "/entry/i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france",
         "views": 1
       }
     ]
