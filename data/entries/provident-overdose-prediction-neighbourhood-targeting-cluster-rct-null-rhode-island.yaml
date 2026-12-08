@@ -1,0 +1,113 @@
+id: provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island
+section: not-because
+rank: 45
+headline: >-
+  Giving Rhode Island health officials neighbourhood-level overdose predictions
+  did not lower overdoses: 43.5 per 10,000 residents in intervention
+  municipalities vs 37.1 in control municipalities.
+impact: "No fewer overdoses with predictions (cluster RCT)"
+impact_number: "43.5 vs 37.1"
+impact_label: "overdoses per 10,000 residents, municipalities given predictions vs not"
+summary: >-
+  In the PROVIDENT statewide trial, all 39 Rhode Island municipalities were
+  randomized to receive neighbourhood overdose-risk predictions from a
+  predictive model, used to target prevention, or to continue standard
+  prevention without them.
+caveat: >-
+  The posted results record gives the two arm values but no statistical test or
+  confidence interval, so whether the difference is more than chance is not
+  shown; the paper itself was not read.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Municipalities given PROVIDENT neighbourhood overdose-risk predictions to target prevention vs municipalities with standard prevention and no predictions, 39 Rhode Island municipalities randomized"
+effect:
+  relative: "Overdose incidence was higher, not lower, in the intervention arm"
+  absolute: "43.5 overdoses per 10,000 residents in the intervention arm vs 37.1 in the control arm"
+reach: "All 39 Rhode Island municipalities, assessed 2.75 years after the intervention started"
+dates:
+  achieved_start: 2021-11-15
+  achieved_end: 2024-08-15
+  published: 2026-04-09
+  added: 2026-12-08
+  updated: 2026-12-08
+sources:
+  - title: "ClinicalTrials.gov NCT05096429: Reducing Drug-Related Mortality Using Predictive Analytics (PROVIDENT), posted results"
+    url: https://clinicaltrials.gov/study/NCT05096429
+    type: primary
+conflicts: >-
+  The record is posted by the trial sponsor, Brown University, and funded by an
+  NIH grant (R01DA046620). No vendor is named.
+what_would_change: "A peer-reviewed analysis with confidence intervals showing a reduction in overdoses in municipalities that received the predictions."
+notes: >-
+  Filed under not-because: the primary outcome, overdoses per 10,000 residents,
+  was not lower with the predictions. Fatal and non-fatal overdoses are combined.
+  verify: the record posts no p-value or interval for the primary outcome, so
+  the difference may be chance; the sponsor's paper, if any, should be read;
+  the dates are the registry start date and primary completion date.
+related: []
+history:
+  - date: 2026-12-08
+    note: "Added by the backfill run."
+rationale: The two arms of municipalities differed only in whether officials received the model's neighbourhood predictions, so randomization isolates the prediction tool (isolated).
+receipts:
+  - field: headline
+    quote: '"value": "43.5"'
+    locator: Outcome measures, primary outcome, Intervention group (OG000)
+    source: 0
+  - field: headline
+    quote: '"value": "37.1"'
+    locator: Outcome measures, primary outcome, Control group (OG001)
+    source: 0
+  - field: impact_number
+    quote: '"value": "43.5"'
+    locator: Outcome measures, primary outcome, Intervention group (OG000)
+    source: 0
+  - field: impact_number
+    quote: '"value": "37.1"'
+    locator: Outcome measures, primary outcome, Control group (OG001)
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "43.5"'
+    locator: Outcome measures, primary outcome, Intervention group (OG000)
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "37.1"'
+    locator: Outcome measures, primary outcome, Control group (OG001)
+    source: 0
+  - field: reach
+    quote: All 39 Rhode Island municipalities were randomized to the intervention or comparator condition
+    locator: Outcome measures, population description
+    source: 0
+  - field: reach
+    quote: 0.5 to 2.75 years following intervention, with assessment of primary outcome at 2.75 years
+    locator: Outcome measures, time frame
+    source: 0
+  - field: dates.achieved_start
+    quote: '"date": "2021-11-15"'
+    locator: Status module, start date
+    source: 0
+  - field: dates.achieved_end
+    quote: '"date": "2024-08-15"'
+    locator: Status module, completion date
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: 7d021e6b1c70e199cb5cec7448d847a5b6f12471e0fef417aa448f5ed099c5a0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: pass
+  record: provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island/2026-12-08.json
+  confidence: strict

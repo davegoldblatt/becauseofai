@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island",
+  "date": "2026-12-08",
+  "as_of": "2026-12-08",
+  "entry_sha256": "7d021e6b1c70e199cb5cec7448d847a5b6f12471e0fef417aa448f5ed099c5a0",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-08"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://clinicaltrials.gov/study/NCT05096429",
+      "ok": true,
+      "method": "clinicaltrials",
+      "fetched_at": "2026-12-08T07:13:43.135Z",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT05096429?format=json",
+      "sha256": "aeacebad6461f08cb25a6a69ec61b9c9fa25e78036ea12893210d8b13bb5c950",
+      "chars": 33554,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "\"value\": \"43.5\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "\"value\": \"37.1\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "\"value\": \"43.5\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "\"value\": \"37.1\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "\"value\": \"43.5\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "\"value\": \"37.1\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "All 39 Rhode Island municipalities were randomized to the intervention or comparator condition",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "0.5 to 2.75 years following intervention, with assessment of primary outcome at 2.75 years",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "\"date\": \"2021-11-15\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "\"date\": \"2024-08-15\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-08",
+    "output": {
+      "full_text": true,
+      "source_kind": "registry-record",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "registry-record",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized municipalities received the same standard prevention resources, with the intervention arm additionally receiving model predictions to guide targeting.",
+      "achieved_dates": {
+        "from": "registry",
+        "conflicting": false,
+        "note": "Actual study dates are November 15, 2021 through August 15, 2024; the primary outcome covers 0.5–2.75 years following intervention."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The entry discloses Brown University sponsorship and NIH funding; the record identifies no vendor-related conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The complete registry record reports 43.5 versus 37.1 overdoses per 10,000 residents across 39 randomized municipalities in a trial completed in 2024. Without confidence intervals or a statistical comparison, these descriptive values do not establish a statistically supported null effect or harm."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20018,
+      "output": 667,
+      "total": 20685,
+      "cached": 0,
+      "reasoning": 71
+    },
+    "duration_ms": 17014
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The complete registry record reports 43.5 versus 37.1 overdoses per 10,000 residents across 39 randomized municipalities in a trial completed in 2024. Without confidence intervals or a statistical comparison, these descriptive values do not establish a statistically supported null effect or harm.",
+    "confidence": "strict",
+    "relaxed": []
+  }
+}

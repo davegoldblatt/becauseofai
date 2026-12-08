@@ -1125,3 +1125,18 @@ Looked at and rejected (13 read of 68 candidates; the rest were models, reviews,
 - Symptom checker formats: hypothetical scenario, online panel. ED adaptive tablet: social media analysis, no patients.
 - Cryoablation touch-up model, nationwide no-show model, ED triage forecasting (MIMIC): model scores only.
 - Not read, plainly protocols or model work: two protocols, HCC identification, LVOT, glaucoma, DR screening, and the rest.
+
+## 2026-12-08, slice 66: papers and trial results, 2026-04-06 to 2026-04-13
+
+Drafted 2:
+- ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil: RCT, CAD EYE added to linked color imaging, adenoma detection 52.6% vs 48.0%, not significant (not-because).
+- provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island: NCT05096429 posted results, 43.5 vs 37.1 overdoses per 10,000 with predictions vs without (not-because; no p-value posted).
+
+Looked at and rejected:
+- AENEAS neurosurgery vision (medRxiv): model AP50 and latency only, no patient outcome.
+- AI-assisted piano RCT (abstract only): gains stated without numbers.
+- ED adaptive tablet (medRxiv): social media analysis, no patients.
+- Nationwide missed-appointment model: retrospective, AUC only.
+- Voice-based AI coach phase 2 (medRxiv): already an entry (speac-lumen-voice-ai-coach-depression-anxiety-rct).
+- Not read, plainly protocols, reviews, model development or validation, or already entries: AI-CARE and MICArdiac protocols, the meta-analyses and reviews, and the remaining retrospective model papers.
+- Only six of the 69 candidates were read with `npm run read`; the rest were titles that showed protocol, review, or model-score work.

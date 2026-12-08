@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil",
+  "date": "2026-12-08",
+  "as_of": "2026-12-08",
+  "entry_sha256": "22ba08b4c15ef46e69361aa437f1a84701aa30029a342c0b2361a000b8f0de41",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-08"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.5946/ce.2025.276",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-08T07:13:26.174Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13054503/fullTextXML",
+      "sha256": "8b9b032b37177d12386166f3829a3403f47c44c30ba7742a9b7f4418065dda9c",
+      "chars": 26958,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The ADR was 48.0% (95% CI, 42.1%–53.9%) in the LCI group and 52.6% (95% CI, 46.8%–58.4%) in the LCI+AI group ( p =0.32).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 622 patients were included in this study, and 779 polyps were detected in 416 patients.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The ADR was 48.0% (95% CI, 42.1%–53.9%) in the LCI group and 52.6% (95% CI, 46.8%–58.4%) in the LCI+AI group ( p =0.32).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "The ADR was 48.0% (95% CI, 42.1%–53.9%) in the LCI group and 52.6% (95% CI, 46.8%–58.4%) in the LCI+AI group ( p =0.32).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The ADR was 48.0% (95% CI, 42.1%–53.9%) in the LCI group and 52.6% (95% CI, 46.8%–58.4%) in the LCI+AI group ( p =0.32).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 731 patients were randomized for examination by LCI (LCI group) or AI-assisted LCI (LCI+AI group)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 779 polyps were detected in 622 patients (304 in the LCI group and 318 in the LCI+AI group)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "from October 2023 to March 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "from October 2023 to March 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-08",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Both randomized groups received linked color imaging with the same endoscopist and procedures, differing only in CAD EYE AI assistance.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Patients were recruited from October 2023 to March 2024."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The paper discloses Fujinon speaker/proctor relationships, which the entry states, and reports no funding."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The randomized trial supports the reported patient counts, dates, and nonsignificant ADR comparison; p=0.32 is explicitly supported in the results, although the abstract and discussion report p=0.13. Evidence grade is null because registration is mentioned but preregistration of the primary endpoint is not established, and the other evidence categories do not fit this randomized trial."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20261,
+      "output": 656,
+      "total": 20917,
+      "cached": 0,
+      "reasoning": 141
+    },
+    "duration_ms": 16788
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}
