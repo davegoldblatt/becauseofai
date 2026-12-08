@@ -1,0 +1,103 @@
+id: chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun
+section: because
+rank: 229
+headline: >-
+  After knee replacement, patients who heard a ChatGPT-written motivational message before their first stand-up lost more
+  fear of movement than controls: a 3.58-point greater drop on the Tampa Kinesiophobia Scale in a 90-patient trial.
+impact: "3.58-point greater drop in fear of movement"
+impact_number: "3.58"
+impact_label: "points greater drop in kinesiophobia after a ChatGPT-written motivational message, vs standard care"
+summary: >-
+  A single-blind randomized trial at a public hospital in Türkiye played a ChatGPT-drafted, synthetic-voice motivational
+  message to patients before their first mobilization after total knee arthroplasty, and compared fear of movement and
+  mobility scores with a standard-procedure control group.
+caveat: >-
+  Registered on ClinicalTrials.gov in December 2024, after enrolment had begun in July 2024; one hospital, short-term
+  scores measured around the first stand-up, and the intervention group also got a spoken reassurance from the researcher
+  that the control group did not.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "ChatGPT-written motivational audio message plus researcher reassurance before first mobilization vs the standard procedure, two-arm randomization"
+effect:
+  relative: null
+  absolute: "Kinesiophobia fell 3.58 points more in the intervention group (95% CI −6.23 to −0.94; d = 1.01); patient-rated mobility changed 6.60 points more (95% CI −9.82 to −3.38)"
+reach: "90 knee replacement patients at one public hospital"
+dates:
+  achieved_start: 2024-07-01
+  achieved_end: 2025-06-30
+  published: 2026-04-20
+  added: 2026-12-08
+  updated: 2026-12-08
+sources:
+  - title: "Alptekin and Ulubay, The effect of an artificial intelligence-assisted motivational procedure on kinesiophobia and mobility after total knee arthroplasty: a randomized controlled trial (BMC Musculoskeletal Disorders)"
+    url: https://doi.org/10.1186/s12891-026-09849-z
+    doi: 10.1186/s12891-026-09849-z
+    type: primary
+conflicts: "The paper reports no funding and no competing interests."
+what_would_change: "A multi-centre trial with a matched-attention control, such as a human-read message of the same text, showing the same drop in kinesiophobia."
+notes: >-
+  verify: the paper gives the registration date as 26.12.2024 while data collection ran from 2024-07-01, so the trial was registered after it began; evidence is graded B for that reason.
+  verify: attribution is bundled because the intervention group also received a spoken reassurance from the researcher and held hands, which the control group did not.
+related: []
+history:
+  - date: 2026-12-08
+    note: Added by the backfill run.
+rationale: The intervention arm received the ChatGPT-written message and researcher reassurance together while the control arm received neither, so the comparison tests the package, not the AI alone.
+receipts:
+  - field: headline
+    quote: "a greater reduction in kinesiophobia in the intervention group (− 3.58, 95% CI: − 6.23 to − 0.94; d = 1.01)"
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: "a greater reduction in kinesiophobia in the intervention group (− 3.58, 95% CI: − 6.23 to − 0.94; d = 1.01)"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "a greater reduction in kinesiophobia in the intervention group (− 3.58, 95% CI: − 6.23 to − 0.94; d = 1.01)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "a greater reduction in kinesiophobia in the intervention group (− 3.58, 95% CI: − 6.23 to − 0.94; d = 1.01)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "patient mobility (− 6.60, 95% CI: − 9.82 to − 3.38; d:1.30)"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: conducted with 90 patients who underwent total knee arthroplasty at a public hospital
+    locator: Abstract, Method
+    source: 0
+  - field: dates.achieved_start
+    quote: between July 1, 2024, and June 30, 2025
+    locator: Abstract, Method
+    source: 0
+  - field: dates.achieved_end
+    quote: between July 1, 2024, and June 30, 2025
+    locator: Abstract, Method
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: 4d9b6881aca5f130826397dee3330ee8aaa1d800fb6d358a7dae510c0f9a629f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: fail
+  record: chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun/2026-12-08.json
+held:
+  reason: grade-split
+  since: 2026-12-08
+  detail: "evidence: drafter B, verifier could not grade."
+  record: chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun/2026-12-08.json

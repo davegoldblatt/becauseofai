@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang",
+  "date": "2026-12-08",
+  "as_of": "2026-12-08",
+  "entry_sha256": "ed094afa02e8a93f2ac3f14c23b098075ad22d3d07ebeed950af2270b4782022",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-08"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3390/jintelligence14040065",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-08T21:45:13.060Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13117136/fullTextXML",
+      "sha256": "79cc69fb7c1c03c0ffc4a7097269052be28c15f9fcabca2d803e5415c55b9820",
+      "chars": 91992,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "experimental group achieved significantly higher expert evaluation scores (M = 86.58, SD = 1.84) than the control group (M = 79.94, SD = 2.98)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "experimental group achieved significantly higher expert evaluation scores (M = 86.58, SD = 1.84) than the control group (M = 79.94, SD = 2.98)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "experimental group achieved significantly higher expert evaluation scores (M = 86.58, SD = 1.84) than the control group (M = 79.94, SD = 2.98)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "experimental group achieved significantly higher expert evaluation scores (M = 86.58, SD = 1.84) than the control group (M = 79.94, SD = 2.98)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "This study recruited 120 s-year undergraduate students majoring in Visual Communication Design",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-08",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "ai-vs-ai",
+        "window": null
+      },
+      "attribution_rationale": "The comparison tests systematic GenAI-integrated instruction against traditional instruction that also used GenAI sporadically.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source gives a six-week duration but no calendar dates for the experiment, and ethics approval does not establish them."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The paper declares no conflicts of interest and no external funding, as the entry reports."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The experiment's calendar dates cannot be established; the randomized study has no stated preregistered primary endpoint and fits none of the supplied evidence grades."
+      },
+      "summary": "The source supports the reported scores and participation count, with expert outcomes measured across 24 projects. Both arms used AI, no preregistered primary endpoint is reported, and the benefit cannot be placed in the time window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 29894,
+      "output": 593,
+      "total": 30487,
+      "cached": 0,
+      "reasoning": 115
+    },
+    "duration_ms": 14839
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "ai-vs-ai"
+      }
+    ]
+  }
+}

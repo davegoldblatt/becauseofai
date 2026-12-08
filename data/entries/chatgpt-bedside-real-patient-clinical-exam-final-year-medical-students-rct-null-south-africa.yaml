@@ -1,0 +1,89 @@
+id: chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa
+section: not-because
+rank: 46
+headline: >-
+  Letting final-year medical students use ChatGPT during real-patient bedside exams did not raise their scores: 66.7 with
+  ChatGPT against 68.2 without, in a randomized trial at four hospitals.
+impact: "No gain: 66.7 vs 68.2 out of 100"
+impact_number: "66.7"
+impact_label: "mean exam score with ChatGPT, vs 68.2 without (out of 100)"
+summary: >-
+  A parallel-group randomized trial let final-year students use GPT-4o during a 30-minute real-patient encounter or no
+  digital aids, and scored their overall clinical performance on a standard rubric.
+caveat: >-
+  Read from the abstract only; students had minimal training and used ChatGPT in their own way, the control group was
+  half the size of the ChatGPT group, and the outcome is exam performance rather than patient health.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: null
+comparison: "ChatGPT (GPT-4o) permitted during a real-patient clinical exam encounter vs no digital aids, 2:1 randomization"
+effect:
+  relative: null
+  absolute: "Overall clinical performance score (0-100) was 66.7 ± 9.9 with ChatGPT vs 68.2 ± 7.8 without (unadjusted p = 0.50; adjusted p = 0.21)"
+reach: "49 students with ChatGPT and 24 controls analysed"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-04-20
+  added: 2026-12-08
+  updated: 2026-12-08
+sources:
+  - title: "Saloojee et al., AI at the bedside: Randomised controlled trial of ChatGPT's impact on student performance in real-patient clinical exams (Medical Teacher, abstract via Europe PMC)"
+    url: https://doi.org/10.1080/0142159X.2026.2652061
+    doi: 10.1080/0142159X.2026.2652061
+    type: primary
+conflicts: "none found in the abstract; the full text could not be read, so funding and author disclosures are unchecked."
+what_would_change: "A trial with structured ChatGPT training or prompt scaffolds showing higher bedside scores, or one measuring patient outcomes."
+notes: >-
+  verify: the abstract gives no study period, so the achieved dates and window are left empty.
+  verify: the abstract does not name the country; it says a middle-income country setting.
+related: []
+history:
+  - date: 2026-12-08
+    note: Added by the backfill run.
+rationale: Students were randomized to ChatGPT access or none during the same exam format, so the arms differ only by the AI tool.
+receipts:
+  - field: headline
+    quote: Overall performance score did not differ (66.7 ± 9.9 vs 68.2 ± 7.8
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: Overall performance score did not differ (66.7 ± 9.9 vs 68.2 ± 7.8
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: Overall performance score did not differ (66.7 ± 9.9 vs 68.2 ± 7.8
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Overall performance score did not differ (66.7 ± 9.9 vs 68.2 ± 7.8; unadjusted p  = 0.50; adjusted p  = 0.21)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: (ChatGPT n  = 49; control n  = 24)
+    locator: Abstract, Results
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: c82958578bd5f705d656451841c9fc6f65e86d660975aec8da6ea67a4865fb4f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: fail
+  record: chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa/2026-12-08.json
+held:
+  reason: grade-split
+  since: 2026-12-08
+  detail: "evidence: drafter A, verifier could not grade."
+  record: chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa/2026-12-08.json
