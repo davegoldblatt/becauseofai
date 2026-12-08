@@ -1,0 +1,110 @@
+id: ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla
+section: because
+rank: 230
+headline: >-
+  UCLA physicians given an ambient AI scribe cut their time in notes per note more than colleagues without one: the
+  log-scale change was −0.85 with Nabla and −0.46 with a second vendor, against −0.29 with no scribe.
+impact: "Time in notes fell more with a scribe: −0.85 vs −0.29"
+impact_number: "−0.85"
+impact_label: "change in ln(minutes in notes per note) with the Nabla scribe, vs −0.29 with no scribe"
+summary: >-
+  UCLA Health randomized 238 physicians to one of two ambient AI scribe tools or to no scribe and compared the change in
+  time in notes per note against each physician's own six-month baseline, with surveys on burnout and task load.
+caveat: >-
+  The registry posts group means and standard deviations but no between-group test, the spread in the Nabla arm is very
+  large, and the outcomes are physician time and surveys rather than patient outcomes.
+domain: work
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Nabla ambient AI scribe, or a second vendor's scribe, vs no scribe, 1:1:1 randomization of physicians, change from each physician's six-month baseline"
+effect:
+  relative: null
+  absolute: "Change in ln(minutes in notes per note) at study month 2: Nabla −0.85, second vendor −0.46, no scribe −0.29; task-load score 56.74, 50.33 and 60.48 (lower is better)"
+reach: "238 physicians enrolled"
+dates:
+  achieved_start: 2024-11-04
+  achieved_end: 2025-01-15
+  published: 2026-04-24
+  added: 2026-12-08
+  updated: 2026-12-08
+sources:
+  - title: "ClinicalTrials.gov NCT06792890 record with posted results (A Randomized Controlled Trial of Two Ambient Artificial Intelligence Scribe Technologies, UCLA)"
+    url: https://clinicaltrials.gov/study/NCT06792890
+    type: primary
+conflicts: >-
+  The record names Nabla as a scribe vendor and does not name the second vendor; it does not state how the tools were
+  funded. The results are the sponsor's own registry posting.
+what_would_change: "A peer-reviewed analysis with between-group tests and confidence intervals showing the time in notes difference holds, or does not."
+notes: >-
+  verify: the record was first submitted on 2024-12-09 and the trial started 2024-11-04, so it was registered after it began; evidence is graded B for that reason.
+  verify: the registry posts means and standard deviations only, with no between-group statistical analysis.
+  verify: the time-in-notes outcome is on the natural log scale, so a change of −0.85 is a ratio of about 0.43; the entry states only the posted values.
+related: [ambient-scribes-nejm-ai]
+history:
+  - date: 2026-12-08
+    note: Added by the backfill run.
+rationale: Physicians were randomized to a scribe or to no scribe and measured against their own baseline, so the arms differ only by the AI tool.
+receipts:
+  - field: headline
+    quote: '"value": "-0.85",'
+    locator: Results, primary outcome measurement (Nabla group)
+    source: 0
+  - field: headline
+    quote: '"value": "-0.46",'
+    locator: Results, primary outcome measurement (Vendor B group)
+    source: 0
+  - field: headline
+    quote: '"value": "-0.29",'
+    locator: Results, primary outcome measurement (No Scribe group)
+    source: 0
+  - field: impact
+    quote: '"value": "-0.85",'
+    locator: Results, primary outcome measurement (Nabla group)
+    source: 0
+  - field: impact
+    quote: '"value": "-0.29",'
+    locator: Results, primary outcome measurement (No Scribe group)
+    source: 0
+  - field: impact_number
+    quote: '"value": "-0.85",'
+    locator: Results, primary outcome measurement (Nabla group)
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "-0.85",'
+    locator: Results, primary outcome measurement (Nabla group)
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "-0.46",'
+    locator: Results, primary outcome measurement (Vendor B group)
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "-0.29",'
+    locator: Results, primary outcome measurement (No Scribe group)
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "56.74",'
+    locator: Results, Provider Task Load Score (Nabla group)
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "50.33",'
+    locator: Results, Provider Task Load Score (Vendor B group)
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "60.48",'
+    locator: Results, Provider Task Load Score (No Scribe group)
+    source: 0
+  - field: reach
+    quote: '"count": 238,'
+    locator: Design module, enrollmentInfo
+    source: 0
+  - field: dates.achieved_start
+    quote: '"date": "2024-11-04",'
+    locator: Status module, startDateStruct
+    source: 0
+  - field: dates.achieved_end
+    quote: '"date": "2025-01-15",'
+    locator: Status module, completionDateStruct
+    source: 0

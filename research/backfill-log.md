@@ -1140,3 +1140,24 @@ Looked at and rejected:
 - Voice-based AI coach phase 2 (medRxiv): already an entry (speac-lumen-voice-ai-coach-depression-anxiety-rct).
 - Not read, plainly protocols, reviews, model development or validation, or already entries: AI-CARE and MICArdiac protocols, the meta-analyses and reviews, and the remaining retrospective model papers.
 - Only six of the 69 candidates were read with `npm run read`; the rest were titles that showed protocol, review, or model-score work.
+
+## 2026-12-08, slice 62: papers and trial results, 2026-04-20 to 2026-04-27
+
+Drafted 5:
+- chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc: pilot RCT, PHQ-9 fell 2.67 points more than control (d = −0.47), ChatGPT arm similar (because).
+- chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun: RCT in 90 TKA patients, kinesiophobia 3.58 points lower; registered after start, so B and bundled (because).
+- ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla: NCT06792890 posted results, log time in notes −0.85 and −0.46 vs −0.29, no between-group test posted (because).
+- chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa: abstract only, 66.7 vs 68.2, no difference (not-because).
+- genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang: randomized course, expert score 86.58 vs 79.94 on 24 projects; separate classes, so bundled (because).
+
+Looked at and rejected:
+- NCT05033067 bladder cancer decision support: no AI in the record.
+- DIRD+ diabetic retinopathy (medRxiv): benchmark detection scores only.
+- DR. INFO agentic assistant (medRxiv): physician perception survey, vendor-funded, no outcome.
+- CryoAI touch-up prediction: retrospective model AUC.
+- Thigh liposuction volume model: retrospective model error only.
+- AI-first case study assignment: student preference survey (15 of 17).
+- Paediatric HIV hotspots Kenya: model prediction vs reported counts, no people reached.
+- ABCD framework surgical residents: standardized cases, no patients, AI on both sides.
+- Not read, plainly protocols, reviews, or model validation: hematoma aspiration and podcast protocols, VALIDATE shadow mode, scoping and systematic reviews, and the remaining model papers.
+- Ten of the 94 candidates were read with `npm run read`; the rest were titles showing protocol, review, or model-score work.

@@ -1,0 +1,68 @@
+id: genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang
+section: because
+rank: 231
+headline: >-
+  Visual-design students taught with generative AI in an illustration course scored higher on blind expert ratings of
+  their work than students taught the traditional way: 86.58 against 79.94 in a six-week randomized experiment.
+impact: "Expert rating 86.58 vs 79.94"
+impact_number: "86.58"
+impact_label: "mean blind expert score for AI-integrated course work, vs 79.94 for the traditional course"
+summary: >-
+  Second-year visual communication design students were randomly assigned to an illustration course that integrated
+  generative AI or to traditional instruction, and six blind experts rated the resulting design projects.
+caveat: >-
+  The two groups were taught in separate classes, the expert comparison is on 24 projects rather than 120 students, and
+  nothing in the text says the trial was registered in advance.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "Generative-AI-integrated illustration instruction vs traditional instruction, individual-level randomization of 120 students into two separately taught classes"
+effect:
+  relative: null
+  absolute: "Mean expert evaluation score 86.58 (SD 1.84) in the generative AI group vs 79.94 (SD 2.98) in the control group, project level, p < 0.001"
+reach: "120 second-year undergraduate students at one university"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-04-14
+  added: 2026-12-08
+  updated: 2026-12-08
+sources:
+  - title: "Huang, Zhao and Fu, Generative AI as an External Cognitive Tool for Developing Creative Intelligence in Visual Design: A Mixed-Methods Randomized Study (Journal of Intelligence)"
+    url: https://doi.org/10.3390/jintelligence14040065
+    doi: 10.3390/jintelligence14040065
+    type: primary
+conflicts: "The paper reports no external funding and no conflicts of interest."
+what_would_change: "A trial that teaches both groups together with the same instructor and registers its outcomes in advance, showing the same expert-rated gap."
+notes: >-
+  verify: the paper says only that both groups ran in the same semester over six weeks; no calendar dates are given, so the achieved dates and window are left empty.
+  verify: the expert t-test uses n = 24 projects (t(22)), so the 120-student count is the randomized sample and not the sample behind the score comparison.
+related: []
+history:
+  - date: 2026-12-08
+    note: Added by the backfill run.
+rationale: Students were randomized to generative-AI or traditional instruction, but the arms were taught in separate classes, so the comparison tests the whole course design and not the AI tool alone.
+receipts:
+  - field: headline
+    quote: experimental group achieved significantly higher expert evaluation scores (M = 86.58, SD = 1.84) than the control group (M = 79.94, SD = 2.98)
+    locator: Results, expert evaluation
+    source: 0
+  - field: impact
+    quote: experimental group achieved significantly higher expert evaluation scores (M = 86.58, SD = 1.84) than the control group (M = 79.94, SD = 2.98)
+    locator: Results, expert evaluation
+    source: 0
+  - field: impact_number
+    quote: experimental group achieved significantly higher expert evaluation scores (M = 86.58, SD = 1.84) than the control group (M = 79.94, SD = 2.98)
+    locator: Results, expert evaluation
+    source: 0
+  - field: effect.absolute
+    quote: experimental group achieved significantly higher expert evaluation scores (M = 86.58, SD = 1.84) than the control group (M = 79.94, SD = 2.98)
+    locator: Results, expert evaluation
+    source: 0
+  - field: reach
+    quote: This study recruited 120 s-year undergraduate students majoring in Visual Communication Design
+    locator: Methods, participants
+    source: 0

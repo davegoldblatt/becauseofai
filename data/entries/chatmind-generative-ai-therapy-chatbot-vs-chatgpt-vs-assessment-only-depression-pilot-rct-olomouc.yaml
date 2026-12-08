@@ -1,0 +1,76 @@
+id: chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc
+section: because
+rank: 228
+headline: >-
+  Adults who used a structured generative-AI therapy chatbot for three weeks had a 2.67-point greater drop in PHQ-9
+  depression scores than an assessment-only control group in a pilot randomized trial; plain ChatGPT did about as well.
+impact: "2.67-point greater PHQ-9 drop than control"
+impact_number: "2.67"
+impact_label: "points greater drop in PHQ-9 depression score than no intervention"
+summary: >-
+  A pilot trial randomized online-recruited adults to nine sessions with the ChatMind solution-focused AI therapy chatbot,
+  nine conversations with ChatGPT, or no intervention, and measured depression, anxiety and well-being before and after
+  three weeks.
+caveat: >-
+  A small pilot with a non-clinical, self-selected online sample, about 60 percent follow-up and low completion of the
+  sessions; the one preregistered result that held after correction was PHQ-9, and the chatbot did not beat plain ChatGPT.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: null
+comparison: "ChatMind generative AI therapy chatbot, or ChatGPT, for nine sessions over three weeks vs an assessment-only control group, 1:1:1 randomization"
+effect:
+  relative: null
+  absolute: "PHQ-9 depression score fell 2.67 points more than in the control group (d = −0.47); ChatGPT fell 2.47 points more (d = −0.44)"
+reach: "147 adults analysed across three arms"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-04-22
+  added: 2026-12-08
+  updated: 2026-12-08
+sources:
+  - title: "Kuta et al., Effectiveness of a Fully Automated Mobile Therapeutic Versus a General Chatbot in Reducing Depression and Anxiety and Improving Well-Being: Feasibility Randomized Controlled Trial (JMIR Mental Health)"
+    url: https://doi.org/10.2196/82642
+    doi: 10.2196/82642
+    type: primary
+conflicts: >-
+  The first author was employed at the company that owns the ChatMind app and was involved in its development; the company
+  provided access to the app, and the paper states it had no influence on design, analysis or writing. Funding was ERDF/ESF
+  project DigiWELL and a university grant.
+what_would_change: "A larger, longer trial in people with clinical depression that shows the chatbot beats an untrained chatbot or a waitlist on depression scores."
+notes: >-
+  verify: the paper gives enrolment months (November and December 2024, and February 2025) but no stated end of the benefit period, so the achieved dates and window are left empty.
+  verify: the PHQ-9 result for the AI therapy arm is a preregistered one-tailed test (P = .006, Holm-corrected P = .046); the ChatGPT comparison is exploratory.
+related: []
+history:
+  - date: 2026-12-08
+    note: Added by the backfill run.
+rationale: Participants were randomized to the chatbot or to an assessment-only control, so the arms differ only by the AI intervention.
+receipts:
+  - field: headline
+    quote: with a 2.67 point greater reduction
+    locator: Results, Outcome Analysis
+    source: 0
+  - field: impact
+    quote: with a 2.67 point greater reduction
+    locator: Results, Outcome Analysis
+    source: 0
+  - field: impact_number
+    quote: with a 2.67 point greater reduction
+    locator: Results, Outcome Analysis
+    source: 0
+  - field: effect.absolute
+    quote: with a 2.67 point greater reduction ( d =−0.47
+    locator: Results, Outcome Analysis
+    source: 0
+  - field: effect.absolute
+    quote: a significant 2.47 point greater reduction in PHQ-9 depressive symptoms ( d =-0.44
+    locator: Results, Outcome Analysis (exploratory ChatGPT comparison)
+    source: 0
+  - field: reach
+    quote: resulting in 80 participants in the second wave and 147 participants in total
+    locator: Methods, Study Design and Participants
+    source: 0
