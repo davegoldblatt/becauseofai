@@ -108,3 +108,24 @@ receipts:
     quote: '"date": "2025-01-15",'
     locator: Status module, completionDateStruct
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: fed3db064c350033196cc6ecadd9819f4c959879db6a1299678681844cd9ef57
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: fail
+  record: ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla/2026-12-08.json
+held:
+  reason: grade-split
+  since: 2026-12-08
+  detail: "evidence: drafter B, verifier could not grade."
+  record: ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla/2026-12-08.json

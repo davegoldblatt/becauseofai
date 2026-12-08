@@ -80,3 +80,24 @@ receipts:
     quote: between July 1, 2024, and June 30, 2025
     locator: Abstract, Method
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: 4d9b6881aca5f130826397dee3330ee8aaa1d800fb6d358a7dae510c0f9a629f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: fail
+  record: chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun/2026-12-08.json
+held:
+  reason: grade-split
+  since: 2026-12-08
+  detail: "evidence: drafter B, verifier could not grade."
+  record: chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun/2026-12-08.json

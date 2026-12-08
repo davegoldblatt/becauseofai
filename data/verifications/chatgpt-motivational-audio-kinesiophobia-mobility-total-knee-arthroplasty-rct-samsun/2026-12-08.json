@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun",
+  "date": "2026-12-08",
+  "as_of": "2026-12-08",
+  "entry_sha256": "4d9b6881aca5f130826397dee3330ee8aaa1d800fb6d358a7dae510c0f9a629f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-08"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s12891-026-09849-z",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-08T21:43:45.982Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13224616/fullTextXML",
+      "sha256": "f018ec08f7ebc924648cedf83a89d6085cfc6d2ceaf684513ba1e8fa46c3de4d",
+      "chars": 47011,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "a greater reduction in kinesiophobia in the intervention group (− 3.58, 95% CI: − 6.23 to − 0.94; d = 1.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "a greater reduction in kinesiophobia in the intervention group (− 3.58, 95% CI: − 6.23 to − 0.94; d = 1.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "a greater reduction in kinesiophobia in the intervention group (− 3.58, 95% CI: − 6.23 to − 0.94; d = 1.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "a greater reduction in kinesiophobia in the intervention group (− 3.58, 95% CI: − 6.23 to − 0.94; d = 1.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "patient mobility (− 6.60, 95% CI: − 9.82 to − 3.38; d:1.30)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "conducted with 90 patients who underwent total knee arthroplasty at a public hospital",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "between July 1, 2024, and June 30, 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "between July 1, 2024, and June 30, 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-08",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized comparison tested AI-generated motivational audio plus researcher reassurance against standard care, so it isolates the package rather than AI alone.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods and abstract consistently give July 1, 2024, through June 30, 2025."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The paper reports no funding or competing interests and shows no vendor conflict; the entry accurately repeats these declarations."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The paper supports the reported numerical effects in 90 patients receiving a bundled intervention during the stated dates. Registration followed recruitment onset, leaving preregistration of the primary endpoint unestablished; this randomized trial also does not fit the supplied B, C, or D definitions."
+    },
+    "error": null,
+    "tokens": {
+      "input": 23512,
+      "output": 750,
+      "total": 24262,
+      "cached": 0,
+      "reasoning": 218
+    },
+    "duration_ms": 18676
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

@@ -74,3 +74,24 @@ receipts:
     quote: resulting in 80 participants in the second wave and 147 participants in total
     locator: Methods, Study Design and Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: 85e1db4f4389a2720e8ec9106a71abb9963b7c6ce26fcf0e05fc205ee28c3cfc
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: fail
+  record: chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc/2026-12-08.json
+held:
+  reason: grade-split
+  since: 2026-12-08
+  detail: "window: drafter no grade, verifier pre."
+  record: chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc/2026-12-08.json

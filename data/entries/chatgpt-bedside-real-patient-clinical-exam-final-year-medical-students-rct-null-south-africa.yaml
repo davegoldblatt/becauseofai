@@ -66,3 +66,24 @@ receipts:
     quote: (ChatGPT n  = 49; control n  = 24)
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: c82958578bd5f705d656451841c9fc6f65e86d660975aec8da6ea67a4865fb4f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: fail
+  record: chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa/2026-12-08.json
+held:
+  reason: grade-split
+  since: 2026-12-08
+  detail: "evidence: drafter A, verifier could not grade."
+  record: chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa/2026-12-08.json

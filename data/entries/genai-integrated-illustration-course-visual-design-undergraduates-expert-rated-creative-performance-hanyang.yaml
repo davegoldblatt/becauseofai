@@ -66,3 +66,24 @@ receipts:
     quote: This study recruited 120 s-year undergraduate students majoring in Visual Communication Design
     locator: Methods, participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: ed094afa02e8a93f2ac3f14c23b098075ad22d3d07ebeed950af2270b4782022
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: fail
+  record: genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang/2026-12-08.json
+held:
+  reason: grade-split
+  since: 2026-12-08
+  detail: "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai."
+  record: genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang/2026-12-08.json
