@@ -636,3 +636,19 @@ Sources that errored: 110 errors, mostly OSF preprint servers and Crossref looku
 - AI-assisted thyroid ultrasound draft reporting, pre-post across 164,529 reports, 129 radiologists, 13 US practices; TI-RADS concordance 43.2% to 91.7% in final signed reports. [JACR](https://doi.org/10.1016/j.jacr.2026.11.020). Abstract only. Missing: the study periods, the authors' ties to the reporting vendor, and any patient-level effect (biopsy or follow-up recommendations), without which report completeness is a process measure.
 - RADAR deep learning on non-contrast CT in the Yorkshire Kidney Screening Trial, all 13 confirmed cancers flagged, specificity 93.4%. [Nature Health, doi 10.1038/s44360-026-00223-w](https://doi.org/10.1038/s44360-026-00223-w); [press coverage](https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html). Rejected: a retrospective read of trial scans, so it fails reached people. Revisit if it is used prospectively in a screening programme.
 - Generative AI in colorectal surgery internship teaching, Qilu Hospital, four groups of 30 interns, June to September 2025. [Int J Colorectal Dis](https://doi.org/10.1007/s00384-026-05231-6). Read in full and rejected: the student-level gain of 10.08 points vanishes at the cluster level (exact P = 0.333, CI −0.19 to 20.45) with only four clusters, and the arm was a blended teaching model, so it fails AI made the difference.
+
+## 2026-12-08
+
+80 candidates, 8 flagged randomized, 11 announcements. No entry drafted. Leads:
+
+- Machine-learned antibiotic treatment rules for children with watery diarrhea, Emory. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.04.26369672v1). Read: a secondary analysis estimating the impact of rules on existing trial data, not applied to people. Rejected for reached-people; revisit if the rules are used prospectively.
+- AEA RCT 17030, The Impact of Generative AI on Research Productivity, China, completed 2025-10-20 to 2025-12-31. [AEA registry](https://www.socialscienceregistry.org/trials/17030). Registration only. Missing: results or a working paper (search for it), comparison, absolute numbers.
+- I-ReductAI (injury risk, track-and-field), already logged on 2026-12-06 as a drafted null; not repeated.
+- Cambridge RADAR kidney screening, LC-SHIELD Hong Kong: already logged; no new source.
+
+### Alerts
+
+- columbia-star-birth: window is "in" but achieved date 2025-11 falls before the 12-month window starting 2025-12-08; re-grade or re-verify.
+- fortell-ai-hearing-aids: same stale window (achieved 2025-11).
+
+Sources that errored: 120 errors, mostly NBER (503), OSF and Crossref lookups (429).
