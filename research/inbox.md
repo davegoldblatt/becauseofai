@@ -652,3 +652,22 @@ Sources that errored: 110 errors, mostly OSF preprint servers and Crossref looku
 - fortell-ai-hearing-aids: same stale window (achieved 2025-11).
 
 Sources that errored: 120 errors, mostly NBER (503), OSF and Crossref lookups (429).
+
+## 2026-12-08 (scout, second pass)
+
+140 candidates, 12 flagged randomized, 13 announcements. No entry drafted. Leads:
+
+- FibroIA 2.0, AI- and computer-vision telerehabilitation in fibromyalgia, PLOS One. [DOI](https://doi.org/10.1371/journal.pone.0364153). Read: a protocol (66 adults, three arms, not yet run). Missing: results; watch for the trial paper.
+- AI-RONA, AI glaucoma screening in eight federally qualified health centres, Clinical Ophthalmology. [DOI](https://doi.org/10.2147/OPTH.S649441). Read: a study design paper stating aims. Missing: screening and referral results.
+- Longitudinal AI-ECG for monitoring response to intensive blood pressure control, medRxiv. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.05.26369604v1). Secondary analysis of two trials; the AI was not used in care. Missing: any use of the AI that changed what patients received.
+- Novice users of handheld cardiac ultrasound with two AI guidance systems, JASE. [DOI](https://doi.org/10.1016/j.echo.2026.11.023). Only the abstract could be read (Europe PMC). Missing: full text, whether participants were patients, the comparison with unguided scanning.
+- p16/Ki-67 dual-stain triage, manual versus AI, PLOS Medicine. [DOI](https://doi.org/10.1371/journal.pmed.1005309). Read: diagnostic accuracy in screened women, not a measured change in outcomes. Not an entry unless a deployment result appears.
+- JAMIA, health system experiences with AI-drafted patient message replies. [DOI](https://doi.org/10.1093/jamia/ocag209). Not read in full; likely interviews. Missing: measured outcomes.
+
+Announcements: nothing kept. None gave an organisation's own number about people from AI in real use (Cambridge RADAR and the CT screening of never-smokers are already logged).
+
+### Alerts
+
+- columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before the 12-month window starting 2025-12-08. Re-grade or re-verify.
+
+Sources that errored: 125 errors, mostly NBER fetch failures and Crossref 429s.
