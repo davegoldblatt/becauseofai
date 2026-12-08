@@ -1,0 +1,98 @@
+id: ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil
+section: not-because
+rank: 44
+headline: >-
+  AI-assisted linked color imaging did not significantly raise the adenoma
+  detection rate over linked color imaging alone (52.6% vs 48.0%) among 622
+  colonoscopy patients in Brazil.
+impact: "No significant gain in adenoma detection (RCT)"
+impact_number: "52.6% vs 48.0%"
+impact_label: "adenoma detection rate, AI-assisted vs plain linked color imaging colonoscopy, not significant"
+summary: >-
+  In a single-centre randomized trial in Brazil, patients were randomized to
+  linked color imaging colonoscopy with or without the CAD EYE detection aid.
+  Adenoma, sessile serrated lesion and neoplasia detection rates did not differ
+  significantly.
+caveat: >-
+  One experienced endoscopist performed every colonoscopy and the comparison arm
+  already had a high detection rate, so a ceiling effect may have hidden a gain;
+  the abstract and the results text give different p-values for the adenoma
+  detection rate.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Linked color imaging colonoscopy with CAD EYE AI detection vs linked color imaging alone, 1:1 randomized, single centre, Brazil"
+effect:
+  relative: "Adenoma detection rate did not differ significantly between the two groups (p =0.32 in the results text)"
+  absolute: "Adenoma detection rate 52.6% with AI-assisted linked color imaging vs 48.0% with linked color imaging alone"
+reach: "622 patients analysed (304 linked color imaging, 318 with AI) from 731 randomized, one hospital in Bagé, Brazil"
+dates:
+  achieved_start: 2023-10
+  achieved_end: 2024-03
+  published: 2026-03-27
+  added: 2026-12-08
+  updated: 2026-12-08
+sources:
+  - title: "Clinical Endoscopy: Linked color imaging versus artificial intelligence-assisted linked color imaging for neoplasia detection in the colorectum: a randomized trial in Brazil (dos Santos et al.)"
+    url: https://doi.org/10.5946/ce.2025.276
+    doi: 10.5946/ce.2025.276
+    type: primary
+conflicts: >-
+  Two authors are speakers and/or proctors of Fujinon Latin America and one of
+  Fujinon Japan; the AI aid (CAD EYE) is made by Fujifilm. The paper reports no
+  funding.
+what_would_change: "A trial with several endoscopists, including non-experts, that shows a higher adenoma detection rate with the AI aid."
+notes: >-
+  Filed under not-because: the primary outcomes (adenoma, sessile serrated
+  lesion and neoplasia detection rates) did not differ. The AI-assisted arm did
+  find more adenomas in the right colon (63.8% vs 52.1%, p =0.01), which the
+  headline does not claim as a benefit.
+  verify: the abstract gives p =0.13 for the adenoma detection rate while the
+  results text gives p =0.32; the trial is registered with REBEC but the
+  registration date was not stated, so evidence is B not A; the published date
+  2026-03-27 is taken from the journal header.
+related: [genial-co-cade-surveillance-colonoscopy-italy-null, eagle-cadde-colonoscopy-rct]
+history:
+  - date: 2026-12-08
+    note: "Added by the backfill run."
+rationale: Both arms had the same linked color imaging colonoscopy by the same endoscopist and differed only in whether the CAD EYE detection aid was on, so the comparison isolates the AI aid (isolated).
+receipts:
+  - field: headline
+    quote: "The ADR was 48.0% (95% CI, 42.1%–53.9%) in the LCI group and 52.6% (95% CI, 46.8%–58.4%) in the LCI+AI group ( p =0.32)."
+    locator: Results, paragraph 3
+    source: 0
+  - field: headline
+    quote: "A total of 622 patients were included in this study, and 779 polyps were detected in 416 patients."
+    locator: Results, paragraph 1
+    source: 0
+  - field: impact_number
+    quote: "The ADR was 48.0% (95% CI, 42.1%–53.9%) in the LCI group and 52.6% (95% CI, 46.8%–58.4%) in the LCI+AI group ( p =0.32)."
+    locator: Results, paragraph 3
+    source: 0
+  - field: effect.relative
+    quote: "The ADR was 48.0% (95% CI, 42.1%–53.9%) in the LCI group and 52.6% (95% CI, 46.8%–58.4%) in the LCI+AI group ( p =0.32)."
+    locator: Results, paragraph 3
+    source: 0
+  - field: effect.absolute
+    quote: "The ADR was 48.0% (95% CI, 42.1%–53.9%) in the LCI group and 52.6% (95% CI, 46.8%–58.4%) in the LCI+AI group ( p =0.32)."
+    locator: Results, paragraph 3
+    source: 0
+  - field: reach
+    quote: "A total of 731 patients were randomized for examination by LCI (LCI group) or AI-assisted LCI (LCI+AI group)"
+    locator: Results, paragraph 1
+    source: 0
+  - field: reach
+    quote: "A total of 779 polyps were detected in 622 patients (304 in the LCI group and 318 in the LCI+AI group)"
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: "from October 2023 to March 2024"
+    locator: Methods, Patients
+    source: 0
+  - field: dates.achieved_end
+    quote: "from October 2023 to March 2024"
+    locator: Methods, Patients
+    source: 0
