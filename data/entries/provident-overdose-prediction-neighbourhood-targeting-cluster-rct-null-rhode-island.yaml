@@ -94,3 +94,20 @@ receipts:
     quote: '"date": "2024-08-15"'
     locator: Status module, completion date
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-08
+  content: 7d021e6b1c70e199cb5cec7448d847a5b6f12471e0fef417aa448f5ed099c5a0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-08
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-08
+    verdict: pass
+  record: provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island/2026-12-08.json
+  confidence: strict
