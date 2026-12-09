@@ -76,3 +76,24 @@ receipts:
     quote: from 1.5 hours to just 30 minutes, and the time to write up assessments from 4 hours to just 1.5 hours
     locator: Body, paragraph 2
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-09
+  content: dfe0e6edb4d8c74b0d3c295443e01e8a938100b280db2a73afa108521d6cdac7
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-09
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-09
+    verdict: fail
+  record: swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes/2026-12-09.json
+held:
+  reason: grade-split
+  since: 2026-12-09
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes/2026-12-09.json

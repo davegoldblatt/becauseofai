@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes",
+  "date": "2026-12-09",
+  "as_of": "2026-12-09",
+  "entry_sha256": "d1a11616a7eda315ff1cf0544b1c39438ee366646d6d6e76b4fcd3b856d8285e",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-09"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-09T07:10:55.601Z",
+      "final_url": "https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care",
+      "sha256": "d54020104f5b0dcc1273e0ac4f4777fd1e63516c5f0adfbaeb54137efa14a3e6",
+      "chars": 6426,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Hey Geraldine answered over 1,200 questions and saved around 15 minutes per interaction.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "saved around 15 minutes per interaction",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "saved around 15 minutes per interaction",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Hey Geraldine answered over 1,200 questions and saved around 15 minutes per interaction.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Hey Geraldine answered over 1,200 questions",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-09",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "No comparison is described, so the text cannot establish an attribution grade.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the source supplies no usage or measurement period."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The entry discloses government promotional provenance, but the source establishes no vendor funding, financial interest, or other specified conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No comparator or baseline is described, and no dates for the reported benefit are supplied."
+      },
+      "summary": "The government press release reports over 1,200 staff questions answered and around 15 minutes saved per interaction. It provides no comparison, measurement method, or achieved period, so the entry does not pass all four tests."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13165,
+      "output": 743,
+      "total": 13908,
+      "cached": 0,
+      "reasoning": 292
+    },
+    "duration_ms": 19007
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}

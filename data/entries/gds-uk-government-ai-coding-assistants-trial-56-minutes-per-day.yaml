@@ -86,3 +86,24 @@ receipts:
     quote: across government from November 2024 to February 2025
     locator: Executive summary, Overview
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-09
+  content: 2800a026e9093b4213385de139c027e30e2384c35aeba3850bf69d8b262dc3a1
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-09
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-09
+    verdict: fail
+  record: gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day/2026-12-09.json
+held:
+  reason: grade-split
+  since: 2026-12-09
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day/2026-12-09.json

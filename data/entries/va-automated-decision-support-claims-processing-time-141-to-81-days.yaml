@@ -78,3 +78,24 @@ receipts:
     quote: the average time to process a claim has dropped by 42% since January 2025
     locator: Body, testimony of Margarita Devlin
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-09
+  content: 380cb44eee1973096b4097440c40b034f78c1b853fab01e42dd99e34802a8a50
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-09
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-09
+    verdict: fail
+  record: va-automated-decision-support-claims-processing-time-141-to-81-days/2026-12-09.json
+held:
+  reason: grade-split
+  since: 2026-12-09
+  detail: "window: drafter no grade, verifier ongoing."
+  record: va-automated-decision-support-claims-processing-time-141-to-81-days/2026-12-09.json
