@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T14:11:15.315Z",
-  "since": "2026-12-07T14:11:15Z",
+  "generated_at": "2026-12-09T14:11:24.772Z",
+  "since": "2026-12-08T14:11:24Z",
   "site": "https://becauseofai.org",
   "entries": {
     "published": 118,
-    "held": 159,
+    "held": 168,
     "counts": {
       "because": 30,
       "not-because": 12,
@@ -16,45 +16,66 @@
     },
     "changed": [
       {
-        "id": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil",
-        "headline": "AI-assisted linked color imaging did not significantly raise the adenoma detection rate over linked color imaging alone (52.6% vs 48.0%) among 622 colonoscopy patients in Brazil.",
+        "id": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day",
+        "headline": "Because of AI coding assistants, UK public sector developers in a Government Digital Service trial reported saving an average of 56 minutes a working day.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island",
-        "headline": "Giving Rhode Island health officials neighbourhood-level overdose predictions did not lower overdoses: 43.5 per 10,000 residents in intervention municipalities vs 37.1 in control municipalities.",
-        "change": "added",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island"
-      },
-      {
-        "id": "ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara",
-        "headline": "Not because of AI: patients with Achilles tendinitis or plantar fasciitis given AI-generated exercise videos did no better on exercise adherence than those given paper leaflets, 73% against 71%, in a randomized trial in Ankara.",
+        "id": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes",
+        "headline": "Because of an AI assistant built on an occupational therapist's knowledge, Peterborough council staff got instant guidance on over 1,200 questions, saving around 15 minutes each.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel",
-        "headline": "Because of AI, Israeli university students in psychological distress who used Kai, a conversational AI platform, for 12 weeks had a generalized anxiety score 2.15 points lower than a waiting-list control, in a three-arm randomized trial of 995 students.",
+        "id": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes",
+        "headline": "Because of an AI tool for social workers, a Swindon adult social care pilot cut administrative time by 63%, and Care Act assessment conversations from 1.5 hours to 30 minutes, the government says.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time",
-        "headline": "Because of AI, screening a cancer patient for clinical trials took about 30 minutes in a 3,804-patient prospective evaluation of Massive Bio's multi-agent system, against a median of 120 minutes for manual review, with oncologists confirming 17,912 matches.",
+        "id": "va-automated-decision-support-claims-processing-time-141-to-81-days",
+        "headline": "With machine-learning Automated Decision Support among its tools, the VA says the average time to process a veterans' benefits claim fell from 141 days to 81 days since January 2025.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan",
-        "headline": "Because of AI, men aged 50 and over deciding about PSA screening at a Taiwan hospital who were shown a machine-learning recommendation reported decisional conflict 3.77 points lower than men given the same counselling without it.",
+        "id": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa",
+        "headline": "Letting final-year medical students use ChatGPT during real-patient bedside exams did not raise their scores: 66.7 with ChatGPT against 68.2 without, in a randomized trial at four hospitals.",
         "change": "added",
-        "state": "held (ungrounded)",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun",
+        "headline": "After knee replacement, patients who heard a ChatGPT-written motivational message before their first stand-up lost more fear of movement than controls: a 3.58-point greater drop on the Tampa Kinesiophobia Scale in a 90-patient trial.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc",
+        "headline": "Adults who used a structured generative-AI therapy chatbot for three weeks had a 2.67-point greater drop in PHQ-9 depression scores than an assessment-only control group in a pilot randomized trial; plain ChatGPT did about as well.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang",
+        "headline": "Visual-design students taught with generative AI in an illustration course scored higher on blind expert ratings of their work than students taught the traditional way: 86.58 against 79.94 in a six-week randomized experiment.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla",
+        "headline": "UCLA physicians given an ambient AI scribe cut their time in notes per note more than colleagues without one: the log-scale change was −0.85 with Nabla and −0.46 with a second vendor, against −0.29 with no scribe.",
+        "change": "added",
+        "state": "held (grade-split)",
         "url": null
       }
     ],
@@ -277,10 +298,24 @@
         "detail": "window: drafter no grade, verifier pre."
       },
       {
+        "id": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa",
+        "headline": "Letting final-year medical students use ChatGPT during real-patient bedside exams did not raise their scores: 66.7 with ChatGPT against 68.2 without, in a randomized trial at four hospitals.",
+        "reason": "grade-split",
+        "since": "2026-12-08",
+        "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
         "id": "chatgpt-concept-mapping-orthopaedic-nursing-students-critical-thinking-quasi-experiment",
         "headline": "In a two-group study of orthopaedic nursing students, critical-thinking scores rose from 2.40 to 2.97 after a workshop using ChatGPT for concept mapping, against 2.43 to 2.57 in a control group with standard teaching.",
         "reason": "grade-split",
         "since": "2026-11-23",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun",
+        "headline": "After knee replacement, patients who heard a ChatGPT-written motivational message before their first stand-up lost more fear of movement than controls: a 3.58-point greater drop on the Tampa Kinesiophobia Scale in a 90-patient trial.",
+        "reason": "grade-split",
+        "since": "2026-12-08",
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
@@ -303,6 +338,13 @@
         "reason": "ungrounded",
         "since": "2026-11-23",
         "detail": "impact (receipt 2): unsupported, The interaction p-value supports the null finding but does not establish the impact field's numeric value of 43.1%.."
+      },
+      {
+        "id": "chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc",
+        "headline": "Adults who used a structured generative-AI therapy chatbot for three weeks had a 2.67-point greater drop in PHQ-9 depression scores than an assessment-only control group in a pilot randomized trial; plain ChatGPT did about as well.",
+        "reason": "grade-split",
+        "since": "2026-12-08",
+        "detail": "window: drafter no grade, verifier pre."
       },
       {
         "id": "china-delivery-platform-ai-calling-tool-deaf-workers",
@@ -431,6 +473,13 @@
         "detail": "evidence: drafter D, verifier could not grade; attribution: drafter bundled, verifier isolated."
       },
       {
+        "id": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day",
+        "headline": "Because of AI coding assistants, UK public sector developers in a Government Digital Service trial reported saving an average of 56 minutes a working day.",
+        "reason": "grade-split",
+        "since": "2026-12-09",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
         "id": "geisinger-ml-colorectal-outreach",
         "headline": "Because of a machine-learning model that found people overdue for bowel cancer screening, Geisinger patients who got nurse outreach were 6% more likely to have a colonoscopy within three months, and two-year mortality was 6.2% lower.",
         "reason": "grade-split",
@@ -443,6 +492,13 @@
         "reason": "grade-split",
         "since": "2026-12-02",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang",
+        "headline": "Visual-design students taught with generative AI in an illustration course scored higher on blind expert ratings of their work than students taught the traditional way: 86.58 against 79.94 in a six-week randomized experiment.",
+        "reason": "grade-split",
+        "since": "2026-12-08",
+        "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai."
       },
       {
         "id": "genial-co-cade-surveillance-colonoscopy-italy-null",
@@ -865,6 +921,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes",
+        "headline": "Because of an AI assistant built on an occupational therapist's knowledge, Peterborough council staff got instant guidance on over 1,200 questions, saving around 15 minutes each.",
+        "reason": "grade-split",
+        "since": "2026-12-09",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
         "id": "pinpoint-cad-virtual-nodule-clinic-six-european-hospitals-incidental-nodules-early-lung-cancer",
         "headline": "Because of AI nodule-detection software on every chest CT, six European hospitals found 10 early-stage lung cancers among 619 patients with incidental nodules tracked in a virtual nodule clinic.",
         "reason": "grade-split",
@@ -1033,6 +1096,13 @@
         "detail": "evidence: drafter D, verifier could not grade."
       },
       {
+        "id": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes",
+        "headline": "Because of an AI tool for social workers, a Swindon adult social care pilot cut administrative time by 63%, and Care Act assessment conversations from 1.5 hours to 30 minutes, the government says.",
+        "reason": "grade-split",
+        "since": "2026-12-09",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
         "id": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
         "headline": "Adults with type 2 diabetes at community health centers who used T2.coach, an app that analyses their self-monitoring data to set personal goals, had HbA1c 0.61 percentage points lower than usual-care patients at 12 months in a 300-person randomized trial.",
         "reason": "ungrounded",
@@ -1068,6 +1138,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla",
+        "headline": "UCLA physicians given an ambient AI scribe cut their time in notes per note more than colleagues without one: the log-scale change was −0.85 with Nabla and −0.46 with a second vendor, against −0.29 with no scribe.",
+        "reason": "grade-split",
+        "since": "2026-12-08",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
         "id": "ucsd-llm-sepsis-sep1-abstraction-feedback-cluster-rct-ed-physicians",
         "headline": "Because of AI, emergency physicians at two UC San Diego hospitals who received language-model case feedback had 82.9% compliance with the CMS sepsis bundle (SEP-1) against 70.1% for physicians on standard feedback, a 13.0-point gain in a cluster randomized trial.",
         "reason": "grade-split",
@@ -1087,6 +1164,13 @@
         "reason": "grade-split",
         "since": "2026-11-27",
         "detail": "attribution: drafter bundled, verifier isolated; window: drafter no grade, verifier in."
+      },
+      {
+        "id": "va-automated-decision-support-claims-processing-time-141-to-81-days",
+        "headline": "With machine-learning Automated Decision Support among its tools, the VA says the average time to process a veterans' benefits claim fell from 141 days to 81 days since January 2025.",
+        "reason": "grade-split",
+        "since": "2026-12-09",
+        "detail": "window: drafter no grade, verifier ongoing."
       },
       {
         "id": "va-cade-colonoscopy-cluster-randomized-adenoma-detection",
@@ -1176,14 +1260,6 @@
   },
   "verifications": [
     {
-      "id": "ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara",
-      "date": "2026-12-07",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.",
-      "record": "ai-generated-veo3-exercise-videos-vs-leaflets-achilles-plantar-fasciitis-adherence-rct-null-ankara/2026-12-07.json"
-    },
-    {
       "id": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil",
       "date": "2026-12-08",
       "result": "held",
@@ -1192,68 +1268,52 @@
       "record": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil/2026-12-08.json"
     },
     {
-      "id": "aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026",
-      "date": "2026-12-07",
+      "id": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa",
+      "date": "2026-12-08",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier ongoing.",
-      "record": "aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026/2026-12-07.json"
+      "detail": "evidence: drafter A, verifier could not grade.",
+      "record": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa/2026-12-08.json"
     },
     {
-      "id": "city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs",
-      "date": "2026-12-07",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier ongoing.",
-      "record": "city-of-moreton-bay-ai-dashcam-recycling-trucks-pothole-detection-4547-repairs/2026-12-07.json"
-    },
-    {
-      "id": "dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent",
-      "date": "2026-12-07",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier pre.",
-      "record": "dubai-rta-ai-traffic-signal-upgrade-phase-one-travel-times-10-20-percent/2026-12-07.json"
-    },
-    {
-      "id": "kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel",
-      "date": "2026-12-07",
+      "id": "chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun",
+      "date": "2026-12-08",
       "result": "held",
       "reason": "grade-split",
       "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "kai-conversational-ai-university-students-anxiety-wellbeing-three-arm-rct-israel/2026-12-07.json"
+      "record": "chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun/2026-12-08.json"
     },
     {
-      "id": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
-      "date": "2026-12-07",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "No receipt for reach.",
-      "record": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line/2026-12-07.json"
-    },
-    {
-      "id": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time",
-      "date": "2026-12-07",
+      "id": "chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc",
+      "date": "2026-12-08",
       "result": "held",
       "reason": "grade-split",
       "detail": "window: drafter no grade, verifier pre.",
-      "record": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time/2026-12-07.json"
+      "record": "chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc/2026-12-08.json"
     },
     {
-      "id": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan",
-      "date": "2026-12-07",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "reach: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text).",
-      "record": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan/2026-12-07.json"
-    },
-    {
-      "id": "mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent",
-      "date": "2026-12-07",
+      "id": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day",
+      "date": "2026-12-09",
       "result": "held",
       "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier pre.",
-      "record": "mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent/2026-12-07.json"
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day/2026-12-09.json"
+    },
+    {
+      "id": "genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang",
+      "date": "2026-12-08",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai.",
+      "record": "genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang/2026-12-08.json"
+    },
+    {
+      "id": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes",
+      "date": "2026-12-09",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes/2026-12-09.json"
     },
     {
       "id": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island",
@@ -1262,38 +1322,70 @@
       "reason": null,
       "detail": "The complete registry record reports 43.5 versus 37.1 overdoses per 10,000 residents across 39 randomized municipalities in a trial completed in 2024. Without confidence intervals or a statistical comparison, these descriptive values do not establish a statistically supported null effect or harm.",
       "record": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island/2026-12-08.json"
+    },
+    {
+      "id": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes",
+      "date": "2026-12-09",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes/2026-12-09.json"
+    },
+    {
+      "id": "ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla",
+      "date": "2026-12-08",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla/2026-12-08.json"
+    },
+    {
+      "id": "va-automated-decision-support-claims-processing-time-141-to-81-days",
+      "date": "2026-12-09",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier ongoing.",
+      "record": "va-automated-decision-support-claims-processing-time-141-to-81-days/2026-12-09.json"
     }
   ],
   "announced": [
     {
-      "id": "i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france",
-      "date": "2026-12-06",
-      "url": "https://becauseofai.org/entry/i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france"
-    },
-    {
-      "id": "nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage",
-      "date": "2026-12-06",
-      "url": "https://becauseofai.org/entry/nyu-ml-microbiome-personalized-diet-type-2-diabetes-rct-null-mage"
+      "id": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island",
+      "date": "2026-12-09",
+      "url": "https://becauseofai.org/entry/provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island"
     }
   ],
   "leads_added": [
-    "Machine-learned antibiotic treatment rules for children with watery diarrhea, Emory. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.04.26369672v1). Read: a secondary analysis estimating the impact of rules on existing trial data, not applied to people. Rejected for reached-people; revisit if the rules are used prospectively.",
-    "AEA RCT 17030, The Impact of Generative AI on Research Productivity, China, completed 2025-10-20 to 2025-12-31. [AEA registry](https://www.socialscienceregistry.org/trials/17030). Registration only. Missing: results or a working paper (search for it), comparison, absolute numbers.",
-    "I-ReductAI (injury risk, track-and-field), already logged on 2026-12-06 as a drafted null; not repeated.",
-    "Cambridge RADAR kidney screening, LC-SHIELD Hong Kong: already logged; no new source.",
-    "columbia-star-birth: window is \"in\" but achieved date 2025-11 falls before the 12-month window starting 2025-12-08; re-grade or re-verify.",
-    "fortell-ai-hearing-aids: same stale window (achieved 2025-11)."
+    "FibroIA 2.0, AI- and computer-vision telerehabilitation in fibromyalgia, PLOS One. [DOI](https://doi.org/10.1371/journal.pone.0364153). Read: a protocol (66 adults, three arms, not yet run). Missing: results; watch for the trial paper.",
+    "AI-RONA, AI glaucoma screening in eight federally qualified health centres, Clinical Ophthalmology. [DOI](https://doi.org/10.2147/OPTH.S649441). Read: a study design paper stating aims. Missing: screening and referral results.",
+    "Longitudinal AI-ECG for monitoring response to intensive blood pressure control, medRxiv. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.05.26369604v1). Secondary analysis of two trials; the AI was not used in care. Missing: any use of the AI that changed what patients received.",
+    "Novice users of handheld cardiac ultrasound with two AI guidance systems, JASE. [DOI](https://doi.org/10.1016/j.echo.2026.11.023). Only the abstract could be read (Europe PMC). Missing: full text, whether participants were patients, the comparison with unguided scanning.",
+    "p16/Ki-67 dual-stain triage, manual versus AI, PLOS Medicine. [DOI](https://doi.org/10.1371/journal.pmed.1005309). Read: diagnostic accuracy in screened women, not a measured change in outcomes. Not an entry unless a deployment result appears.",
+    "JAMIA, health system experiences with AI-drafted patient message replies. [DOI](https://doi.org/10.1093/jamia/ocag209). Not read in full; likely interviews. Missing: measured outcomes.",
+    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before the 12-month window starting 2025-12-08. Re-grade or re-verify."
   ],
   "x": {
     "username": "bcuz_of_ai",
     "followers": 7,
     "posts": [
       {
+        "id": "2130479060048576740",
+        "url": "https://x.com/bcuz_of_ai/status/2130479060048576740",
+        "text": "Giving Rhode Island health officials neighbourhood-level overdose predictions did not lower overdoses: 43.5 per 10,000 residents in intervention municipalities vs…\n\nhttps://t.co/9pjYqCDIvg https://t.co/DnSBx9GKg6",
+        "created_at": "2026-12-09T01:46:04.000Z",
+        "impressions": 9,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0,
+        "quotes": 0
+      },
+      {
         "id": "2129708707378245945",
         "url": "https://x.com/bcuz_of_ai/status/2129708707378245945",
         "text": "A machine-learning diet tool that predicted each patient's blood-sugar response to meals did not lower glucose swings at six months compared with the same counseling without it, in…\n\nhttps://t.co/sMkA4YxOOG https://t.co/4oyUzCpir9",
         "created_at": "2026-12-06T22:44:58.000Z",
-        "impressions": 11,
+        "impressions": 12,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1323,54 +1415,18 @@
         "reposts": 0,
         "bookmarks": 0,
         "quotes": 0
-      },
-      {
-        "id": "2128123162647028026",
-        "url": "https://x.com/bcuz_of_ai/status/2128123162647028026",
-        "text": "Because of AI, a machine learning leak-risk model cut temporary ileostomy use in rectal cancer surgery to 18.6% of patients against 40.5% with surgeon discretion, with anastomotic leakage…\n\nhttps://t.co/AP5OcL1skw https://t.co/0uJbvUNXQo",
-        "created_at": "2026-12-02T13:44:35.000Z",
-        "impressions": 27,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0,
-        "bookmarks": 0,
-        "quotes": 0
       }
     ],
     "mentions": []
   },
   "traffic": {
-    "day": "2026-12-07",
-    "pageviews": 22,
-    "visits": 18,
+    "day": "2026-12-08",
+    "pageviews": 1000,
+    "visits": 1000,
     "top_paths": [
       {
         "path": "/",
-        "views": 14
-      },
-      {
-        "path": "/entry/intermountain-dragon-copilot-time-in-notes-27-percent-epic-signal",
-        "views": 2
-      },
-      {
-        "path": "/changelog",
-        "views": 2
-      },
-      {
-        "path": "/entry/estes-express-webex-ai-assistant-post-call-summaries-wrap-up-time-march-june-2026",
-        "views": 1
-      },
-      {
-        "path": "/entry/prea-chatbot-specialist-referral-rct",
-        "views": 1
-      },
-      {
-        "path": "/entry/boone-health-meditech-predictive-no-show-rate-7-to-3-percent",
-        "views": 1
-      },
-      {
-        "path": "/entry/i-reductai-ml-injury-feedback-multidomain-athletics-rct-null-france",
-        "views": 1
+        "views": 10
       }
     ]
   },
