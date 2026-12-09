@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes",
+  "date": "2026-12-09",
+  "as_of": "2026-12-09",
+  "entry_sha256": "dfe0e6edb4d8c74b0d3c295443e01e8a938100b280db2a73afa108521d6cdac7",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-09"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-09T07:11:14.704Z",
+      "final_url": "https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care",
+      "sha256": "d54020104f5b0dcc1273e0ac4f4777fd1e63516c5f0adfbaeb54137efa14a3e6",
+      "chars": 6426,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "delivered a 63% reduction in administrative time",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "from 1.5 hours to just 30 minutes",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "from 1.5 hours to just 30 minutes",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "delivered a 63% reduction in administrative time",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "delivered a 63% reduction in administrative time",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "from 1.5 hours to just 30 minutes, and the time to write up assessments from 4 hours to just 1.5 hours",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-09",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "The release reports time reductions with the AI tool but gives insufficient comparison details to determine whether AI alone or a broader package produced them.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the release provides no pilot dates; publication does not establish when benefits occurred."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The entry acknowledges government promotional reporting, but the source identifies no vendor funding, employment, equity, patent or licence conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because no dates for the Swindon pilot or its benefits are provided."
+      },
+      "summary": "The complete government press release supports all quoted numerical reductions for social workers using an AI tool. It provides no pilot dates, independent evaluation or comparison details sufficient to establish clean attribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13269,
+      "output": 763,
+      "total": 14032,
+      "cached": 0,
+      "reasoning": 314
+    },
+    "duration_ms": 20233
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}

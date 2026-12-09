@@ -1,0 +1,101 @@
+id: va-automated-decision-support-claims-processing-time-141-to-81-days
+section: because
+rank: 233
+headline: >-
+  With machine-learning Automated Decision Support among its tools, the VA says the average time
+  to process a veterans' benefits claim fell from 141 days to 81 days since January 2025.
+impact: "Claim processing 141 days to 81 days"
+impact_number: "−42%"
+impact_label: "average time to process a VA claim since January 2025, reported with AI-assisted processing"
+summary: >-
+  The Veterans Benefits Administration uses Automated Decision Support, a machine-learning tool
+  that retrieves and assembles evidence for claims processors, who still make every decision. A
+  VA official told a House committee in April 2026 that average processing time had fallen 42%
+  since January 2025.
+caveat: >-
+  The drop is reported for all claims processing and is not isolated to the AI tool: the VA also
+  cites hiring, overtime and other automation. Democrats on the committee disputed whether
+  accuracy held, noting 94% issue-level but 83.31% claim-based accuracy. The source is a news
+  report of testimony, not a VA document.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Average claim processing time in January 2025, before the period reported"
+effect:
+  relative: "Average processing time dropped by 42% since January 2025"
+  absolute: "Average time to process a claim fell from 141 days to 81 days"
+reach: null
+dates:
+  achieved_start: "2025-01"
+  achieved_end: null
+  published: 2026-04-17
+  added: 2026-12-09
+  updated: 2026-12-09
+sources:
+  - title: "Government Executive / Nextgov: AI is helping VA speed up claims processing, but Dems worry about errors (17 April 2026)"
+    url: https://www.govexec.com/technology/2026/04/ai-helping-va-speed-claims-processing-dems-worry-about-errors/412916/
+    type: primary
+    announcement: true
+conflicts: >-
+  The figures are the VA's own, given in testimony by a VA official and reported by a news
+  outlet; the source is not independent of the agency reporting on its own programme. Some
+  committee members disputed the accuracy figures. No independent audit.
+what_would_change: "A VA or GAO analysis separating processing-time change for claims handled with Automated Decision Support from those without it."
+notes: >-
+  verify: the source gives no end date for the 141-to-81-day period, so achieved_end and window
+  are left empty. verify: the VA's own press release of 23 February 2026 gives the backlog fall
+  (63% since 20 January 2025) but does not mention AI, so it is not used here. verify: the
+  source is a news report typed primary because it carries the quoted testimony.
+history:
+  - date: 2026-12-09
+    note: "Added by the backfill run."
+rationale: Bundled because the processing-time fall is reported for the whole claims system, which the VA also credits to hiring, overtime and other automation, with no comparison isolating the AI tool.
+receipts:
+  - field: headline
+    quote: the average time to process a claim has dropped by 42% since January 2025, from 141 days to just 81 days
+    locator: Body, testimony of Margarita Devlin
+    source: 0
+  - field: impact
+    quote: from 141 days to just 81 days
+    locator: Body, testimony of Margarita Devlin
+    source: 0
+  - field: impact_number
+    quote: the average time to process a claim has dropped by 42% since January 2025
+    locator: Body, testimony of Margarita Devlin
+    source: 0
+  - field: effect.relative
+    quote: the average time to process a claim has dropped by 42% since January 2025
+    locator: Body, testimony of Margarita Devlin
+    source: 0
+  - field: effect.absolute
+    quote: from 141 days to just 81 days
+    locator: Body, testimony of Margarita Devlin
+    source: 0
+  - field: dates.achieved_start
+    quote: the average time to process a claim has dropped by 42% since January 2025
+    locator: Body, testimony of Margarita Devlin
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-09
+  content: 380cb44eee1973096b4097440c40b034f78c1b853fab01e42dd99e34802a8a50
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-09
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-09
+    verdict: fail
+  record: va-automated-decision-support-claims-processing-time-141-to-81-days/2026-12-09.json
+held:
+  reason: grade-split
+  since: 2026-12-09
+  detail: "window: drafter no grade, verifier ongoing."
+  record: va-automated-decision-support-claims-processing-time-141-to-81-days/2026-12-09.json

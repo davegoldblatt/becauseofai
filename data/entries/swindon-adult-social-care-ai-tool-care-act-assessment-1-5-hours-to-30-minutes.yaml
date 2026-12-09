@@ -1,0 +1,99 @@
+id: swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes
+section: because
+rank: 234
+headline: >-
+  Because of an AI tool for social workers, a Swindon adult social care pilot cut administrative
+  time by 63%, and Care Act assessment conversations from 1.5 hours to 30 minutes, the
+  government says.
+impact: "Care Act assessment conversation 1.5 hours to 30 minutes"
+impact_number: "−63%"
+impact_label: "administrative time for social workers in a Swindon Borough Council pilot"
+summary: >-
+  A UK government press release on new social care AI guidance reports a pilot in Swindon
+  Borough Council's adult social care in which an AI tool supported social workers. It gives the
+  fall in administrative time and in the time for Care Act assessment conversations and write-ups.
+caveat: >-
+  The release is a government announcement that gives no tool name, pilot period, number of
+  social workers or comparison method. The figures cannot be checked against any evaluation
+  from this page alone.
+domain: work
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Time taken before the tool, as stated in the release (no method or period given)"
+effect:
+  relative: "63% reduction in administrative time"
+  absolute: "Average time to complete a Care Act assessment conversation fell from 1.5 hours to 30 minutes; time to write up assessments fell from 4 hours to 1.5 hours"
+reach: null
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-11-20
+  added: 2026-12-09
+  updated: 2026-12-09
+sources:
+  - title: "GOV.UK (DHSC and DfE): New AI guidance to cut paperwork and free more time for care (20 November 2026)"
+    url: https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the government's own press release promoting its AI guidance for social care,
+  reporting a pilot by a council. The tool and its supplier are not named. No independent
+  evaluation.
+what_would_change: "A published evaluation of the Swindon pilot naming the tool, the period, the number of social workers and how time was measured."
+notes: >-
+  verify: the source gives no period for the pilot, so achieved dates and window are left empty.
+  verify: published 20 November 2026 is outside the slice window; found while searching
+  government announcements. verify: the tool is not named in the release.
+history:
+  - date: 2026-12-09
+    note: "Added by the backfill run."
+rationale: Bundled because the release reports before-and-after times for a pilot with no named comparison group, so the tool cannot be separated from other changes in how assessments were done.
+receipts:
+  - field: headline
+    quote: delivered a 63% reduction in administrative time
+    locator: Body, paragraph 2
+    source: 0
+  - field: headline
+    quote: from 1.5 hours to just 30 minutes
+    locator: Body, paragraph 2
+    source: 0
+  - field: impact
+    quote: from 1.5 hours to just 30 minutes
+    locator: Body, paragraph 2
+    source: 0
+  - field: impact_number
+    quote: delivered a 63% reduction in administrative time
+    locator: Body, paragraph 2
+    source: 0
+  - field: effect.relative
+    quote: delivered a 63% reduction in administrative time
+    locator: Body, paragraph 2
+    source: 0
+  - field: effect.absolute
+    quote: from 1.5 hours to just 30 minutes, and the time to write up assessments from 4 hours to just 1.5 hours
+    locator: Body, paragraph 2
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-09
+  content: dfe0e6edb4d8c74b0d3c295443e01e8a938100b280db2a73afa108521d6cdac7
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-09
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-09
+    verdict: fail
+  record: swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes/2026-12-09.json
+held:
+  reason: grade-split
+  since: 2026-12-09
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes/2026-12-09.json

@@ -1,0 +1,109 @@
+id: gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day
+section: because
+rank: 232
+headline: >-
+  Because of AI coding assistants, UK public sector developers in a Government Digital Service
+  trial reported saving an average of 56 minutes a working day.
+impact: "56 minutes saved per working day"
+impact_number: "56 min"
+impact_label: "saved per working day, as reported by UK government developers using AI coding assistants"
+summary: >-
+  The Government Digital Service gave 2,500 AI coding assistant licences (GitHub Copilot and
+  Gemini Code Assist) to technical staff across more than 50 UK public sector organisations
+  for a trial from November 2024 to February 2025. Survey respondents estimated their own time
+  saved.
+caveat: >-
+  Time savings are self-estimated in a survey, with no control group and no measured task
+  times. The report warns of possible overestimation and optimism bias, a gap in the telemetry
+  data, and a trial disrupted by the festive period. Staff are developers, so no effect on
+  citizens is measured.
+domain: work
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: pre
+comparison: "None: respondents estimated their own time saved against working without the assistant"
+effect:
+  relative: "58% of respondents would not want to return to pre-AICA working conditions"
+  absolute: "Average time saved of 56 minutes per working day, about 28 working days per user annually, from 424 survey responses"
+reach: "2,500 licences made available; 424 survey responses from 31 departments"
+dates:
+  achieved_start: "2024-11"
+  achieved_end: "2025-02"
+  published: 2025-06-01
+  added: 2026-12-09
+  updated: 2026-12-09
+sources:
+  - title: "GOV.UK (Government Digital Service): AI coding assistant trial: UK public sector findings report"
+    url: https://www.gov.uk/government/publications/ai-coding-assistant-trial/ai-coding-assistant-trial-uk-public-sector-findings-report
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the Government Digital Service's own report on its own trial of commercial
+  tools (GitHub Copilot and Gemini Code Assist). Time saved is self-reported by participants.
+  No independent audit.
+what_would_change: "Measured task times or delivery output for licence holders against a comparison group of developers without licences."
+notes: >-
+  verify: the published date is not printed on the page the reader returned (copyright 2025); the
+  value is a placeholder month and should be checked. verify: the trial is described as both
+  three months and November 2024 to February 2025; dates are taken from the executive summary.
+  Outside the slice window; found while searching government productivity trials.
+history:
+  - date: 2026-12-09
+    note: "Added by the backfill run."
+rationale: Bundled because the figure is a self-estimate from survey respondents with no comparison group, so the assistant cannot be separated from other changes in how they worked.
+receipts:
+  - field: headline
+    quote: Trial participants saved an average of 56 minutes a working day when using AICAs
+    locator: Executive summary, Key findings
+    source: 0
+  - field: impact
+    quote: Trial participants saved an average of 56 minutes a working day when using AICAs
+    locator: Executive summary, Key findings
+    source: 0
+  - field: impact_number
+    quote: Trial participants saved an average of 56 minutes a working day when using AICAs
+    locator: Executive summary, Key findings
+    source: 0
+  - field: effect.relative
+    quote: 58% expressing they would not want to return to their pre- AICA working conditions
+    locator: Executive summary, Key findings
+    source: 0
+  - field: effect.absolute
+    quote: users reported time savings of 56 minutes per working day, which equates to approximately 28 working days saved per user annually
+    locator: Results and findings, Time savings
+    source: 0
+  - field: reach
+    quote: A total of 2,500 licences were made available across central government organisations.
+    locator: Executive summary, Overview
+    source: 0
+  - field: dates.achieved_start
+    quote: across government from November 2024 to February 2025
+    locator: Executive summary, Overview
+    source: 0
+  - field: dates.achieved_end
+    quote: across government from November 2024 to February 2025
+    locator: Executive summary, Overview
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-09
+  content: 2800a026e9093b4213385de139c027e30e2384c35aeba3850bf69d8b262dc3a1
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-09
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-09
+    verdict: fail
+  record: gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day/2026-12-09.json
+held:
+  reason: grade-split
+  since: 2026-12-09
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day/2026-12-09.json

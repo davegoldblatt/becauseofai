@@ -1161,3 +1161,21 @@ Looked at and rejected:
 - ABCD framework surgical residents: standardized cases, no patients, AI on both sides.
 - Not read, plainly protocols, reviews, or model validation: hematoma aspiration and podcast protocols, VALIDATE shadow mode, scoping and systematic reviews, and the remaining model papers.
 - Ten of the 94 candidates were read with `npm run read`; the rest were titles showing protocol, review, or model-score work.
+
+## 2026-12-09, slice 67: announcements: government and public services, 2026-02-11 to 2026-05-13
+
+Drafted (4):
+- va-automated-decision-support-claims-processing-time-141-to-81-days: VA testimony via Nextgov, 141 to 81 days, bundled, window empty.
+- gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day: GDS trial report, self-reported 56 min a day, 424 responses.
+- swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes: DHSC release, 63% less admin time, no period.
+- peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes: same release, 15 minutes per interaction.
+
+Looked at and rejected:
+- VA press release of 23 Feb 2026 (backlog under 100K): read, no mention of AI.
+- Justice Transcribe (MoJ case studies, NAO press release): 450,000 hours a year is a modelled estimate.
+- Honolulu CivCheck: already an entry. Seattle CivCheck pilot report: found, not drafted (large PDF, not read through).
+- UK DfT consultation tool (Google blog, press): £4M a year is a projection; evaluation not opened.
+- Humphrey Minute councils release (May 2025): early tests, no council result.
+- Court AI transcription and translation (HMCTS, Orange County): pilots, no figures found.
+- Tax and immigration AI searches: plans, or no agency-reported result. State unemployment chatbots: no wait-time figure tied to AI.
+- Short run: eight queries and nine pages read, below the floor of twenty and fifteen. Coverage of this slice is incomplete.
