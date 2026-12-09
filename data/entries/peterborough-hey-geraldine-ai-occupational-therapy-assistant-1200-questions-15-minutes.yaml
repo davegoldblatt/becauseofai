@@ -1,0 +1,73 @@
+id: peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes
+section: because
+rank: 235
+headline: >-
+  Because of an AI assistant built on an occupational therapist's knowledge, Peterborough
+  council staff got instant guidance on over 1,200 questions, saving around 15 minutes each.
+impact: "About 15 minutes saved per question"
+impact_number: "15 min"
+impact_label: "saved per interaction with Peterborough council's Hey Geraldine AI assistant"
+summary: >-
+  Staff at Peterborough council built an AI assistant called Hey Geraldine from the knowledge of
+  an experienced occupational therapist, to give colleagues instant guidance. A UK government
+  press release on social care AI guidance reports its use and time saved.
+caveat: >-
+  A one-sentence mention in a government press release. It gives no period, no method for the
+  time saved, no comparison and no number of staff, and the benefit is staff time, not care
+  outcomes.
+domain: work
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: null
+effect:
+  relative: null
+  absolute: "Answered over 1,200 questions and saved around 15 minutes per interaction"
+reach: "Over 1,200 staff questions answered"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-11-20
+  added: 2026-12-09
+  updated: 2026-12-09
+sources:
+  - title: "GOV.UK (DHSC and DfE): New AI guidance to cut paperwork and free more time for care (20 November 2026)"
+    url: https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the government's own press release promoting its AI guidance, describing a
+  council's in-house tool. No independent evaluation, and the basis of the 15-minute figure is
+  not stated.
+what_would_change: "A council evaluation giving the period, the staff using it and how time saved was measured against the usual way of getting the advice."
+notes: >-
+  verify: the source gives no period, so achieved dates and window are left empty. verify: no
+  comparison is stated for the 15 minutes; the receipt only supports the number as reported.
+  Published 20 November 2026, outside the slice window.
+history:
+  - date: 2026-12-09
+    note: "Added by the backfill run."
+rationale: Bundled because the release states only a time saved per interaction with no comparison group, so the assistant cannot be separated from other changes in how staff obtained the advice.
+receipts:
+  - field: headline
+    quote: Hey Geraldine answered over 1,200 questions and saved around 15 minutes per interaction.
+    locator: Body, paragraph 5
+    source: 0
+  - field: impact
+    quote: saved around 15 minutes per interaction
+    locator: Body, paragraph 5
+    source: 0
+  - field: impact_number
+    quote: saved around 15 minutes per interaction
+    locator: Body, paragraph 5
+    source: 0
+  - field: effect.absolute
+    quote: Hey Geraldine answered over 1,200 questions and saved around 15 minutes per interaction.
+    locator: Body, paragraph 5
+    source: 0
+  - field: reach
+    quote: Hey Geraldine answered over 1,200 questions
+    locator: Body, paragraph 5
+    source: 0
