@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T14:11:24.772Z",
-  "since": "2026-12-08T14:11:24Z",
+  "generated_at": "2026-12-10T14:11:06.206Z",
+  "since": "2026-12-09T14:11:06Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 118,
-    "held": 168,
+    "published": 120,
+    "held": 170,
     "counts": {
       "because": 30,
       "not-because": 12,
@@ -12,71 +12,36 @@
     },
     "lower_levels": {
       "reasonable": 8,
-      "speculative": 63
+      "speculative": 65
     },
     "changed": [
       {
-        "id": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day",
-        "headline": "Because of AI coding assistants, UK public sector developers in a Government Digital Service trial reported saving an average of 56 minutes a working day.",
+        "id": "agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees",
+        "headline": "Because of Agrograde's AI grading machine, one Maharashtra farmer producer company cut grading costs from ₹20,000 to ₹7,000 per order and went from one container over two days to two containers a day, the company says.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees"
+      },
+      {
+        "id": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower",
+        "headline": "Because of John Deere's camera-guided See & Spray, customers cut non-residual herbicide use by nearly 50% on average across more than five million acres in 2025, the company says.",
+        "change": "added",
+        "state": "held (fails-test)",
+        "url": null
+      },
+      {
+        "id": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal",
+        "headline": "Because of AI waste-tracking devices in kitchens, food waste fell 23-51% at four of five hotel, restaurant and catering sites in Germany, Switzerland and Greece, while one Swiss hotel saw a 13% increase.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes",
-        "headline": "Because of an AI assistant built on an occupational therapist's knowledge, Peterborough council staff got instant guidance on over 1,200 questions, saving around 15 minutes each.",
+        "id": "winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
+        "headline": "Because of Winnow's AI food-waste tracking in commercial kitchens, 28,000 tonnes of food waste are prevented per year, the company says.",
         "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes",
-        "headline": "Because of an AI tool for social workers, a Swindon adult social care pilot cut administrative time by 63%, and Care Act assessment conversations from 1.5 hours to 30 minutes, the government says.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "va-automated-decision-support-claims-processing-time-141-to-81-days",
-        "headline": "With machine-learning Automated Decision Support among its tools, the VA says the average time to process a veterans' benefits claim fell from 141 days to 81 days since January 2025.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa",
-        "headline": "Letting final-year medical students use ChatGPT during real-patient bedside exams did not raise their scores: 66.7 with ChatGPT against 68.2 without, in a randomized trial at four hospitals.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun",
-        "headline": "After knee replacement, patients who heard a ChatGPT-written motivational message before their first stand-up lost more fear of movement than controls: a 3.58-point greater drop on the Tampa Kinesiophobia Scale in a 90-patient trial.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc",
-        "headline": "Adults who used a structured generative-AI therapy chatbot for three weeks had a 2.67-point greater drop in PHQ-9 depression scores than an assessment-only control group in a pilot randomized trial; plain ChatGPT did about as well.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang",
-        "headline": "Visual-design students taught with generative AI in an illustration course scored higher on blind expert ratings of their work than students taught the traditional way: 86.58 against 79.94 in a six-week randomized experiment.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla",
-        "headline": "UCLA physicians given an ambient AI scribe cut their time in notes per note more than colleagues without one: the log-scale change was −0.85 with Nabla and −0.46 with a second vendor, against −0.29 with no scribe.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year"
       }
     ],
     "held_list": [
@@ -424,6 +389,13 @@
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
       },
       {
+        "id": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower",
+        "headline": "Because of John Deere's camera-guided See & Spray, customers cut non-residual herbicide use by nearly 50% on average across more than five million acres in 2025, the company says.",
+        "reason": "fails-test",
+        "since": "2026-12-10",
+        "detail": "Failed: the AI did something that would not otherwise have happened (The herbicide-savings comparator is unspecified, and cameras with onboard processing do not establish that AI produced the result.)."
+      },
+      {
         "id": "denti-i-vietnam-ai-oral-healthcare-platform-plaque-primary-school-hanoi-randomized",
         "headline": "Because of an AI-driven oral healthcare platform, Hanoi primary school children who used it had lower dental plaque scores than before, in a randomized study that compared them with children given pamphlets.",
         "reason": "grade-split",
@@ -625,6 +597,13 @@
         "reason": "grade-split",
         "since": "2026-11-18",
         "detail": "window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal",
+        "headline": "Because of AI waste-tracking devices in kitchens, food waste fell 23-51% at four of five hotel, restaurant and catering sites in Germany, Switzerland and Greece, while one Swiss hotel saw a 13% increase.",
+        "reason": "grade-split",
+        "since": "2026-12-10",
+        "detail": "evidence: drafter C, verifier could not grade."
       },
       {
         "id": "korea-claude-chatbot-infertility-stress",
@@ -1260,36 +1239,20 @@
   },
   "verifications": [
     {
-      "id": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil",
-      "date": "2026-12-08",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil/2026-12-08.json"
+      "id": "agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees",
+      "date": "2026-12-10",
+      "result": "published",
+      "reason": null,
+      "detail": "The source supports all quoted figures as reported operational results, including the ₹20,000-to-₹7,000 grading-cost reduction. It provides neither independent validation nor dates establishing when those customer benefits occurred.",
+      "record": "agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees/2026-12-10.json"
     },
     {
-      "id": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa",
-      "date": "2026-12-08",
+      "id": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower",
+      "date": "2026-12-10",
       "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa/2026-12-08.json"
-    },
-    {
-      "id": "chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun",
-      "date": "2026-12-08",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "chatgpt-motivational-audio-kinesiophobia-mobility-total-knee-arthroplasty-rct-samsun/2026-12-08.json"
-    },
-    {
-      "id": "chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc",
-      "date": "2026-12-08",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier pre.",
-      "record": "chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc/2026-12-08.json"
+      "reason": "fails-test",
+      "detail": "Failed: the AI did something that would not otherwise have happened (The herbicide-savings comparator is unspecified, and cameras with onboard processing do not establish that AI produced the result.).",
+      "record": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower/2026-12-10.json"
     },
     {
       "id": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day",
@@ -1300,12 +1263,12 @@
       "record": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day/2026-12-09.json"
     },
     {
-      "id": "genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang",
-      "date": "2026-12-08",
+      "id": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal",
+      "date": "2026-12-10",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai.",
-      "record": "genai-integrated-illustration-course-visual-design-undergraduates-expert-rated-creative-performance-hanyang/2026-12-08.json"
+      "detail": "evidence: drafter C, verifier could not grade.",
+      "record": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal/2026-12-10.json"
     },
     {
       "id": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes",
@@ -1316,14 +1279,6 @@
       "record": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes/2026-12-09.json"
     },
     {
-      "id": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island",
-      "date": "2026-12-08",
-      "result": "published",
-      "reason": null,
-      "detail": "The complete registry record reports 43.5 versus 37.1 overdoses per 10,000 residents across 39 randomized municipalities in a trial completed in 2024. Without confidence intervals or a statistical comparison, these descriptive values do not establish a statistically supported null effect or harm.",
-      "record": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island/2026-12-08.json"
-    },
-    {
       "id": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes",
       "date": "2026-12-09",
       "result": "held",
@@ -1332,20 +1287,20 @@
       "record": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes/2026-12-09.json"
     },
     {
-      "id": "ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla",
-      "date": "2026-12-08",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "ucla-two-ambient-ai-scribes-vs-no-scribe-time-in-notes-physicians-rct-nabla/2026-12-08.json"
-    },
-    {
       "id": "va-automated-decision-support-claims-processing-time-141-to-81-days",
       "date": "2026-12-09",
       "result": "held",
       "reason": "grade-split",
       "detail": "window: drafter no grade, verifier ongoing.",
       "record": "va-automated-decision-support-claims-processing-time-141-to-81-days/2026-12-09.json"
+    },
+    {
+      "id": "winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
+      "date": "2026-12-10",
+      "result": "published",
+      "reason": null,
+      "detail": "The release supports the reported 28,000 tonnes annually, deployment reach, and Mandarin Oriental pilot figures using site baselines. It provides neither an independent comparison nor dates establishing the aggregate benefit's measurement period.",
+      "record": "winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year/2026-12-10.json"
     }
   ],
   "announced": [
@@ -1356,13 +1311,14 @@
     }
   ],
   "leads_added": [
-    "FibroIA 2.0, AI- and computer-vision telerehabilitation in fibromyalgia, PLOS One. [DOI](https://doi.org/10.1371/journal.pone.0364153). Read: a protocol (66 adults, three arms, not yet run). Missing: results; watch for the trial paper.",
-    "AI-RONA, AI glaucoma screening in eight federally qualified health centres, Clinical Ophthalmology. [DOI](https://doi.org/10.2147/OPTH.S649441). Read: a study design paper stating aims. Missing: screening and referral results.",
-    "Longitudinal AI-ECG for monitoring response to intensive blood pressure control, medRxiv. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.12.05.26369604v1). Secondary analysis of two trials; the AI was not used in care. Missing: any use of the AI that changed what patients received.",
-    "Novice users of handheld cardiac ultrasound with two AI guidance systems, JASE. [DOI](https://doi.org/10.1016/j.echo.2026.11.023). Only the abstract could be read (Europe PMC). Missing: full text, whether participants were patients, the comparison with unguided scanning.",
-    "p16/Ki-67 dual-stain triage, manual versus AI, PLOS Medicine. [DOI](https://doi.org/10.1371/journal.pmed.1005309). Read: diagnostic accuracy in screened women, not a measured change in outcomes. Not an entry unless a deployment result appears.",
-    "JAMIA, health system experiences with AI-drafted patient message replies. [DOI](https://doi.org/10.1093/jamia/ocag209). Not read in full; likely interviews. Missing: measured outcomes.",
-    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before the 12-month window starting 2025-12-08. Re-grade or re-verify."
+    "RAG and LLM question-answering system in inpatient health education for type 2 diabetes, Nursing Open, assessor-blinded RCT, 123 randomized, ChiCTR2600126757. [DOI](https://doi.org/10.1002/nop2.71006). Read the Europe PMC abstract only: it reports lower discharge fasting and 2-h postprandial glucose and higher self-management and knowledge scores, but gives no numbers. Missing: full text, effect sizes, trial dates.",
+    "Reasoning LLM for rare-disease diagnosis, randomized AI physician-assistance trial, Nature Medicine. [Article](https://www.nature.com/articles/s41591-026-04765-0). Reader returned a stub and Europe PMC had no record yet. Missing: whether real patients or vignettes, outcome, numbers, dates.",
+    "PCAVISION, AI-assisted multiparametric ultrasound versus MRI for prostate cancer, prospective paired non-inferiority diagnostic study, Lancet Digital Health. [Article](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext). Page returned HTTP 403 and Europe PMC did not index it. Missing: full text, whether AI changed what patients received.",
+    "Remote fall-risk assessment with AI hearing aids, American Journal of Audiology. [DOI](https://doi.org/10.1044/2026_AJA-26-00121). Not read. Missing: design, comparison, numbers.",
+    "AEA RCT Registry 19243, Real-Time Inflation Expectations: Households vs. Generative AI, completed. [Registry](https://www.socialscienceregistry.org/trials/19243). Likely not a benefit to people; check only for results.",
+    "AEA RCT Registry 20220, 19853, 19825, GenAI-powered loan origination experiments (Uganda). Registered, in development. Protocols to watch for results.",
+    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-10, the start of the 12-month window. Re-grade or re-verify.",
+    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (10.12688/f1000research.183558.2, 2026-09-17). Check whether numbers changed."
   ],
   "x": {
     "username": "bcuz_of_ai",
@@ -1420,13 +1376,41 @@
     "mentions": []
   },
   "traffic": {
-    "day": "2026-12-08",
-    "pageviews": 1000,
-    "visits": 1000,
+    "day": "2026-12-09",
+    "pageviews": 23,
+    "visits": 13,
     "top_paths": [
       {
         "path": "/",
-        "views": 10
+        "views": 12
+      },
+      {
+        "path": "/not-because-of-ai",
+        "views": 4
+      },
+      {
+        "path": "/entry/hurricane-melissa-2025",
+        "views": 1
+      },
+      {
+        "path": "/entry/waymo-injury-crashes",
+        "views": 1
+      },
+      {
+        "path": "/entry/golden-bridge-ii-stroke",
+        "views": 1
+      },
+      {
+        "path": "/not-yet",
+        "views": 1
+      },
+      {
+        "path": "/entry/nhs-derm-skin-cancer",
+        "views": 1
+      },
+      {
+        "path": "/entry/fortell-ai-hearing-aids",
+        "views": 1
       }
     ]
   },
