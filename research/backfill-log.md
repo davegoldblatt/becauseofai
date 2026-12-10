@@ -977,6 +977,24 @@ Drafted (6, all speculative; organisations' own figures in their pages, NTIA, or
 Looked at and rejected:
 - AP wildfire AI story (KATU, read), Pano and ALERTCalifornia: already entries. KOLD Arizona and CBS Colorado Douglas County (read): Pano use, no measured outcome.
 - NGA 911 blog (read): vendor repost of NTIA figures; Orleans "40 seconds" not found in any primary source. Jeffcom 33% and 40% already an entry.
+
+## 2026-12-10, slice 69: announcements: agriculture and food, 2026-02-11 to 2026-05-13
+
+Drafted (4; three are organisations' own announcements, speculative; one from a journal abstract):
+- winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year: Winnow press release (Hotel Dive, Apr 2026), 28,000 tonnes prevented per year.
+- deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower: Deere release (CropLife copy), nearly 50% less herbicide on 5M acres.
+- agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees: NITI Aayog Frontier Tech story (Feb 2026), grading cost per order at one FPO.
+- kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal: Waste Management abstract (2025), 23-51% less waste at four of five sites, one up 13%.
+
+Looked at and rejected:
+- iSAT Senegal advisory (Sci Rep, read in full): millet +41% but the tool is APSIM crop-model based, no AI or ML in the paper.
+- AI-STGNN irrigation (gov.uz, read): 12-15% water saved, but a Russian-language rewrite; the paper could not be found and "practical tests" look like historical data.
+- Deere See & Spray Australia (Rural News, read): 74% saving on 10M acres, page never says AI; Deere's own page and Newswise (Taiwan shrimp) NOT READ.
+- SSRN AI adviser RCT (Philippines, India): only a secondary summary, full paper not found; no yield effect.
+- MahaVISTAAR Nagpur (Hitavada, read): registrations only. Telangana cotton (2022), Kisan e-Mitra and Strella (already entry or CEO claim in ReFED report): not used.
+- ReFED 2026 AI report (read): case figures second-hand; Afresh, Shelf Engine 14.8% (2022 pilots), ClearCOGS 53% (vendor claim): old or second-hand.
+- Carbon Robotics (35 billion weeds, trade-show page), Halter, Instacrops, Agrist (undated Microsoft page), dairy sensors, FAO locust, Too Good To Go, fisheries AI (TNC, GFW): no dated outcome number or not AI in use.
+- About 25 queries and 20 pages read.
 - Boulder AI assistant page, gov.uk 101 AI routing (read): launch or plan, no result. Axios San Diego: HTTP 403.
 - London Ambulance AI scribe page (read): "hundreds of extra patients a day" is an estimate with no number measured.
 - Searches with no measured AI outcome: heat warnings, earthquake alerts, Korea and Japan 119 AI, cardiac-arrest recognition, ambulance triage, ED triage.

@@ -1,0 +1,80 @@
+id: agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees
+section: because
+rank: 238
+headline: >-
+  Because of Agrograde's AI grading machine, one Maharashtra farmer producer company cut grading costs from ₹20,000
+  to ₹7,000 per order and went from one container over two days to two containers a day, the company says.
+impact: "Grading cost per order ₹20,000 to ₹7,000 at one farmer producer company"
+impact_number: "₹20,000 → ₹7,000"
+impact_label: "grading cost per order at one Maharashtra farmer producer company, per Agrograde"
+summary: >-
+  A NITI Aayog frontier-technology story, submitted as is by the company, says Agrograde's computer-vision onion and
+  produce grading units are deployed across 12 Indian states, and reports before-and-after results at three farmer
+  producer organisations, including a drop in grading cost per order at Astitva Agro FPC in Sangamner.
+caveat: >-
+  Results are Agrograde's own, from three named customers with no control group and no dates; the "up to 90 percent"
+  loss reduction is a best case and the story does not say what it is measured against.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Each farmer producer company's own earlier manual grading cost and shipment speed"
+effect:
+  relative: "Post-harvest losses have been reduced by up to 90 percent across deployment sites, per Agrograde"
+  absolute: "At Astitva Agro FPC (Sangamner), grading costs reduced from ₹20,000 to ₹7,000 per order, per Agrograde"
+reach: "More than 70 grading units in 12 Indian states, grading about 24,000 quintals a day"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-06
+  added: 2026-12-10
+  updated: 2026-12-10
+sources:
+  - title: "96% Accurate AI Sorting Enables Indian FPOs to Double Daily Shipments (NITI Aayog Frontier Tech Hub story on Agrograde)"
+    url: https://frontiertech.niti.gov.in/story/accurate-ai-sorting-enables-indian-fpos-to-double-daily-shipments-2
+    type: primary
+    announcement: true
+conflicts: >-
+  The story is a company submission published "as is" on a NITI Aayog platform that states it is not an endorsement
+  or validation. Agrograde built and rents the machines and reports on itself; the FPO results are relayed by
+  Agrograde, not independently measured.
+what_would_change: "An independent before-and-after audit at several customers, with dates and a comparison to FPOs still grading by hand."
+notes: >-
+  verify: the story gives no dates for the FPO results, so achieved dates and the window grade are left empty.
+  verify: published 2026-02-06 is the page's "Updated on" date. verify: the "up to 90 percent" loss claim has no
+  stated baseline.
+history:
+  - date: 2026-12-10
+    note: "Added by the backfill run."
+rationale: Bundled because the results compare each FPO with its own earlier manual grading and come with changes in handling, container timing and pricing that the AI sorting is only part of.
+receipts:
+  - field: headline
+    quote: grading costs reduced from ₹20,000 to ₹7,000 per order
+    locator: Impact on Farmer Producer Organisations and Market Access, Astitva Agro FPC
+    source: 0
+  - field: headline
+    quote: shipment timelines improved from one container over two days to two containers per day
+    locator: Impact on Farmer Producer Organisations and Market Access, Astitva Agro FPC
+    source: 0
+  - field: impact
+    quote: grading costs reduced from ₹20,000 to ₹7,000 per order
+    locator: Impact on Farmer Producer Organisations and Market Access, Astitva Agro FPC
+    source: 0
+  - field: impact_number
+    quote: grading costs reduced from ₹20,000 to ₹7,000 per order
+    locator: Impact on Farmer Producer Organisations and Market Access, Astitva Agro FPC
+    source: 0
+  - field: effect.relative
+    quote: post-harvest losses have been reduced by up to 90 percent
+    locator: Impact on Farmer Producer Organisations and Market Access, final paragraph
+    source: 0
+  - field: effect.absolute
+    quote: grading costs reduced from ₹20,000 to ₹7,000 per order
+    locator: Impact on Farmer Producer Organisations and Market Access, Astitva Agro FPC
+    source: 0
+  - field: reach
+    quote: over 70 units have been deployed across 12 states, collectively grading approximately 24,000 quintals per day
+    locator: Technology Architecture and Operational Model
+    source: 0
