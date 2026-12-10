@@ -671,3 +671,23 @@ Announcements: nothing kept. None gave an organisation's own number about people
 - columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before the 12-month window starting 2025-12-08. Re-grade or re-verify.
 
 Sources that errored: 125 errors, mostly NBER fetch failures and Crossref 429s.
+
+## 2026-12-10
+
+- RAG and LLM question-answering system in inpatient health education for type 2 diabetes, Nursing Open, assessor-blinded RCT, 123 randomized, ChiCTR2600126757. [DOI](https://doi.org/10.1002/nop2.71006). Read the Europe PMC abstract only: it reports lower discharge fasting and 2-h postprandial glucose and higher self-management and knowledge scores, but gives no numbers. Missing: full text, effect sizes, trial dates.
+- Reasoning LLM for rare-disease diagnosis, randomized AI physician-assistance trial, Nature Medicine. [Article](https://www.nature.com/articles/s41591-026-04765-0). Reader returned a stub and Europe PMC had no record yet. Missing: whether real patients or vignettes, outcome, numbers, dates.
+- PCAVISION, AI-assisted multiparametric ultrasound versus MRI for prostate cancer, prospective paired non-inferiority diagnostic study, Lancet Digital Health. [Article](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext). Page returned HTTP 403 and Europe PMC did not index it. Missing: full text, whether AI changed what patients received.
+- Remote fall-risk assessment with AI hearing aids, American Journal of Audiology. [DOI](https://doi.org/10.1044/2026_AJA-26-00121). Not read. Missing: design, comparison, numbers.
+- AEA RCT Registry 19243, Real-Time Inflation Expectations: Households vs. Generative AI, completed. [Registry](https://www.socialscienceregistry.org/trials/19243). Likely not a benefit to people; check only for results.
+- AEA RCT Registry 20220, 19853, 19825, GenAI-powered loan origination experiments (Uganda). Registered, in development. Protocols to watch for results.
+
+Dropped as protocol, review, retrospective, or accuracy-only: FibroIA 2.0 protocol, AI-RONA protocol, the education meta-analysis, arXiv wearable summary oversight, and the medRxiv model-accuracy papers.
+
+Announcements: nothing kept. None gave an organisation's own number about people from AI in real use (the Cambridge kidney cancer item is a trial result in a news report, not an organisation's own page; check it only if a paper appears).
+
+### Alerts
+
+- columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before 2025-12-10, the start of the 12-month window. Re-grade or re-verify.
+- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (10.12688/f1000research.183558.2, 2026-09-17). Check whether numbers changed.
+
+Sources that errored: 101 (see candidates.json errors).
