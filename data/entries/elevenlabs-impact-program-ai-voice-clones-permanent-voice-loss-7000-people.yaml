@@ -1,0 +1,69 @@
+id: elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people
+section: because
+rank: 242
+headline: >-
+  Because of AI voice cloning, about 7,000 people with permanent voice loss have been given a voice that sounds like
+  their own, according to the company that makes it.
+impact: "~7,000 people given their own voice back"
+impact_number: "~7,000"
+impact_label: "people with permanent voice loss given a voice resembling their own, company says"
+summary: >-
+  ElevenLabs says its Impact Program, which gives free access to its voice-cloning AI to people with ALS, locked-in
+  syndrome, head and neck cancers and other conditions, has helped approximately 7,000 people reclaim their voices.
+caveat: >-
+  The company's own count of people helped, with no definition of "helped", no data on how many still use the voice and
+  no measure of communication or wellbeing.
+domain: accessibility
+ai_type: generative
+grades:
+  evidence: C
+  attribution: only-path
+  window: null
+comparison: "None shown"
+effect:
+  relative: null
+  absolute: "Approximately 7,000 people helped to reclaim their voices through the program, with 25 nonprofit and AAC partners"
+reach: "Approximately 7,000 people, through a network of nonprofit and augmentative-communication partners in Africa, the United Kingdom, New Zealand and the United States"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-03-11
+  added: 2026-12-10
+  updated: 2026-12-10
+sources:
+  - title: "ElevenLabs: Presents: 11 Voices, a short documentary series (Impact Program page)"
+    url: https://elevenlabs.io/blog/elevenlabs-presents-11-voices
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is ElevenLabs' own blog post about its own product and programme; ElevenLabs makes the voice-cloning
+  technology and provides it free through the program. No independent count or audit.
+what_would_change: "An independent evaluation of how many recipients use the cloned voice, how often, and what changed in their communication."
+notes: >-
+  verify: the page text carries no date and gives no period for the 7,000 figure ("to date"); published is taken from press coverage of the series launch at SXSW in March 2026 and should be checked. Achieved dates and the window grade are left empty.
+related: []
+history:
+  - date: 2026-12-10
+    note: Added by the backfill run.
+rationale: The people counted had lost speech permanently and the voice was produced by the company's AI, but there is no comparison group or outcome measure, so the voice-cloning contribution is the whole claim.
+receipts:
+  - field: headline
+    quote: the program has helped approximately 7,000 people reclaim their voices
+    locator: Body, The Impact Program section
+    source: 0
+  - field: impact
+    quote: the program has helped approximately 7,000 people reclaim their voices
+    locator: Body, The Impact Program section
+    source: 0
+  - field: impact_number
+    quote: the program has helped approximately 7,000 people reclaim their voices
+    locator: Body, The Impact Program section
+    source: 0
+  - field: effect.absolute
+    quote: has helped approximately 7,000 people reclaim their voices and has built a growing network of 25 nonprofit and AAC partners
+    locator: Body, The Impact Program section
+    source: 0
+  - field: reach
+    quote: the program has helped approximately 7,000 people reclaim their voices
+    locator: Body, The Impact Program section
+    source: 0
