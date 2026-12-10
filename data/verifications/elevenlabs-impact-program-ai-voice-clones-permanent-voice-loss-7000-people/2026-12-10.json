@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people",
+  "date": "2026-12-10",
+  "as_of": "2026-12-10",
+  "entry_sha256": "14b9afb8ff82049add6a3a440e011f11b85a3f2d679429f0450e58c39b15e693",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-10"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://elevenlabs.io/blog/elevenlabs-presents-11-voices",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-10T16:08:33.978Z",
+      "final_url": "https://elevenlabs.io/blog/elevenlabs-presents-11-voices",
+      "sha256": "2a9f05a3cdc140f9067aabf5a541ef98159e7fb3a31c8dbec7ec10862406adef",
+      "chars": 5348,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the program has helped approximately 7,000 people reclaim their voices",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "the program has helped approximately 7,000 people reclaim their voices",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the program has helped approximately 7,000 people reclaim their voices",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "has helped approximately 7,000 people reclaim their voices and has built a growing network of 25 nonprofit and AAC partners",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "the program has helped approximately 7,000 people reclaim their voices",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-10",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "No comparison is reported, and the text does not establish that no conventional alternative existed.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the 2024 launch dates the initiative, while the cumulative benefit count is undated."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "ElevenLabs reports benefits from its own technology and program, which the entry discloses."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No control, prior-period comparison, or benchmark is reported, and the text does not date the reported benefits."
+      },
+      "summary": "The source supports the company's approximate count of 7,000 people helped and 25 partners. It provides neither a measured comparison nor dates establishing when those benefits occurred."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13093,
+      "output": 639,
+      "total": 13732,
+      "cached": 0,
+      "reasoning": 189
+    },
+    "duration_ms": 15911
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "attribution: drafter only-path, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "only-path",
+        "verifier": null
+      }
+    ]
+  }
+}

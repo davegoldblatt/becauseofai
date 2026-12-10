@@ -67,3 +67,24 @@ receipts:
     quote: the program has helped approximately 7,000 people reclaim their voices
     locator: Body, The Impact Program section
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: 14b9afb8ff82049add6a3a440e011f11b85a3f2d679429f0450e58c39b15e693
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people/2026-12-10.json
+held:
+  reason: grade-split
+  since: 2026-12-10
+  detail: "attribution: drafter only-path, verifier could not grade."
+  record: elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people/2026-12-10.json

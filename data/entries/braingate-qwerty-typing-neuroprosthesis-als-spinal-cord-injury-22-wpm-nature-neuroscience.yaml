@@ -72,3 +72,24 @@ receipts:
     quote: performed well for two iBCI clinical trial participants with tetraplegia
     locator: Abstract
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: 76a9141b3b30354e8bee4649a379501b0a6e64cf2ce4c0a32d36c278319ef490
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-10.json
+held:
+  reason: ungrounded
+  since: 2026-12-10
+  detail: "headline (receipt 1): contradicted, Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people.."
+  record: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-10.json

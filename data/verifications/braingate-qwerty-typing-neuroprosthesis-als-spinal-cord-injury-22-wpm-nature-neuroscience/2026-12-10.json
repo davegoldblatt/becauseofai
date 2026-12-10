@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
+  "date": "2026-12-10",
+  "as_of": "2026-12-10",
+  "entry_sha256": "76a9141b3b30354e8bee4649a379501b0a6e64cf2ce4c0a32d36c278319ef490",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-10"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13633126",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-10T16:08:13.501Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13633126/fullTextXML",
+      "sha256": "a9e100d3e3f263405ba47c81863643a2a618abe03a11fa3477078428e25c0ea8",
+      "chars": 83931,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "reaching 110 characters per minute, resulting in 22 words per minute with a word error rate of 1.6%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "reaching 110 characters per minute, resulting in 22 words per minute with a word error rate of 1.6%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "reaching 110 characters per minute, resulting in 22 words per minute with a word error rate of 1.6%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "reaching 110 characters per minute, resulting in 22 words per minute with a word error rate of 1.6%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "performed well for two iBCI clinical trial participants with tetraplegia",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-10",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people."
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "D",
+        "attribution": "ai-vs-ai",
+        "window": null
+      },
+      "attribution_rationale": "The typing decoder is compared with earlier AI-based handwriting interfaces, including offline handwriting-decoder comparisons, rather than an otherwise identical intervention without AI.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source gives relative trial days for T17 and T18 without calendar anchors."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": false,
+        "note": "The paper discloses licensed intellectual property, patent applications, industry consulting and industry research agreements that the entry omits."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The calendar dates of the benefits for T17 and T18 cannot be established from unanchored trial days; publication dates do not establish achievement dates."
+      },
+      "summary": "The paper supports communication by two participants and peak performance of 22 words per minute with 1.6% word error, achieved by T18. It does not support that speed for both participants or establish when their benefits occurred."
+    },
+    "error": null,
+    "tokens": {
+      "input": 30624,
+      "output": 752,
+      "total": 31376,
+      "cached": 0,
+      "reasoning": 233
+    },
+    "duration_ms": 20086
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people.."
+  }
+}

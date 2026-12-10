@@ -68,3 +68,24 @@ receipts:
     quote: has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025
     locator: Body, second paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: 5f0089665791eca9540eb45c428ff7e092ecb31dc5a7cb269bf81edd2493f81e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang/2026-12-10.json
+held:
+  reason: grade-split
+  since: 2026-12-10
+  detail: "attribution: drafter only-path, verifier could not grade."
+  record: shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang/2026-12-10.json
