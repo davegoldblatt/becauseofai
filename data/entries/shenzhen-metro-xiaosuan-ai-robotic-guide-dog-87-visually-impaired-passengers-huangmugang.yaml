@@ -1,0 +1,91 @@
+id: shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang
+section: because
+rank: 240
+headline: >-
+  Because of an AI-navigated robotic guide dog, 87 visually impaired passengers were guided through Shenzhen's
+  Huangmugang metro hub, with no safety incidents, according to the operator.
+impact: "87 visually impaired passengers guided"
+impact_number: "87"
+impact_label: "visually impaired passengers assisted by a robotic guide dog at one metro station, operator says"
+summary: >-
+  Shenzhen Metro told local media that its wheeled AI robot "Xiaosuan" has guided 87 visually impaired passengers at
+  Huangmugang station since trial operations began in late 2025, and that it is buying five more units.
+caveat: >-
+  The operator's own figure, relayed by a newspaper: it counts passengers assisted, not journey times, falls avoided
+  or any comparison with a human guide or guide dog.
+domain: accessibility
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: only-path
+  window: ongoing
+comparison: "None shown; the report names guide dogs as scarce and expensive in China but gives no comparison of outcomes"
+effect:
+  relative: null
+  absolute: "Assisted 87 visually impaired passengers at Huangmugang station since late 2025; no safety incidents during the trial"
+reach: "87 visually impaired passengers at one station (Huangmugang, Shenzhen)"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-11
+  added: 2026-12-10
+  updated: 2026-12-10
+sources:
+  - title: "Shenzhen Daily: SZ Metro to expand AI robotic guide dog service (11 May 2026), reporting Shenzhen Metro"
+    url: http://www.szdaily.com/content/2026-05/11/content_32044282.htm
+    type: primary
+    announcement: true
+conflicts: >-
+  The figure is Shenzhen Metro's own, reported by a local newspaper; the robot's developer is Guangzhou Xiaosuan
+  Intelligent Technology, whose founder is quoted. No independent audit or published evaluation.
+what_would_change: "A published evaluation with journey times, errors or incidents compared against unaided travel or guide dogs, with dates."
+notes: >-
+  verify: the report gives the period only as "since trial operations began in late 2025" and "a successful six-month pilot", so achieved dates are left empty. The window grade of ongoing rests on that start and on the planned network expansion in 2026.
+  verify: the source is a newspaper report of the operator's statement, typed primary because it is the only page that could be read; the metro's own release was not found.
+related: []
+history:
+  - date: 2026-12-10
+    note: Added by the backfill run.
+rationale: No human or guide-dog comparison is given, but the robot did the guiding that the report describes, so only-path is the nearest label.
+receipts:
+  - field: headline
+    quote: has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025
+    locator: Body, second paragraph
+    source: 0
+  - field: impact
+    quote: has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025
+    locator: Body, second paragraph
+    source: 0
+  - field: impact_number
+    quote: has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025
+    locator: Body, second paragraph
+    source: 0
+  - field: effect.absolute
+    quote: has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025
+    locator: Body, second paragraph
+    source: 0
+  - field: reach
+    quote: has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025
+    locator: Body, second paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: 5f0089665791eca9540eb45c428ff7e092ecb31dc5a7cb269bf81edd2493f81e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang/2026-12-10.json
+held:
+  reason: grade-split
+  since: 2026-12-10
+  detail: "attribution: drafter only-path, verifier could not grade."
+  record: shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang/2026-12-10.json

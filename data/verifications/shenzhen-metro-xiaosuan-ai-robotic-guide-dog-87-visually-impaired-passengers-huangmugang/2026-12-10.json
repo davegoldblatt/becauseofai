@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang",
+  "date": "2026-12-10",
+  "as_of": "2026-12-10",
+  "entry_sha256": "5f0089665791eca9540eb45c428ff7e092ecb31dc5a7cb269bf81edd2493f81e",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-10"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "http://www.szdaily.com/content/2026-05/11/content_32044282.htm",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-10T16:08:53.575Z",
+      "final_url": "http://www.szdaily.com/content/2026-05/11/content_32044282.htm",
+      "sha256": "770b591d9cfc9f78e4da47d89f125304aabafe0a93a4e191eeacc40b3c402a44",
+      "chars": 3460,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "has assisted 87 visually impaired passengers at the Huangmugang station since trial operations began in late 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-10",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": "ongoing"
+      },
+      "attribution_rationale": "No measured comparison establishes an attribution grade, and the text explicitly identifies traditional guide dogs as an alternative.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the article body dates the ongoing trial from late 2025 and reports its results in May 2026."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The assistance count and safety claims come from the operator, and the device developer's founder is quoted; the entry discloses both."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "No control, prior-period comparison, or measured benchmark is reported; comments about guide dogs are testimonials."
+      },
+      "summary": "The article supports the operator-reported assistance of 87 visually impaired passengers and absence of safety incidents during an ongoing trial begun in late 2025. It provides no measured comparison establishing improved outcomes or supporting only-path attribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12815,
+      "output": 596,
+      "total": 13411,
+      "cached": 0,
+      "reasoning": 152
+    },
+    "duration_ms": 15187
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "attribution: drafter only-path, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "only-path",
+        "verifier": null
+      }
+    ]
+  }
+}

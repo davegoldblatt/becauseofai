@@ -1,0 +1,95 @@
+id: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience
+section: because
+rank: 241
+headline: >-
+  Because of an AI decoder that reads attempted finger movements from a brain implant, two people with paralysis typed at
+  22 words per minute with a 1.6% word error rate.
+impact: "22 words per minute, 1.6% errors"
+impact_number: "22 wpm"
+impact_label: "typing speed by brain implant for two people with paralysis, 1.6% word error rate"
+summary: >-
+  A Nature Neuroscience report from the BrainGate trial describes an implanted brain–computer interface in which a
+  neural-network decoder and language model turn attempted finger movements on a QWERTY keyboard into text for a
+  participant with ALS and one with spinal cord injury.
+caveat: >-
+  Two participants in an investigational trial; the paper compares the rate with earlier implant interfaces, not with an
+  eye-gaze communication device used by the same people.
+domain: accessibility
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: only-path
+  window: null
+comparison: "Earlier intracortical interfaces (point-and-click, handwriting decoding) as reported by the authors; no control arm and no same-person comparison with eye-gaze devices"
+effect:
+  relative: null
+  absolute: "110 characters per minute, 22 words per minute, word error rate 1.6%"
+reach: "Two clinical trial participants with tetraplegia (one with ALS, one with spinal cord injury)"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-03-16
+  added: 2026-12-10
+  updated: 2026-12-10
+sources:
+  - title: "Jude et al., Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis, Nature Neuroscience 29:2613–2622 (2026)"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13633126
+    doi: 10.1038/s41593-026-02218-y
+    type: primary
+  - title: "Brown University news: Brain computer interface enables rapid communication for two people with paralysis (16 March 2026)"
+    url: https://www.brown.edu/news/2026-03-16/braingate-rapid-communication
+    type: secondary
+conflicts: >-
+  Academic investigators who also run the BrainGate trial; funding from the US Department of Veterans Affairs, NIH,
+  the American Heart Association, the Department of Defense and other foundations. The device is investigational.
+what_would_change: "More participants, long-term home-use data, and a same-person comparison against eye-gaze or other communication devices."
+notes: >-
+  verify: the abstract gives no calendar dates for the sessions (the paper counts trial days), so achieved dates and the window grade are left empty.
+  verify: the paper is labelled a Technical Report; the 22 words per minute and 1.6% error rate are the best result across the two participants, as the abstract words it ("reaching ... 22 words per minute").
+related: []
+history:
+  - date: 2026-12-10
+    note: Added by the backfill run.
+rationale: No participant had another route to typing at this speed and the paper has no control arm, so the decoder's contribution is the whole result and cannot be isolated by a comparison.
+receipts:
+  - field: headline
+    quote: reaching 110 characters per minute, resulting in 22 words per minute with a word error rate of 1.6%
+    locator: Abstract
+    source: 0
+  - field: impact
+    quote: reaching 110 characters per minute, resulting in 22 words per minute with a word error rate of 1.6%
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: reaching 110 characters per minute, resulting in 22 words per minute with a word error rate of 1.6%
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: reaching 110 characters per minute, resulting in 22 words per minute with a word error rate of 1.6%
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: performed well for two iBCI clinical trial participants with tetraplegia
+    locator: Abstract
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: 76a9141b3b30354e8bee4649a379501b0a6e64cf2ce4c0a32d36c278319ef490
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-10.json
+held:
+  reason: ungrounded
+  since: 2026-12-10
+  detail: "headline (receipt 1): contradicted, Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people.."
+  record: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-10.json

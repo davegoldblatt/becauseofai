@@ -1197,3 +1197,21 @@ Looked at and rejected:
 - Court AI transcription and translation (HMCTS, Orange County): pilots, no figures found.
 - Tax and immigration AI searches: plans, or no agency-reported result. State unemployment chatbots: no wait-time figure tied to AI.
 - Short run: eight queries and nine pages read, below the floor of twenty and fifteen. Coverage of this slice is incomplete.
+
+## 2026-12-10, slice 65: announcements: accessibility, 2026-02-11 to 2026-05-13
+
+Drafted (3):
+- shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang: operator figure via Shenzhen Daily, 87 passengers guided, no incidents (speculative; window ongoing, dates empty).
+- braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience: Nature Neuroscience, two participants, 22 wpm at 1.6% word error (abstract and full text read; dates empty).
+- elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people: company blog, about 7,000 people given a cloned voice (speculative; undated page).
+
+Looked at and rejected:
+- Be My Eyes 1 million users (company release): usage count, no outcome.
+- Fortell hearing aid trials, Starkey DNN directionality (Audiology Research): lab tests; Fortell already an entry.
+- UC Davis ALS speech BCI (Nature Medicine): already an entry.
+- Huashan Hospital BCI hand implant: one patient, no number. Paradromics Connexus (Sept 2026): no rate or accuracy released.
+- India smart-vision-glasses study: 2025, perception survey only. Michigan medical captioning pilot (JMIR Rehab), MIMS and Phoenix Sky Harbor pages: not readable.
+- Korean poststroke dysarthria app RCT (JMIR): AI not established in the paper.
+- Portugal NOS Guia-Nos app: launch, no number. Hangzhou Metro sign avatar, Deaf AI airport pilot, NDN Interpreter: no result figures or vendor blog only.
+- AirPods hearing aid studies, cochlear implant fitting trials, exoskeleton RCTs: lab measures or not AI.
+- Short run: 20 queries and 13 pages read, below the floor of fifteen reads.
