@@ -1,0 +1,101 @@
+id: kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal
+section: because
+rank: 239
+headline: >-
+  Because of AI waste-tracking devices in kitchens, food waste fell 23-51% at four of five hotel, restaurant and
+  catering sites in Germany, Switzerland and Greece, while one Swiss hotel saw a 13% increase.
+impact: "23-51% less food waste at four of five kitchens; one Swiss hotel +13%"
+impact_number: "23-51%"
+impact_label: "less food waste at four of five European kitchens using AI waste tracking; one Swiss hotel rose 13%"
+summary: >-
+  A peer-reviewed intervention study installed computer-vision devices that weigh and classify food waste in real time
+  in a resort restaurant and a business caterer in Germany, a hotel in Switzerland and two hotels in Greece, and
+  compared waste per meal with each site's baseline.
+caveat: >-
+  Only the abstract could be read. The design is before and after at five sites with no control kitchens, and the
+  benefit comes from staff acting on the data; the Swiss hotel got worse.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Each site's own baseline food waste per meal before the tracking devices were installed"
+effect:
+  relative: "the intervention was effective in achieving a 23-51 % reduction in food waste, per the abstract"
+  absolute: "The cost of wasted food per meal was reduced by up to 39 % compared to the baseline"
+reach: "A restaurant and a business caterer in Germany, a hotel in Switzerland and hotels in Greece, and their diners"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-03-01
+  added: 2026-12-10
+  updated: 2026-12-10
+sources:
+  - title: "Reducing food waste in the HORECA sector using AI-based waste-tracking devices (Waste Management, Sigala et al.)"
+    url: https://doi.org/10.1016/j.wasman.2025.02.044
+    type: primary
+conflicts: >-
+  The abstract does not state funding or the authors' ties to the device maker (the devices are KITRO's, according to
+  a later ReFED report). The full text could not be read, so any vendor involvement is not confirmed or ruled out.
+what_would_change: "A controlled comparison with matched kitchens that did not install the devices, and a stated period for each site."
+notes: >-
+  verify: the abstract gives no study dates, so achieved dates and the window grade are left empty. verify: only the
+  abstract was read (Europe PMC fallback), so funding, device vendor involvement and site periods are unchecked.
+  verify: published 2025-03-01 is earlier than the slice window; found through a 2026 ReFED report and kept as a
+  result not rejected for timing. verify: evidence C chosen as the nearest fit for a five-site before-and-after
+  study; it is not an operational report.
+history:
+  - date: 2026-12-10
+    note: "Added by the backfill run."
+rationale: Bundled because each site is compared with its own earlier waste and the reduction came from the devices together with staff awareness and the corrective actions they chose, so no comparison isolates the AI.
+receipts:
+  - field: headline
+    quote: the intervention was effective in achieving a 23-51 % reduction in food waste
+    locator: Abstract, results
+    source: 0
+  - field: headline
+    quote: except for the Swiss hotel that exhibited an increase of 13 %
+    locator: Abstract, results
+    source: 0
+  - field: impact
+    quote: the intervention was effective in achieving a 23-51 % reduction in food waste
+    locator: Abstract, results
+    source: 0
+  - field: impact
+    quote: except for the Swiss hotel that exhibited an increase of 13 %
+    locator: Abstract, results
+    source: 0
+  - field: impact_number
+    quote: the intervention was effective in achieving a 23-51 % reduction in food waste
+    locator: Abstract, results
+    source: 0
+  - field: effect.relative
+    quote: the intervention was effective in achieving a 23-51 % reduction in food waste
+    locator: Abstract, results
+    source: 0
+  - field: effect.absolute
+    quote: The cost of wasted food per meal was reduced by up to 39 % compared to the baseline.
+    locator: Abstract, results
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: f9d939f5d23b8bf836c2a785bf0152ee3db9c6a57362c34420a34833f6d48c68
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal/2026-12-10.json
+held:
+  reason: grade-split
+  since: 2026-12-10
+  detail: "evidence: drafter C, verifier could not grade."
+  record: kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal/2026-12-10.json

@@ -1,0 +1,103 @@
+id: deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower
+section: because
+rank: 237
+headline: >-
+  Because of John Deere's camera-guided See & Spray, customers cut non-residual herbicide use by nearly 50% on average
+  across more than five million acres in 2025, the company says.
+impact: "Nearly 50% less non-residual herbicide on average; nearly 31 million gallons of herbicide mix saved"
+impact_number: "~50%"
+impact_label: "less non-residual herbicide used on average by See & Spray customers in 2025, per Deere"
+summary: >-
+  Deere's release says See & Spray, which uses boom-mounted cameras and onboard processors to identify weeds and
+  trigger individual spray nozzles, was used on more than five million acres in the 2025 season, and that customers
+  reduced non-residual herbicide use by nearly 50% on average, saving nearly 31 million gallons of herbicide mix.
+caveat: >-
+  The figures are Deere's own and the release does not say what the reduction is measured against (presumably
+  broadcast spraying of the same fields), how many customers are included, or whether the cameras use machine
+  learning as opposed to rule-based image processing.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Not stated in the release; implied comparison is blanket (broadcast) herbicide application by the same customers"
+effect:
+  relative: "John Deere customers reduced non-residual herbicide use by an average of nearly 50%, per Deere"
+  absolute: "Nearly 31 million gallons of herbicide mix saved in 2025, per Deere"
+reach: "John Deere customers using See & Spray on more than five million acres of farmland in the 2025 growing season"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11-04
+  added: 2026-12-10
+  updated: 2026-12-10
+sources:
+  - title: "John Deere Customers Use See & Spray Technology Across Five Million Acres in 2025 (Deere & Co. release, via CropLife)"
+    url: https://www.croplife.com/smart-tech/john-deere-customers-use-see--spray-technology-across-five-million-acres-in-2025/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Deere & Co.'s own release about its own product, republished by CropLife under Deere's byline. Deere
+  sells See & Spray and charges a per-acre fee tied to the savings. This is an organisation's own announcement.
+what_would_change: "An independent measurement of herbicide volumes against matched broadcast-sprayed fields, with dates and a count of customers."
+notes: >-
+  verify: the release says only "the 2025 growing season", so achieved dates and the window grade are left empty.
+  verify: published 2025-11-04 is the Red River Farm Network date for the same release; the CropLife copy is dated
+  2025-11-06, and it is earlier than the slice window, found by search and kept as a result not rejected for timing.
+  verify: the page does not use the words AI or machine learning; the AI type is inferred from camera-based weed
+  identification. verify: the release also cites Deere-sponsored yield trials, which are not used here.
+history:
+  - date: 2026-12-10
+    note: "Added by the backfill run."
+rationale: Bundled because the reduction is a customer-reported average with no stated baseline or control, delivered by a machine whose sprayer hardware and nozzle control are part of the same product as the weed identification.
+receipts:
+  - field: headline
+    quote: reduced non-residual herbicide use by an average of nearly 50%
+    locator: Opening paragraph
+    source: 0
+  - field: impact
+    quote: reduced non-residual herbicide use by an average of nearly 50%
+    locator: Opening paragraph
+    source: 0
+  - field: impact
+    quote: saving nearly 31 million gallons of herbicide mix
+    locator: Opening paragraph
+    source: 0
+  - field: impact_number
+    quote: reduced non-residual herbicide use by an average of nearly 50%
+    locator: Opening paragraph
+    source: 0
+  - field: effect.relative
+    quote: reduced non-residual herbicide use by an average of nearly 50%
+    locator: Opening paragraph
+    source: 0
+  - field: effect.absolute
+    quote: saving nearly 31 million gallons of herbicide mix
+    locator: Opening paragraph
+    source: 0
+  - field: reach
+    quote: was used across more than five million acres of farmland during the 2025 growing season
+    locator: Opening paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: e491f5c503c26be701ade00daadfa743ad121a5c1337d4734a75b3b68d181ace
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower/2026-12-10.json
+held:
+  reason: fails-test
+  since: 2026-12-10
+  detail: "Failed: the AI did something that would not otherwise have happened (The herbicide-savings comparator is unspecified, and cameras with onboard processing do not establish that AI produced the result.)."
+  record: deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower/2026-12-10.json

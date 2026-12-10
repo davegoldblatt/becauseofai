@@ -1,0 +1,96 @@
+id: winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year
+section: because
+rank: 236
+headline: >-
+  Because of Winnow's AI food-waste tracking in commercial kitchens, 28,000 tonnes of food waste are prevented per
+  year, the company says.
+impact: "28,000 tonnes of food waste prevented per year across Winnow kitchens"
+impact_number: "28,000 t"
+impact_label: "of food waste prevented per year in kitchens using Winnow's AI tracking, per Winnow"
+summary: >-
+  Winnow's press release says hotel and catering groups including Hilton, Accor, Marriott, Mandarin Oriental and IKEA
+  use its camera-and-scale AI to track what food is thrown away, and that across thousands of kitchens this prevents
+  28,000 tonnes of food waste per year. Savings are measured against each site's own baseline, adjusted for sales and
+  covers.
+caveat: >-
+  Every figure is Winnow's own. The baseline is each site's earlier waste, not a control group, the release gives no
+  dates or site counts for the aggregate, and chefs' changes to menus and portions are part of the result.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Each kitchen's own baseline food waste before Winnow was installed, adjusted for sales volume and covers"
+effect:
+  relative: "Mandarin Oriental achieved a 36% reduction in food waste across 4 pilot hotels in first 6 months, per Winnow"
+  absolute: "28,000 tonnes of food waste prevented per year across Winnow's customer kitchens, per Winnow"
+reach: "Thousands of commercial kitchens in nearly 100 countries, including hotel groups and IKEA"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-04-29
+  added: 2026-12-10
+  updated: 2026-12-10
+sources:
+  - title: "Hospitality Operators Using Winnow's AI Now Saving $100 Million in Food Waste Annually (Winnow press release, via Hotel Dive)"
+    url: https://www.hoteldive.com/press-release/20260429-hospitality-operators-using-winnows-ai-now-saving-100-million-in-food-was-1/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Winnow's own press release about its own product, published as a paid press release on Hotel Dive.
+  Winnow sells the system; the quoted hotel executives are its customers. No independent audit is described.
+what_would_change: "An independent audit of the tonnage with matched kitchens that did not use the system, with dates."
+notes: >-
+  verify: the release gives no start or end dates for the 28,000 tonnes per year figure, so achieved dates and the
+  window grade are left empty. verify: "per year" is described as annualised in the release's own FAQ. verify: the
+  release does not say how many kitchens or which period the aggregate covers beyond "thousands".
+history:
+  - date: 2026-12-10
+    note: "Added by the backfill run."
+rationale: Bundled because savings are measured against each kitchen's own earlier waste and come from chefs acting on the data as well as the AI, so no comparison isolates the AI.
+receipts:
+  - field: headline
+    quote: 28,000 tonnes of food waste prevented per year
+    locator: Environmental Impact
+    source: 0
+  - field: impact
+    quote: 28,000 tonnes of food waste prevented per year
+    locator: Environmental Impact
+    source: 0
+  - field: impact_number
+    quote: 28,000 tonnes of food waste prevented per year
+    locator: Environmental Impact
+    source: 0
+  - field: effect.absolute
+    quote: 28,000 tonnes of food waste prevented per year
+    locator: Environmental Impact
+    source: 0
+  - field: effect.relative
+    quote: Mandarin Oriental achieved a 36% reduction in food waste across 4 pilot hotels in first 6 months.
+    locator: Operators Achieving Results table
+    source: 0
+  - field: reach
+    quote: Winnow's technology is deployed in thousands of kitchens across nearly 100 countries.
+    locator: What Is Winnow?
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: 80101cf9691b0c5a577070e660f068400f592925cbff47343e2521327a5253a0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: pass
+  record: winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year/2026-12-10.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - Not dated yet (The aggregate benefit lacks measurement dates; publication timing and annualisation do not establish when the underlying reductions occurred.).
