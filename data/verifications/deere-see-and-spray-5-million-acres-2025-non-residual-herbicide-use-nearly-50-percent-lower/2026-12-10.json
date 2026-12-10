@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower",
+  "date": "2026-12-10",
+  "as_of": "2026-12-10",
+  "entry_sha256": "e491f5c503c26be701ade00daadfa743ad121a5c1337d4734a75b3b68d181ace",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-10"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.croplife.com/smart-tech/john-deere-customers-use-see--spray-technology-across-five-million-acres-in-2025/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-10T00:29:32.785Z",
+      "final_url": "https://www.croplife.com/smart-tech/john-deere-customers-use-see--spray-technology-across-five-million-acres-in-2025/",
+      "sha256": "ef4a848c7f252abfc30ae1ed00d3005a1cd0e407baba4ba421f426471cbdaec1",
+      "chars": 10251,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "reduced non-residual herbicide use by an average of nearly 50%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "reduced non-residual herbicide use by an average of nearly 50%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "saving nearly 31 million gallons of herbicide mix",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "reduced non-residual herbicide use by an average of nearly 50%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "reduced non-residual herbicide use by an average of nearly 50%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "saving nearly 31 million gallons of herbicide mix",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "was used across more than five million acres of farmland during the 2025 growing season",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-10",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": "pre"
+      },
+      "attribution_rationale": "The claimed herbicide savings have no specified comparator, and the separate yield comparison against broadcast spraying does not establish an AI-specific contribution.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved-date span; the release places the savings in the 2025 growing season, before its November 6, 2025 publication."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Deere authored the release about its own paid product and sponsored the separate yield research; the entry discloses the commercial conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": false,
+        "dated": true,
+        "note": "The herbicide-savings comparator is unspecified, and cameras with onboard processing do not establish that AI produced the result."
+      },
+      "summary": "The complete Deere release supports the reported savings and acreage figures for actual customers in 2025. It does not establish the savings comparator or identify AI use, and its publication date is November 6 rather than the entry's November 4."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14237,
+      "output": 681,
+      "total": 14918,
+      "cached": 0,
+      "reasoning": 186
+    },
+    "duration_ms": 16250
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "fails-test",
+    "detail": "Failed: the AI did something that would not otherwise have happened (The herbicide-savings comparator is unspecified, and cameras with onboard processing do not establish that AI produced the result.)."
+  }
+}

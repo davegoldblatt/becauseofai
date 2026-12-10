@@ -80,3 +80,24 @@ receipts:
     quote: was used across more than five million acres of farmland during the 2025 growing season
     locator: Opening paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: e491f5c503c26be701ade00daadfa743ad121a5c1337d4734a75b3b68d181ace
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower/2026-12-10.json
+held:
+  reason: fails-test
+  since: 2026-12-10
+  detail: "Failed: the AI did something that would not otherwise have happened (The herbicide-savings comparator is unspecified, and cameras with onboard processing do not establish that AI produced the result.)."
+  record: deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower/2026-12-10.json

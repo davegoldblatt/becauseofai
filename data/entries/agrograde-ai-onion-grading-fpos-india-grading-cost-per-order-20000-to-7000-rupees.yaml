@@ -78,3 +78,23 @@ receipts:
     quote: over 70 units have been deployed across 12 states, collectively grading approximately 24,000 quintals per day
     locator: Technology Architecture and Operational Model
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: b9f313036be30d126a50e4ff26033be1db2e0fe3a9bc9b0d73e42b2c0e0dc965
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: pass
+  record: agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees/2026-12-10.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the source gives no dates for the reported benefits at the named FPOs.).

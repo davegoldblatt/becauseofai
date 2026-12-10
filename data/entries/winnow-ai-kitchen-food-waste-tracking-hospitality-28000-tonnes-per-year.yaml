@@ -74,3 +74,23 @@ receipts:
     quote: Winnow's technology is deployed in thousands of kitchens across nearly 100 countries.
     locator: What Is Winnow?
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: 80101cf9691b0c5a577070e660f068400f592925cbff47343e2521327a5253a0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: pass
+  record: winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year/2026-12-10.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - Not dated yet (The aggregate benefit lacks measurement dates; publication timing and annualisation do not establish when the underlying reductions occurred.).

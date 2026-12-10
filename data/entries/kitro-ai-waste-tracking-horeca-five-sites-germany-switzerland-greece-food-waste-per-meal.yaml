@@ -78,3 +78,24 @@ receipts:
     quote: The cost of wasted food per meal was reduced by up to 39 % compared to the baseline.
     locator: Abstract, results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-10
+  content: f9d939f5d23b8bf836c2a785bf0152ee3db9c6a57362c34420a34833f6d48c68
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-10
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-10
+    verdict: fail
+  record: kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal/2026-12-10.json
+held:
+  reason: grade-split
+  since: 2026-12-10
+  detail: "evidence: drafter C, verifier could not grade."
+  record: kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal/2026-12-10.json
