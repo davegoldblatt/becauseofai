@@ -1,0 +1,92 @@
+id: nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims
+section: not-because
+rank: 47
+headline: >-
+  An independent audit of six health AI systems in use at Nigerian facilities
+  found real-world accuracy 24.2 percentage points below what vendors had
+  reported.
+impact: "−24.2 points vs vendor claims"
+impact_number: "−24.2"
+impact_label: "percentage points: real-world accuracy against vendor-reported accuracy"
+summary: >-
+  A medRxiv preprint reports a longitudinal audit by an independent third party of
+  six deployed health AI systems (chest X-ray, TB screening, triage, maternal risk,
+  history intake, chatbots) in six Nigerian states: vendors reported 91.5% accuracy
+  on average and the audit measured 67.3%, with larger gaps for rural and other
+  vulnerable patients.
+caveat: >-
+  The harm figures are estimates extrapolated from patient volume, the six systems
+  are not named, and the audit compares real-world performance with vendor claims
+  rather than with care that used no AI.
+domain: medicine
+ai_type: hybrid
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Independently measured real-world accuracy from system logs, patient records and outcomes, against the accuracy each vendor reported in its own documentation and validation studies"
+effect:
+  relative: "Real-world accuracy averaged 67.3% against 91.5% vendor-reported, a mean gap of 24.2 percentage points"
+  absolute: "An estimated 1,247 undetected TB cases (186 preventable deaths) and 342 misclassified high-risk pregnancies annually"
+reach: "Six health AI systems across 73 health facilities in six Nigerian states, involving 52,000 patients"
+dates:
+  achieved_start: 2024-10
+  achieved_end: 2026-03
+  published: 2026-03-24
+  added: 2026-12-11
+  updated: 2026-12-11
+sources:
+  - title: "medRxiv: Unverified Vendor Claims and Preventable Harms: A Mixed-Methods Longitudinal Independent Audit of Health AI System Performance in Nigeria"
+    url: https://www.medrxiv.org/content/10.64898/2026.03.21.26348981v1
+    doi: 10.64898/2026.03.21.26348981
+    type: primary
+conflicts: >-
+  The authors declare no competing interest and no funding. Two affiliations are
+  the Centre for Artificial Intelligence Accountability in Health, an advocacy
+  body that favours independent verification. The source is a preprint, not peer
+  reviewed.
+what_would_change: "Peer-reviewed publication with the systems named and the harm estimates tied to observed outcomes."
+notes: >-
+  verify: only the abstract page was read, so the entry should publish at
+  reasonable at best.
+  verify: the 1,247 undetected TB cases, 186 deaths and 342 pregnancies are
+  stated as annual estimates from patient volume, not counted cases.
+  verify: the headline figures are round and unusually large for a six-system
+  audit; the full paper should be read for the sampling method.
+history:
+  - date: 2026-12-11
+    note: "Added by the backfill run."
+rationale: The comparison is each system's measured accuracy in real use against its vendor's reported accuracy, not against care without the AI, so the benefit or harm of the AI itself is bundled with the deployment.
+receipts:
+  - field: headline
+    quote: Vendor-reported accuracy averaged 91.5%, while independently measured real-world accuracy averaged 67.3%, yielding a mean performance gap of 24.2 percentage points
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: Vendor-reported accuracy averaged 91.5%, while independently measured real-world accuracy averaged 67.3%, yielding a mean performance gap of 24.2 percentage points
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: Vendor-reported accuracy averaged 91.5%, while independently measured real-world accuracy averaged 67.3%, yielding a mean performance gap of 24.2 percentage points
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: Vendor-reported accuracy averaged 91.5%, while independently measured real-world accuracy averaged 67.3%, yielding a mean performance gap of 24.2 percentage points
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: an estimated 1,247 undetected TB cases (186 preventable deaths) and 342 misclassified high-risk pregnancies annually
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: across 73 diverse health facilities in six Nigerian states, involving 52,000 patients
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: We conducted a mixed-methods longitudinal audit (October 2024-March 2026)
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: We conducted a mixed-methods longitudinal audit (October 2024-March 2026)
+    locator: Abstract, Methods
+    source: 0

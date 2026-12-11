@@ -1,0 +1,84 @@
+id: utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies
+section: because
+rank: 244
+headline: >-
+  Because of AI, a large language model pipeline at UT Southwestern prescreened
+  39,182 patients for 26 active clinical trials in a year, with coordinators
+  reviewing the shortlist.
+impact: "39,182 patients prescreened for trials"
+impact_number: "39,182"
+impact_label: "patients prescreened for 26 clinical trials by an LLM workflow"
+summary: >-
+  A medRxiv preprint from UT Southwestern Medical Center reports a prospective
+  retrieval-augmented LLM workflow that classified each eligibility criterion from
+  records and notes, so coordinators reviewed a sorted list of 914 patients
+  instead of screening all 39,182 by hand, at an average cost of $0.12 per patient.
+caveat: >-
+  There is no comparison with manual screening, enrolment is not reported, and
+  the authors measured criterion-level accuracy against coordinators on only the
+  914 patients who were reviewed.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "No comparison arm: the LLM workflow's criterion calls were checked against coordinator review for the patients whose records were reviewed"
+effect:
+  relative: null
+  absolute: "39,182 patients were prescreened by the LLM workflow across 26"
+reach: "39,182 patients prescreened across 26 studies (21 oncology, 5 non-oncology) at one academic medical center"
+dates:
+  achieved_start: 2024-10
+  achieved_end: 2025-09
+  published: 2026-03-27
+  added: 2026-12-11
+  updated: 2026-12-11
+sources:
+  - title: "medRxiv: Implementation of Human-in-the-Loop ChatGPT-based Patient Screening Across Multiple Diverse Clinical Trials"
+    url: https://www.medrxiv.org/content/10.64898/2026.03.20.26348890v1
+    doi: 10.64898/2026.03.20.26348890
+    type: primary
+conflicts: >-
+  The authors built the pipeline and run it at their own institution; they
+  declare no competing interest and no funding. The source is a preprint, not
+  peer reviewed.
+what_would_change: "A comparison of enrolment or coordinator hours against manual prescreening for the same trials."
+notes: >-
+  verify: only the abstract page was read, so the entry should publish at
+  reasonable at best.
+  verify: the abstract does not report how many patients enrolled in the trials or
+  how many coordinator hours were saved.
+history:
+  - date: 2026-12-11
+    note: "Added by the backfill run."
+rationale: No manual-screening arm was run, so the comparison is the workflow's criterion calls against coordinator review, which does not isolate what the pipeline added to the screening process.
+receipts:
+  - field: headline
+    quote: 39,182 patients were prescreened by our LLM-workflow across 26 (21 oncology and 5 non-oncology) studies
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: 39,182 patients were prescreened by our LLM-workflow across 26 (21 oncology and 5 non-oncology) studies
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: 39,182 patients were prescreened by our LLM-workflow across 26 (21 oncology and 5 non-oncology) studies
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 39,182 patients were prescreened by our LLM-workflow across 26 (21 oncology and 5 non-oncology) studies
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 39,182 patients were prescreened by our LLM-workflow across 26 (21 oncology and 5 non-oncology) studies
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: From 10/2024–9/2025, 39,182 patients were prescreened
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_end
+    quote: From 10/2024–9/2025, 39,182 patients were prescreened
+    locator: Abstract, Results
+    source: 0
