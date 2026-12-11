@@ -1,47 +1,68 @@
 {
-  "generated_at": "2026-12-10T14:11:06.206Z",
-  "since": "2026-12-09T14:11:06Z",
+  "generated_at": "2026-12-11T14:11:18.676Z",
+  "since": "2026-12-10T14:11:18Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 120,
-    "held": 170,
+    "published": 123,
+    "held": 174,
     "counts": {
       "because": 30,
       "not-because": 12,
       "not-yet": 5
     },
     "lower_levels": {
-      "reasonable": 8,
-      "speculative": 65
+      "reasonable": 9,
+      "speculative": 67
     },
     "changed": [
       {
-        "id": "agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees",
-        "headline": "Because of Agrograde's AI grading machine, one Maharashtra farmer producer company cut grading costs from ₹20,000 to ₹7,000 per order and went from one container over two days to two containers a day, the company says.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees"
-      },
-      {
-        "id": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower",
-        "headline": "Because of John Deere's camera-guided See & Spray, customers cut non-residual herbicide use by nearly 50% on average across more than five million acres in 2025, the company says.",
-        "change": "added",
-        "state": "held (fails-test)",
-        "url": null
-      },
-      {
-        "id": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal",
-        "headline": "Because of AI waste-tracking devices in kitchens, food waste fell 23-51% at four of five hotel, restaurant and catering sites in Germany, Switzerland and Greece, while one Swiss hotel saw a 13% increase.",
+        "id": "aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention",
+        "headline": "Because of an AI-empowered teaching programme, breast oncology residents in Guangzhou kept 91.2% of their skills at three months against 76.8% under conventional training.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
-        "headline": "Because of Winnow's AI food-waste tracking in commercial kitchens, 28,000 tonnes of food waste are prevented per year, the company says.",
+        "id": "aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases",
+        "headline": "Because of AI, health workers at two public facilities in Bungoma County, Kenya, managed 550 newborn cases with a decision-support tool built on the national newborn protocols, in an early-stage evaluation with no comparison group.",
         "change": "added",
         "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year"
+        "url": "https://becauseofai.org/entry/aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases"
+      },
+      {
+        "id": "nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims",
+        "headline": "An independent audit of six health AI systems in use at Nigerian facilities found real-world accuracy 24.2 percentage points below what vendors had reported.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims"
+      },
+      {
+        "id": "utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies",
+        "headline": "Because of AI, a large language model pipeline at UT Southwestern prescreened 39,182 patients for 26 active clinical trials in a year, with coordinators reviewing the shortlist.",
+        "change": "added",
+        "state": "published as reasonable",
+        "url": "https://becauseofai.org/entry/utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies"
+      },
+      {
+        "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
+        "headline": "Because of an AI decoder that reads attempted finger movements from a brain implant, two people with paralysis typed at 22 words per minute with a 1.6% word error rate.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people",
+        "headline": "Because of AI voice cloning, about 7,000 people with permanent voice loss have been given a voice that sounds like their own, according to the company that makes it.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang",
+        "headline": "Because of an AI-navigated robotic guide dog, 87 visually impaired passengers were guided through Shenzhen's Huangmugang metro hub, with no safety incidents, according to the operator.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
       }
     ],
     "held_list": [
@@ -186,6 +207,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention",
+        "headline": "Because of an AI-empowered teaching programme, breast oncology residents in Guangzhou kept 91.2% of their skills at three months against 76.8% under conventional training.",
+        "reason": "grade-split",
+        "since": "2026-12-11",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
         "id": "aitriage-hrv-chest-pain-ed-singapore-pilot-rct",
         "headline": "Because of AI, fewer emergency-department chest-pain patients in Singapore were admitted to hospital (50.2% vs 61.1%) when physicians were guided by an AI heart-rate-variability risk score, in a pilot randomized trial.",
         "reason": "grade-split",
@@ -233,6 +261,13 @@
         "reason": "grade-split",
         "since": "2026-11-25",
         "detail": "window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
+        "headline": "Because of an AI decoder that reads attempted finger movements from a brain implant, two people with paralysis typed at 22 words per minute with a 1.6% word error rate.",
+        "reason": "ungrounded",
+        "since": "2026-12-10",
+        "detail": "headline (receipt 1): contradicted, Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people.."
       },
       {
         "id": "brown-ai-lecture-summaries-neurology-clerkship-rct-null",
@@ -415,6 +450,13 @@
         "reason": "grade-split",
         "since": "2026-11-17",
         "detail": "window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people",
+        "headline": "Because of AI voice cloning, about 7,000 people with permanent voice loss have been given a voice that sounds like their own, according to the company that makes it.",
+        "reason": "grade-split",
+        "since": "2026-12-10",
+        "detail": "attribution: drafter only-path, verifier could not grade."
       },
       {
         "id": "entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented",
@@ -1026,6 +1068,13 @@
         "detail": "window: drafter no grade, verifier ongoing."
       },
       {
+        "id": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang",
+        "headline": "Because of an AI-navigated robotic guide dog, 87 visually impaired passengers were guided through Shenzhen's Huangmugang metro hub, with no safety incidents, according to the operator.",
+        "reason": "grade-split",
+        "since": "2026-12-10",
+        "detail": "attribution: drafter only-path, verifier could not grade."
+      },
+      {
         "id": "similipal-ai-cameras-39-poachers-arrested-february-2026",
         "headline": "Because of AI-enabled surveillance cameras, Odisha forest officials arrested 39 poachers inside Similipal Sanctuary in February 2026, according to a news report citing official sources.",
         "reason": "grade-split",
@@ -1247,6 +1296,30 @@
       "record": "agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees/2026-12-10.json"
     },
     {
+      "id": "aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention",
+      "date": "2026-12-11",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention/2026-12-11.json"
+    },
+    {
+      "id": "aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases",
+      "date": "2026-12-11",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports the implementation counts, expert ratings, and dates. It does not establish improved patient care or outcomes against a comparator, and the full manuscript was not provided.",
+      "record": "aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases/2026-12-11.json"
+    },
+    {
+      "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
+      "date": "2026-12-10",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "headline (receipt 1): contradicted, Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people..",
+      "record": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-10.json"
+    },
+    {
       "id": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower",
       "date": "2026-12-10",
       "result": "held",
@@ -1255,12 +1328,12 @@
       "record": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower/2026-12-10.json"
     },
     {
-      "id": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day",
-      "date": "2026-12-09",
+      "id": "elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people",
+      "date": "2026-12-10",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
-      "record": "gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day/2026-12-09.json"
+      "detail": "attribution: drafter only-path, verifier could not grade.",
+      "record": "elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people/2026-12-10.json"
     },
     {
       "id": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal",
@@ -1271,28 +1344,28 @@
       "record": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal/2026-12-10.json"
     },
     {
-      "id": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes",
-      "date": "2026-12-09",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
-      "record": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes/2026-12-09.json"
+      "id": "nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims",
+      "date": "2026-12-11",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports the reported accuracy gap, patient reach, audit dates, and explicitly estimated annual harms. It provides neither full methods and results nor a comparison establishing excess harm relative to care without AI.",
+      "record": "nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims/2026-12-11.json"
     },
     {
-      "id": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes",
-      "date": "2026-12-09",
+      "id": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang",
+      "date": "2026-12-10",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
-      "record": "swindon-adult-social-care-ai-tool-care-act-assessment-1-5-hours-to-30-minutes/2026-12-09.json"
+      "detail": "attribution: drafter only-path, verifier could not grade.",
+      "record": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang/2026-12-10.json"
     },
     {
-      "id": "va-automated-decision-support-claims-processing-time-141-to-81-days",
-      "date": "2026-12-09",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier ongoing.",
-      "record": "va-automated-decision-support-claims-processing-time-141-to-81-days/2026-12-09.json"
+      "id": "utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies",
+      "date": "2026-12-11",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports the screening counts, dates and criterion-level validation against coordinator assessments. It does not establish improved enrolment or time savings compared with manual screening, and the full manuscript was not supplied.",
+      "record": "utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies/2026-12-11.json"
     },
     {
       "id": "winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
@@ -1311,14 +1384,10 @@
     }
   ],
   "leads_added": [
-    "RAG and LLM question-answering system in inpatient health education for type 2 diabetes, Nursing Open, assessor-blinded RCT, 123 randomized, ChiCTR2600126757. [DOI](https://doi.org/10.1002/nop2.71006). Read the Europe PMC abstract only: it reports lower discharge fasting and 2-h postprandial glucose and higher self-management and knowledge scores, but gives no numbers. Missing: full text, effect sizes, trial dates.",
-    "Reasoning LLM for rare-disease diagnosis, randomized AI physician-assistance trial, Nature Medicine. [Article](https://www.nature.com/articles/s41591-026-04765-0). Reader returned a stub and Europe PMC had no record yet. Missing: whether real patients or vignettes, outcome, numbers, dates.",
-    "PCAVISION, AI-assisted multiparametric ultrasound versus MRI for prostate cancer, prospective paired non-inferiority diagnostic study, Lancet Digital Health. [Article](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext). Page returned HTTP 403 and Europe PMC did not index it. Missing: full text, whether AI changed what patients received.",
-    "Remote fall-risk assessment with AI hearing aids, American Journal of Audiology. [DOI](https://doi.org/10.1044/2026_AJA-26-00121). Not read. Missing: design, comparison, numbers.",
-    "AEA RCT Registry 19243, Real-Time Inflation Expectations: Households vs. Generative AI, completed. [Registry](https://www.socialscienceregistry.org/trials/19243). Likely not a benefit to people; check only for results.",
-    "AEA RCT Registry 20220, 19853, 19825, GenAI-powered loan origination experiments (Uganda). Registered, in development. Protocols to watch for results.",
-    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-10, the start of the 12-month window. Re-grade or re-verify.",
-    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (10.12688/f1000research.183558.2, 2026-09-17). Check whether numbers changed."
+    "RaDaR reasoning LLM for rare-disease diagnosis, Nature Medicine, randomized physician-assistance trial (84 physicians). [Article](https://www.nature.com/articles/s41591-026-04765-0). Read in full via the arXiv preprint: physicians diagnosed department-specific cases (case records), not live patients, and the lead-time analysis is retrospective. Not an entry unless a deployment with real patients appears.",
+    "Nursing Open RAG/LLM question-answering system for type 2 diabetes education, RCT. [DOI](https://doi.org/10.1002/nop2.71006). Reader returned HTTP 403 again. Missing: full text, effect sizes, trial dates (abstract-only lead from 2026-12-10).",
+    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-11, the start of the 12-month window. Re-grade or re-verify.",
+    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref new version 10.12688/f1000research.183558.2 (2026-09-17), already noted 2026-12-10. Check whether numbers changed."
   ],
   "x": {
     "username": "bcuz_of_ai",
@@ -1376,40 +1445,28 @@
     "mentions": []
   },
   "traffic": {
-    "day": "2026-12-09",
-    "pageviews": 23,
-    "visits": 13,
+    "day": "2026-12-10",
+    "pageviews": 33,
+    "visits": 22,
     "top_paths": [
       {
         "path": "/",
-        "views": 12
+        "views": 27
       },
       {
-        "path": "/not-because-of-ai",
-        "views": 4
+        "path": "/changelog",
+        "views": 3
       },
       {
-        "path": "/entry/hurricane-melissa-2025",
+        "path": "/entry/nestle-zest-ai-surplus-redistribution-fareshare",
         "views": 1
       },
       {
-        "path": "/entry/waymo-injury-crashes",
+        "path": "/entry/alertcalifornia-ai-cameras-before-911",
         "views": 1
       },
       {
-        "path": "/entry/golden-bridge-ii-stroke",
-        "views": 1
-      },
-      {
-        "path": "/not-yet",
-        "views": 1
-      },
-      {
-        "path": "/entry/nhs-derm-skin-cancer",
-        "views": 1
-      },
-      {
-        "path": "/entry/fortell-ai-hearing-aids",
+        "path": "/entry/india-tribal-tb-ai-cxr",
         "views": 1
       }
     ]
