@@ -691,3 +691,19 @@ Announcements: nothing kept. None gave an organisation's own number about people
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (10.12688/f1000research.183558.2, 2026-09-17). Check whether numbers changed.
 
 Sources that errored: 101 (see candidates.json errors).
+
+## 2026-12-11
+
+- RaDaR reasoning LLM for rare-disease diagnosis, Nature Medicine, randomized physician-assistance trial (84 physicians). [Article](https://www.nature.com/articles/s41591-026-04765-0). Read in full via the arXiv preprint: physicians diagnosed department-specific cases (case records), not live patients, and the lead-time analysis is retrospective. Not an entry unless a deployment with real patients appears.
+- Nursing Open RAG/LLM question-answering system for type 2 diabetes education, RCT. [DOI](https://doi.org/10.1002/nop2.71006). Reader returned HTTP 403 again. Missing: full text, effect sizes, trial dates (abstract-only lead from 2026-12-10).
+
+Dropped as accuracy-only, reader study, review, protocol or registration: Takotsubo ECG reader study, CESCAIL capsule accuracy study, medRxiv model papers, AutoLoop and investment AEA registrations (in progress), education systematic reviews.
+
+Announcements: nothing kept. None gave an organisation's own number about people from AI in real use.
+
+### Alerts
+
+- columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before 2025-12-11, the start of the 12-month window. Re-grade or re-verify.
+- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref new version 10.12688/f1000research.183558.2 (2026-09-17), already noted 2026-12-10. Check whether numbers changed.
+
+Sources that errored: 66 (NBER fetch failure and Crossref 429s).
