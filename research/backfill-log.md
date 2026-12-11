@@ -1215,3 +1215,21 @@ Looked at and rejected:
 - Portugal NOS Guia-Nos app: launch, no number. Hangzhou Metro sign avatar, Deaf AI airport pilot, NDN Interpreter: no result figures or vendor blog only.
 - AirPods hearing aid studies, cochlear implant fitting trials, exoskeleton RCTs: lab measures or not AI.
 - Short run: 20 queries and 13 pages read, below the floor of fifteen reads.
+
+## 2026-12-11, slice 70: papers and trial results, 2026-03-23 to 2026-03-30
+
+Drafted (4):
+- aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases: medRxiv abstract, 550 newborn cases managed, 75% of recommendations rated correct (single arm; window pre).
+- utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies: medRxiv abstract, 39,182 patients prescreened for 26 trials, no manual comparison.
+- nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims: not-because; medRxiv abstract, real-world accuracy 24.2 points below vendor claims, harms are estimates.
+- aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention: Frontiers in Medicine RCT, 124 residents, retention 91.2% vs 76.8% (full text read; dates not stated, window empty).
+
+Looked at and rejected:
+- Rheumatology LLM RCT (BMC Med Educ): students solving vignettes, no real patients.
+- Intraoral imaging AI feedback pilot RCT: dental students on a training task, no outcome in people served.
+- CADe gaze-shift RCT (JGH): outcome is endoscopist eye movement, primary endpoint null, no patient benefit.
+- Talkspace suicide-risk alert model: model F1 only.
+- NCT05386849 closed-loop glucose: two patients, 24-hour proof of concept, thin.
+- NCT05351749 anticoagulant collaborative care: no AI in the record. NCT06652568 ThinkSono: already an entry.
+- Videolaryngoscopy simulation trial, risk-of-bias LLM validation, ECG sepsis model, ARVC, CHD echo, and other model-validation or protocol or review items: accuracy only or no people reached.
+- Short run: 10 papers read, below the floor of fifteen; the rest of the 78 candidates were titles of reviews, protocols and model scores.

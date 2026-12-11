@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims",
+  "date": "2026-12-11",
+  "as_of": "2026-12-11",
+  "entry_sha256": "dfc30c745d1ce653ae05d18e7de0226b11a6a2c38f70182ccdec854bb5730be8",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-11"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.03.21.26348981v1",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-11T09:59:09.425Z",
+      "final_url": "https://www.medrxiv.org/content/10.64898/2026.03.21.26348981v1",
+      "sha256": "9a28446ed8a0d75c5bdb4a3e8140681f55f739140c49cb62aeca4ba0c5f483b8",
+      "chars": 13698,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Vendor-reported accuracy averaged 91.5%, while independently measured real-world accuracy averaged 67.3%, yielding a mean performance gap of 24.2 percentage points",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Vendor-reported accuracy averaged 91.5%, while independently measured real-world accuracy averaged 67.3%, yielding a mean performance gap of 24.2 percentage points",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Vendor-reported accuracy averaged 91.5%, while independently measured real-world accuracy averaged 67.3%, yielding a mean performance gap of 24.2 percentage points",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Vendor-reported accuracy averaged 91.5%, while independently measured real-world accuracy averaged 67.3%, yielding a mean performance gap of 24.2 percentage points",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "an estimated 1,247 undetected TB cases (186 preventable deaths) and 342 misclassified high-risk pregnancies annually",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "across 73 diverse health facilities in six Nigerian states, involving 52,000 patients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "We conducted a mixed-methods longitudinal audit (October 2024-March 2026)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "We conducted a mixed-methods longitudinal audit (October 2024-March 2026)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-11",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "ai-vs-ai",
+        "window": "in"
+      },
+      "attribution_rationale": "The comparison contrasts deployed AI performance with vendor-reported AI validation performance, rather than comparing AI with conventional care.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract dates the audit to October 2024–March 2026, overlapping the assessment window; continued delivery through December 2026 is not established."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The source declares no competing interests or funding and establishes no vendor relationship; the entry repeats these declarations."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the reported accuracy gap, patient reach, audit dates, and explicitly estimated annual harms. It provides neither full methods and results nor a comparison establishing excess harm relative to care without AI."
+    },
+    "error": null,
+    "tokens": {
+      "input": 15364,
+      "output": 814,
+      "total": 16178,
+      "cached": 0,
+      "reasoning": 286
+    },
+    "duration_ms": 20691
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The abstract supports the reported accuracy gap, patient reach, audit dates, and explicitly estimated annual harms. It provides neither full methods and results nor a comparison establishing excess harm relative to care without AI.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document.",
+      "The achieved dates come from the abstract; the methods were not available.",
+      "The two checkers disagreed on attribution: the drafter said bundled and the verifier said ai-vs-ai. The entry shows the drafter's grade, bundled; treat that grade as unsettled.",
+      "The two checkers disagreed on window: the drafter said pre and the verifier said in. The entry shows the more cautious of the two, pre."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "ai-vs-ai"
+      },
+      {
+        "grade": "window",
+        "drafter": "pre",
+        "verifier": "in"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+id: aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases
+section: because
+rank: 243
+headline: >-
+  Because of AI, health workers at two public facilities in Bungoma County,
+  Kenya, managed 550 newborn cases with a decision-support tool built on the
+  national newborn protocols, in an early-stage evaluation with no comparison
+  group.
+impact: "550 newborn cases managed with AI support"
+impact_number: "550"
+impact_label: "newborn cases managed with a guideline-based AI tool in Kenya"
+summary: >-
+  A medRxiv preprint reports that AIFYA, a human-supervised LLM decision-support
+  system aligned to Kenya's newborn protocols, was embedded in routine care at a
+  Level 5 and a Level 4 public facility, where 550 neonatal cases were managed
+  over 10 months and neonatologists rated 75% of reviewed recommendations correct.
+caveat: >-
+  A single-arm early-stage evaluation: there is no comparison group, no patient
+  outcome is reported, and the correctness figure is an expert rating of 118
+  recommendations, not a measure of survival.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "No comparison group: adoption counts and blinded neonatologist review of the tool's recommendations against the national newborn protocols"
+effect:
+  relative: null
+  absolute: "Expert review found 75% of recommendations were correct and 15% partially correct"
+reach: "550 neonatal cases managed and 50 health workers trained at two public health facilities in Bungoma County, Kenya"
+dates:
+  achieved_start: 2024-09
+  achieved_end: 2025-06
+  published: 2026-03-25
+  added: 2026-12-11
+  updated: 2026-12-11
+sources:
+  - title: "medRxiv: Human-supervised, large language model-based clinical decision support aligned to national newborn protocols in Kenya: a pragmatic, early-stage evaluation"
+    url: https://www.medrxiv.org/content/10.64898/2026.03.22.26348994v1
+    doi: 10.64898/2026.03.22.26348994
+    type: primary
+conflicts: >-
+  Two authors work at Labpoint Ltd, a company, and the authors declare no
+  competing interest; the study was funded by the Science for Africa Foundation.
+  The system was built by the research team that evaluated it. The source is a
+  preprint, not peer reviewed.
+what_would_change: "A controlled multi-site trial showing better newborn outcomes or protocol adherence than care without the tool."
+notes: >-
+  verify: only the abstract page of the preprint was read, not the full text, so
+  the entry should publish at reasonable at best.
+  verify: the abstract says protocol adherence was a secondary outcome but
+  reports no adherence figure.
+  verify: the abstract gives the median triage-to-decision time (23 minutes) with
+  no baseline to compare.
+history:
+  - date: 2026-12-11
+    note: "Added by the backfill run."
+rationale: There is no control group, so the attribution rests only on adoption counts and a blinded expert review of the tool's outputs against the national protocols, with the training and coaching model delivered alongside the tool.
+receipts:
+  - field: headline
+    quote: A total of 50 HCWs were trained, and 550 neonatal cases were managed over 10 months.
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: A total of 50 HCWs were trained, and 550 neonatal cases were managed over 10 months.
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: A total of 50 HCWs were trained, and 550 neonatal cases were managed over 10 months.
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Expert review found 75% of recommendations were correct and 15% partially correct
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A total of 50 HCWs were trained, and 550 neonatal cases were managed over 10 months.
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: in Bungoma County, Kenya, from September 2024 to June 2025
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: in Bungoma County, Kenya, from September 2024 to June 2025
+    locator: Abstract, Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-11
+  content: 3918086cc23561e854c69d9899853bf00b9762cac761e1dae2826fad29aad502
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-11
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-11
+    verdict: pass
+  record: aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases/2026-12-11.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.
+    - Not measured against something yet (Expert review benchmarks recommendation correctness against guidelines, but no comparator establishes a benefit from the reported use in 550 neonatal cases.).

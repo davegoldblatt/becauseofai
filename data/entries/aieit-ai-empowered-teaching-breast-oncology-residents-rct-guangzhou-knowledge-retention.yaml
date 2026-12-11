@@ -1,0 +1,101 @@
+id: aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention
+section: because
+rank: 245
+headline: >-
+  Because of an AI-empowered teaching programme, breast oncology residents in
+  Guangzhou kept 91.2% of their skills at three months against 76.8% under
+  conventional training.
+impact: "91.2% vs 76.8% skill retention"
+impact_number: "91.2%"
+impact_label: "of skills retained at 3 months, against 76.8% with conventional training"
+summary: >-
+  In a randomized trial reported in Frontiers in Medicine, 124 breast oncology
+  residents at three Guangzhou teaching hospitals were assigned to an AI teaching
+  package (knowledge graph, virtual patient mentor, mixed-reality team platform,
+  analytics) or conventional training for a 3-month rotation, and the AI group had
+  higher knowledge retention at 3 months.
+caveat: >-
+  The AI arm bundles four tools and extra practice formats against standard
+  lectures, the authors designed the system, participants were not blinded, and
+  the study dates and any registration are not stated.
+domain: education
+ai_type: hybrid
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "AI-empowered intelligent teaching versus conventional didactic lectures, case discussions and supervised practice, randomized 1:1 across three tertiary hospitals"
+effect:
+  relative: null
+  absolute: "Knowledge retention at 3-month follow-up 91.2% in the AI group versus 76.8% in the control group"
+reach: "124 breast oncology residents from three tertiary hospitals in Guangzhou"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-03-12
+  added: 2026-12-11
+  updated: 2026-12-11
+sources:
+  - title: "Frontiers in Medicine: AI-driven intelligent training enhances clinical competence in oncology residency: a randomized controlled trial"
+    url: https://doi.org/10.3389/fmed.2026.1768388
+    doi: 10.3389/fmed.2026.1768388
+    type: primary
+conflicts: >-
+  The authors report no commercial or financial relationships; the work was
+  funded by Guangzhou science and technology projects and a hospital teaching
+  quality programme. The authors introduce and evaluate their own teaching model.
+what_would_change: "Registration of the trial and replication with blinded outcome assessment at other training centres."
+notes: >-
+  verify: the source gives no period for when the rotation took place, only that it
+  lasted 3 months, so the window is left empty.
+  verify: no trial registration number was found in the text read.
+  verify: the abstract also claims fewer postoperative complications and higher
+  patient satisfaction, which were not taken into this entry.
+  verify: the publication date is given as 12 March 2026 in the article metadata;
+  confirm against the journal page.
+history:
+  - date: 2026-12-11
+    note: "Added by the backfill run."
+rationale: Residents were randomized to the AI teaching package or standard training, but the package bundles four AI and mixed-reality components, so the comparison tests the whole programme and not any single AI element.
+receipts:
+  - field: headline
+    quote: higher knowledge retention (91.2 ± 3.5% vs 76.8 ± 8.4%, P < 0.001)
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: higher knowledge retention (91.2 ± 3.5% vs 76.8 ± 8.4%, P < 0.001)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: higher knowledge retention (91.2 ± 3.5% vs 76.8 ± 8.4%, P < 0.001)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: higher knowledge retention (91.2 ± 3.5% vs 76.8 ± 8.4%, P < 0.001)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: We conducted a randomized controlled trial involving 124 breast oncology residents from three tertiary hospitals.
+    locator: Abstract, Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-11
+  content: cfda938d58e930f93fc04f2fe21d2209f30be2a3a459bdf7e099f6f6a57beee5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-11
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-11
+    verdict: fail
+  record: aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention/2026-12-11.json
+held:
+  reason: grade-split
+  since: 2026-12-11
+  detail: "evidence: drafter B, verifier could not grade."
+  record: aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention/2026-12-11.json
