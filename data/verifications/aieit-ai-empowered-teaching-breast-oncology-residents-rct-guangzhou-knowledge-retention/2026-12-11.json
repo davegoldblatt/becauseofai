@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention",
+  "date": "2026-12-11",
+  "as_of": "2026-12-11",
+  "entry_sha256": "cfda938d58e930f93fc04f2fe21d2209f30be2a3a459bdf7e099f6f6a57beee5",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-11"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3389/fmed.2026.1768388",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-11T09:58:24.180Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13019694/fullTextXML",
+      "sha256": "7579becef90e7cd64039bd45d8e73f5a8bdc8fd110ea594b20d9b011e0558934",
+      "chars": 41536,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "higher knowledge retention (91.2 ± 3.5% vs 76.8 ± 8.4%, P < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "higher knowledge retention (91.2 ± 3.5% vs 76.8 ± 8.4%, P < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "higher knowledge retention (91.2 ± 3.5% vs 76.8 ± 8.4%, P < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "higher knowledge retention (91.2 ± 3.5% vs 76.8 ± 8.4%, P < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "We conducted a randomized controlled trial involving 124 breast oncology residents from three tertiary hospitals.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-11",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The randomized comparison tested a package of AI personalization, virtual patients, mixed-reality simulations and analytics against conventional residency training.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source provides rotation and follow-up durations but no calendar dates for the study."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The source reports public and institutional funding and author development of the framework, but no vendor relationship, equity, patent or licence; the entry discloses the funding and authors' development role."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No calendar dates establish when the benefit occurred."
+      },
+      "summary": "The paper supports the retention percentages and enrollment of 124 residents in a randomized comparison of a bundled teaching programme. Study dates and preregistration are absent, preventing a window grade and evidence grade A; the other defined evidence categories do not fit this trial."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20290,
+      "output": 755,
+      "total": 21045,
+      "cached": 0,
+      "reasoning": 277
+    },
+    "duration_ms": 20653
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

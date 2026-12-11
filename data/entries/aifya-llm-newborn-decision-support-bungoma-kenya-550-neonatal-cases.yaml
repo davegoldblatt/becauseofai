@@ -86,3 +86,24 @@ receipts:
     quote: in Bungoma County, Kenya, from September 2024 to June 2025
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-11
+  content: 3918086cc23561e854c69d9899853bf00b9762cac761e1dae2826fad29aad502
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-11
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-11
+    verdict: pass
+  record: aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases/2026-12-11.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.
+    - Not measured against something yet (Expert review benchmarks recommendation correctness against guidelines, but no comparator establishes a benefit from the reported use in 550 neonatal cases.).

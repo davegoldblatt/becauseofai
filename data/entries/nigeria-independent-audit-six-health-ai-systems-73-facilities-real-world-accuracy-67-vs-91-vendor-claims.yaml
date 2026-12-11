@@ -90,3 +90,25 @@ receipts:
     quote: We conducted a mixed-methods longitudinal audit (October 2024-March 2026)
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-11
+  content: dfc30c745d1ce653ae05d18e7de0226b11a6a2c38f70182ccdec854bb5730be8
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-11
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-11
+    verdict: pass
+  record: nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims/2026-12-11.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said ai-vs-ai. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
+    - "The two checkers disagreed on window: the drafter said pre and the verifier said in. The entry shows the more cautious of the two, pre."

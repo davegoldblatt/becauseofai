@@ -78,3 +78,24 @@ receipts:
     quote: We conducted a randomized controlled trial involving 124 breast oncology residents from three tertiary hospitals.
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-11
+  content: cfda938d58e930f93fc04f2fe21d2209f30be2a3a459bdf7e099f6f6a57beee5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-11
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-11
+    verdict: fail
+  record: aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention/2026-12-11.json
+held:
+  reason: grade-split
+  since: 2026-12-11
+  detail: "evidence: drafter B, verifier could not grade."
+  record: aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention/2026-12-11.json

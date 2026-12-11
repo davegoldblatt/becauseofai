@@ -82,3 +82,24 @@ receipts:
     quote: From 10/2024–9/2025, 39,182 patients were prescreened
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-11
+  content: 7dfa199c594e06f5ace8db886da5e252d13c44a2e13c6798d2a2f55b075f54f6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-11
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-11
+    verdict: pass
+  record: utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies/2026-12-11.json
+  confidence: reasonable
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.
+    - "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C."
