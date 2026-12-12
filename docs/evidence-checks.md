@@ -7,12 +7,14 @@ Neither calls a model, edits an entry, lifts a hold, comments on an issue or tra
 
 ```sh
 node scripts/preregistration.ts --grade-splits
+node scripts/preregistration.ts --grade-splits --pubmed
 node scripts/preregistration.ts --entry sierra-leone-gemini-math,china-ai-cal-null
 node scripts/preregistration.ts --trial NCT06610630
 node scripts/preregistration.ts --trial AEARCTR-0016651 --outcome 'Exact primary outcome text to check'
 ```
 
 - Entry scans collect explicit ClinicalTrials.gov and AEA IDs and AEA trial links. A citation can describe another experiment. Check the title, population, dates and outcome against the paper. Missing IDs leave registration unknown.
+- Optional `--pubmed` sends primary paper DOIs to PubMed only for entries without a supported ID. It checks each paper's own DOI and distinguishes linked trial records from IDs mentioned in the abstract. Both are leads. Failed batches are marked incomplete.
 - The tool constructs registry URLs from IDs. Each successful response carries a URL, retrieval time and SHA-256 digest. A failed lookup leaves the other results available and exits with code 2.
 - Submission and first public availability are compared separately. A same-day posting, partial date or estimated enrollment date cannot establish which came first. A start after the reported work ended flags a conflict.
 - [ClinicalTrials.gov](https://clinicaltrials.gov/data-api/api) reports actual enrollment dates and current outcomes. An early posting still requires checking the [record history](https://clinicaltrials.gov/study-basics/how-to-read-study-record) for the original endpoint. The output includes that link.
