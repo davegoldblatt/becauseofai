@@ -34,6 +34,6 @@ Keep a candidate if it could plausibly pass all four (a strict or reasonable ent
 
 ## Finishing the run
 
-Run `npm run validate`. It must pass; if your draft fails, fix the draft or drop it. Then write the pull request body to `.scout/pr-body.md` with the Write tool (the leads added, the entries drafted with their primary sources, the alerts, and the sources that errored), create a branch `scout/YYYY-MM-DD`, commit with the message `Scout YYYY-MM-DD: N leads, M drafted entries`, and push it. Open the pull request with exactly `gh pr create --base main --title "<the commit message>" --body-file .scout/pr-body.md` on one line, no shell substitutions. If that command is refused, stop there: the workflow opens the pull request from your branch and body file itself. If the day produced only inbox lines, still commit and push; it merges on its own.
+Run `npm run validate`. It must pass; if your draft fails, fix the draft or drop it. Create a branch `scout/YYYY-MM-DD`, commit with the subject `Scout YYYY-MM-DD: N leads, M drafted entries`, and push it. Summarise the leads, entries with primary sources, alerts and source errors in the commit body. The workflow opens the pull request after verification. If the day produced only inbox lines, still commit and push; it merges on its own.
 
 Do not invent DOIs, PubMed ids, numbers, or dates. Quote nothing longer than a few words. Prefer a clean empty day over a padded one: eight entries is a ceiling, not a target, and the gate refuses a run that changed more than ten entry files.
