@@ -86,6 +86,8 @@ export const StoredVerdictSchema = VerdictSchema.extend({
   achieved_dates: AchievedDates.extend({ conflicting: z.boolean().optional() }).strict(),
 });
 
+export type StoredVerdict = z.infer<typeof StoredVerdictSchema>;
+
 export const ReceiptsDraftSchema = z
   .object({
     receipts: z

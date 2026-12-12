@@ -7,6 +7,7 @@
 // the issue stays open. No human step.
 //
 //   node scripts/dispute.ts --issue <n> [--dry-run] [--date YYYY-MM-DD]
+//   node scripts/dispute.ts --bounty <merged-pr-number>  (read-only, separate from issue handling)
 //   needs: gh (GH_TOKEN) and REPO=owner/name (default from the git remote)
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -24,6 +25,24 @@ import type { SourceForPrompt } from "./lib/verdict.ts";
 const argv = process.argv.slice(2);
 const opt = (name: string): string | null => { const i = argv.indexOf(name); return i >= 0 && i + 1 < argv.length ? argv[i + 1] : null; };
 const flag = (name: string) => argv.includes(name);
+// Never let a mixed or malformed bounty command enter the issue writer.
+if (argv.some(a => a.startsWith("--bounty"))) {
+  if (argv.length !== 2 || argv[0] !== "--bounty" || !/^[1-9]\d{0,8}$/.test(argv[1])) {
+    console.error("usage: node scripts/dispute.ts --bounty <merged-pr-number>");
+    process.exit(1);
+  }
+  const { previewBounty } = await import("./lib/bounty.ts");
+  const pr = Number(argv[1]);
+  const base = { readOnly: true, payableUsd: 0, pr };
+  try {
+    console.log(JSON.stringify({ ...base, ...previewBounty(pr) }, null, 2));
+  } catch {
+    console.log(JSON.stringify({ ...base, status: "unavailable",
+      reason: "Could not check the merge. Check the PR number, gh read access, full origin/main history and verification files." }, null, 2));
+    process.exit(2);
+  }
+  process.exit(0);
+}
 const issueNo = Number(opt("--issue"));
 if (!issueNo) { console.error("usage: dispute.ts --issue <n>"); process.exit(1); }
 const dryRun = flag("--dry-run");
@@ -106,7 +125,7 @@ console.log(`  outcome: ${finalOutcome}${agreed.length ? ` (${agreed.map((c) => 
 function currentState(): { result: "published" | "held"; reason: string | null; detail: string } {
   const r = loadEntries();
   const cur = r.all.find((x) => x.id === id)!;
-  const why = r.unbound.get(id);
+  const why = r.unbound.get(cur.id);
   if (r.publishable.some((x) => x.id === id)) return { result: "published", reason: null, detail: "Published." };
   const h = why ? { reason: "verification-unavailable", detail: why } : heldInfo(cur)!;
   return { result: "held", reason: h.reason, detail: h.detail };
