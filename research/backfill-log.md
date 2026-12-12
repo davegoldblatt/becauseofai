@@ -1233,3 +1233,20 @@ Looked at and rejected:
 - NCT05351749 anticoagulant collaborative care: no AI in the record. NCT06652568 ThinkSono: already an entry.
 - Videolaryngoscopy simulation trial, risk-of-bias LLM validation, ECG sepsis model, ARVC, CHD echo, and other model-validation or protocol or review items: accuracy only or no people reached.
 - Short run: 10 papers read, below the floor of fifteen; the rest of the 78 candidates were titles of reviews, protocols and model scores.
+
+## 2026-12-12, slice 72: papers and trial results, 2026-03-16 to 2026-03-23
+
+Drafted (3):
+- ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection: AJR RCT, 911 checkup CTs, Lung-RADS-positive 16.9% vs 10.3% (abstract only; dates from abstract; window pre).
+- chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku: JMIR Med Educ pilot, 41 students, no gain, teamwork 3.5 vs 5.0 (full text; registered after the study ended, so evidence B).
+- copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand: Medical Teacher RCT, 83 students, composite OR 3.2 (abstract only; no dates, window empty).
+
+Looked at and rejected:
+- npj Digit Med clinician-AI diagnosis RCT (Everett): clinicians on written vignettes, no patients.
+- Curai autonomous AI primary care (medRxiv): diagnosis concordance with clinicians only.
+- Voice AI virtual patients RCT (Medical Teacher): abstract p-values garbled and AI scored below standardized patients; not quotable.
+- CADe gaze-shift RCT (JGH): endoscopist eye movement, primary endpoint null, columns interleaved in the PDF text.
+- Agentic AI immunotherapy toxicity (medRxiv): retrospective and silent-deployment F1 only.
+- NCT06221397 melanoma CAD: diagnostic accuracy validation. NCT05627011 iPOP-UP: rule-based prompts, not clearly AI.
+- Remaining ~65 candidates: model development, reviews, protocols, perception surveys.
+- Short run: 8 papers read in full, below the floor of fifteen; the rest were titles that failed the two tests.

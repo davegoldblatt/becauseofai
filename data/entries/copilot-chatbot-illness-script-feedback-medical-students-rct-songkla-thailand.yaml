@@ -1,0 +1,67 @@
+id: copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand
+section: because
+rank: 248
+headline: >-
+  Because of AI, medical students who got Microsoft Copilot instruction and feedback wrote better illness scripts than
+  those taught conventionally, with composite odds of a higher score 3.2 times greater straight after teaching, in a randomized trial of 83 students.
+impact: "3.2× odds of better illness scripts"
+impact_number: "3.2×"
+impact_label: "odds of a higher composite illness-script score right after teaching with Copilot feedback"
+summary: >-
+  Medical students were randomized to conventional instruction or chatbot-enabled instruction and feedback with Microsoft
+  Copilot, then wrote illness scripts for cases that were scored on a validated tool at three timepoints.
+caveat: >-
+  Read from the abstract only; the outcome is the quality of a learning exercise rather than diagnoses made on patients,
+  and the abstract gives odds ratios without confidence intervals or the study period.
+domain: education
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: null
+comparison: "Chatbot-enabled instruction and feedback using Microsoft Copilot vs conventional instruction, after the same didactic teaching, in parallel-group randomized students"
+effect:
+  relative: "Composite illness-script score odds ratio 3.2 at immediate post-test and 2.7 at transfer testing with new cases"
+  absolute: null
+reach: "83 medical students at Prince of Songkla University, Hat Yai, Thailand"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-03-17
+  added: 2026-12-12
+  updated: 2026-12-12
+sources:
+  - title: "Sur et al., Leveraging artificial intelligence to accelerate competency development in diagnostic reasoning of medical students (Medical Teacher, abstract via Europe PMC)"
+    url: https://doi.org/10.1080/0142159X.2026.2641769
+    doi: 10.1080/0142159X.2026.2641769
+    type: primary
+conflicts: "none found in the abstract; the full text could not be read, so funding and author disclosures are unchecked."
+what_would_change: "Full-text confirmation with confidence intervals, a multi-site replication, and evidence that better illness scripts translate into fewer diagnostic errors with patients."
+notes: >-
+  verify: the abstract gives no study period, so the achieved dates and window are left empty.
+related: []
+history:
+  - date: 2026-12-12
+    note: Added by the backfill run.
+rationale: Students were randomized to the same didactic teaching with or without Copilot feedback, so the arms differ only by the chatbot.
+receipts:
+  - field: headline
+    quote: Composite ISAT scores confirmed durable improvements (OR 3.2 at T2; OR 2.7 at T3)
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: Composite ISAT scores confirmed durable improvements (OR 3.2 at T2; OR 2.7 at T3)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: Composite ISAT scores confirmed durable improvements (OR 3.2 at T2; OR 2.7 at T3)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: Composite ISAT scores confirmed durable improvements (OR 3.2 at T2; OR 2.7 at T3)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: parallel-group randomized controlled trial with 83 medical students at Prince of Songkla University, Hat Yai, Thailand
+    locator: Abstract, Methods
+    source: 0

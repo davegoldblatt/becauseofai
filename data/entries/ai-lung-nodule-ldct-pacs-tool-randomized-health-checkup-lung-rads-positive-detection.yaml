@@ -1,0 +1,76 @@
+id: ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection
+section: because
+rank: 246
+headline: >-
+  Because of AI, a nodule-evaluation tool inside the radiology viewer led readers to report Lung-RADS-positive nodules on
+  16.9% of low-dose chest CT checkups against 10.3% without it, in a randomized trial of 911 people.
+impact: "16.9% vs 10.3% Lung-RADS-positive"
+impact_number: "16.9%"
+impact_label: "of AI-assisted chest CT checkups had a Lung-RADS-positive nodule reported, vs 10.3% without AI"
+summary: >-
+  Consecutive people having a self-initiated low-dose chest CT health checkup were randomly assigned to radiologist
+  interpretation with or without a commercial AI nodule tool, and reporting rates and reading time were compared.
+caveat: >-
+  Read from the abstract only; more nodules reported is not the same as more cancers found (no one was diagnosed with lung
+  cancer in either group during follow-up), reading time did not improve, and it was a single-centre open-label trial.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Radiologist interpretation of low-dose chest CT with a commercial AI nodule detection and measurement tool displayed in PACS vs interpretation without AI, 1:1 random allocation"
+effect:
+  relative: null
+  absolute: "Lung-RADS-positive nodule detection rate 16.9% with AI vs 10.3% without (p = .03); no significant difference in interpretation time"
+reach: "911 asymptomatic individuals analysed"
+dates:
+  achieved_start: 2025-05-19
+  achieved_end: 2025-09-04
+  published: 2026-03-18
+  added: 2026-12-12
+  updated: 2026-12-12
+sources:
+  - title: "Hwang et al., Artificial Intelligence-Assisted Lung Nodule Evaluation on Low-Dose Chest CT in Asymptomatic Individuals: A Prospective Randomized Controlled Trial (AJR, abstract via Europe PMC)"
+    url: https://doi.org/10.2214/AJR.26.34552
+    doi: 10.2214/AJR.26.34552
+    type: primary
+conflicts: "none found in the abstract; the tool is a commercial product and the full text could not be read, so funding and author ties to the vendor are unchecked."
+what_would_change: "Follow-up showing more cancers found early (or fewer unnecessary follow-up scans) with AI-assisted reading, and full-text disclosure of funding and vendor ties."
+notes: >-
+  verify: the abstract does not name the country or centre; the trial is registered with the Clinical Research Information Service (KCT0010206).
+  verify: study period is the enrolment period given in the abstract Methods; it is more than twelve months before the added date, so the window is pre.
+related: []
+history:
+  - date: 2026-12-12
+    note: Added by the backfill run.
+rationale: Participants were randomized to the same CT reading workflow with or without the AI tool, so the arms differ only by the AI.
+receipts:
+  - field: headline
+    quote: significantly higher detection rate of Lung-RADS-positive nodules (16.9% vs 10.3%, respectively; p = .03)
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: significantly higher detection rate of Lung-RADS-positive nodules (16.9% vs 10.3%, respectively; p = .03)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: significantly higher detection rate of Lung-RADS-positive nodules (16.9% vs 10.3%, respectively; p = .03)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: significantly higher detection rate of Lung-RADS-positive nodules (16.9% vs 10.3%, respectively; p = .03)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: The final analysis included 911 individuals (517 men, 394 women; mean age, 62 years
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: from May 19, 2025, to September 4, 2025
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: from May 19, 2025, to September 4, 2025
+    locator: Abstract, Methods
+    source: 0
