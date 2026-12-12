@@ -74,3 +74,24 @@ receipts:
     quote: conducted between January 13, 2025, and April 15, 2025
     locator: Methods, Study Design and Setting
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-12
+  content: ee90232cd5f9550c3c458e431fb7ededba7dcca39f54542b08f9c91d7976d959
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-12
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-12
+    verdict: fail
+  record: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-12.json
+held:
+  reason: ungrounded
+  since: 2026-12-12
+  detail: "headline (receipt 1): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact (receipt 2): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact_number (receipt 3): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; effect.absolute (receipt 4): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.."
+  record: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-12.json

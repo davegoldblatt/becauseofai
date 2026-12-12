@@ -74,3 +74,24 @@ receipts:
     quote: from May 19, 2025, to September 4, 2025
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-12
+  content: 28e88ac6c51cf6dee5a73dba02366ee93324f8edb7c94770f099fff27fb652d4
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-12
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-12
+    verdict: fail
+  record: ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection/2026-12-12.json
+held:
+  reason: grade-split
+  since: 2026-12-12
+  detail: "evidence: drafter A, verifier could not grade."
+  record: ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection/2026-12-12.json

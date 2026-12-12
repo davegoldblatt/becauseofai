@@ -65,3 +65,24 @@ receipts:
     quote: parallel-group randomized controlled trial with 83 medical students at Prince of Songkla University, Hat Yai, Thailand
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-12
+  content: 049041f3a52b7645c127fc2cffdee1456fd71ed61c75ffdc8d871e17fa18cf90
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-12
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-12
+    verdict: fail
+  record: copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand/2026-12-12.json
+held:
+  reason: grade-split
+  since: 2026-12-12
+  detail: "evidence: drafter A, verifier could not grade."
+  record: copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand/2026-12-12.json
