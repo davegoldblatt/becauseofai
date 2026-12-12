@@ -707,3 +707,19 @@ Announcements: nothing kept. None gave an organisation's own number about people
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref new version 10.12688/f1000research.183558.2 (2026-09-17), already noted 2026-12-10. Check whether numbers changed.
 
 Sources that errored: 66 (NBER fetch failure and Crossref 429s).
+
+## 2026-12-12
+
+- AI-assisted physiotherapy program for nonspecific low back pain, randomized controlled trial, JMIR. [DOI](https://doi.org/10.2196/104784). Reader and WebFetch both returned empty text, and Europe PMC does not index it yet. Missing: readable full text or abstract, effect sizes, achieved dates, comparison arm.
+- Cambridge AI tool and kidney cancer screening trial (news report, 2026-12-05). [Yahoo](https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html). Reports accuracy only; find the paper before treating it as a lead.
+
+Dropped as accuracy-only, model paper, review, viewpoint, registration or opinion: Lancet Digital Health CAD reading study, medRxiv model papers, AEA registrations (democracy, investment), the other announcements (funding, surveys, commentary).
+
+Announcements: nothing kept. None gave an organisation's own number about people from AI in real use.
+
+### Alerts
+
+- columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before 2025-12-12, the start of the 12-month window. Re-grade or re-verify.
+- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref new version 10.12688/f1000research.183558.2 (2026-09-17), already noted. Check whether numbers changed.
+
+Sources that errored: 75 (NBER fetch failure and Crossref 429s).
