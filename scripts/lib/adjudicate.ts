@@ -3,9 +3,9 @@
 // decides this, and no rule here votes on a fact.
 import { CONFIDENCE, EVIDENCE, hasPrimarySource, missingReceipts, type Confidence, type Entry, type Vendor } from "../../src/schema.ts";
 import type { Adjudication, QuoteCheck, SourceFetch, Split } from "./record.ts";
-import type { Verdict } from "./verdict.ts";
+import type { StoredVerdict } from "./verdict-schema.ts";
 
-export type VerifierOutcome = { ok: true; output: Verdict } | { ok: false; error: string } | null;
+export type VerifierOutcome = { ok: true; output: StoredVerdict } | { ok: false; error: string } | null;
 
 export type AdjudicationInput = {
   entry: Entry;

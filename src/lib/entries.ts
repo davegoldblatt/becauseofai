@@ -75,7 +75,7 @@ export function recordMismatch(e: Entry, raw: string, records: Records): string 
   // must still produce it.
   const verdict = VerdictSchema.safeParse(rec.verifier.output);
   if (!verdict.success) return `record ${v.record} carries no complete verdict`;
-  const primaries = new Map(e.sources.map((s, i) => [i, s]).filter(([, s]) => s.type === "primary"));
+  const primaries = new Map(e.sources.map((s, i) => [i, s] as const).filter(([, s]) => s.type === "primary"));
   for (const s of rec.sources) {
     const src = primaries.get(s.index);
     if (!src || src.url !== s.url) return `record ${v.record} read a source that is not the entry's (${s.index}: ${s.url})`;
