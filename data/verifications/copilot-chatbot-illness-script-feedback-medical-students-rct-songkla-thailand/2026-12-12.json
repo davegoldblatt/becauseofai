@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand",
+  "date": "2026-12-12",
+  "as_of": "2026-12-12",
+  "entry_sha256": "049041f3a52b7645c127fc2cffdee1456fd71ed61c75ffdc8d871e17fa18cf90",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-12"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1080/0142159X.2026.2641769",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-12T08:06:27.757Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1080%2F0142159X.2026.2641769%22&format=json&resultType=core",
+      "sha256": "eeb35e49f9098e87066c48af0257744b00622c10729766301c3e7afeef351933",
+      "chars": 2651,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Composite ISAT scores confirmed durable improvements (OR 3.2 at T2; OR 2.7 at T3)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Composite ISAT scores confirmed durable improvements (OR 3.2 at T2; OR 2.7 at T3)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Composite ISAT scores confirmed durable improvements (OR 3.2 at T2; OR 2.7 at T3)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Composite ISAT scores confirmed durable improvements (OR 3.2 at T2; OR 2.7 at T3)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "parallel-group randomized controlled trial with 83 medical students at Prince of Songkla University, Hat Yai, Thailand",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-12",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "Students received the same didactic instruction and were randomized to conventional instruction or chatbot-enabled instruction using Microsoft Copilot.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the abstract provides no study dates."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract gives no funding or author disclosures; the entry acknowledges that these remain unchecked."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The abstract provides no dates for the intervention or outcomes; publication does not establish when benefits occurred."
+      },
+      "summary": "The abstract supports improved illness-script scores among actual students in a randomized comparison, including composite odds ratios of 3.2 and 2.7. It does not establish study dates or a preregistered primary endpoint, so the window and evidence grade remain undetermined."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12536,
+      "output": 563,
+      "total": 13099,
+      "cached": 0,
+      "reasoning": 102
+    },
+    "duration_ms": 13793
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter A, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "A",
+        "verifier": null
+      }
+    ]
+  }
+}

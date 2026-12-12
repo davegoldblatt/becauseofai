@@ -1,0 +1,97 @@
+id: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku
+section: not-because
+rank: 247
+headline: >-
+  Giving final-year medical student teams ChatGPT during trauma simulations did not improve decisions or speed, and the teams
+  without it scored higher on teamwork (median 5.0 against 3.5) in a randomized pilot of 41 students.
+impact: "No gain; teamwork 3.5 vs 5.0"
+impact_number: "3.5"
+impact_label: "median teamwork rating with ChatGPT access, vs 5.0 for teams without it (scale 1-5)"
+summary: >-
+  Eight pre-existing student teams were randomized to use ChatGPT-4o mini freely or not at all while working through
+  video-based trauma scenarios, and facilitators rated teamwork, decision accuracy, and response times.
+caveat: >-
+  A small pilot with teams as the unit of randomization, unblinded facilitators, no prespecified primary endpoint, and
+  students prompting in Finnish with no training; the teamwork difference was not statistically significant.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Teams with unrestricted access to ChatGPT-4o mini during trauma simulation scenarios vs teams without LLM access"
+effect:
+  relative: null
+  absolute: "Facilitator-rated teamwork median 5.0 without the LLM vs 3.5 with it (P = .08); decision accuracy and response time not improved"
+reach: "41 final-year medical students at the University of Turku"
+dates:
+  achieved_start: 2025-01-13
+  achieved_end: 2025-04-15
+  published: 2026-03-17
+  added: 2026-12-12
+  updated: 2026-12-12
+sources:
+  - title: "Gustafsson et al., Integrating Large Language Models Into Trauma Education for Medical Students: Randomized Controlled Pilot Trial (JMIR Medical Education)"
+    url: https://doi.org/10.2196/79134
+    doi: 10.2196/79134
+    type: primary
+conflicts: "none found; the authors are clinicians at the university hospitals running the course and the study used the free public ChatGPT interface, with no funding or compensation reported."
+what_would_change: "A trial with structured prompting training and English-language prompts showing better decisions or teamwork with the LLM, or a larger trial confirming the lower teamwork scores."
+notes: >-
+  verify: the study was preregistered on the Open Science Framework on April 15, 2025, the date the sessions ended, so it was registered after the study ran; evidence is graded B rather than A for that reason and because no primary endpoint was prespecified.
+  verify: the abstract and results give teamwork medians of 3.5 and 3.8 for the LLM arm in different places; the abstract figure is used.
+related: []
+history:
+  - date: 2026-12-12
+    note: Added by the backfill run.
+rationale: Whole teams were randomized to the same simulation with or without ChatGPT access, so the arms differ only by the AI tool.
+receipts:
+  - field: headline
+    quote: scored higher in teamwork ratings (median 5.0 [IQR 5.0-5.0] vs median 3.5 [IQR 3.0-4.5]; P =.08)
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: scored higher in teamwork ratings (median 5.0 [IQR 5.0-5.0] vs median 3.5 [IQR 3.0-4.5]; P =.08)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: scored higher in teamwork ratings (median 5.0 [IQR 5.0-5.0] vs median 3.5 [IQR 3.0-4.5]; P =.08)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: scored higher in teamwork ratings (median 5.0 [IQR 5.0-5.0] vs median 3.5 [IQR 3.0-4.5]; P =.08)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: This randomized controlled pilot study involved 41 final-year medical students participating in a trauma simulation session.
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: conducted between January 13, 2025, and April 15, 2025
+    locator: Methods, Study Design and Setting
+    source: 0
+  - field: dates.achieved_end
+    quote: conducted between January 13, 2025, and April 15, 2025
+    locator: Methods, Study Design and Setting
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-12
+  content: ee90232cd5f9550c3c458e431fb7ededba7dcca39f54542b08f9c91d7976d959
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-12
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-12
+    verdict: fail
+  record: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-12.json
+held:
+  reason: ungrounded
+  since: 2026-12-12
+  detail: "headline (receipt 1): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact (receipt 2): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact_number (receipt 3): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; effect.absolute (receipt 4): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.."
+  record: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-12.json

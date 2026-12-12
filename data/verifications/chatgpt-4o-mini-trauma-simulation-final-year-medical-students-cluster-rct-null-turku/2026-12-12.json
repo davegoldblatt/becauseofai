@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku",
+  "date": "2026-12-12",
+  "as_of": "2026-12-12",
+  "entry_sha256": "ee90232cd5f9550c3c458e431fb7ededba7dcca39f54542b08f9c91d7976d959",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-12"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/79134",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-12T08:05:30.104Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12994756/fullTextXML",
+      "sha256": "dae78edbd8fcb34ddcc525eb6864c99b0d312e896f349164660be32a7730ef70",
+      "chars": 35595,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "scored higher in teamwork ratings (median 5.0 [IQR 5.0-5.0] vs median 3.5 [IQR 3.0-4.5]; P =.08)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "scored higher in teamwork ratings (median 5.0 [IQR 5.0-5.0] vs median 3.5 [IQR 3.0-4.5]; P =.08)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "scored higher in teamwork ratings (median 5.0 [IQR 5.0-5.0] vs median 3.5 [IQR 3.0-4.5]; P =.08)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "scored higher in teamwork ratings (median 5.0 [IQR 5.0-5.0] vs median 3.5 [IQR 3.0-4.5]; P =.08)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "This randomized controlled pilot study involved 41 final-year medical students participating in a trauma simulation session.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "conducted between January 13, 2025, and April 15, 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "conducted between January 13, 2025, and April 15, 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-12",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8."
+        },
+        {
+          "field": "impact",
+          "status": "contradicted",
+          "note": "The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8."
+        },
+        {
+          "field": "impact_number",
+          "status": "contradicted",
+          "note": "The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "contradicted",
+          "note": "The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8."
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Teams received the same simulation curriculum and were randomized to ChatGPT access or no LLM access.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Study Design and Setting and Intervention both give January 13 through April 15, 2025."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The paper declares no financial support and no conflicts of interest; no vendor relationship is disclosed."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The trial measured outcomes in 41 students and found no statistically significant improvement in decision accuracy, response time, or teamwork with ChatGPT; the abstract and Results disagree on the LLM teamwork median. No evidence grade fits the supplied definitions: this small randomized pilot had no prespecified primary endpoint and is not a large observational study."
+    },
+    "error": null,
+    "tokens": {
+      "input": 19833,
+      "output": 719,
+      "total": 20552,
+      "cached": 0,
+      "reasoning": 111
+    },
+    "duration_ms": 17533
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact (receipt 2): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact_number (receipt 3): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; effect.absolute (receipt 4): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.."
+  }
+}
