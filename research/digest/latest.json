@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T14:11:18.676Z",
-  "since": "2026-12-10T14:11:18Z",
+  "generated_at": "2026-12-12T14:11:34.030Z",
+  "since": "2026-12-11T14:11:34Z",
   "site": "https://becauseofai.org",
   "entries": {
     "published": 123,
-    "held": 174,
+    "held": 177,
     "counts": {
       "because": 30,
       "not-because": 12,
@@ -16,50 +16,22 @@
     },
     "changed": [
       {
-        "id": "aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention",
-        "headline": "Because of an AI-empowered teaching programme, breast oncology residents in Guangzhou kept 91.2% of their skills at three months against 76.8% under conventional training.",
+        "id": "ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection",
+        "headline": "Because of AI, a nodule-evaluation tool inside the radiology viewer led readers to report Lung-RADS-positive nodules on 16.9% of low-dose chest CT checkups against 10.3% without it, in a randomized trial of 911 people.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases",
-        "headline": "Because of AI, health workers at two public facilities in Bungoma County, Kenya, managed 550 newborn cases with a decision-support tool built on the national newborn protocols, in an early-stage evaluation with no comparison group.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases"
-      },
-      {
-        "id": "nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims",
-        "headline": "An independent audit of six health AI systems in use at Nigerian facilities found real-world accuracy 24.2 percentage points below what vendors had reported.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims"
-      },
-      {
-        "id": "utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies",
-        "headline": "Because of AI, a large language model pipeline at UT Southwestern prescreened 39,182 patients for 26 active clinical trials in a year, with coordinators reviewing the shortlist.",
-        "change": "added",
-        "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies"
-      },
-      {
-        "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
-        "headline": "Because of an AI decoder that reads attempted finger movements from a brain implant, two people with paralysis typed at 22 words per minute with a 1.6% word error rate.",
+        "id": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku",
+        "headline": "Giving final-year medical student teams ChatGPT during trauma simulations did not improve decisions or speed, and the teams without it scored higher on teamwork (median 5.0 against 3.5) in a randomized pilot of 41 students.",
         "change": "added",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people",
-        "headline": "Because of AI voice cloning, about 7,000 people with permanent voice loss have been given a voice that sounds like their own, according to the company that makes it.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang",
-        "headline": "Because of an AI-navigated robotic guide dog, 87 visually impaired passengers were guided through Shenzhen's Huangmugang metro hub, with no safety incidents, according to the operator.",
+        "id": "copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand",
+        "headline": "Because of AI, medical students who got Microsoft Copilot instruction and feedback wrote better illness scripts than those taught conventionally, with composite odds of a higher score 3.2 times greater straight after teaching, in a randomized trial of 83 students.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
@@ -128,6 +100,13 @@
         "reason": "grade-split",
         "since": "2026-12-08",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection",
+        "headline": "Because of AI, a nodule-evaluation tool inside the radiology viewer led readers to report Lung-RADS-positive nodules on 16.9% of low-dose chest CT checkups against 10.3% without it, in a randomized trial of 911 people.",
+        "reason": "grade-split",
+        "since": "2026-12-12",
+        "detail": "evidence: drafter A, verifier could not grade."
       },
       {
         "id": "ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita",
@@ -298,6 +277,13 @@
         "detail": "window: drafter no grade, verifier pre."
       },
       {
+        "id": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku",
+        "headline": "Giving final-year medical student teams ChatGPT during trauma simulations did not improve decisions or speed, and the teams without it scored higher on teamwork (median 5.0 against 3.5) in a randomized pilot of 41 students.",
+        "reason": "ungrounded",
+        "since": "2026-12-12",
+        "detail": "headline (receipt 1): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact (receipt 2): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact_number (receipt 3): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; effect.absolute (receipt 4): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.."
+      },
+      {
         "id": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa",
         "headline": "Letting final-year medical students use ChatGPT during real-patient bedside exams did not raise their scores: 66.7 with ChatGPT against 68.2 without, in a randomized trial at four hospitals.",
         "reason": "grade-split",
@@ -394,6 +380,13 @@
         "reason": "grade-split",
         "since": "2026-11-30",
         "detail": "window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand",
+        "headline": "Because of AI, medical students who got Microsoft Copilot instruction and feedback wrote better illness scripts than those taught conventionally, with composite odds of a higher score 3.2 times greater straight after teaching, in a randomized trial of 83 students.",
+        "reason": "grade-split",
+        "since": "2026-12-12",
+        "detail": "evidence: drafter A, verifier could not grade."
       },
       {
         "id": "copilot-three-field-experiments-software-developers-completed-tasks",
@@ -1288,12 +1281,12 @@
   },
   "verifications": [
     {
-      "id": "agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees",
-      "date": "2026-12-10",
-      "result": "published",
-      "reason": null,
-      "detail": "The source supports all quoted figures as reported operational results, including the ₹20,000-to-₹7,000 grading-cost reduction. It provides neither independent validation nor dates establishing when those customer benefits occurred.",
-      "record": "agrograde-ai-onion-grading-fpos-india-grading-cost-per-order-20000-to-7000-rupees/2026-12-10.json"
+      "id": "ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection",
+      "date": "2026-12-12",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter A, verifier could not grade.",
+      "record": "ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection/2026-12-12.json"
     },
     {
       "id": "aieit-ai-empowered-teaching-breast-oncology-residents-rct-guangzhou-knowledge-retention",
@@ -1312,36 +1305,20 @@
       "record": "aifya-llm-newborn-decision-support-bungoma-kenya-550-neonatal-cases/2026-12-11.json"
     },
     {
-      "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
-      "date": "2026-12-10",
+      "id": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku",
+      "date": "2026-12-12",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "headline (receipt 1): contradicted, Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people..",
-      "record": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-10.json"
+      "detail": "headline (receipt 1): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact (receipt 2): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact_number (receipt 3): contradicted, The abstract reports 3.5, b",
+      "record": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-12.json"
     },
     {
-      "id": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower",
-      "date": "2026-12-10",
-      "result": "held",
-      "reason": "fails-test",
-      "detail": "Failed: the AI did something that would not otherwise have happened (The herbicide-savings comparator is unspecified, and cameras with onboard processing do not establish that AI produced the result.).",
-      "record": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower/2026-12-10.json"
-    },
-    {
-      "id": "elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people",
-      "date": "2026-12-10",
+      "id": "copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand",
+      "date": "2026-12-12",
       "result": "held",
       "reason": "grade-split",
-      "detail": "attribution: drafter only-path, verifier could not grade.",
-      "record": "elevenlabs-impact-program-ai-voice-clones-permanent-voice-loss-7000-people/2026-12-10.json"
-    },
-    {
-      "id": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal",
-      "date": "2026-12-10",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter C, verifier could not grade.",
-      "record": "kitro-ai-waste-tracking-horeca-five-sites-germany-switzerland-greece-food-waste-per-meal/2026-12-10.json"
+      "detail": "evidence: drafter A, verifier could not grade.",
+      "record": "copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand/2026-12-12.json"
     },
     {
       "id": "nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims",
@@ -1352,42 +1329,20 @@
       "record": "nigeria-independent-audit-six-health-ai-systems-73-facilities-real-world-accuracy-67-vs-91-vendor-claims/2026-12-11.json"
     },
     {
-      "id": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang",
-      "date": "2026-12-10",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "attribution: drafter only-path, verifier could not grade.",
-      "record": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang/2026-12-10.json"
-    },
-    {
       "id": "utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies",
       "date": "2026-12-11",
       "result": "published",
       "reason": null,
       "detail": "The abstract supports the screening counts, dates and criterion-level validation against coordinator assessments. It does not establish improved enrolment or time savings compared with manual screening, and the full manuscript was not supplied.",
       "record": "utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies/2026-12-11.json"
-    },
-    {
-      "id": "winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
-      "date": "2026-12-10",
-      "result": "published",
-      "reason": null,
-      "detail": "The release supports the reported 28,000 tonnes annually, deployment reach, and Mandarin Oriental pilot figures using site baselines. It provides neither an independent comparison nor dates establishing the aggregate benefit's measurement period.",
-      "record": "winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year/2026-12-10.json"
     }
   ],
-  "announced": [
-    {
-      "id": "provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island",
-      "date": "2026-12-09",
-      "url": "https://becauseofai.org/entry/provident-overdose-prediction-neighbourhood-targeting-cluster-rct-null-rhode-island"
-    }
-  ],
+  "announced": [],
   "leads_added": [
-    "RaDaR reasoning LLM for rare-disease diagnosis, Nature Medicine, randomized physician-assistance trial (84 physicians). [Article](https://www.nature.com/articles/s41591-026-04765-0). Read in full via the arXiv preprint: physicians diagnosed department-specific cases (case records), not live patients, and the lead-time analysis is retrospective. Not an entry unless a deployment with real patients appears.",
-    "Nursing Open RAG/LLM question-answering system for type 2 diabetes education, RCT. [DOI](https://doi.org/10.1002/nop2.71006). Reader returned HTTP 403 again. Missing: full text, effect sizes, trial dates (abstract-only lead from 2026-12-10).",
-    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-11, the start of the 12-month window. Re-grade or re-verify.",
-    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref new version 10.12688/f1000research.183558.2 (2026-09-17), already noted 2026-12-10. Check whether numbers changed."
+    "AI-assisted physiotherapy program for nonspecific low back pain, randomized controlled trial, JMIR. [DOI](https://doi.org/10.2196/104784). Reader and WebFetch both returned empty text, and Europe PMC does not index it yet. Missing: readable full text or abstract, effect sizes, achieved dates, comparison arm.",
+    "Cambridge AI tool and kidney cancer screening trial (news report, 2026-12-05). [Yahoo](https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html). Reports accuracy only; find the paper before treating it as a lead.",
+    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-12, the start of the 12-month window. Re-grade or re-verify.",
+    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref new version 10.12688/f1000research.183558.2 (2026-09-17), already noted. Check whether numbers changed."
   ],
   "x": {
     "username": "bcuz_of_ai",
@@ -1398,7 +1353,7 @@
         "url": "https://x.com/bcuz_of_ai/status/2130479060048576740",
         "text": "Giving Rhode Island health officials neighbourhood-level overdose predictions did not lower overdoses: 43.5 per 10,000 residents in intervention municipalities vs…\n\nhttps://t.co/9pjYqCDIvg https://t.co/DnSBx9GKg6",
         "created_at": "2026-12-09T01:46:04.000Z",
-        "impressions": 9,
+        "impressions": 10,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
@@ -1434,7 +1389,7 @@
         "url": "https://x.com/bcuz_of_ai/status/2129345169564529005",
         "text": "Because nurses triaged with the Infermedica AI system, 4.42% of 6,000 emergency patients had complications against 10.25% under the Manchester Triage System, in a single-hospital…\n\nhttps://t.co/aoQkE2tTP0 https://t.co/VhfvLaZaKg",
         "created_at": "2026-12-05T22:40:24.000Z",
-        "impressions": 25,
+        "impressions": 26,
         "likes": 1,
         "replies": 0,
         "reposts": 0,
@@ -1445,28 +1400,28 @@
     "mentions": []
   },
   "traffic": {
-    "day": "2026-12-10",
-    "pageviews": 33,
-    "visits": 22,
+    "day": "2026-12-11",
+    "pageviews": 16,
+    "visits": 11,
     "top_paths": [
       {
         "path": "/",
-        "views": 27
+        "views": 8
       },
       {
-        "path": "/changelog",
-        "views": 3
+        "path": "/not-because-of-ai",
+        "views": 4
       },
       {
-        "path": "/entry/nestle-zest-ai-surplus-redistribution-fareshare",
+        "path": "/entry/winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
+        "views": 2
+      },
+      {
+        "path": "/entry/tanzania-ai-dr-screening-rct",
         "views": 1
       },
       {
-        "path": "/entry/alertcalifornia-ai-cameras-before-911",
-        "views": 1
-      },
-      {
-        "path": "/entry/india-tribal-tb-ai-cxr",
+        "path": "/about",
         "views": 1
       }
     ]
