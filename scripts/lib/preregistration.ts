@@ -96,11 +96,10 @@ export function compareRegistration(r: Registration, end?: Entry["dates"]["achie
   return { submittedVsStart: compare(r.submitted), publicVsStart: compare(r.firstPublic), primary, outcomeTextChanged, conflicts };
 }
 
-export async function lookupTrial(id: string) {
-  if (!trialId.test(id)) throw Error("unsupported registration ID");
+export function evidenceReader() {
   const sources: { url: string; fetchedAt: string; sha256: string }[] = [];
-  async function get(url: string) {
-    const request = () => fetch(url, { headers: { "User-Agent": UA }, redirect: "error", signal: AbortSignal.timeout(15000) });
+  async function get(url: string, timeout = 15000) {
+    const request = () => fetch(url, { headers: { "User-Agent": UA }, redirect: "error", signal: AbortSignal.timeout(timeout) });
     let res = await request();
     if ([502, 503, 504].includes(res.status)) {
       await res.body?.cancel();
@@ -112,6 +111,12 @@ export async function lookupTrial(id: string) {
     sources.push({ url, fetchedAt: new Date().toISOString(), sha256: createHash("sha256").update(raw).digest("hex") });
     return raw;
   }
+  return { sources, get };
+}
+
+export async function lookupTrial(id: string) {
+  if (!trialId.test(id)) throw Error("unsupported registration ID");
+  const { sources, get } = evidenceReader();
   if (id.startsWith("NCT")) {
     const raw = await get(`https://clinicaltrials.gov/api/v2/studies/${id}?format=json`);
     return { id, sources, history: `https://clinicaltrials.gov/study/${id}?tab=history`, ...clinicalRegistration(id, raw) };

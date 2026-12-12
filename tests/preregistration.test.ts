@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { aeaFirstPath, aeaRegistration, clinicalRegistration, compareRegistration, trialIds } from "../scripts/lib/preregistration.ts";
+import { pubmedLinks } from "../scripts/lib/pubmed-trials.ts";
 
 const nct = "NCT12345678", aea = "AEARCTR-0000789";
 const report = (start: string, type = "ACTUAL") => JSON.stringify({ protocolSection: {
@@ -72,4 +73,24 @@ test("only the trial's own AEA version 1.0 can supply original outcomes", () => 
   for (const link of ["/trials/700", "/trials/789/history/12/changes", "https://example.org/trials/789"]) {
     assert.throws(() => aeaFirstPath(789, row("1.0", link)));
   }
+});
+
+test("PubMed separates linked trial IDs from abstract mentions and ignores the bibliography", () => {
+  const xml = `<PubmedArticleSet>
+    <PubmedArticle><MedlineCitation Owner="NLM"><PMID Version="1">41</PMID><Article>
+      <Abstract><AbstractText>NCT12345678 and NCT10000001</AbstractText></Abstract>
+      <DataBank><DataBankName>ClinicalTrials.gov</DataBankName><AccessionNumber>NCT12345678</AccessionNumber></DataBank>
+      <DataBank><DataBankName>Other</DataBankName><AccessionNumber>NCT10000002</AccessionNumber></DataBank>
+    </Article></MedlineCitation>
+    <PubmedData><ArticleIdList><ArticleId IdType="doi">10.1234/Main</ArticleId></ArticleIdList>
+      <ReferenceList><Reference><ArticleIdList><ArticleId IdType="doi">10.1234/cited</ArticleId></ArticleIdList></Reference></ReferenceList>
+    </PubmedData></PubmedArticle>
+  </PubmedArticleSet>`;
+  const links = pubmedLinks(xml, ["10.1234/main"], ["41"]);
+  assert.deepEqual(links.map(l => [l.id, l.via]), [[nct, "accession"], ["NCT10000001", "abstract"]]);
+  assert.equal(links[0].article, "https://pubmed.ncbi.nlm.nih.gov/41/");
+  assert.deepEqual(pubmedLinks(xml, ["10.1234/cited"], ["41"]), []);
+  assert.deepEqual(pubmedLinks(xml.replace('IdType="doi"', 'IdType="pii"'), ["10.1234/cited"], ["41"]), []);
+  assert.throws(() => pubmedLinks(xml, ["10.1234/main"], ["41", "42"]));
+  assert.throws(() => pubmedLinks("<ERROR>bounced</ERROR>", ["10.1234/main"], ["41"]));
 });
