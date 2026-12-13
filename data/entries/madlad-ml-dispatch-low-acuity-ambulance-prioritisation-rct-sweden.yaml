@@ -95,3 +95,24 @@ receipts:
     quote: Participants were recruited between 2021-02-01 and 2024-12-01
     locator: Methods, Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: bfb01a6f03ff0394e287b9438bc24ccdd230e4e6629142cb0b3645c90162aaf8
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-13
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-13
+    verdict: fail
+  record: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-13.json
+held:
+  reason: ungrounded
+  since: 2026-12-13
+  detail: "headline (receipt 1): contradicted, The author summary gives the control percentage as 62.8%, conflicting with the field's 62.5% and the abstract and results.; impact_number (receipt 3): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.; effect.absolute (receipt 4): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.."
+  record: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-13.json

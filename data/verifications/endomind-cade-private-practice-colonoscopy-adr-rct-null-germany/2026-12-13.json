@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "endomind-cade-private-practice-colonoscopy-adr-rct-null-germany",
+  "date": "2026-12-13",
+  "as_of": "2026-12-13",
+  "entry_sha256": "90a785d0ebf11c79825e0aefe798efcc9036d0525d099a5129a3b629529b6e34",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-13"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1038/s41746-026-02576-8",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-13T01:45:07.316Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13053717/fullTextXML",
+      "sha256": "6b9ac6e921ad373aae3248fcda312620e634573e45066103c9f9c78dad2bf61b",
+      "chars": 40215,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The primary endpoint, the mean adenoma detection rate, was 32.9% in the TC compared to 34.5% in the CAC group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "resulting in a total of 914 patients for the intention to treat analysis",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The primary endpoint, the mean adenoma detection rate, was 32.9% in the TC compared to 34.5% in the CAC group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The primary endpoint, the mean adenoma detection rate, was 32.9% in the TC compared to 34.5% in the CAC group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "resulting in a total of 914 patients for the intention to treat analysis",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "The study was conducted from November 2021 to November 2022 in 6 centers.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "The study was conducted from November 2021 to November 2022 in 6 centers.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-13",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized groups differed only in whether AI polyp detections were displayed to the endoscopist; the system otherwise operated in both groups.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods give November 2021–November 2022; results specify recruitment from November 5, 2021 to November 11, 2022."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Authors developed the proprietary system evaluated, and the entry discloses this involvement, funding, and medical-company relationships."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The randomized trial supports an ADR of 34.5% with AI versus 32.9% without displayed AI detections among 914 patients, with no statistically significant difference. Its limited power means the null result does not establish absence of benefit."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22833,
+      "output": 612,
+      "total": 23445,
+      "cached": 0,
+      "reasoning": 91
+    },
+    "duration_ms": 15313
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The randomized trial supports an ADR of 34.5% with AI versus 32.9% without displayed AI detections among 914 patients, with no statistically significant difference. Its limited power means the null result does not establish absence of benefit.",
+    "confidence": "strict",
+    "relaxed": []
+  }
+}

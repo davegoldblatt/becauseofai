@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife",
+  "date": "2026-12-13",
+  "as_of": "2026-12-13",
+  "entry_sha256": "e1277ceb1f1caf679ade052530821fd42f5216948bbf7c8b6e3ed64fae4131fb",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-13"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.gastrohep.2026.502757",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-13T01:44:38.642Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.gastrohep.2026.502757%22&format=json&resultType=core",
+      "sha256": "3cf260f6d1e562adfc74a2eacf823e184e71333a32417a276812c2dc3eb115ba",
+      "chars": 2081,
+      "truncated": false,
+      "partial": true
+    },
+    {
+      "index": 1,
+      "url": "https://clinicaltrials.gov/study/NCT05141773",
+      "ok": true,
+      "method": "clinicaltrials",
+      "fetched_at": "2026-12-13T01:44:38.795Z",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT05141773?format=json",
+      "sha256": "d43ccbf6ad7b7f264007757d7e8131485b312a9f31d80ead41b8817f02c065a3",
+      "chars": 10841,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In the ITT analysis, the ADR was 54.6% and 51.1% in the combination and EV groups, respectively",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In all, 696 patients were randomized 1:1 to receive either CADe (ENDO-AID [OIP-1]) plus EV or EV alone at a tertiary care hospital.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In the ITT analysis, the ADR was 54.6% and 51.1% in the combination and EV groups, respectively",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "(OR 1.15, 95% CI (0.85-1.55))",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In the ITT analysis, the ADR was 54.6% and 51.1% in the combination and EV groups, respectively",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "In all, 696 patients were randomized 1:1 to receive either CADe (ENDO-AID [OIP-1]) plus EV or EV alone at a tertiary care hospital.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 1,
+      "quote": "\"date\": \"2022-11-01\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 1,
+      "quote": "\"date\": \"2023-04-30\"",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-13",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        },
+        {
+          "source": 1,
+          "kind": "registry-record",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized comparison adds ENDO-AID to Endocuff while the control uses Endocuff alone.",
+      "achieved_dates": {
+        "from": "registry",
+        "conflicting": false,
+        "note": "The registry gives actual study dates of November 1, 2022, through April 30, 2023."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The sources identify Olympus as manufacturer and the hospital as sponsor but show no vendor funding or author financial conflicts; the entry acknowledges that disclosures were unavailable."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract and registry support a randomized trial of 696 patients with no significant primary ADR improvement, conducted in 2022–2023 with ADR registered as the primary endpoint before enrollment. They do not establish equivalence or absence of secondary benefits."
+    },
+    "error": null,
+    "tokens": {
+      "input": 16055,
+      "output": 633,
+      "total": 16688,
+      "cached": 0,
+      "reasoning": 73
+    },
+    "duration_ms": 16406
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The abstract and registry support a randomized trial of 696 patients with no significant primary ADR improvement, conducted in 2022–2023 with ADR registered as the primary endpoint before enrollment. They do not establish equivalence or absence of secondary benefits.",
+    "confidence": "reasonable",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document."
+    ]
+  }
+}

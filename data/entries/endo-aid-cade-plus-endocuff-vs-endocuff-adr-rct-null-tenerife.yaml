@@ -88,3 +88,22 @@ receipts:
     quote: '"date": "2023-04-30"'
     locator: Registry statusModule, completionDateStruct
     source: 1
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: e1277ceb1f1caf679ade052530821fd42f5216948bbf7c8b6e3ed64fae4131fb
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-13
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-13
+    verdict: pass
+  record: endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife/2026-12-13.json
+  confidence: reasonable
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.

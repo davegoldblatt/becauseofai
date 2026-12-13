@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore",
+  "date": "2026-12-13",
+  "as_of": "2026-12-13",
+  "entry_sha256": "1c23d7c71fa0d598791a216e02180fc79a5ef3824e0d57cbe503274ec2d967cd",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-13"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/85580",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-13T01:46:35.583Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13037756/fullTextXML",
+      "sha256": "2f215b4ac102a055eecb261987e8b7da34a1c8e8ef86cf3af75559fe62bffdd0",
+      "chars": 38135,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Ambient scribe use was associated with a 15.0% reduction in documentation time per consultation",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "(mean 5.3, SD 2.7 minutes to 4.5, SD 2.4 minutes; P =.04)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Five trained observers used standardized time-motion methodology to capture documentation time, proportion of eye contact, and consultation duration across 169 consultations.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "(mean 5.3, SD 2.7 minutes to 4.5, SD 2.4 minutes; P =.04)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Ambient scribe use was associated with a 15.0% reduction in documentation time per consultation",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "(mean 5.3, SD 2.7 minutes to 4.5, SD 2.4 minutes; P =.04)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "(mean 5.3, SD 2.7 minutes to 4.5, SD 2.4 minutes; P =.04)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Five trained observers used standardized time-motion methodology to capture documentation time, proportion of eye contact, and consultation duration across 169 consultations.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "This study was conducted over 5 months between December 27, 2024, and May 30, 2025.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "This study was conducted over 5 months between December 27, 2024, and May 30, 2025.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for impact."
+  }
+}

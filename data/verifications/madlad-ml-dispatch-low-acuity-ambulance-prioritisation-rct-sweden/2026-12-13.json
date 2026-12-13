@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden",
+  "date": "2026-12-13",
+  "as_of": "2026-12-13",
+  "entry_sha256": "bfb01a6f03ff0394e287b9438bc24ccdd230e4e6629142cb0b3645c90162aaf8",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-13"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1371/journal.pmed.1004770",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-13T01:45:37.377Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13037975/fullTextXML",
+      "sha256": "f53d4ed2903595ea86d265a7278d6b924aba592ef9124d96f224d39442c37aad",
+      "chars": 74191,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 1,245 RCS were included in the study.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "corresponding to an odds ratio of 1.28 (95% CI [1.00, 1.63], p  = 0.047)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 1,245 RCS were included in the study.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "serving a combined population of 499,000 in 2021",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Participants were recruited between 2021-02-01 and 2024-12-01",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Participants were recruited between 2021-02-01 and 2024-12-01",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-13",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "The author summary gives the control percentage as 62.8%, conflicting with the field's 62.5% and the abstract and results."
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "contradicted",
+          "note": "The author summary gives 62.8% for the control group, although the abstract and results support 62.5%."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "contradicted",
+          "note": "The author summary gives 62.8% for the control group, although the abstract and results support 62.5%."
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized dispatch situations differed by whether the ML risk marker was displayed; control scores were calculated but hidden.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Participants were recruited from 2021-02-01 through 2024-12-01."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The authors developed the open-source tool, but no commercial conflict is shown; the entry discloses development, public funding, and the declaration of no competing interests."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The randomized trial supports improved ambulance prioritization across 1,245 situations during 2021–2024, with a prespecified primary endpoint and registration dated shortly after recruitment began. The author summary conflicts with the main results on the control percentage, and improved patient health outcomes were not established."
+    },
+    "error": null,
+    "tokens": {
+      "input": 27086,
+      "output": 922,
+      "total": 28008,
+      "cached": 0,
+      "reasoning": 269
+    },
+    "duration_ms": 21083
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, The author summary gives the control percentage as 62.8%, conflicting with the field's 62.5% and the abstract and results.; impact_number (receipt 3): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.; effect.absolute (receipt 4): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.."
+  }
+}

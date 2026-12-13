@@ -87,3 +87,20 @@ receipts:
     quote: The study was conducted from November 2021 to November 2022 in 6 centers.
     locator: Methods, Study design & population
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: 90a785d0ebf11c79825e0aefe798efcc9036d0525d099a5129a3b629529b6e34
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-13
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-13
+    verdict: pass
+  record: endomind-cade-private-practice-colonoscopy-adr-rct-null-germany/2026-12-13.json
+  confidence: strict

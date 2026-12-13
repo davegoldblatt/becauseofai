@@ -91,3 +91,13 @@ receipts:
     quote: Single tertiary referral institution between April 2023 and August 2023, and April 2024 and August 2024.
     locator: Abstract, Setting
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: 22478952e931b552e125dffe126f767c183efc653c566fa664573430db6b3b08
+held:
+  reason: ungrounded
+  since: 2026-12-13
+  detail: No receipt for impact.
+  record: computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists/2026-12-13.json

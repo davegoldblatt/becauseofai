@@ -95,3 +95,13 @@ receipts:
     quote: From July 11, 2023, through the second quarter of 2024
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: 2a009563af4f6371482ccd7541e1a61af93982a630ef810defb9d786c136c431
+held:
+  reason: ungrounded
+  since: 2026-12-13
+  detail: No receipt for impact.
+  record: mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-13.json

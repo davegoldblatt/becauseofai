@@ -90,3 +90,13 @@ receipts:
     quote: This study was conducted over 5 months between December 27, 2024, and May 30, 2025.
     locator: Methods, Study Design
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: 1c23d7c71fa0d598791a216e02180fc79a5ef3824e0d57cbe503274ec2d967cd
+held:
+  reason: ungrounded
+  since: 2026-12-13
+  detail: No receipt for impact.
+  record: sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore/2026-12-13.json
