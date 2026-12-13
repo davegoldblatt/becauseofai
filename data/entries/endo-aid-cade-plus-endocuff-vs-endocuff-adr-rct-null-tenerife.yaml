@@ -1,0 +1,90 @@
+id: endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife
+section: not-because
+rank: 251
+headline: >-
+  Adding ENDO-AID AI polyp detection to Endocuff colonoscopy did not
+  significantly raise the adenoma detection rate (54.6% vs 51.1%) among 696
+  patients at a Spanish hospital.
+impact: "No significant gain in adenoma detection (RCT)"
+impact_number: "54.6% vs 51.1%"
+impact_label: "adenoma detection rate, AI plus Endocuff vs Endocuff alone, not significant"
+summary: >-
+  In a randomized trial at a tertiary hospital in Tenerife, outpatients were
+  randomized to colonoscopy with ENDO-AID detection plus Endocuff or Endocuff
+  alone; the primary adenoma detection rate did not differ significantly.
+caveat: >-
+  Only the abstract could be read; the abstract reports a higher adenoma count
+  per colonoscopy and a higher proximal-colon detection rate with the AI,
+  which are secondary outcomes.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "ENDO-AID computer-assisted detection plus Endocuff-Vision colonoscopy vs Endocuff-Vision alone, 1:1 randomized, one tertiary hospital in Spain"
+effect:
+  relative: "Intention-to-treat odds ratio 1.15 (95% CI 0.85 to 1.55), not significant"
+  absolute: "Adenoma detection rate 54.6% with AI plus Endocuff vs 51.1% with Endocuff alone (intention to treat)"
+reach: "696 patients randomized at one tertiary care hospital in Tenerife, Spain"
+dates:
+  achieved_start: 2022-11-01
+  achieved_end: 2023-04-30
+  published: 2026-04-02
+  added: 2026-12-13
+  updated: 2026-12-13
+sources:
+  - title: "Gastroenterología y Hepatología: Computer-assisted adenoma detection colonoscopy with an ENDO-AID artificial intelligence system and Endocuff- versus Endocuff-assisted colonoscopy: A randomized controlled trial (Gimeno-García et al.), abstract"
+    url: https://doi.org/10.1016/j.gastrohep.2026.502757
+    doi: 10.1016/j.gastrohep.2026.502757
+    type: primary
+  - title: "ClinicalTrials.gov NCT05141773 (CUFFAID), registry record"
+    url: https://clinicaltrials.gov/study/NCT05141773
+    type: primary
+conflicts: "none found in the abstract; the full text could not be read, so funding and author disclosures are not checked. The ENDO-AID system is made by Olympus and the registry names the hospital as sponsor."
+what_would_change: "A larger trial showing a significantly higher adenoma detection rate with the AI aid on top of Endocuff."
+notes: >-
+  Filed under not-because: the primary outcome (adenoma detection rate) did not
+  differ. The abstract reports a higher mean adenomas per colonoscopy (1.7 vs
+  1.31, P=0.029) and proximal-colon detection (39.6% vs 30%) with the AI as
+  secondary findings; the headline does not claim them as benefits.
+  verify: trial registered 2021-11-19 before the 2022-11-01 start; dates are
+  from the registry record because the full text was not readable.
+related: [ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil, endomind-cade-private-practice-colonoscopy-adr-rct-null-germany]
+history:
+  - date: 2026-12-13
+    note: "Added by the backfill run."
+rationale: Both arms used Endocuff and the same colonoscopy and differed only in the ENDO-AID detection aid, so the comparison isolates the AI aid (isolated).
+receipts:
+  - field: headline
+    quote: In the ITT analysis, the ADR was 54.6% and 51.1% in the combination and EV groups, respectively
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: In all, 696 patients were randomized 1:1 to receive either CADe (ENDO-AID [OIP-1]) plus EV or EV alone at a tertiary care hospital.
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: In the ITT analysis, the ADR was 54.6% and 51.1% in the combination and EV groups, respectively
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: (OR 1.15, 95% CI (0.85-1.55))
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: In the ITT analysis, the ADR was 54.6% and 51.1% in the combination and EV groups, respectively
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: In all, 696 patients were randomized 1:1 to receive either CADe (ENDO-AID [OIP-1]) plus EV or EV alone at a tertiary care hospital.
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: '"date": "2022-11-01"'
+    locator: Registry statusModule, startDateStruct
+    source: 1
+  - field: dates.achieved_end
+    quote: '"date": "2023-04-30"'
+    locator: Registry statusModule, completionDateStruct
+    source: 1

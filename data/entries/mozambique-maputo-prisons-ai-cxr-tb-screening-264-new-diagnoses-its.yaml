@@ -1,0 +1,97 @@
+id: mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its
+section: because
+rank: 253
+headline: >-
+  Screening with digital chest X-rays read by AI (Qure.ai) in three Maputo
+  prisons found 264 new TB diagnoses among 7,912 people screened, and TB case
+  notifications rose about 52% in those prisons while falling in two control
+  prisons.
+impact: "264 new TB diagnoses in three prisons"
+impact_number: "264"
+impact_label: "new TB diagnoses among 7,912 prisoners screened with AI chest X-rays in Maputo"
+summary: >-
+  A health intervention in three Maputo prisons combined mass chest X-ray
+  screening with computer-aided detection, symptom screening, TB treatment and
+  preventive therapy; TB notifications were compared with the same prisons'
+  earlier period and with two control prisons that kept symptom screening.
+caveat: >-
+  The AI screening came inside a package of care (screening, treatment,
+  preventive therapy, other clinical assessments), the control prisons were not
+  matched, and the interrupted time series was significant in only two of the
+  three intervention prisons.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "TB case notifications in three Maputo prisons screened with digital chest X-ray plus AI computer-aided detection and symptom screening, vs their earlier period and vs two control prisons using symptom screening only"
+effect:
+  relative: "About 52% rise in TB case notifications in intervention prisons against a fall of the same size in control prisons, equivalent period before vs during"
+  absolute: "264 new TB diagnoses among 7,912 people screened, a screening yield of 3.34% and a number needed to screen of 30"
+reach: "7,912 incarcerated people screened in three prisons in Maputo, Mozambique"
+dates:
+  achieved_start: 2023-07-11
+  achieved_end: 2024-06
+  published: 2026-04-03
+  added: 2026-12-13
+  updated: 2026-12-13
+sources:
+  - title: "BMC Global and Public Health: Accelerating tuberculosis diagnosis in Mozambican prisons using digital chest X-rays with computer-aided detection: a longitudinal, comprehensive health intervention (Olotu et al.)"
+    url: https://doi.org/10.1186/s44263-026-00256-z
+    doi: 10.1186/s44263-026-00256-z
+    type: primary
+conflicts: >-
+  Four authors are employed at Qure.ai, the company that developed the AI
+  software deployed in the project. The project was funded by TB REACH and the
+  paper was supported by a US CDC cooperative agreement; the funders had no
+  role in the study.
+what_would_change: "A trial in which prisons are randomized to AI chest X-ray screening alone versus symptom screening, with TB diagnoses and deaths as outcomes."
+notes: >-
+  The study ran "through the second quarter of 2024", taken here as 2024-06.
+  verify: the abstract's "about 52%" figure is a comparison of notification
+  counts in an equivalent period before the intervention, not an adjusted
+  estimate; the interrupted time series was significant in two prisons
+  (IRR 3.96 and 6.17).
+related: [karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-partnership, ethiopia-tb-ai-cxr]
+history:
+  - date: 2026-12-13
+    note: "Added by the backfill run."
+rationale: The AI chest X-ray screening was delivered together with treatment, preventive therapy and other health assessments and compared with prior periods and control prisons, so the package rather than the AI alone was tested (bundled).
+receipts:
+  - field: headline
+    quote: Of 7912 individuals screened, 264 new diagnoses of TB disease were notified, a TB screening yield of 3.34%
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: Comparing case notifications during the intervention with an equivalent period prior to the intervention showed an increase of about 52% in intervention prisons
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: Of 7912 individuals screened, 264 new diagnoses of TB disease were notified
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: showed an increase of about 52% in intervention prisons but a decrease in control prisons by the same magnitude
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Of 7912 individuals screened, 264 new diagnoses of TB disease were notified, a TB screening yield of 3.34%
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: a number needed to screen of 30
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Of 7912 individuals screened
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: From July 11, 2023, through the second quarter of 2024
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: From July 11, 2023, through the second quarter of 2024
+    locator: Abstract, Methods
+    source: 0
