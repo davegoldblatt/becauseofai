@@ -1250,3 +1250,24 @@ Looked at and rejected:
 - NCT06221397 melanoma CAD: diagnostic accuracy validation. NCT05627011 iPOP-UP: rule-based prompts, not clearly AI.
 - Remaining ~65 candidates: model development, reviews, protocols, perception surveys.
 - Short run: 8 papers read in full, below the floor of fifteen; the rest were titles that failed the two tests.
+
+## 2026-12-13, slice 68: papers and trial results, 2026-03-30 to 2026-04-06
+
+Drafted (6):
+- endomind-cade-private-practice-colonoscopy-adr-rct-null-germany: npj Digit Med RCT, 914 patients, adenoma detection 34.5% vs 32.9%, not significant (full text; not-because).
+- endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife: Gastroenterol Hepatol RCT, 696 patients, 54.6% vs 51.1%, not significant (abstract plus registry dates; not-because).
+- madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden: PLOS Med RCT, 1,245 dispatch situations, 68.3% vs 62.5% sent to sicker patient (abstract figures; borderline p = 0.047).
+- computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists: Dis Colon Rectum before/after, 2,327 colonoscopies, ADR 53.9% to 61.3% (abstract only).
+- mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its: BMC Glob Public Health, 7,912 screened, 264 TB diagnoses, control prisons (full text; bundled).
+- sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore: JMIR Med Inform, 169 consultations, documentation 5.3 to 4.5 min (full text).
+
+Looked at and rejected:
+- J Arthroplasty AI scribe RCT (304 patients): abstract results truncated, no numbers to quote.
+- BMC Med Inform cancer-patient AI app: single group pre-post, self-reported, no number in abstract.
+- medRxiv ClinicalAssist Bangladesh pilot: diagnostic accuracy only, vendor-funded.
+- medRxiv Brazil CBT chatbot regression discontinuity: abstract minus signs and punctuation stripped, numbers not quotable safely.
+- medRxiv NHS CalmLogic AI-CBT trajectories: single-arm, no comparison, same unverifiable authorship pattern.
+- medRxiv DR. INFO pilot: 29 clinicians' Likert ratings, no patients, vendor-funded.
+- Frontiers Psychol design-student AI feedback: no score in the abstract, students only.
+- BMC Med Educ ChatGPT physiology tutor: no number in the abstract, exam scores not different.
+- Remaining ~70 candidates: model development, accuracy, reviews, protocols, surveys.

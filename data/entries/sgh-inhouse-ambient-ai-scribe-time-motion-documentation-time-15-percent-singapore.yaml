@@ -1,0 +1,102 @@
+id: sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore
+section: because
+rank: 254
+headline: >-
+  An in-house ambient AI scribe cut documentation time per outpatient
+  consultation by 15.0% (5.3 to 4.5 minutes) across 169 observed consultations
+  by nine clinicians at Singapore General Hospital.
+impact: "Documentation time per visit down 15%"
+impact_number: "5.3 → 4.5 min"
+impact_label: "documentation time per consultation, without vs with the ambient AI scribe"
+summary: >-
+  Observers timed nine clinicians at Singapore General Hospital with and
+  without an in-house ambient scribe; documentation time fell and eye contact
+  rose, while consultation length and total time per patient did not change.
+caveat: >-
+  Nine clinicians and 169 consultations at one hospital; the clinicians chose
+  to use the scribe, and total cycle time per patient did not fall.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Matched observed consultations by the same nine clinicians with vs without the in-house ambient scribe, timed by trained observers, Singapore General Hospital outpatient clinics"
+effect:
+  relative: "15.0% reduction in documentation time per consultation (P = .04)"
+  absolute: "Documentation time per consultation fell from a mean of 5.3 minutes to 4.5 minutes"
+reach: "169 observed consultations by nine clinicians at Singapore General Hospital outpatient clinics"
+dates:
+  achieved_start: 2024-12-27
+  achieved_end: 2025-05-30
+  published: 2026-03-31
+  added: 2026-12-13
+  updated: 2026-12-13
+sources:
+  - title: "JMIR Medical Informatics: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study (Tan et al.)"
+    url: https://doi.org/10.2196/85580
+    doi: 10.2196/85580
+    type: primary
+conflicts: "The scribe tool was built in-house at the authors' own hospital system, so the institution is evaluating its own tool; the paper reports no funding and no declared conflicts."
+what_would_change: "A randomized comparison across several hospitals that shows the same time saving, or one that shows total time per patient falling."
+notes: >-
+  Eye contact rose 10.6% and 27 of 39 surveyed patients agreed their physician
+  focused on them more; those are not in the headline.
+  verify: the paper calls it a quality improvement within-clinician observational
+  study, not randomized; evidence B.
+related: [mgb-ucsf-ai-scribes-five-academic-centres-ehr-time-jama]
+history:
+  - date: 2026-12-13
+    note: "Added by the backfill run."
+rationale: The same nine clinicians were observed in matched sessions with and without the scribe, so the comparison largely isolates the scribe's effect on documentation time (isolated).
+receipts:
+  - field: headline
+    quote: Ambient scribe use was associated with a 15.0% reduction in documentation time per consultation
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: (mean 5.3, SD 2.7 minutes to 4.5, SD 2.4 minutes; P =.04)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: Five trained observers used standardized time-motion methodology to capture documentation time, proportion of eye contact, and consultation duration across 169 consultations.
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: (mean 5.3, SD 2.7 minutes to 4.5, SD 2.4 minutes; P =.04)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: Ambient scribe use was associated with a 15.0% reduction in documentation time per consultation
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: (mean 5.3, SD 2.7 minutes to 4.5, SD 2.4 minutes; P =.04)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: (mean 5.3, SD 2.7 minutes to 4.5, SD 2.4 minutes; P =.04)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Five trained observers used standardized time-motion methodology to capture documentation time, proportion of eye contact, and consultation duration across 169 consultations.
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: This study was conducted over 5 months between December 27, 2024, and May 30, 2025.
+    locator: Methods, Study Design
+    source: 0
+  - field: dates.achieved_end
+    quote: This study was conducted over 5 months between December 27, 2024, and May 30, 2025.
+    locator: Methods, Study Design
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: 1c23d7c71fa0d598791a216e02180fc79a5ef3824e0d57cbe503274ec2d967cd
+held:
+  reason: ungrounded
+  since: 2026-12-13
+  detail: No receipt for impact.
+  record: sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore/2026-12-13.json

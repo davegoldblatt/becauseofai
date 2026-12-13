@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
+  "date": "2026-12-13",
+  "as_of": "2026-12-13",
+  "entry_sha256": "22478952e931b552e125dffe126f767c183efc653c566fa664573430db6b3b08",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-13"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1097/DCR.0000000000004235",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-13T01:43:54.487Z",
+      "final_url": "https://www.ovid.com/jnls/dcrjournal/abstract/10.1097/dcr.0000000000004235~old-dogs-can-learn-new-tricks-artificial-intelligence?redirectionsource=fulltextview",
+      "sha256": "01b8af17605cfadc32dfca50dd5c75f8c425523673140dc1e47f9c168e74349d",
+      "chars": 6346,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The overall mean adenoma detection rate significantly increased from 53.9% to 61.3% ( p = 0.02).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 2327 colonoscopies were performed during the 10 months—1285 pre–computer-aided detection and 1042 post–computer-aided detection.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The overall mean adenoma detection rate significantly increased from 53.9% to 61.3% ( p = 0.02).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "The overall mean adenoma detection rate significantly increased from 53.9% to 61.3% ( p = 0.02).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The overall mean adenoma detection rate significantly increased from 53.9% to 61.3% ( p = 0.02).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Data from 9 colorectal surgeons and 15 gastroenterologists were included.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 2327 colonoscopies were performed during the 10 months—1285 pre–computer-aided detection and 1042 post–computer-aided detection.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Single tertiary referral institution between April 2023 and August 2023, and April 2024 and August 2024.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Single tertiary referral institution between April 2023 and August 2023, and April 2024 and August 2024.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for impact."
+  }
+}

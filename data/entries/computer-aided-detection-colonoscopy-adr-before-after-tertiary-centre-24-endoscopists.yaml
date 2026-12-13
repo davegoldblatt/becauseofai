@@ -1,0 +1,103 @@
+id: computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists
+section: because
+rank: 252
+headline: >-
+  After one tertiary centre added AI computer-aided detection to colonoscopy
+  equipment, the overall adenoma detection rate rose from 53.9% to 61.3% across
+  2,327 colonoscopies by 24 endoscopists.
+impact: "Adenoma detection up 7.4 points after AI"
+impact_number: "53.9% → 61.3%"
+impact_label: "adenoma detection rate in colonoscopy, before vs after computer-aided detection"
+summary: >-
+  A single-centre retrospective review compared adenoma detection in
+  colonoscopies done in April to August 2023 without computer-aided detection
+  and in April to August 2024 with it, by the same group of surgeons and
+  gastroenterologists.
+caveat: >-
+  A before-and-after comparison at one institution, so other changes between
+  the two periods cannot be ruled out; the gain was significant for some
+  subgroups but not others, and only the abstract was read.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Colonoscopies with computer-aided detection (April to August 2024) vs colonoscopies without it (April to August 2023) at the same single tertiary referral institution"
+effect:
+  relative: "Overall adenoma detection rate increase significant (p = 0.02)"
+  absolute: "Adenoma detection rate rose from 53.9% to 61.3% (7.4 percentage points)"
+reach: "2,327 colonoscopies (1,285 before and 1,042 after) by 9 colorectal surgeons and 15 gastroenterologists at one tertiary institution"
+dates:
+  achieved_start: 2024-04
+  achieved_end: 2024-08
+  published: 2026-07-01
+  added: 2026-12-13
+  updated: 2026-12-13
+sources:
+  - title: "Diseases of the Colon & Rectum: Old Dogs Can Learn New Tricks: Artificial Intelligence Improves Adenoma Detection Rates in Screening Colonoscopies in Experienced Endoscopists (Cholyway et al.), abstract"
+    url: https://doi.org/10.1097/DCR.0000000000004235
+    doi: 10.1097/DCR.0000000000004235
+    type: primary
+conflicts: "none found in the abstract; the full text, funding and author disclosures could not be read, and the computer-aided detection vendor is not named in the abstract."
+what_would_change: "A randomized or concurrent-control comparison at several centres showing the same gain."
+notes: >-
+  The journal issue date is July 2026; the paper was indexed in early April
+  2026 ahead of print.
+  verify: the abstract says the study ran across two April to August windows;
+  the post-AI window is taken as 2024-04 to 2024-08 and the before window is
+  2023-04 to 2023-08. The abstract's headline subgroup finding (significant
+  gain for senior and high-volume endoscopists but not for juniors or
+  low-volume ones) is not part of this entry's headline.
+related: []
+history:
+  - date: 2026-12-13
+    note: "Added by the backfill run."
+rationale: The same institution and endoscopist group were compared before and after the software was added to the equipment, so the comparison largely isolates the AI detection aid, though without concurrent controls (isolated).
+receipts:
+  - field: headline
+    quote: The overall mean adenoma detection rate significantly increased from 53.9% to 61.3% ( p = 0.02).
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: A total of 2327 colonoscopies were performed during the 10 months—1285 pre–computer-aided detection and 1042 post–computer-aided detection.
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: The overall mean adenoma detection rate significantly increased from 53.9% to 61.3% ( p = 0.02).
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: The overall mean adenoma detection rate significantly increased from 53.9% to 61.3% ( p = 0.02).
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: The overall mean adenoma detection rate significantly increased from 53.9% to 61.3% ( p = 0.02).
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Data from 9 colorectal surgeons and 15 gastroenterologists were included.
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A total of 2327 colonoscopies were performed during the 10 months—1285 pre–computer-aided detection and 1042 post–computer-aided detection.
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Single tertiary referral institution between April 2023 and August 2023, and April 2024 and August 2024.
+    locator: Abstract, Setting
+    source: 0
+  - field: dates.achieved_end
+    quote: Single tertiary referral institution between April 2023 and August 2023, and April 2024 and August 2024.
+    locator: Abstract, Setting
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: 22478952e931b552e125dffe126f767c183efc653c566fa664573430db6b3b08
+held:
+  reason: ungrounded
+  since: 2026-12-13
+  detail: No receipt for impact.
+  record: computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists/2026-12-13.json

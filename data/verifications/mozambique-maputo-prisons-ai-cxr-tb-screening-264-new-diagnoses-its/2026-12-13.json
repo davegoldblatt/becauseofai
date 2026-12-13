@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its",
+  "date": "2026-12-13",
+  "as_of": "2026-12-13",
+  "entry_sha256": "2a009563af4f6371482ccd7541e1a61af93982a630ef810defb9d786c136c431",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-13"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s44263-026-00256-z",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-13T01:46:20.262Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13049876/fullTextXML",
+      "sha256": "7c0d65df9a34494d85bf3f9c654b4d6ef4d96a3596420efe30023e632de45d6f",
+      "chars": 60969,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified, a TB screening yield of 3.34%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Comparing case notifications during the intervention with an equivalent period prior to the intervention showed an increase of about 52% in intervention prisons",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "showed an increase of about 52% in intervention prisons but a decrease in control prisons by the same magnitude",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified, a TB screening yield of 3.34%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "a number needed to screen of 30",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Of 7912 individuals screened",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "From July 11, 2023, through the second quarter of 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "From July 11, 2023, through the second quarter of 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for impact."
+  }
+}

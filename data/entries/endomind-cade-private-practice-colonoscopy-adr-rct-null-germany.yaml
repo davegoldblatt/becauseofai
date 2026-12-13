@@ -1,0 +1,106 @@
+id: endomind-cade-private-practice-colonoscopy-adr-rct-null-germany
+section: not-because
+rank: 249
+headline: >-
+  AI polyp detection (EndoMind) did not significantly raise the adenoma
+  detection rate in German private-practice colonoscopy (34.5% vs 32.9%) among
+  914 screening and surveillance patients.
+impact: "No significant gain in adenoma detection (RCT)"
+impact_number: "34.5% vs 32.9%"
+impact_label: "adenoma detection rate, AI-assisted vs traditional colonoscopy, not significant"
+summary: >-
+  In a multicentre randomized trial in five German outpatient practices,
+  screening and surveillance patients were randomized to colonoscopy with or
+  without real-time AI polyp detection; adenoma, polyp and serrated lesion
+  detection did not differ significantly.
+caveat: >-
+  The trial was underpowered: the control arm detected more adenomas than
+  assumed, one of six centres was excluded, and only ten highly experienced
+  examiners took part.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Colonoscopy with the EndoMind real-time polyp detection system displaying detections vs traditional colonoscopy without the display, 1:1 randomized, five outpatient practices in Germany"
+effect:
+  relative: "Adenoma detection rate was not significantly different between the AI-assisted and traditional colonoscopy groups"
+  absolute: "Adenoma detection rate 34.5% with AI-assisted colonoscopy vs 32.9% with traditional colonoscopy"
+reach: "914 patients in the intention-to-treat analysis, five outpatient practices in Germany"
+dates:
+  achieved_start: 2021-11
+  achieved_end: 2022-11
+  published: 2026-04-01
+  added: 2026-12-13
+  updated: 2026-12-13
+sources:
+  - title: "npj Digital Medicine: Artificial intelligence assisted colorectal lesion detection in private practices, a randomized controlled study (Lux et al.)"
+    url: https://doi.org/10.1038/s41746-026-02576-8
+    doi: 10.1038/s41746-026-02576-8
+    type: primary
+conflicts: >-
+  Several authors developed the EndoMind detection system that was tested, and
+  the authors' university group built it. Funding came from the state
+  government of Baden-Württemberg and three foundations or companies (Eva
+  Mayr-Stihl Foundation, Fischerwerke, Dieter von Holtzbrinck Stiftung). Other
+  authors disclose consulting and lecture fees from medical companies
+  (Ovesco, Pentax, Johnson&Johnson, Falk, AbbVie, Takeda).
+what_would_change: "A larger trial (the authors estimate more than 6000 patients per group) that shows a higher adenoma detection rate with the AI aid."
+notes: >-
+  Filed under not-because: the primary outcome did not differ. Examiners
+  were all highly experienced (more than ten years), so a ceiling effect is
+  plausible; the authors say the trial was powered for a 9 point gain.
+  verify: published date 2026-04-01 is the PubMed issue date; the journal
+  header also shows an online date in April 2026.
+related: [ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil, eagle-cadde-colonoscopy-rct]
+history:
+  - date: 2026-12-13
+    note: "Added by the backfill run."
+rationale: Both arms had the same colonoscopy by the same examiners, differing only in whether the EndoMind detection overlay was shown, so the comparison isolates the AI aid (isolated).
+receipts:
+  - field: headline
+    quote: The primary endpoint, the mean adenoma detection rate, was 32.9% in the TC compared to 34.5% in the CAC group
+    locator: Results, Polyp detection
+    source: 0
+  - field: headline
+    quote: resulting in a total of 914 patients for the intention to treat analysis
+    locator: Results, Study population
+    source: 0
+  - field: impact_number
+    quote: The primary endpoint, the mean adenoma detection rate, was 32.9% in the TC compared to 34.5% in the CAC group
+    locator: Results, Polyp detection
+    source: 0
+  - field: effect.absolute
+    quote: The primary endpoint, the mean adenoma detection rate, was 32.9% in the TC compared to 34.5% in the CAC group
+    locator: Results, Polyp detection
+    source: 0
+  - field: reach
+    quote: resulting in a total of 914 patients for the intention to treat analysis
+    locator: Results, Study population
+    source: 0
+  - field: dates.achieved_start
+    quote: The study was conducted from November 2021 to November 2022 in 6 centers.
+    locator: Methods, Study design & population
+    source: 0
+  - field: dates.achieved_end
+    quote: The study was conducted from November 2021 to November 2022 in 6 centers.
+    locator: Methods, Study design & population
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: 90a785d0ebf11c79825e0aefe798efcc9036d0525d099a5129a3b629529b6e34
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-13
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-13
+    verdict: pass
+  record: endomind-cade-private-practice-colonoscopy-adr-rct-null-germany/2026-12-13.json
+  confidence: strict

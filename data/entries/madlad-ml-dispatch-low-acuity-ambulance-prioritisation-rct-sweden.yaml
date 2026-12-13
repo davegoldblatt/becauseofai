@@ -1,0 +1,118 @@
+id: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden
+section: because
+rank: 250
+headline: >-
+  A machine-learning risk tool at two Swedish ambulance dispatch centres raised
+  the share of resource-constrained situations in which the first free
+  ambulance went to the sicker patient from 62.5% to 68.3% across 1,245
+  situations.
+impact: "Ambulance sent to the sicker patient more often"
+impact_number: "68.3% vs 62.5%"
+impact_label: "of ambulance-shortage situations sent to the higher-risk patient first, with vs without the ML tool"
+summary: >-
+  In a randomized trial at two Swedish emergency dispatch centres, dispatchers
+  facing more waiting low-priority patients than free ambulances either saw or
+  did not see an ML risk marker; the tool group sent the first ambulance to the
+  patient with the higher early-warning score more often.
+caveat: >-
+  The result is borderline (p = 0.047, confidence interval from 1.00 to 1.63),
+  the trial stopped before its planned sample size, and it covered only
+  low-priority adult patients in two regions.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Dispatch with an ML risk-assessment marker shown to the dispatcher vs usual dispatch (risk scores calculated but hidden), randomized 1:1 per situation at two Swedish dispatch centres"
+effect:
+  relative: "Odds ratio 1.28 (95% CI 1.00 to 1.63, p = 0.047) for the first ambulance going to the patient with the highest early-warning score"
+  absolute: "68.3% of situations assessed correctly with the ML tool vs 62.5% in the control group"
+reach: "1,245 resource-constrained situations at two emergency dispatch centres in Uppsala and Västmanland, Sweden (combined population 499,000)"
+dates:
+  achieved_start: 2021-02-01
+  achieved_end: 2024-12-01
+  published: 2026-03-31
+  added: 2026-12-13
+  updated: 2026-12-13
+sources:
+  - title: "PLOS Medicine: Machine learning assisted differentiation of low acuity patients at dispatch: The MADLAD randomized controlled trial (Spangler et al.)"
+    url: https://doi.org/10.1371/journal.pmed.1004770
+    doi: 10.1371/journal.pmed.1004770
+    type: primary
+conflicts: >-
+  The tool was developed by the study authors and is open source. The authors
+  declare no competing interests. The trial was partly funded by a grant from
+  the Swedish Innovation Agency (Vinnova); the funder had no role in the study.
+what_would_change: "A larger trial reaching the planned 1,500 situations that confirms the gain, or one that shows the gain carries through to patient outcomes."
+notes: >-
+  The primary outcome is a proxy: whether the first ambulance went to the
+  patient with the higher NEWS 2 score from the vital signs collected later; it
+  is not survival or time to care.
+  verify: the author summary gives the control figure as 62.8% while the
+  abstract and results give 62.5%; the abstract figure is used. The text
+  says the trial was ended before the planned 1,500 for administrative
+  reasons.
+related: []
+history:
+  - date: 2026-12-13
+    note: "Added by the backfill run."
+rationale: Dispatchers in both arms made the same decision, and the arms differed only in whether the ML risk marker was displayed, so the comparison isolates the AI tool (isolated).
+receipts:
+  - field: headline
+    quote: In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group
+    locator: Abstract, Methods and findings
+    source: 0
+  - field: headline
+    quote: A total of 1,245 RCS were included in the study.
+    locator: Abstract, Methods and findings
+    source: 0
+  - field: impact_number
+    quote: In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group
+    locator: Abstract, Methods and findings
+    source: 0
+  - field: effect.absolute
+    quote: In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group
+    locator: Abstract, Methods and findings
+    source: 0
+  - field: effect.relative
+    quote: corresponding to an odds ratio of 1.28 (95% CI [1.00, 1.63], p  = 0.047)
+    locator: Abstract, Methods and findings
+    source: 0
+  - field: reach
+    quote: A total of 1,245 RCS were included in the study.
+    locator: Abstract, Methods and findings
+    source: 0
+  - field: reach
+    quote: serving a combined population of 499,000 in 2021
+    locator: Methods, Setting
+    source: 0
+  - field: dates.achieved_start
+    quote: Participants were recruited between 2021-02-01 and 2024-12-01
+    locator: Methods, Participants
+    source: 0
+  - field: dates.achieved_end
+    quote: Participants were recruited between 2021-02-01 and 2024-12-01
+    locator: Methods, Participants
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-13
+  content: bfb01a6f03ff0394e287b9438bc24ccdd230e4e6629142cb0b3645c90162aaf8
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-13
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-13
+    verdict: fail
+  record: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-13.json
+held:
+  reason: ungrounded
+  since: 2026-12-13
+  detail: "headline (receipt 1): contradicted, The author summary gives the control percentage as 62.8%, conflicting with the field's 62.5% and the abstract and results.; impact_number (receipt 3): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.; effect.absolute (receipt 4): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.."
+  record: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-13.json
