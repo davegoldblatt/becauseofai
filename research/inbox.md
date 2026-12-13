@@ -723,3 +723,19 @@ Announcements: nothing kept. None gave an organisation's own number about people
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref new version 10.12688/f1000research.183558.2 (2026-09-17), already noted. Check whether numbers changed.
 
 Sources that errored: 75 (NBER fetch failure and Crossref 429s).
+
+## 2026-12-13
+
+- AI-assisted preoperative anesthesia evaluation vs bedside, randomized non-inferiority trial (600 adults, Huashan Hospital, enrolled 2023-02-07 to 2023-03-17), BMC Anesthesiology. [DOI](https://doi.org/10.1186/s12871-026-04280-2). Read in full. Not drafted: the system is a deterministic rule-based questionnaire (no learning, speech-to-text only), so "the AI did something" is doubtful; retrospectively registered (ChiCTR2400086869); the outcome is concordance and time, not patient benefit. Missing: a reason to treat it as AI.
+- Gen-AI vs group intervention vs waitlist for young adults' emotional distress, RCT of 68, Psychiatry Research. [DOI](https://doi.org/10.1016/j.psychres.2026.117669). Only the abstract could be read (reasonable at best). Group intervention beat Gen-AI on depression, anxiety and loneliness; Gen-AI beat it on social anxiety and insomnia. Missing: full text, absolute numbers, achieved dates; a possible not-because or mixed entry if the full text is found.
+
+Already in the inbox and not repeated: RaDaR rare-disease LLM trial (case records, not patients), AI physiotherapy for low back pain (JMIR, text still unreadable).
+
+Dropped: model-accuracy, review, viewpoint, registration (AEA monsoon forecasts, in-development democracy study), the Nature Medicine GPT-4 author correction, and opinion pieces. Announcements: nothing kept; none gave an organisation's own number about people from AI in real use.
+
+### Alerts
+
+- columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before 2025-12-13, the start of the 12-month window. Re-grade or re-verify.
+- Nature Medicine author correction to the GPT-4 physician-performance RCT (https://www.nature.com/articles/s41591-026-04848-y): check whether any entry citing it has numbers that changed.
+
+Sources that errored: 141 (NBER fetch failure and Crossref 429s).
