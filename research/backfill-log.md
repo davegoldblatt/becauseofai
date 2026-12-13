@@ -1271,3 +1271,21 @@ Looked at and rejected:
 - Frontiers Psychol design-student AI feedback: no score in the abstract, students only.
 - BMC Med Educ ChatGPT physiology tutor: no number in the abstract, exam scores not different.
 - Remaining ~70 candidates: model development, accuracy, reviews, protocols, surveys.
+
+## 2026-12-13, slice 73: announcements: medicines and trials, 2026-02-11 to 2026-05-13
+
+Drafted: none (0 drafted). About 15 searches and 7 pages read; short of the 20 queries and 15 reads floor, because the search tool mostly returned drugs and trials already entries or results with no usable primary page.
+
+Looked at and rejected:
+- Insilico ISM5411 CCC 2026 poster (EurekAlert, read): healthy-volunteer phase 1 safety only, no patient benefit.
+- Insilico rentosertib, ISM6331; Recursion REC-4881: already entries.
+- Recursion Q1 2026 release: NOT READ (HTTP 403); pipeline updates, no patient benefit number found.
+- Lantern Pharma LP-300 April 2026 release: businesswire NOT READ (403); the MedPath copy read is a 2025 secondary rewrite, single-patient responses, AI role unclear.
+- BPGbio BPM31510 glioblastoma phase 2 (OncLive, read): single-arm, historical comparison, no stated AI role in the drug.
+- Iambic IAM1363 ESMO data: wire releases NOT READ (403); results dated after the window.
+- Pathologist piece on AI chart review for ATTR-CM trial: same result as cleveland-clinic-synapsis-ai-attr-cm-trial-enrollment.
+- Yale automated prescreening (ASCO OA): DOI NOT READ (403); retrospective demographics.
+- Emory Winship prescreening study: records-based evaluation, enrolment gain is a projection.
+- Mount Sinai PRISM, ConcertAI TriaLinQ: launches; "up to 50%" is a vendor claim with no data.
+- Unlearn digital twins: retrospective reanalyses, not people in a new trial.
+- Every Cure / Penn Castleman adalimumab: single case, covered by every-cure entry.
