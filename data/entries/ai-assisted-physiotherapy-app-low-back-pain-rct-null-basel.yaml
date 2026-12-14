@@ -63,3 +63,13 @@ receipts:
     quote: Forty-eight participants completed this study.
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: d945ddfd368a433bdd5da079ebe95f263d49e020f4cd4ffa85c1299f5662cb43
+held:
+  reason: ungrounded
+  since: 2026-12-14
+  detail: No receipt for impact.
+  record: ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel/2026-12-14.json
