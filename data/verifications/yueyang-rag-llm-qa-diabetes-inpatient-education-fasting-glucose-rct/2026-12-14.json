@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct",
+  "date": "2026-12-14",
+  "as_of": "2026-12-14",
+  "entry_sha256": "28e8a362d57734922ce29038b3792ff5f809240e969bb739952b442a4850b11c",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1002/nop2.71006",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-14T04:49:46.778Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13848712/fullTextXML",
+      "sha256": "df6a6b61e894899d1696ce70e3d9ffe08d203ff7349cb800584d315bf0ec5316",
+      "chars": 45398,
+      "truncated": false
+    },
+    {
+      "index": 1,
+      "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2600126757",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-14T04:49:48.627Z",
+      "final_url": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2600126757",
+      "sha256": "0dad507c1dcf6e219d90af80877da2e6e58e64aea7d15b5746f8100a42a237f7",
+      "chars": 6822,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "fasting blood glucose at discharge was lower in the intervention group (AMD, −1.018 mmol/L; 95% CI, −1.448 to −0.588",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "One hundred and twenty‐three patients were randomized (61 control and 62 intervention).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "fasting blood glucose at discharge was lower in the intervention group (AMD, −1.018 mmol/L",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "fasting blood glucose at discharge was lower in the intervention group (AMD, −1.018 mmol/L",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "6.52 ± 1.38 mmol/L in the control group and from 7.30 ± 1.78 to 5.50 ± 0.95 mmol/L in the intervention group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "The adjusted between‐group difference at discharge was −1.176 mmol/L",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "improper diet, which occurred in 15 of 60 participants (25.0%) in the control group and 6 of 60 (10.0%) in the intervention group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "risk ratio, 0.400; 95% CI, 0.166–0.961; p  = 0.053",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Diabetes knowledge scores increased from 11.98 ± 3.64 to 15.27 ± 3.72 in the control group and from 12.07 ± 3.91 to 19.55 ± 2.71",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "It includes 23 single‐choice questions",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "One hundred and twenty‐three patients were randomized (61 control and 62 intervention).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Sixty participants were ultimately included in each group.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "admitted to the endocrinology department of Yueyang Central Hospital, a tertiary Grade A hospital in Hunan Province, China, between June and July 2026",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "admitted to the endocrinology department of Yueyang Central Hospital, a tertiary Grade A hospital in Hunan Province, China, between June and July 2026",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-14",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        },
+        {
+          "source": 1,
+          "kind": "registry-record",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "in"
+      },
+      "attribution_rationale": "Randomized groups received the same conventional education and routine care, with the AI question-answering system added only to the intervention group.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods give June–July 2026; registered first enrolment on June 17 is consistent with that span."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "No vendor funding, employment, equity, patent, or licence is disclosed; the entry describes hospital development and the authors' declaration of no conflicts."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The prospectively registered randomized trial supports approximately 1.0 mmol/L lower discharge fasting glucose with added AI education among hospitalized patients in June–July 2026. It does not establish lasting benefits after discharge or a robust reduction in inpatient incidents."
+    },
+    "error": null,
+    "tokens": {
+      "input": 24429,
+      "output": 759,
+      "total": 25188,
+      "cached": 8576,
+      "reasoning": 137
+    },
+    "duration_ms": 17892
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The prospectively registered randomized trial supports approximately 1.0 mmol/L lower discharge fasting glucose with added AI education among hospitalized patients in June–July 2026. It does not establish lasting benefits after discharge or a robust reduction in inpatient incidents.",
+    "confidence": "strict",
+    "relaxed": []
+  }
+}

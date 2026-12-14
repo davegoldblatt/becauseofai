@@ -72,20 +72,31 @@ receipts:
     locator: Body, section "From one pilot project to data centers everywhere"
     source: 0
   - field: reach
-    quote: "one of our public sector data center clients who requested and supported the rollout of this pioneering pilot project at Rhine-Ruhr 1"
-    locator: "Body, introduction (Rhine-Ruhr 1 is the site name, not a count)"
+    quote: one of our public sector data center clients who requested and supported the rollout of this pioneering pilot project at Rhine-Ruhr 1
+    locator: Body, introduction (Rhine-Ruhr 1 is the site name, not a count)
     source: 0
   - field: reach
-    quote: "At our Rhine-Ruhr 1 Data Center in Bonn, Germany, an NTT Global Data Centers pilot project"
-    locator: "Body, introduction"
+    quote: At our Rhine-Ruhr 1 Data Center in Bonn, Germany, an NTT Global Data Centers pilot project
+    locator: Body, introduction
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-06
-  content: bef7a50da99ab7fb1fb97b285c171c7bf815b910b549a723c1b15ec465a4148a
-held:
-  reason: ungrounded
-  since: 2026-12-06
-  detail: No receipt for reach.
-  record: ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent/2026-12-06.json
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: d169a42fac3061fed6d88ff637ddd2b4c0585cfb67253a3e163cb8c8b2f9c24e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: pass
+  record: ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent/2026-12-14.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The operational pilot served an actual public-sector client and reports savings against earlier static controls, but no calendar dates establish when the benefit occurred.).
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."

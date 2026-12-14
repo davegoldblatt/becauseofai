@@ -75,39 +75,39 @@ receipts:
     locator: Abstract
     source: 0
   - field: headline
-    quote: "with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute"
-    locator: "Results, communication rates"
+    quote: with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute
+    locator: Results, communication rates
     source: 0
   - field: impact
-    quote: "with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute"
-    locator: "Results, communication rates"
+    quote: with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute
+    locator: Results, communication rates
     source: 0
   - field: impact_number
-    quote: "with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute"
-    locator: "Results, communication rates"
+    quote: with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute
+    locator: Results, communication rates
     source: 0
   - field: effect.absolute
-    quote: "with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute"
-    locator: "Results, communication rates"
+    quote: with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute
+    locator: Results, communication rates
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-10
-  content: 76a9141b3b30354e8bee4649a379501b0a6e64cf2ce4c0a32d36c278319ef490
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: c0a9b2707cd24d5e722015b9f6a912de5b6d5d1ca3c8db8cd898b5ad80a257af
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-10
+    model: claude-opus-5-5
+    date: 2026-12-14
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-10
+    date: 2026-12-14
     verdict: fail
-  record: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-10.json
+  record: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-14.json
 held:
   reason: ungrounded
   since: 2026-12-10
-  detail: "headline (receipt 1): contradicted, Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people.."
-  record: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-10.json
+  detail: "impact (receipt 7): unsupported, The quote reports characters per minute, without establishing the field's 22 words per minute.; impact_number (receipt 8): unsupported, The quote reports characters per minute, without establishing the field's 22 words per minute.."
+  record: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-14.json

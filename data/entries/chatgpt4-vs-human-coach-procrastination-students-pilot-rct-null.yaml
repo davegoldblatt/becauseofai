@@ -98,21 +98,19 @@ receipts:
 drafted:
   vendor: anthropic
   model: claude-opus-5-5
-  date: 2026-11-29
-  content: 9fbb63a923eba3c4a882ef76d1ea81c400ac62d45a43d28d888876bb7318acda
+  date: 2026-12-14
+  content: f736e8d75d90a4dc3b93023acc15b5e2899a576b916078e336f57da58a8a0ff2
 verification:
   drafter:
     vendor: anthropic
     model: claude-opus-5-5
-    date: 2026-11-29
+    date: 2026-12-14
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-11-29
-    verdict: fail
-  record: chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null/2026-11-29.json
-held:
-  reason: ungrounded
-  since: 2026-11-23
-  detail: "impact (receipt 2): unsupported, The interaction p-value supports the null finding but does not establish the impact field's numeric value of 43.1%.."
-  record: chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null/2026-11-29.json
+    date: 2026-12-14
+    verdict: pass
+  record: chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null/2026-12-14.json
+  confidence: reasonable
+  relaxed:
+    - "The two checkers disagreed on evidence: the drafter said B and the verifier said A. The entry shows the more cautious of the two, B."

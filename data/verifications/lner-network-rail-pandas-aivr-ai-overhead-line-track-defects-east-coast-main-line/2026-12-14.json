@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
+  "date": "2026-12-14",
+  "as_of": "2026-12-14",
+  "entry_sha256": "67d8744af24b6fc836343fd84872bca8a226ecb0767d0bdb61555af70690468b",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.lner.co.uk/news/keeping-customers-moving-the-technology-helping-lner-and-network-rail-run-an/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-14T04:45:23.356Z",
+      "final_url": "https://www.lner.co.uk/news/keeping-customers-moving-the-technology-helping-lner-and-network-rail-run-an/",
+      "sha256": "0f791cb8ccf51e743f9442a824fb9f376e18e966e0d9561198d72be68d38f920",
+      "chars": 5063,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "install equipment across the LNER Azuma and InterCity 225 fleets which monitors the condition of the East Coast Main Line",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-14",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "ongoing"
+      },
+      "attribution_rationale": "The reported removals arose from AI-equipped monitoring and engineers' repairs together, with no comparison separating their contributions.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the release dates the 19 removals to the 12 months preceding 9 April 2026 and the AIVR repair to January 2026."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "LNER reports results from equipment it installed and operates with Network Rail; the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "No control, prior-period benchmark, or comparable alternative establishes the benefit; projected incidents and the separate Cambridgeshire fault do not provide that comparison."
+      },
+      "summary": "The release supports 19 defect removals through AI-assisted monitoring during a dated operational period. It provides no measured comparison establishing avoided disruption or passenger delays."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13136,
+      "output": 664,
+      "total": 13800,
+      "cached": 8576,
+      "reasoning": 184
+    },
+    "duration_ms": 15910
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier ongoing.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "ongoing"
+      }
+    ]
+  }
+}

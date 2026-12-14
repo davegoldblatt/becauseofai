@@ -66,16 +66,27 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: impact
-    quote: "the estimated between-group difference in ODI change at week 12 was not statistically significant"
-    locator: "Abstract, Results"
+    quote: the estimated between-group difference in ODI change at week 12 was not statistically significant
+    locator: Abstract, Results
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
+  model: claude-opus-5-5
   date: 2026-12-14
-  content: d945ddfd368a433bdd5da079ebe95f263d49e020f4cd4ffa85c1299f5662cb43
+  content: 4e71f46c1190d4c7dc93df527cec3a94a8532ba47e4831b61e5521f5a2efeadc
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: fail
+  record: ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel/2026-12-14-2.json
 held:
-  reason: ungrounded
+  reason: grade-split
   since: 2026-12-14
-  detail: No receipt for impact.
-  record: ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel/2026-12-14.json
+  detail: "evidence: drafter A, verifier could not grade; attribution: drafter isolated, verifier bundled."
+  record: ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel/2026-12-14-2.json

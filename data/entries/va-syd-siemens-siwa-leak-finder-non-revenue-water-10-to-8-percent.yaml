@@ -71,39 +71,39 @@ receipts:
     locator: Body, section "Simulation approach for improved data"
     source: 0
   - field: headline
-    quote: "VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%"
-    locator: "Page summary, opening paragraph"
+    quote: VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%
+    locator: Page summary, opening paragraph
     source: 0
   - field: impact
-    quote: "VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%"
-    locator: "Page summary, opening paragraph"
+    quote: VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%
+    locator: Page summary, opening paragraph
     source: 0
   - field: impact_number
-    quote: "VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%"
-    locator: "Page summary, opening paragraph"
+    quote: VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%
+    locator: Page summary, opening paragraph
     source: 0
   - field: effect.relative
-    quote: "VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%"
-    locator: "Page summary, opening paragraph"
+    quote: VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%
+    locator: Page summary, opening paragraph
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-06
-  content: 7983e7d4c7efcf3030ba816dae8d23886ea1412c1167af262db94f9e279093f3
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: 41abd58e84b5d3487acd3beec854060ab0e9474ee00f4cf68f84e183e011047d
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-06
+    model: claude-opus-5-5
+    date: 2026-12-14
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-06
+    date: 2026-12-14
     verdict: fail
-  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json
+  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-14.json
 held:
   reason: ungrounded
   since: 2026-12-06
-  detail: "headline (receipt 1): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact (receipt 2): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact_number (receipt 3): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; effect.relative (receipt 4): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.."
-  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json
+  detail: "impact (receipt 2): contradicted, The body gives 8%, but the opening summary gives a conflicting endpoint of under 8%.; impact_number (receipt 3): contradicted, The body gives 8%, but the opening summary gives a conflicting endpoint of under 8%.; impact (receipt 6): contradicted, The quote gives under 8%, whereas the field gives 8%.; impact_number (receipt 7): contradicted, The quote gives under 8%, whereas the field gives 8%.."
+  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-14.json

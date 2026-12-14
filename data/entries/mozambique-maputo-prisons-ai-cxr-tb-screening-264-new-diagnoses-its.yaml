@@ -98,16 +98,27 @@ receipts:
     locator: Abstract, Methods
     source: 0
   - field: impact
-    quote: "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified"
-    locator: "Abstract, Results"
+    quote: Of 7912 individuals screened, 264 new diagnoses of TB disease were notified
+    locator: Abstract, Results
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-13
-  content: 2a009563af4f6371482ccd7541e1a61af93982a630ef810defb9d786c136c431
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: 1665fa6b6a4db57bf7a23df654153f51ed55aa1af853a6cc53923a10b94eafbf
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: fail
+  record: mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-14.json
 held:
   reason: ungrounded
   since: 2026-12-13
-  detail: No receipt for impact.
-  record: mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-13.json
+  detail: "dates.achieved_end (receipt 9): unsupported, The source reports the second quarter of 2024, without explicitly specifying an achieved end month.."
+  record: mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-14.json

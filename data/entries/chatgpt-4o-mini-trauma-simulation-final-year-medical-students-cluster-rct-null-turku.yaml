@@ -77,43 +77,43 @@ receipts:
     locator: Methods, Study Design and Setting
     source: 0
   - field: headline
-    quote: "Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)"
-    locator: "Results, teamwork (the median of 3, 3, 4, 5 is 3.5)"
+    quote: Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)
+    locator: Results, teamwork (the median of 3, 3, 4, 5 is 3.5)
     source: 0
   - field: impact
-    quote: "Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)"
-    locator: "Results, teamwork (the median of 3, 3, 4, 5 is 3.5)"
+    quote: Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)
+    locator: Results, teamwork (the median of 3, 3, 4, 5 is 3.5)
     source: 0
   - field: impact_number
-    quote: "Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)"
-    locator: "Results, teamwork (the median of 3, 3, 4, 5 is 3.5)"
+    quote: Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)
+    locator: Results, teamwork (the median of 3, 3, 4, 5 is 3.5)
     source: 0
   - field: effect.absolute
-    quote: "Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)"
-    locator: "Results, teamwork (the median of 3, 3, 4, 5 is 3.5)"
+    quote: Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)
+    locator: Results, teamwork (the median of 3, 3, 4, 5 is 3.5)
     source: 0
   - field: effect.absolute
-    quote: "non-LLM teams exhibited higher median collaboration scores (5.0 vs 3.8)"
-    locator: "Results, teamwork"
+    quote: non-LLM teams exhibited higher median collaboration scores (5.0 vs 3.8)
+    locator: Results, teamwork
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-12
-  content: ee90232cd5f9550c3c458e431fb7ededba7dcca39f54542b08f9c91d7976d959
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: b3ba3d8b6c0d607a710cbbd698147d8b784676f6eada1a0b0bade27329fd010a
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-12
+    model: claude-opus-5-5
+    date: 2026-12-14
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-12
+    date: 2026-12-14
     verdict: fail
-  record: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-12.json
+  record: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-14.json
 held:
   reason: ungrounded
   since: 2026-12-12
-  detail: "headline (receipt 1): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact (receipt 2): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact_number (receipt 3): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; effect.absolute (receipt 4): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.."
-  record: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-12.json
+  detail: "headline (receipt 1): contradicted, The abstract and individual team scores support median 3.5, but Results inconsistently reports the LLM median as 3.8.; impact (receipt 2): contradicted, The abstract and individual team scores support median 3.5, but Results inconsistently reports the LLM median as 3.8.; impact_number (receipt 3): contradicted, The abstract and individual team scores support median 3.5, but Results inconsistently reports the LLM median as 3.8.; effect.absolute (receipt 4): contradicted, Results calls 3.8 the median, conflicting with the stated median 3.5, although the listed team scores establish that 3.8 is the rounded mean.; effect.absolute (receipt 12): contradicted, The quote labels 3.8 as the median rather than the mean asserted in the entry.."
+  record: chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-14.json
