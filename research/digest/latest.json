@@ -1,61 +1,159 @@
 {
-  "generated_at": "2026-12-13T14:11:04.554Z",
-  "since": "2026-12-12T14:11:04Z",
+  "generated_at": "2026-12-14T14:23:00.668Z",
+  "since": "2026-12-13T14:23:00Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 125,
-    "held": 181,
+    "published": 135,
+    "held": 179,
     "counts": {
-      "because": 30,
+      "because": 33,
       "not-because": 13,
       "not-yet": 5
     },
     "lower_levels": {
-      "reasonable": 10,
-      "speculative": 67
+      "reasonable": 12,
+      "speculative": 72
     },
     "changed": [
       {
-        "id": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
-        "headline": "After one tertiary centre added AI computer-aided detection to colonoscopy equipment, the overall adenoma detection rate rose from 53.9% to 61.3% across 2,327 colonoscopies by 24 endoscopists.",
+        "id": "alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv",
+        "headline": "Because of an agentic AI system handling eligible chats under human supervision, Alibaba Taobao customer service chats were 16.8% shorter in AI-eligible chats, but customer ratings fell 0.412 points, in a randomized field experiment in August 2024.",
         "change": "added",
+        "state": "published",
+        "url": "https://becauseofai.org/entry/alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv"
+      },
+      {
+        "id": "all-county-bus-geotab-roscoe-ai-cameras-zero-pedestrian-knockdowns-212-special-needs-vans",
+        "headline": "Because of Roscoe AI cameras with Geotab alerts, All County Bus says its 212-van fleet carrying special-needs children and preschoolers recorded zero pedestrian knockdowns after six in the two years before.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/all-county-bus-geotab-roscoe-ai-cameras-zero-pedestrian-knockdowns-212-special-needs-vans"
+      },
+      {
+        "id": "hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026",
+        "headline": "Because of Microsoft 365 Copilot, HMRC operational staff randomly given a licence estimated they saved about 85 minutes a week, around 3 to 4% of their working week, in a February to April 2026 trial.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8",
+        "headline": "Because of Motive AI dashcams with driver coaching, MTM Transit says safety events per 1,000 miles fell from roughly 7.5 in November 2024 to about 1.8 in July 2025 across its paratransit and transit fleet.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8"
+      },
+      {
+        "id": "pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day",
+        "headline": "Because of ChatGPT Enterprise, 175 Pennsylvania state employees in a year-long pilot reported saving an average of 95 minutes a day on administrative tasks, the state says.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent",
+        "headline": "Because of AI video motion analytics found a hidden shoulder-strain hazard, Superior Tube Products' total recordable incident rate dropped 60% in one year, according to a National Safety Council pilot report.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent"
+      },
+      {
+        "id": "ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel",
+        "headline": "Adding an AI-assisted physiotherapy program to in-person physiotherapy did not show clear extra benefit for disability in a randomized trial of 60 adults with low back pain.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
+        "headline": "Because of an AI decoder that reads attempted finger movements from a brain implant, one of two people with paralysis typed at up to 22 words per minute with a 1.6% word error rate; the other peaked at 47 characters per minute.",
+        "change": "changed",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife",
-        "headline": "Adding ENDO-AID AI polyp detection to Endocuff colonoscopy did not significantly raise the adenoma detection rate (54.6% vs 51.1%) among 696 patients at a Spanish hospital.",
-        "change": "added",
-        "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife"
+        "id": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku",
+        "headline": "Giving final-year medical student teams ChatGPT during trauma simulations did not improve decisions or speed, and the teams without it scored higher on teamwork (median 5.0 against 3.5) in a randomized pilot of 41 students.",
+        "change": "changed",
+        "state": "held (ungrounded)",
+        "url": null
       },
       {
-        "id": "endomind-cade-private-practice-colonoscopy-adr-rct-null-germany",
-        "headline": "AI polyp detection (EndoMind) did not significantly raise the adenoma detection rate in German private-practice colonoscopy (34.5% vs 32.9%) among 914 screening and surveillance patients.",
-        "change": "added",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/endomind-cade-private-practice-colonoscopy-adr-rct-null-germany"
+        "id": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
+        "headline": "A ChatGPT-4 coach did not reduce procrastination significantly more than a human coach in a randomized pilot of 62 German university students, and 43.1% reported unwanted negative effects.",
+        "change": "changed",
+        "state": "published as reasonable",
+        "url": "https://becauseofai.org/entry/chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null"
+      },
+      {
+        "id": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
+        "headline": "After one tertiary centre added AI computer-aided detection to colonoscopy equipment, the overall adenoma detection rate rose from 53.9% to 61.3% across 2,327 colonoscopies by 24 endoscopists.",
+        "change": "changed",
+        "state": "published as reasonable",
+        "url": "https://becauseofai.org/entry/computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists"
+      },
+      {
+        "id": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
+        "headline": "Because of AI monitoring on LNER trains, Network Rail engineers removed 19 overhead line defects that might otherwise have gone unseen on the East Coast Main Line, LNER says.",
+        "change": "changed",
+        "state": "held (grade-split)",
+        "url": null
       },
       {
         "id": "madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden",
-        "headline": "A machine-learning risk tool at two Swedish ambulance dispatch centres raised the share of resource-constrained situations in which the first free ambulance went to the sicker patient from 62.5% to 68.3% across 1,245 situations.",
-        "change": "added",
+        "headline": "A machine-learning risk tool at two Swedish ambulance dispatch centres raised the share of resource-constrained situations in which the first free ambulance went to the sicker patient from 62.5% to 68.3% across 1,245 situations (the paper's author summary gives the control figure as 62.8%).",
+        "change": "changed",
         "state": "held (ungrounded)",
         "url": null
       },
       {
         "id": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its",
         "headline": "Screening with digital chest X-rays read by AI (Qure.ai) in three Maputo prisons found 264 new TB diagnoses among 7,912 people screened, and TB case notifications rose about 52% in those prisons while falling in two control prisons.",
-        "change": "added",
+        "change": "changed",
         "state": "held (ungrounded)",
         "url": null
       },
       {
+        "id": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent",
+        "headline": "Because of AI cooling optimisation, NTT says chillers at its Bonn data centre used 19.1% less energy in the pilot's first months.",
+        "change": "changed",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent"
+      },
+      {
         "id": "sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore",
         "headline": "An in-house ambient AI scribe cut documentation time per outpatient consultation by 15.0% (5.3 to 4.5 minutes) across 169 observed consultations by nine clinicians at Singapore General Hospital.",
-        "change": "added",
+        "change": "changed",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
+        "headline": "Adults with type 2 diabetes at community health centers who used T2.coach, an app that analyses their self-monitoring data to set personal goals, had HbA1c 0.61 percentage points lower than usual-care patients at 12 months in a 300-person randomized trial.",
+        "change": "changed",
+        "state": "published",
+        "url": "https://becauseofai.org/entry/t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc"
+      },
+      {
+        "id": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent",
+        "headline": "Because of AI leak detection, Swedish utility VA SYD brought non-revenue water down from 10% to 8%, Siemens reports (its own summary says \"under 8%\").",
+        "change": "changed",
         "state": "held (ungrounded)",
         "url": null
+      },
+      {
+        "id": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide",
+        "headline": "Adding AI polyp detection (CADe) to Texture and Color Enhancement Imaging did not raise adenomas found per colonoscopy in two South Australian hospitals: 1.71 in both groups, 100 patients with CADe against 163 historical controls.",
+        "change": "changed",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide"
+      },
+      {
+        "id": "yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct",
+        "headline": "Because of AI, inpatients with type 2 diabetes in Yueyang who could ask an LLM question-answering system about their condition left hospital with fasting glucose 1.0 mmol/L lower than patients given nurse education alone, in a randomized trial of 123 patients.",
+        "change": "added",
+        "state": "published",
+        "url": "https://becauseofai.org/entry/yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct"
       }
     ],
     "held_list": [
@@ -86,6 +184,13 @@
         "reason": "grade-split",
         "since": "2026-12-06",
         "detail": "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel",
+        "headline": "Adding an AI-assisted physiotherapy program to in-person physiotherapy did not show clear extra benefit for disability in a randomized trial of 60 adults with low back pain.",
+        "reason": "grade-split",
+        "since": "2026-12-14",
+        "detail": "evidence: drafter A, verifier could not grade; attribution: drafter isolated, verifier bundled."
       },
       {
         "id": "ai-bowel-prep-app-personalized-laxative-colonoscopy-rct-zhengzhou",
@@ -264,10 +369,10 @@
       },
       {
         "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
-        "headline": "Because of an AI decoder that reads attempted finger movements from a brain implant, two people with paralysis typed at 22 words per minute with a 1.6% word error rate.",
+        "headline": "Because of an AI decoder that reads attempted finger movements from a brain implant, one of two people with paralysis typed at up to 22 words per minute with a 1.6% word error rate; the other peaked at 47 characters per minute.",
         "reason": "ungrounded",
         "since": "2026-12-10",
-        "detail": "headline (receipt 1): contradicted, Only T18 reached 22 words per minute; T17 peaked at 47 characters per minute, so the result does not apply to both people.."
+        "detail": "impact (receipt 7): unsupported, The quote reports characters per minute, without establishing the field's 22 words per minute.; impact_number (receipt 8): unsupported, The quote reports characters per minute, without establishing the field's 22 words per minute.."
       },
       {
         "id": "brown-ai-lecture-summaries-neurology-clerkship-rct-null",
@@ -302,7 +407,7 @@
         "headline": "Giving final-year medical student teams ChatGPT during trauma simulations did not improve decisions or speed, and the teams without it scored higher on teamwork (median 5.0 against 3.5) in a randomized pilot of 41 students.",
         "reason": "ungrounded",
         "since": "2026-12-12",
-        "detail": "headline (receipt 1): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact (receipt 2): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact_number (receipt 3): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; effect.absolute (receipt 4): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.."
+        "detail": "headline (receipt 1): contradicted, The abstract and individual team scores support median 3.5, but Results inconsistently reports the LLM median as 3.8.; impact (receipt 2): contradicted, The abstract and individual team scores support median 3.5, but Results inconsistently reports the LLM median as 3.8.; impact_number (receipt 3): contradicted, The abstract and individual team scores support median 3.5, but Results inconsistently reports the LLM median as 3.8.; effect.absolute (receipt 4): contradicted, Results calls 3.8 the median, conflicting with the stated median 3.5, although the listed team scores establish that 3.8 is the rounded mean.; effect.absolute (receipt 12): contradicted, The quote labels 3.8 as the median rather than the mean asserted in the entry.."
       },
       {
         "id": "chatgpt-bedside-real-patient-clinical-exam-final-year-medical-students-rct-null-south-africa",
@@ -338,13 +443,6 @@
         "reason": "grade-split",
         "since": "2026-12-02",
         "detail": "evidence: drafter B, verifier could not grade."
-      },
-      {
-        "id": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
-        "headline": "A ChatGPT-4 coach did not reduce procrastination significantly more than a human coach in a randomized pilot of 62 German university students, and 43.1% reported unwanted negative effects.",
-        "reason": "ungrounded",
-        "since": "2026-11-23",
-        "detail": "impact (receipt 2): unsupported, The interaction p-value supports the null finding but does not establish the impact field's numeric value of 43.1%.."
       },
       {
         "id": "chatmind-generative-ai-therapy-chatbot-vs-chatgpt-vs-assessment-only-depression-pilot-rct-olomouc",
@@ -387,13 +485,6 @@
         "reason": "grade-split",
         "since": "2026-11-20",
         "detail": "attribution: drafter bundled, verifier could not grade."
-      },
-      {
-        "id": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
-        "headline": "After one tertiary centre added AI computer-aided detection to colonoscopy equipment, the overall adenoma detection rate rose from 53.9% to 61.3% across 2,327 colonoscopies by 24 endoscopists.",
-        "reason": "ungrounded",
-        "since": "2026-12-13",
-        "detail": "No receipt for impact."
       },
       {
         "id": "concern-ews-cluster-rct-inpatient-mortality-columbia-brigham",
@@ -585,6 +676,13 @@
         "detail": "evidence: drafter D, verifier could not grade."
       },
       {
+        "id": "hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026",
+        "headline": "Because of Microsoft 365 Copilot, HMRC operational staff randomly given a licence estimated they saved about 85 minutes a week, around 3 to 4% of their working week, in a February to April 2026 trial.",
+        "reason": "grade-split",
+        "since": "2026-12-14",
+        "detail": "attribution: drafter bundled, verifier could not grade."
+      },
+      {
         "id": "hmrc-voa-microsoft-copilot-phase-3-randomised-licences-time-saved",
         "headline": "Because of Microsoft Copilot, HMRC staff randomly given a licence self-reported saving 2-3% of their working week, around 60 minutes a week.",
         "reason": "grade-split",
@@ -720,9 +818,9 @@
       {
         "id": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
         "headline": "Because of AI monitoring on LNER trains, Network Rail engineers removed 19 overhead line defects that might otherwise have gone unseen on the East Coast Main Line, LNER says.",
-        "reason": "ungrounded",
-        "since": "2026-12-07",
-        "detail": "No receipt for reach."
+        "reason": "grade-split",
+        "since": "2026-12-14",
+        "detail": "window: drafter no grade, verifier ongoing."
       },
       {
         "id": "lungimpact-ai-cxr-prioritisation-null",
@@ -733,10 +831,10 @@
       },
       {
         "id": "madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden",
-        "headline": "A machine-learning risk tool at two Swedish ambulance dispatch centres raised the share of resource-constrained situations in which the first free ambulance went to the sicker patient from 62.5% to 68.3% across 1,245 situations.",
+        "headline": "A machine-learning risk tool at two Swedish ambulance dispatch centres raised the share of resource-constrained situations in which the first free ambulance went to the sicker patient from 62.5% to 68.3% across 1,245 situations (the paper's author summary gives the control figure as 62.8%).",
         "reason": "ungrounded",
         "since": "2026-12-13",
-        "detail": "headline (receipt 1): contradicted, The author summary gives the control percentage as 62.8%, conflicting with the field's 62.5% and the abstract and results.; impact_number (receipt 3): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.; effect.absolute (receipt 4): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.."
+        "detail": "impact_number (receipt 3): contradicted, The author summary gives a conflicting control value of 62.8%, whereas this field gives only 62.5%.; impact_number (receipt 11): contradicted, This quote gives 62.8% for control rather than the field's 62.5%.."
       },
       {
         "id": "maharashtra-qureai-incidental-tb-screening-35-percent-increase-detection",
@@ -841,7 +939,7 @@
         "headline": "Screening with digital chest X-rays read by AI (Qure.ai) in three Maputo prisons found 264 new TB diagnoses among 7,912 people screened, and TB case notifications rose about 52% in those prisons while falling in two control prisons.",
         "reason": "ungrounded",
         "since": "2026-12-13",
-        "detail": "No receipt for impact."
+        "detail": "dates.achieved_end (receipt 9): unsupported, The source reports the second quarter of 2024, without explicitly specifying an achieved end month.."
       },
       {
         "id": "mwaa-queue-hub-ai-dulles-reagan-security-wait-times-15-percent",
@@ -898,13 +996,6 @@
         "reason": "grade-split",
         "since": "2026-12-06",
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre."
-      },
-      {
-        "id": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent",
-        "headline": "Because of AI cooling optimisation, NTT says chillers at its Bonn data centre used 19.1% less energy in the pilot's first months.",
-        "reason": "ungrounded",
-        "since": "2026-12-06",
-        "detail": "No receipt for reach."
       },
       {
         "id": "numi-ai-math-tutoring-hamilton-county",
@@ -975,6 +1066,13 @@
         "reason": "grade-split",
         "since": "2026-12-06",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day",
+        "headline": "Because of ChatGPT Enterprise, 175 Pennsylvania state employees in a year-long pilot reported saving an average of 95 minutes a day on administrative tasks, the state says.",
+        "reason": "grade-split",
+        "since": "2026-12-14",
+        "detail": "window: drafter no grade, verifier pre."
       },
       {
         "id": "peterborough-hey-geraldine-ai-occupational-therapy-assistant-1200-questions-15-minutes",
@@ -1105,9 +1203,9 @@
       {
         "id": "sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore",
         "headline": "An in-house ambient AI scribe cut documentation time per outpatient consultation by 15.0% (5.3 to 4.5 minutes) across 169 observed consultations by nine clinicians at Singapore General Hospital.",
-        "reason": "ungrounded",
-        "since": "2026-12-13",
-        "detail": "No receipt for impact."
+        "reason": "grade-split",
+        "since": "2026-12-14",
+        "detail": "evidence: drafter B, verifier could not grade."
       },
       {
         "id": "shenzhen-metro-xiaosuan-ai-robotic-guide-dog-87-visually-impaired-passengers-huangmugang",
@@ -1171,13 +1269,6 @@
         "reason": "grade-split",
         "since": "2026-12-09",
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
-      },
-      {
-        "id": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
-        "headline": "Adults with type 2 diabetes at community health centers who used T2.coach, an app that analyses their self-monitoring data to set personal goals, had HbA1c 0.61 percentage points lower than usual-care patients at 12 months in a 300-person randomized trial.",
-        "reason": "ungrounded",
-        "since": "2026-12-06",
-        "detail": "impact (receipt 10): unsupported, The impact field contains no numeric claim for this quote to establish.."
       },
       {
         "id": "tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent",
@@ -1251,10 +1342,10 @@
       },
       {
         "id": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent",
-        "headline": "Because of AI leak detection, Swedish utility VA SYD brought non-revenue water down from 10% to 8%, Siemens reports.",
+        "headline": "Because of AI leak detection, Swedish utility VA SYD brought non-revenue water down from 10% to 8%, Siemens reports (its own summary says \"under 8%\").",
         "reason": "ungrounded",
         "since": "2026-12-06",
-        "detail": "headline (receipt 1): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact (receipt 2): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact_number (receipt 3): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; effect.relative (receipt 4): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.."
+        "detail": "impact (receipt 2): contradicted, The body gives 8%, but the opening summary gives a conflicting endpoint of under 8%.; impact_number (receipt 3): contradicted, The body gives 8%, but the opening summary gives a conflicting endpoint of under 8%.; impact (receipt 6): contradicted, The quote gives under 8%, whereas the field gives 8%.; impact_number (receipt 7): contradicted, The quote gives under 8%, whereas the field gives 8%.."
       },
       {
         "id": "vastra-gotaland-brainomix-thrombectomy-times",
@@ -1318,48 +1409,65 @@
         "reason": "grade-split",
         "since": "2026-11-15",
         "detail": "evidence: drafter B, verifier could not grade."
-      },
-      {
-        "id": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide",
-        "headline": "Adding AI polyp detection (CADe) to Texture and Color Enhancement Imaging did not raise adenomas found per colonoscopy in two South Australian hospitals: 1.71 in both groups, 100 patients with CADe against 163 historical controls.",
-        "reason": "ungrounded",
-        "since": "2026-11-29",
-        "detail": "effect.relative (receipt 5): contradicted, Table 3 gives the adjusted treatment IRR as 0.79, contradicting the entry's adjusted IRR of 1.0 despite the quoted results prose.; effect.absolute (receipt 6): contradicted, The abstract gives control ADR as 55.8%, conflicting with the entry's 54.6%, which the results body and Table 2 support.."
       }
     ]
   },
   "verifications": [
     {
-      "id": "ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection",
-      "date": "2026-12-12",
+      "id": "ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel",
+      "date": "2026-12-14",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection/2026-12-12.json"
+      "detail": "evidence: drafter A, verifier could not grade; attribution: drafter isolated, verifier bundled.",
+      "record": "ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel/2026-12-14-2.json"
+    },
+    {
+      "id": "alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The source supports all receipted numbers and dates, including faster eligible chats alongside lower customer ratings. The randomized study does not report a preregistered primary endpoint, so evidence grade A is not established; its measured results predate the window.",
+      "record": "alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv/2026-12-14.json"
+    },
+    {
+      "id": "all-county-bus-geotab-roscoe-ai-cameras-zero-pedestrian-knockdowns-212-special-needs-vans",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The vendor report supports six pedestrian knockdowns in two years before deployment and zero afterward across a 212-van fleet. It provides no achieved dates, exposure-adjusted comparison or independent verification.",
+      "record": "all-county-bus-geotab-roscoe-ai-cameras-zero-pedestrian-knockdowns-212-special-needs-vans/2026-12-14.json"
+    },
+    {
+      "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
+      "date": "2026-12-14",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "impact (receipt 7): unsupported, The quote reports characters per minute, without establishing the field's 22 words per minute.; impact_number (receipt 8): unsupported, The quote reports characters per minute, without establishing the field's 22 words per minute..",
+      "record": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience/2026-12-14.json"
     },
     {
       "id": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku",
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "headline (receipt 1): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact (receipt 2): contradicted, The abstract reports 3.5, but the Results gives the LLM teamwork median as 3.8.; impact_number (receipt 3): contradicted, The abstract reports 3.5, b",
-      "record": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-12.json"
+      "detail": "headline (receipt 1): contradicted, The abstract and individual team scores support median 3.5, but Results inconsistently reports the LLM median as 3.8.; impact (receipt 2): contradicted, The abstract and individual team scores support median 3.5, but Results inconsistently reports the LLM median a",
+      "record": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku/2026-12-14.json"
+    },
+    {
+      "id": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The randomized trial supports no statistically significant superiority on procrastination and unwanted effects in 43.1% of 51 post-assessment respondents across both arms, rather than an AI-specific rate. It reports a preregistered primary endpoint, although registration followed the stated study st",
+      "record": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null/2026-12-14.json"
     },
     {
       "id": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
-      "date": "2026-12-13",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "No receipt for impact.",
-      "record": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists/2026-12-13.json"
-    },
-    {
-      "id": "copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand",
-      "date": "2026-12-12",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "copilot-chatbot-illness-script-feedback-medical-students-rct-songkla-thailand/2026-12-12.json"
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports a 7.4-percentage-point increase in mean adenoma detection rate across 2,327 colonoscopies in a historical before-and-after comparison. It does not establish that AI alone caused the increase or that colorectal cancer incidence decreased.",
+      "record": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists/2026-12-14.json"
     },
     {
       "id": "endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife",
@@ -1378,28 +1486,108 @@
       "record": "endomind-cade-private-practice-colonoscopy-adr-rct-null-germany/2026-12-13.json"
     },
     {
+      "id": "hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026",
+      "date": "2026-12-14",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "attribution: drafter bundled, verifier could not grade.",
+      "record": "hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026/2026-12-14.json"
+    },
+    {
+      "id": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
+      "date": "2026-12-14",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier ongoing.",
+      "record": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line/2026-12-14.json"
+    },
+    {
       "id": "madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "headline (receipt 1): contradicted, The author summary gives the control percentage as 62.8%, conflicting with the field's 62.5% and the abstract and results.; impact_number (receipt 3): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.",
-      "record": "madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-13.json"
+      "detail": "impact_number (receipt 3): contradicted, The author summary gives a conflicting control value of 62.8%, whereas this field gives only 62.5%.; impact_number (receipt 11): contradicted, This quote gives 62.8% for control rather than the field's 62.5%..",
+      "record": "madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-14.json"
     },
     {
       "id": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "No receipt for impact.",
-      "record": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-13.json"
+      "detail": "dates.achieved_end (receipt 9): unsupported, The source reports the second quarter of 2024, without explicitly specifying an achieved end month..",
+      "record": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-14.json"
+    },
+    {
+      "id": "mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The vendor case study reports safety events per 1,000 miles falling from roughly 7.5 to about 1.8 between November 2024 and July 2025 in an operating passenger fleet. It does not establish reduced crashes or injuries or isolate AI from coaching and other support.",
+      "record": "mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8/2026-12-14.json"
+    },
+    {
+      "id": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The complete operator report supports a reported 19.1% reduction in chiller energy during the pilot's first months, with the baseline method unspecified. It provides no calendar dates, independent verification, or measured full-year saving.",
+      "record": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent/2026-12-14.json"
+    },
+    {
+      "id": "pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day",
+      "date": "2026-12-14",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day/2026-12-14.json"
     },
     {
       "id": "sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore/2026-12-14.json"
+    },
+    {
+      "id": "superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The article supports a reported 60% incident-rate reduction over one year following a bundled ergonomics intervention involving AI analytics. It does not establish the outcome's calendar dates or isolate AI's contribution.",
+      "record": "superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent/2026-12-14.json"
+    },
+    {
+      "id": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The registry reports 300 randomized participants and a 12-month HbA1c difference of −0.61 percentage points (p=0.0085), with explicit machine-learning and expert-system components. The result supports the intervention package rather than AI alone; the entry's caveat understates the explicit AI descr",
+      "record": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc/2026-12-14.json"
+    },
+    {
+      "id": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent",
+      "date": "2026-12-14",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "No receipt for impact.",
-      "record": "sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore/2026-12-13.json"
+      "detail": "impact (receipt 2): contradicted, The body gives 8%, but the opening summary gives a conflicting endpoint of under 8%.; impact_number (receipt 3): contradicted, The body gives 8%, but the opening summary gives a conflicting endpoint of under 8%.; impact (receipt 6): contradicted, The quote gives und",
+      "record": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-14.json"
+    },
+    {
+      "id": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The source supports equal mean adenoma counts of 1.71 in 100 CADe patients and 163 historical controls, with no significant overall detection improvement. The entry accurately reports the source's discrepant ADR and regression figures, but the source cannot establish when the intervention outcomes o",
+      "record": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-12-14.json"
+    },
+    {
+      "id": "yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct",
+      "date": "2026-12-14",
+      "result": "published",
+      "reason": null,
+      "detail": "The prospectively registered randomized trial supports approximately 1.0 mmol/L lower discharge fasting glucose with added AI education among hospitalized patients in June–July 2026. It does not establish lasting benefits after discharge or a robust reduction in inpatient incidents.",
+      "record": "yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct/2026-12-14.json"
     }
   ],
   "announced": [
@@ -1410,10 +1598,13 @@
     }
   ],
   "leads_added": [
-    "AI-assisted preoperative anesthesia evaluation vs bedside, randomized non-inferiority trial (600 adults, Huashan Hospital, enrolled 2023-02-07 to 2023-03-17), BMC Anesthesiology. [DOI](https://doi.org/10.1186/s12871-026-04280-2). Read in full. Not drafted: the system is a deterministic rule-based questionnaire (no learning, speech-to-text only), so \"the AI did something\" is doubtful; retrospectively registered (ChiCTR2400086869); the outcome is concordance and time, not patient benefit. Missing: a reason to treat it as AI.",
-    "Gen-AI vs group intervention vs waitlist for young adults' emotional distress, RCT of 68, Psychiatry Research. [DOI](https://doi.org/10.1016/j.psychres.2026.117669). Only the abstract could be read (reasonable at best). Group intervention beat Gen-AI on depression, anxiety and loneliness; Gen-AI beat it on social anxiety and insomnia. Missing: full text, absolute numbers, achieved dates; a possible not-because or mixed entry if the full text is found.",
-    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-13, the start of the 12-month window. Re-grade or re-verify.",
-    "Nature Medicine author correction to the GPT-4 physician-performance RCT (https://www.nature.com/articles/s41591-026-04848-y): check whether any entry citing it has numbers that changed."
+    "Google–WMO four-country flood forecasting pilot (Czechia, Nigeria, Uruguay, Viet Nam). [Google Research](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/). Forecast skill only (median KGE 0.57 to 0.73), Google's own evaluation. Missing: any alert that reached people and a measured outcome; relevant to the flood-hub-flash-floods not-yet entry.",
+    "Bihar early-warning evaluation said to show 30% lower post-flood medical costs where Google forecasts were used. [PreventionWeb](https://www.preventionweb.net/quick/96851). Evaluator and methods unnamed. Missing: the primary evaluation report.",
+    "Gen-AI vs group intervention for young adults' emotional distress (Psychiatry Research), re-read 2026-12-14: still abstract only, no numbers. [DOI](https://doi.org/10.1016/j.psychres.2026.117669). Missing: full text.",
+    "PCAVISION AI-assisted multiparametric ultrasound vs MRI (Lancet Digital Health): still HTTP 403. [Article](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext). Missing: readable text, whether the AI changed what patients received.",
+    "AI-assisted physiotherapy for nonspecific low back pain, RCT of 60 (JMIR). [DOI](https://doi.org/10.2196/104784). Abstract now readable; drafted today as a not-because entry (reasonable at best, no dates in the abstract). Missing: full text, achieved dates (registry NCT06420596 shows 2024-07-12 to 2025-06-19).",
+    "Hospitals using AI to treat more patients without adding beds (news roundup). [GeneOnline](https://www.geneonline.com/hospitals-are-turning-to-ai-to-treat-more-patients-without-adding-more-beds/). Mentions \"20% of a nursing shift\" saved and doubled sterile processing capacity. Missing: the organisations' own announcements, comparison, dates.",
+    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-14. Re-grade or re-verify."
   ],
   "x": {
     "username": "",
@@ -1423,36 +1614,40 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-12",
-    "pageviews": 15,
-    "visits": 9,
+    "day": "2026-12-13",
+    "pageviews": 37,
+    "visits": 22,
     "top_paths": [
       {
         "path": "/",
-        "views": 6
+        "views": 12
       },
       {
-        "path": "/not-because-of-ai",
-        "views": 3
+        "path": "/changelog",
+        "views": 4
+      },
+      {
+        "path": "/method",
+        "views": 4
       },
       {
         "path": "/entry/waymo-injury-crashes",
         "views": 2
       },
       {
-        "path": "/entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time",
+        "path": "/entry/infermedica-ai-triage-vs-manchester-esi-ed-istanbul-18000-patients",
+        "views": 2
+      },
+      {
+        "path": "/not-because-of-ai",
         "views": 1
       },
       {
-        "path": "/entry/nhs-stroke-ai-imaging",
+        "path": "/entry/veolia-france-ai-aeration-control-wastewater-plants-electricity-quasi-experiment",
         "views": 1
       },
       {
-        "path": "/not-yet",
-        "views": 1
-      },
-      {
-        "path": "/entry/tpch-paediatric-outpatients-ai-scribe-gp-letter-turnaround-44-days-to-one",
+        "path": "/entry/masai-ai-mammography",
         "views": 1
       }
     ]
