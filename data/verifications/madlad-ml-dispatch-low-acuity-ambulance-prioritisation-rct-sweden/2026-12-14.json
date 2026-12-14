@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden",
+  "date": "2026-12-14",
+  "as_of": "2026-12-14",
+  "entry_sha256": "0c844e8d2603ac9e5141aa8334d7a879027e40901a9a42b1fc2d8dde38e5e44f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1371/journal.pmed.1004770",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-14T04:46:18.364Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13037975/fullTextXML",
+      "sha256": "f53d4ed2903595ea86d265a7278d6b924aba592ef9124d96f224d39442c37aad",
+      "chars": 74191,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 1,245 RCS were included in the study.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In the intervention arm, 68.3% of RCS were assessed correctly per the primary outcome versus 62.5% in the control group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "corresponding to an odds ratio of 1.28 (95% CI [1.00, 1.63], p  = 0.047)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 1,245 RCS were included in the study.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "serving a combined population of 499,000 in 2021",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Participants were recruited between 2021-02-01 and 2024-12-01",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Participants were recruited between 2021-02-01 and 2024-12-01",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "increased proportion of cases where the first available ambulance was dispatched to the most critically ill patient from 62.8% to 68.3%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "increased proportion of cases where the first available ambulance was dispatched to the most critically ill patient from 62.8% to 68.3%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "increased proportion of cases where the first available ambulance was dispatched to the most critically ill patient from 62.8% to 68.3%",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In the control arm, the patient with the highest NEWS value was prioritized in 62.5% of cases",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-14",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "contradicted",
+          "note": "The author summary gives a conflicting control value of 62.8%, whereas this field gives only 62.5%."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "contradicted",
+          "note": "This quote gives 62.8% for control rather than the field's 62.5%."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized situations differed by whether dispatchers could see the ML risk assessment, with scores calculated but hidden in the control arm.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Participants were recruited from 2021-02-01 through 2024-12-01; the second site's later start does not contradict the overall span."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "No qualifying commercial conflict is shown; the entry discloses academic authors' tool development, public funding and the declaration of no competing interests."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The randomized trial supports improved ambulance prioritization for actual patients during 2021–2024, with borderline statistical significance and a prespecified primary endpoint. It does not establish improved patient health outcomes, and its author summary conflicts with the main results on the control percentage."
+    },
+    "error": null,
+    "tokens": {
+      "input": 27361,
+      "output": 1307,
+      "total": 28668,
+      "cached": 0,
+      "reasoning": 590
+    },
+    "duration_ms": 29177
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "impact_number (receipt 3): contradicted, The author summary gives a conflicting control value of 62.8%, whereas this field gives only 62.5%.; impact_number (receipt 11): contradicted, This quote gives 62.8% for control rather than the field's 62.5%.."
+  }
+}

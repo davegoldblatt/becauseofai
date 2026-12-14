@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its",
+  "date": "2026-12-14",
+  "as_of": "2026-12-14",
+  "entry_sha256": "1665fa6b6a4db57bf7a23df654153f51ed55aa1af853a6cc53923a10b94eafbf",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s44263-026-00256-z",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-14T04:47:05.407Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13049876/fullTextXML",
+      "sha256": "7c0d65df9a34494d85bf3f9c654b4d6ef4d96a3596420efe30023e632de45d6f",
+      "chars": 60969,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified, a TB screening yield of 3.34%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Comparing case notifications during the intervention with an equivalent period prior to the intervention showed an increase of about 52% in intervention prisons",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "showed an increase of about 52% in intervention prisons but a decrease in control prisons by the same magnitude",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified, a TB screening yield of 3.34%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "a number needed to screen of 30",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Of 7912 individuals screened",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "From July 11, 2023, through the second quarter of 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "From July 11, 2023, through the second quarter of 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-14",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "unsupported",
+          "note": "The source reports the second quarter of 2024, without explicitly specifying an achieved end month."
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison evaluates an integrated package of AI chest X-ray screening, symptom screening, infrastructure, training, treatment and prevention against prior periods and symptom-screening control prisons.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract gives July 11, 2023 through Q2 2024; methods confirm the start day and results confirm the final quarter, but no explicit end month is given."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Four authors were employed by Qure.ai, which developed the deployed software, as disclosed in the entry."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The paper supports 264 new TB diagnoses among 7,912 people screened and approximately 52% higher notifications during the integrated intervention. It does not isolate AI's contribution, and the control prisons were unmatched with noncomparable prior trends."
+    },
+    "error": null,
+    "tokens": {
+      "input": 25731,
+      "output": 721,
+      "total": 26452,
+      "cached": 0,
+      "reasoning": 159
+    },
+    "duration_ms": 16603
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "dates.achieved_end (receipt 9): unsupported, The source reports the second quarter of 2024, without explicitly specifying an achieved end month.."
+  }
+}

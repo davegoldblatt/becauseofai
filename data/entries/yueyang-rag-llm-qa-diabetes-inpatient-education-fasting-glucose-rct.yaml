@@ -1,0 +1,133 @@
+id: yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct
+section: because
+rank: 255
+headline: >-
+  Because of AI, inpatients with type 2 diabetes in Yueyang who could ask an LLM question-answering system
+  about their condition left hospital with fasting glucose 1.0 mmol/L lower than patients given nurse
+  education alone, in a randomized trial of 123 patients.
+impact: "1.0 mmol/L lower fasting glucose"
+impact_number: "−1.0 mmol/L"
+impact_label: "fasting blood glucose at discharge, vs nurse education alone"
+summary: >-
+  Hospitalized adults with type 2 diabetes were randomized to the ward's usual nurse-delivered education or
+  the same education plus a WeChat question-answering agent (an LLM grounded on the ward's own handbook);
+  fasting and 2-hour glucose at discharge were the primary outcomes, assessed blind, June to July 2026.
+caveat: >-
+  One hospital, about a week of inpatient follow-up, unblinded patients and nurses with the two arms on
+  separate sides of the ward, and physicians adjusting insulin throughout; no follow-up after discharge.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: in
+comparison: "Conventional nurse-delivered diabetes education plus a RAG/LLM question-answering agent vs conventional nurse-delivered education alone, 1:1 randomized"
+effect:
+  relative: "Fasting glucose at discharge 5.50 vs 6.52 mmol/L (adjusted difference −1.018 mmol/L); 2-hour glucose adjusted difference −1.176 mmol/L"
+  absolute: "Improper diet during the stay in 6 of 60 vs 15 of 60 patients (exploratory, p = 0.053); diabetes knowledge 19.55 vs 15.27 of 23"
+reach: "123 inpatients randomized (62 to the AI system, 61 control), 120 analysed, Yueyang Central Hospital, Hunan, China"
+dates:
+  achieved_start: 2026-06
+  achieved_end: 2026-07
+  published: 2026-12-08
+  added: 2026-12-14
+  updated: 2026-12-14
+sources:
+  - title: "Nursing Open: Application of a Retrieval-Augmented Generation and Large Language Model–Based Intelligent Question-Answering System in Health Education for Patients With Type 2 Diabetes: A Randomized Controlled Trial (Peng & Cao)"
+    url: https://doi.org/10.1002/nop2.71006
+    doi: 10.1002/nop2.71006
+    type: primary
+  - title: "WHO ICTRP: ChiCTR2600126757 (registered 2026-06-15, prospective, first enrolment 2026-06-17)"
+    url: https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2600126757
+    type: primary
+conflicts: "The authors declare no conflicts of interest and report no specific funding. The hospital's own team built and ran the system on the Coze platform with a ByteDance Doubao model."
+what_would_change: "A multicentre trial that follows glucose or HbA1c after discharge, or a replication with an attention-matched control."
+notes: >-
+  Full text read via Europe PMC (PMC13848712); the WHO ICTRP record confirms prospective registration two days
+  before first enrolment. Evidence A on the rubric (randomized, prospectively registered, assessor-blinded,
+  glucose at discharge as primary outcome), but a small single-centre trial: the paper says incidents and system
+  use were reclassified against the registration, and the ICTRP page the reader returned does not show the
+  registered outcomes. Attribution isolated: both arms had the same nurses, handbook and 30 minutes of daily
+  education; the AI system is the only added component, though the arms were also housed on different sides of
+  the ward and there was no attention-matched control. A 1 mmol/L fasting-glucose difference after a stay of
+  about a week, with insulin adjusted by physicians in both arms, is large for an education tool.
+  verify: dates.published is the issue date in the Europe PMC record (8 December 2026).
+related: [t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc]
+history:
+  - date: 2026-12-14
+    note: Added.
+rationale: Both arms received the same nurse-delivered education and handbook, and the AI question-answering system was the only added component, so the comparison isolates the AI (isolated).
+receipts:
+  - field: headline
+    quote: fasting blood glucose at discharge was lower in the intervention group (AMD, −1.018 mmol/L; 95% CI, −1.448 to −0.588
+    locator: Results 4.3, Primary Outcomes
+    source: 0
+  - field: headline
+    quote: One hundred and twenty‐three patients were randomized (61 control and 62 intervention).
+    locator: Results 4.1, Participants
+    source: 0
+  - field: impact
+    quote: fasting blood glucose at discharge was lower in the intervention group (AMD, −1.018 mmol/L
+    locator: Results 4.3, Primary Outcomes
+    source: 0
+  - field: impact_number
+    quote: fasting blood glucose at discharge was lower in the intervention group (AMD, −1.018 mmol/L
+    locator: Results 4.3, Primary Outcomes
+    source: 0
+  - field: effect.relative
+    quote: 6.52 ± 1.38 mmol/L in the control group and from 7.30 ± 1.78 to 5.50 ± 0.95 mmol/L in the intervention group
+    locator: Results 4.3, Primary Outcomes
+    source: 0
+  - field: effect.relative
+    quote: The adjusted between‐group difference at discharge was −1.176 mmol/L
+    locator: Results 4.3, Primary Outcomes (2-hour postprandial glucose)
+    source: 0
+  - field: effect.absolute
+    quote: improper diet, which occurred in 15 of 60 participants (25.0%) in the control group and 6 of 60 (10.0%) in the intervention group
+    locator: Results 4.4, Secondary Outcomes
+    source: 0
+  - field: effect.absolute
+    quote: risk ratio, 0.400; 95% CI, 0.166–0.961; p  = 0.053
+    locator: Results 4.4, Secondary Outcomes
+    source: 0
+  - field: effect.absolute
+    quote: Diabetes knowledge scores increased from 11.98 ± 3.64 to 15.27 ± 3.72 in the control group and from 12.07 ± 3.91 to 19.55 ± 2.71
+    locator: Results 4.4, Secondary Outcomes
+    source: 0
+  - field: effect.absolute
+    quote: It includes 23 single‐choice questions
+    locator: Methods 3.6.4, Diabetes Knowledge Assessment Scale
+    source: 0
+  - field: reach
+    quote: One hundred and twenty‐three patients were randomized (61 control and 62 intervention).
+    locator: Results 4.1, Participants
+    source: 0
+  - field: reach
+    quote: Sixty participants were ultimately included in each group.
+    locator: Results 4.1, Participants
+    source: 0
+  - field: dates.achieved_start
+    quote: admitted to the endocrinology department of Yueyang Central Hospital, a tertiary Grade A hospital in Hunan Province, China, between June and July 2026
+    locator: Methods 3.2, Participants
+    source: 0
+  - field: dates.achieved_end
+    quote: admitted to the endocrinology department of Yueyang Central Hospital, a tertiary Grade A hospital in Hunan Province, China, between June and July 2026
+    locator: Methods 3.2, Participants
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: 28e8a362d57734922ce29038b3792ff5f809240e969bb739952b442a4850b11c
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: pass
+  record: yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct/2026-12-14.json
+  confidence: strict

@@ -5,7 +5,7 @@ headline: >-
   A machine-learning risk tool at two Swedish ambulance dispatch centres raised
   the share of resource-constrained situations in which the first free
   ambulance went to the sicker patient from 62.5% to 68.3% across 1,245
-  situations.
+  situations (the paper's author summary gives the control figure as 62.8%).
 impact: "Ambulance sent to the sicker patient more often"
 impact_number: "68.3% vs 62.5%"
 impact_label: "of ambulance-shortage situations sent to the higher-risk patient first, with vs without the ML tool"
@@ -27,14 +27,14 @@ grades:
 comparison: "Dispatch with an ML risk-assessment marker shown to the dispatcher vs usual dispatch (risk scores calculated but hidden), randomized 1:1 per situation at two Swedish dispatch centres"
 effect:
   relative: "Odds ratio 1.28 (95% CI 1.00 to 1.63, p = 0.047) for the first ambulance going to the patient with the highest early-warning score"
-  absolute: "68.3% of situations assessed correctly with the ML tool vs 62.5% in the control group"
+  absolute: "68.3% of situations assessed correctly with the ML tool vs 62.5% in the control group (62.8% in the paper's author summary; abstract, results and discussion give 62.5%)"
 reach: "1,245 resource-constrained situations at two emergency dispatch centres in Uppsala and Västmanland, Sweden (combined population 499,000)"
 dates:
   achieved_start: 2021-02-01
   achieved_end: 2024-12-01
   published: 2026-03-31
   added: 2026-12-13
-  updated: 2026-12-13
+  updated: 2026-12-14
 sources:
   - title: "PLOS Medicine: Machine learning assisted differentiation of low acuity patients at dispatch: The MADLAD randomized controlled trial (Spangler et al.)"
     url: https://doi.org/10.1371/journal.pmed.1004770
@@ -57,6 +57,8 @@ related: []
 history:
   - date: 2026-12-13
     note: "Added by the backfill run."
+  - date: 2026-12-14
+    note: "Corrected: the headline and absolute effect now say the paper's author summary gives the control figure as 62.8% against 62.5% in its abstract, results and discussion, with a receipt for each; 62.5% is kept."
 rationale: Dispatchers in both arms made the same decision, and the arms differed only in whether the ML risk marker was displayed, so the comparison isolates the AI tool (isolated).
 receipts:
   - field: headline
@@ -95,24 +97,40 @@ receipts:
     quote: Participants were recruited between 2021-02-01 and 2024-12-01
     locator: Methods, Participants
     source: 0
+  - field: headline
+    quote: increased proportion of cases where the first available ambulance was dispatched to the most critically ill patient from 62.8% to 68.3%
+    locator: Author summary
+    source: 0
+  - field: impact_number
+    quote: increased proportion of cases where the first available ambulance was dispatched to the most critically ill patient from 62.8% to 68.3%
+    locator: Author summary
+    source: 0
+  - field: effect.absolute
+    quote: increased proportion of cases where the first available ambulance was dispatched to the most critically ill patient from 62.8% to 68.3%
+    locator: Author summary
+    source: 0
+  - field: effect.absolute
+    quote: In the control arm, the patient with the highest NEWS value was prioritized in 62.5% of cases
+    locator: Discussion
+    source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-13
-  content: bfb01a6f03ff0394e287b9438bc24ccdd230e4e6629142cb0b3645c90162aaf8
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: 0c844e8d2603ac9e5141aa8334d7a879027e40901a9a42b1fc2d8dde38e5e44f
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-13
+    model: claude-opus-5-5
+    date: 2026-12-14
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-13
+    date: 2026-12-14
     verdict: fail
-  record: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-13.json
+  record: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-14.json
 held:
   reason: ungrounded
   since: 2026-12-13
-  detail: "headline (receipt 1): contradicted, The author summary gives the control percentage as 62.8%, conflicting with the field's 62.5% and the abstract and results.; impact_number (receipt 3): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.; effect.absolute (receipt 4): contradicted, The author summary gives 62.8% for the control group, although the abstract and results support 62.5%.."
-  record: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-13.json
+  detail: "impact_number (receipt 3): contradicted, The author summary gives a conflicting control value of 62.8%, whereas this field gives only 62.5%.; impact_number (receipt 11): contradicted, This quote gives 62.8% for control rather than the field's 62.5%.."
+  record: madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden/2026-12-14.json

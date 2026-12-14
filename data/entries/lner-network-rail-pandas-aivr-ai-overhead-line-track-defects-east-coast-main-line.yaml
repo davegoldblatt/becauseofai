@@ -32,7 +32,7 @@ dates:
   achieved_end: null
   published: 2026-04-09
   added: 2026-12-07
-  updated: 2026-12-07
+  updated: 2026-12-14
 sources:
   - title: "LNER newsroom: Keeping customers moving: The technology helping LNER and Network Rail run an on-time railway (9 April 2026)"
     url: https://www.lner.co.uk/news/keeping-customers-moving-the-technology-helping-lner-and-network-rail-run-an/
@@ -50,6 +50,8 @@ notes: >-
 history:
   - date: 2026-12-07
     note: "Added by the backfill run."
+  - date: 2026-12-14
+    note: "Verified: added the missing receipt for reach (the InterCity 225 fleet name); no value changed."
 rationale: Bundled because the defects were found by AI-assisted monitoring and then fixed by engineers, with no comparison route or period.
 receipts:
   - field: headline
@@ -68,13 +70,28 @@ receipts:
     quote: In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.
     locator: Body, paragraph beginning "Both systems are already delivering results"
     source: 0
+  - field: reach
+    quote: install equipment across the LNER Azuma and InterCity 225 fleets which monitors the condition of the East Coast Main Line
+    locator: Body, opening paragraph (225 is the fleet name, not a count)
+    source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-07
-  content: 67ec738a599976a1ab54d47e908e5608e39b9638c5878982df37a3c9dc7cc4f4
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: 67d8744af24b6fc836343fd84872bca8a226ecb0767d0bdb61555af70690468b
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: fail
+  record: lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line/2026-12-14.json
 held:
-  reason: ungrounded
-  since: 2026-12-07
-  detail: No receipt for reach.
-  record: lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line/2026-12-07.json
+  reason: grade-split
+  since: 2026-12-14
+  detail: "window: drafter no grade, verifier ongoing."
+  record: lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line/2026-12-14.json

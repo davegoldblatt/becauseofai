@@ -22,15 +22,15 @@ grades:
   window: null
 comparison: "Colonoscopy with TXI and ENDO-AID CADe vs historical controls from the TXI arm of the authors' earlier randomized trial, same centres and proceduralists"
 effect:
-  relative: "Adjusted incidence rate ratio for adenomas per colonoscopy 1.0, no increase"
-  absolute: "Adenoma detection rate 62% with TXI and CADe vs 54.6% with TXI alone, not significant; adenomas per colonoscopy 1.71 in both groups"
+  relative: "Incidence rate ratio for adenomas per colonoscopy 1.0 in the text (p = 0.99); the adjusted model in Table 3 gives 0.79 (95% CI 0.57 to 1.11, p = 0.181). No increase either way"
+  absolute: "Adenoma detection rate 62% (62 of 100) with TXI and CADe vs 54.6% (89 of 163) with TXI alone, not significant (the abstract says 55.8%); adenomas per colonoscopy 1.71 in both groups"
 reach: "263 patients undergoing colonoscopy (100 with CADe, 163 historical controls)"
 dates:
   achieved_start: null
   achieved_end: null
   published: 2026-06-26
   added: 2026-11-29
-  updated: 2026-11-29
+  updated: 2026-12-14
 sources:
   - title: "Young et al., Journal of Gastroenterology and Hepatology 2026: The Addition of CADe to TXI Does Not Improve Adenoma Detection Rate During Colonoscopy, a prospective study (full text via Europe PMC)"
     url: https://doi.org/10.1111/jgh.70522
@@ -41,6 +41,7 @@ notes: >-
   Filed under not-because: no difference in adenomas per colonoscopy.
   verify: the source gives no calendar period for recruitment, so achieved dates and the window grade are left empty.
   verify: the abstract gives the control adenoma detection rate as 55.8% but the results text and Table 2 give 54.6%; the entry uses 54.6%.
+  verify: the results text reports IRR = 1.0 for the multivariable model, but Table 3 gives the adjusted treatment IRR as 0.79 (0.57 to 1.11, p = 0.181); the text's 1.0 matches the unadjusted means (1.71 vs 1.71). Both say no increase.
   verify: in endoscopists with detection under 55% the AI aid raised detection (63% vs 44%, p = 0.046), a subgroup finding not claimed here.
 related: [eagle-cadde-colonoscopy-rct, cadly2-cad-eye-lynch-syndrome-surveillance-adenoma-detection-rct-null]
 history:
@@ -48,6 +49,8 @@ history:
     note: "Added by the backfill run."
   - date: 2026-11-29
     note: "Corrected: replaced the headline and reach receipts with the abstract's sentence giving 100 and 163 patients; the Results sentence joins the number to a dash and could not be matched. No value changed."
+  - date: 2026-12-14
+    note: "Corrected: the relative effect now gives Table 3's adjusted IRR (0.79, 95% CI 0.57 to 1.11, p = 0.181) beside the text's IRR of 1.0, which it no longer calls adjusted; the absolute effect gives the Table 2 counts behind 54.6% and notes the abstract's 55.8%. Still no increase; section unchanged."
 rationale: Patients at the same centres and with the same endoscopists were compared with and without the CADe aid on top of identical imaging, though the controls are historical rather than concurrent.
 receipts:
   - field: headline
@@ -86,24 +89,38 @@ receipts:
     quote: 263 patients were included in the analysis, 100 in the TXI and CADe group and 163 in the TXI‐only group
     locator: Abstract, Results
     source: 0
+  - field: effect.relative
+    quote: TXI AI	0.79 (0.57, 1.11)	0.181
+    locator: Table 3, Treatment row
+    source: 0
+  - field: effect.absolute
+    quote: Adenoma detection rate	62.0% ( n  = 62)	54.6% ( n  = 89)
+    locator: Table 2
+    source: 0
+  - field: effect.absolute
+    quote: TXI and CADe ( n  = 100)	TXI ( n  = 163)
+    locator: Table 2, column heads
+    source: 0
+  - field: effect.absolute
+    quote: 62% with TXI and CADe vs. 55.8% with TXI alone
+    locator: Abstract, Results
+    source: 0
 drafted:
   vendor: anthropic
   model: claude-opus-5-5
-  date: 2026-11-29
-  content: 41cd58ab92a336108044f923712c4e5c4cea120a90b773edfb959e1359532fa6
+  date: 2026-12-14
+  content: 5a66249a2925bae9760f94b06a5f76b908d7137b4452d25965e46acf60b896cb
 verification:
   drafter:
     vendor: anthropic
     model: claude-opus-5-5
-    date: 2026-11-29
+    date: 2026-12-14
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-11-29
-    verdict: fail
-  record: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29-2.json
-held:
-  reason: ungrounded
-  since: 2026-11-29
-  detail: "effect.relative (receipt 5): contradicted, Table 3 gives the adjusted treatment IRR as 0.79, contradicting the entry's adjusted IRR of 1.0 despite the quoted results prose.; effect.absolute (receipt 6): contradicted, The abstract gives control ADR as 55.8%, conflicting with the entry's 54.6%, which the results body and Table 2 support.."
-  record: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-11-29-2.json
+    date: 2026-12-14
+    verdict: pass
+  record: young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide/2026-12-14.json
+  confidence: speculative
+  relaxed:
+    - Not dated yet (The dated test fails because intervention procedure dates cannot be established from the text.).

@@ -3,7 +3,7 @@ section: because
 rank: 219
 headline: >-
   Because of AI leak detection, Swedish utility VA SYD brought non-revenue water
-  down from 10% to 8%, Siemens reports.
+  down from 10% to 8%, Siemens reports (its own summary says "under 8%").
 impact: "Non-revenue water 10% to 8%"
 impact_number: "10% → 8%"
 impact_label: "non-revenue water at a Swedish utility after AI leak detection"
@@ -24,7 +24,7 @@ grades:
   window: null
 comparison: "Non-revenue water before the AI leak detection against after, per the utility (previous solution could not detect small leaks)"
 effect:
-  relative: "Non-revenue water down from 10% to 8%"
+  relative: "Non-revenue water down from 10% to 8% in the body of the case study; the summary says from 10% to under 8%"
   absolute: null
 reach: "Drinking-water customers of VA SYD around Malmö and Lund, Sweden"
 dates:
@@ -32,7 +32,7 @@ dates:
   achieved_end: null
   published: 2021-05
   added: 2026-12-06
-  updated: 2026-12-06
+  updated: 2026-12-14
 sources:
   - title: "Siemens: A case for AI: Water pipeline leaks (VA SYD case study)"
     url: https://www.siemens.com/en-gb/company/insights/va-syd-water-artificial-intelligence/
@@ -50,6 +50,8 @@ notes: >-
 history:
   - date: 2026-12-06
     note: "Added by the backfill run."
+  - date: 2026-12-14
+    note: "Corrected: the headline and effect now state both figures the page gives (8% in the body, under 8% in its summary), with a receipt for each; the 8% is kept as the more cautious figure."
 rationale: Bundled because the before-and-after non-revenue-water figures are the utility's own, with no control and other leakage work not ruled out.
 receipts:
   - field: headline
@@ -68,24 +70,40 @@ receipts:
     quote: Thus, non-revenue water in the drinking water network of VA SYD could be brought down from 10% to 8%.
     locator: Body, section "Simulation approach for improved data"
     source: 0
+  - field: headline
+    quote: VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%
+    locator: Page summary, opening paragraph
+    source: 0
+  - field: impact
+    quote: VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%
+    locator: Page summary, opening paragraph
+    source: 0
+  - field: impact_number
+    quote: VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%
+    locator: Page summary, opening paragraph
+    source: 0
+  - field: effect.relative
+    quote: VA SYD, a Swedish water utility, reduced non-revenue water from 10% to under 8%
+    locator: Page summary, opening paragraph
+    source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-06
-  content: 7983e7d4c7efcf3030ba816dae8d23886ea1412c1167af262db94f9e279093f3
+  model: claude-opus-5-5
+  date: 2026-12-14
+  content: 41abd58e84b5d3487acd3beec854060ab0e9474ee00f4cf68f84e183e011047d
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-06
+    model: claude-opus-5-5
+    date: 2026-12-14
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-06
+    date: 2026-12-14
     verdict: fail
-  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json
+  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-14.json
 held:
   reason: ungrounded
   since: 2026-12-06
-  detail: "headline (receipt 1): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact (receipt 2): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; impact_number (receipt 3): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.; effect.relative (receipt 4): contradicted, The body reports 8%, but the source's opening summary gives a different endpoint, under 8%.."
-  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-06.json
+  detail: "impact (receipt 2): contradicted, The body gives 8%, but the opening summary gives a conflicting endpoint of under 8%.; impact_number (receipt 3): contradicted, The body gives 8%, but the opening summary gives a conflicting endpoint of under 8%.; impact (receipt 6): contradicted, The quote gives under 8%, whereas the field gives 8%.; impact_number (receipt 7): contradicted, The quote gives under 8%, whereas the field gives 8%.."
+  record: va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent/2026-12-14.json

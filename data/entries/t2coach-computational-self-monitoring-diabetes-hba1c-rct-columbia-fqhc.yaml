@@ -6,7 +6,7 @@ headline: >-
   app that analyses their self-monitoring data to set personal goals, had HbA1c
   0.61 percentage points lower than usual-care patients at 12 months in a
   300-person randomized trial.
-impact: "Lower HbA1c with the app (RCT, health-centre patients)"
+impact: "HbA1c 0.61 points lower at 12 months"
 impact_number: "−0.61"
 impact_label: "HbA1c percentage points vs usual care at 12 months, T2.coach app"
 summary: >-
@@ -35,7 +35,7 @@ dates:
   achieved_end: 2025-03-30
   published: 2026-05-13
   added: 2026-12-06
-  updated: 2026-12-06
+  updated: 2026-12-14
 sources:
   - title: "ClinicalTrials.gov NCT04226027: Dynamically Tailored Behavioral Interventions in Diabetes (T2.coach), results posted"
     url: https://clinicaltrials.gov/study/NCT04226027
@@ -59,6 +59,8 @@ history:
     note: "Added by the backfill run."
   - date: 2026-12-06
     note: "Corrected: added the missing receipt for impact (the HbA1c outcome at 12 months). No value changed."
+  - date: 2026-12-14
+    note: "Corrected: impact now states the trial's own figure (HbA1c 0.61 points lower at 12 months) with its receipt; the old impact had no number for its receipt to support."
 rationale: Both arms received the same standard diabetes education and differed by the T2.coach app that analyses self-monitoring data, but the app arm was also asked to use the app for six months, so the package was tested (bundled).
 receipts:
   - field: headline
@@ -98,27 +100,27 @@ receipts:
     locator: Status module, completion date
     source: 0
   - field: impact
+    quote: '"paramValue": "-0.61"'
+    locator: resultsSection, outcomeMeasures, primary outcome analysis
+    source: 0
+  - field: impact
     quote: The main outcome is the mean Hemoglobin A1c at 12 months.
     locator: resultsSection, outcomeMeasures, primary outcome description
     source: 0
 drafted:
   vendor: anthropic
   model: claude-opus-5-5
-  date: 2026-12-06
-  content: 39e6d3341a5c2d466f49aa44ad4feb1668471355c6efeb592eac78d9b7e6a0bf
+  date: 2026-12-14
+  content: c7575225b0c125baa22f1cb9de5bd3bc8ab68c66f689c99928e5f1683ea881b2
 verification:
   drafter:
     vendor: anthropic
     model: claude-opus-5-5
-    date: 2026-12-06
+    date: 2026-12-14
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-06
-    verdict: fail
-  record: t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc/2026-12-06-2.json
-held:
-  reason: ungrounded
-  since: 2026-12-06
-  detail: "impact (receipt 10): unsupported, The impact field contains no numeric claim for this quote to establish.."
-  record: t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc/2026-12-06-2.json
+    date: 2026-12-14
+    verdict: pass
+  record: t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc/2026-12-14.json
+  confidence: strict
