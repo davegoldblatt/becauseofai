@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent",
+  "date": "2026-12-14",
+  "as_of": "2026-12-14",
+  "entry_sha256": "442e1a3af4c9ce183224a12f05763a3ab2b3111d172efd4c940b8afa4acb8c35",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://riskandinsurance.com/wearable-tech-and-ai-motion-tools-cut-msd-risk-at-major-manufacturers-nsc-program-finds/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-14T06:02:03.893Z",
+      "final_url": "https://riskandinsurance.com/wearable-tech-and-ai-motion-tools-cut-msd-risk-at-major-manufacturers-nsc-program-finds/",
+      "sha256": "05c37c42c38cbd3aee5e4e1bd4704d032f2f396bc8d6eedecb7d461bd09254a9",
+      "chars": 6855,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The total recordable incident rate dropped 60% in one year.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The total recordable incident rate dropped 60% in one year.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The total recordable incident rate dropped 60% in one year.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "The total recordable incident rate dropped 60% in one year.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-14",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The reported site-level reduction compares periods across a package of AI assessment, worker participation and ergonomic controls, without isolating the AI contribution.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source identifies a 2024–2025 program and durations but does not date the one-year incident-rate comparison."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The article reports the program's own results from participating companies and technology providers, which the entry discloses; Amazon funding is not established by this text."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the calendar interval for the reported incident-rate reduction cannot be established."
+      },
+      "summary": "The article supports a reported 60% incident-rate reduction over one year following a bundled ergonomics intervention involving AI analytics. It does not establish the outcome's calendar dates or isolate AI's contribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13320,
+      "output": 641,
+      "total": 13961,
+      "cached": 0,
+      "reasoning": 184
+    },
+    "duration_ms": 17987
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The article supports a reported 60% incident-rate reduction over one year following a bundled ergonomics intervention involving AI analytics. It does not establish the outcome's calendar dates or isolate AI's contribution.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a news, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because the calendar interval for the reported incident-rate reduction cannot be established.)."
+    ]
+  }
+}

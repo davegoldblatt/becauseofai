@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv",
+  "date": "2026-12-14",
+  "as_of": "2026-12-14",
+  "entry_sha256": "8bda1adef47aed8ff746678a606fbeaf9ea6c45f6aba1777d3a9baf1f5bc9dc2",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://arxiv.org/pdf/2605.14830",
+      "ok": true,
+      "method": "pdf",
+      "fetched_at": "2026-12-14T06:00:27.948Z",
+      "final_url": "https://arxiv.org/pdf/2605.14830",
+      "sha256": "957ec8f3319114f31ceae9a0d491e622d111aeb36ae0240f8b4a192378a59308",
+      "chars": 132462,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "average chat duration declines by 16.8 percent in AI-eligible chats (p < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "customer ratings decline by 0.412 points relative to those of control",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "average chat duration declines by 16.8 percent in AI-eligible chats (p < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "customer ratings decline by 0.412 points relative to those of control",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "average chat duration declines by 16.8 percent in AI-eligible chats (p < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "average chat duration declines by 16.8 percent in AI-eligible chats (p < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "average chat duration declining by 3.2 percent (p < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "customer ratings decline by 0.412 points relative to those of control",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The experiment involved 647 randomly selected",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Alibaba conducted a randomized field experiment from August 15 to August 31, 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Alibaba conducted a randomized field experiment from August 15 to August 31, 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-14",
+    "output": {
+      "full_text": true,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomly assigned workers supervised the agentic AI for eligible chats or handled those chats themselves, with the same SOPs and compensation rules for eligible chats.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Section 3.4 explicitly dates treatment from August 15 through August 31, 2024; August 1–14 was the pretreatment period."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Alibaba conducted the experiment on Taobao, and coauthor Bingxin Jia is affiliated with Alibaba Group."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports all receipted numbers and dates, including faster eligible chats alongside lower customer ratings. The randomized study does not report a preregistered primary endpoint, so evidence grade A is not established; its measured results predate the window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 38366,
+      "output": 634,
+      "total": 39000,
+      "cached": 0,
+      "reasoning": 85
+    },
+    "duration_ms": 17615
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The source supports all receipted numbers and dates, including faster eligible chats alongside lower customer ratings. The randomized study does not report a preregistered primary endpoint, so evidence grade A is not established; its measured results predate the window.",
+    "confidence": "strict",
+    "relaxed": []
+  }
+}

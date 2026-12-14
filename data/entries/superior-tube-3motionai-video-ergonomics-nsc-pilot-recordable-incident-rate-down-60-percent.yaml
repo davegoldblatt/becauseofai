@@ -1,0 +1,95 @@
+id: superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent
+section: because
+rank: 258
+headline: >-
+  Because of AI video motion analytics found a hidden shoulder-strain hazard, Superior Tube
+  Products' total recordable incident rate dropped 60% in one year, according to a National
+  Safety Council pilot report.
+impact: "Total recordable incident rate down 60% in one year at one site"
+impact_number: "−60%"
+impact_label: "recordable incident rate at Superior Tube after AI video ergonomics pilot, NSC report says"
+summary: >-
+  A manufacturer in the National Safety Council's MSD Solutions Lab pilot used 3motionAI's
+  video-based motion capture and AI risk dashboard across production cells. The analysis located
+  the risk in the wash bay, where a roughly $45 replacement wand fixed it.
+caveat: >-
+  Reported second-hand by a trade news article about an NSC report. The one-year incident-rate
+  drop has no control site and the fix was a cheap tool swap, so how much the AI analytics
+  contributed beyond finding the hazard is not shown.
+domain: work
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "The same site's total recordable incident rate over one year after the pilot"
+effect:
+  relative: "Total recordable incident rate dropped 60% in one year"
+  absolute: null
+reach: null
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-07-06
+  added: 2026-12-14
+  updated: 2026-12-14
+sources:
+  - title: "Risk & Insurance: Wearable Tech and AI Motion Tools Cut MSD Risk at Major Manufacturers, NSC Program Finds (6 July 2026)"
+    url: https://riskandinsurance.com/wearable-tech-and-ai-motion-tools-cut-msd-risk-at-major-manufacturers-nsc-program-finds/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a trade news report of a National Safety Council grant programme's own results, in
+  which the technology vendor (3motionAI) was paired with the company by the programme. The
+  programme was funded by Amazon. The figures are as reported by the participants and the NSC; no
+  independent audit.
+what_would_change: "The NSC report's own tables with the injury counts, hours worked, and the dates of the pilot, and a comparison with a similar site without the analytics."
+notes: >-
+  verify: the source gives the pilot length as approximately eight months but no calendar dates,
+  so achieved dates are left empty and the window ungraded.
+  verify: the article also says workers' compensation costs fell more than 98% over three years
+  and the experience modification rate fell 36%; these are not receipted here and are not
+  clearly caused by the AI analytics.
+  verify: the NSC's own report was not readable (HTTP 403), so this entry relies on the news
+  report.
+history:
+  - date: 2026-12-14
+    note: "Added by the backfill run."
+rationale: Bundled because the 60% drop came from a site-level programme in which the AI analytics pointed to a hazard and a replacement tool was installed, with no comparison site.
+receipts:
+  - field: headline
+    quote: The total recordable incident rate dropped 60% in one year.
+    locator: Technology Surfaces Hidden Risks, Drives Down Costs
+    source: 0
+  - field: impact
+    quote: The total recordable incident rate dropped 60% in one year.
+    locator: Technology Surfaces Hidden Risks, Drives Down Costs
+    source: 0
+  - field: impact_number
+    quote: The total recordable incident rate dropped 60% in one year.
+    locator: Technology Surfaces Hidden Risks, Drives Down Costs
+    source: 0
+  - field: effect.relative
+    quote: The total recordable incident rate dropped 60% in one year.
+    locator: Technology Surfaces Hidden Risks, Drives Down Costs
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: 442e1a3af4c9ce183224a12f05763a3ab2b3111d172efd4c940b8afa4acb8c35
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: pass
+  record: superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent/2026-12-14.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the calendar interval for the reported incident-rate reduction cannot be established.).

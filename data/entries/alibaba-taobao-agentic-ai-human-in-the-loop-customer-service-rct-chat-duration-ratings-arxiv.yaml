@@ -1,0 +1,114 @@
+id: alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv
+section: because
+rank: 257
+headline: >-
+  Because of an agentic AI system handling eligible chats under human supervision, Alibaba Taobao
+  customer service chats were 16.8% shorter in AI-eligible chats, but customer ratings fell 0.412
+  points, in a randomized field experiment in August 2024.
+impact: "Chats 16.8% shorter where AI handled them; ratings down 0.412 points"
+impact_number: "−16.8%"
+impact_label: "chat duration in AI-eligible Taobao service chats, with ratings down 0.412 points"
+summary: >-
+  In a randomized field experiment on Taobao, 647 customer service workers were assigned either to
+  supervise an agentic AI that resolved standardised chats or to handle every chat themselves. The
+  AI sped up service and left retrial rates unchanged, but customers rated AI-eligible chats lower.
+caveat: >-
+  A preprint, with a coauthor from Alibaba Group, covering a 17-day experiment in August 2024; the
+  speed gain comes with a statistically significant fall in customer ratings for AI-handled chats,
+  and the retrial-rate effect was statistically insignificant.
+domain: work
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Taobao customer service workers randomly assigned to supervise the agentic AI versus control workers handling all chats themselves, difference-in-differences against the 14 days before"
+effect:
+  relative: "Average chat duration declined by 16.8 percent in AI-eligible chats and 3.2 percent across all chats"
+  absolute: "Customer ratings in AI-eligible chats fell by 0.412 points on a five-point scale relative to control workers"
+reach: "647 customer service workers randomly selected for the experiment"
+dates:
+  achieved_start: "2024-08-15"
+  achieved_end: "2024-08-31"
+  published: 2026-05-14
+  added: 2026-12-14
+  updated: 2026-12-14
+sources:
+  - title: "arXiv 2605.14830: Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations (Wang, Zhu, Feng, Lu, Jia; v2, 1 June 2026)"
+    url: https://arxiv.org/pdf/2605.14830
+    type: primary
+conflicts: >-
+  The experiment was run by Alibaba on its own Taobao platform and one author is affiliated with
+  Alibaba Group. The paper is a preprint and has not been peer reviewed.
+what_would_change: "Peer-reviewed publication, a longer follow-up than 17 days, and ratings measured for all chats rather than the 17% that received one."
+notes: >-
+  Evidence is B rather than A because the paper does not state a preregistered primary endpoint.
+  verify: the window is pre because the experiment ended on 31 August 2024, more than twelve months
+  before this entry was added. verify: the speed gain is in the headline together with the rating
+  drop; the rating effect for AI-ineligible chats was +0.091 points (not receipted here).
+history:
+  - date: 2026-12-14
+    note: "Added by the backfill run."
+rationale: Isolated because workers were randomly assigned by employee ID so the treatment and control arms differed only in whether the agentic AI system was deployed for them.
+receipts:
+  - field: headline
+    quote: average chat duration declines by 16.8 percent in AI-eligible chats (p < 0.001)
+    locator: Section 5.1
+    source: 0
+  - field: headline
+    quote: customer ratings decline by 0.412 points relative to those of control
+    locator: Section 5.1
+    source: 0
+  - field: impact
+    quote: average chat duration declines by 16.8 percent in AI-eligible chats (p < 0.001)
+    locator: Section 5.1
+    source: 0
+  - field: impact
+    quote: customer ratings decline by 0.412 points relative to those of control
+    locator: Section 5.1
+    source: 0
+  - field: impact_number
+    quote: average chat duration declines by 16.8 percent in AI-eligible chats (p < 0.001)
+    locator: Section 5.1
+    source: 0
+  - field: effect.relative
+    quote: average chat duration declines by 16.8 percent in AI-eligible chats (p < 0.001)
+    locator: Section 5.1
+    source: 0
+  - field: effect.relative
+    quote: average chat duration declining by 3.2 percent (p < 0.001)
+    locator: Section 5.1
+    source: 0
+  - field: effect.absolute
+    quote: customer ratings decline by 0.412 points relative to those of control
+    locator: Section 5.1
+    source: 0
+  - field: reach
+    quote: The experiment involved 647 randomly selected
+    locator: Section 3.4 Experiment Design
+    source: 0
+  - field: dates.achieved_start
+    quote: Alibaba conducted a randomized field experiment from August 15 to August 31, 2024
+    locator: Section 3.4 Experiment Design
+    source: 0
+  - field: dates.achieved_end
+    quote: Alibaba conducted a randomized field experiment from August 15 to August 31, 2024
+    locator: Section 3.4 Experiment Design
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: 8bda1adef47aed8ff746678a606fbeaf9ea6c45f6aba1777d3a9baf1f5bc9dc2
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: pass
+  record: alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv/2026-12-14.json
+  confidence: strict

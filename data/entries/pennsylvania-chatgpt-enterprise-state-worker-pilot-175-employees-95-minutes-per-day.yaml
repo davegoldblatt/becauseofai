@@ -1,0 +1,98 @@
+id: pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day
+section: because
+rank: 261
+headline: >-
+  Because of ChatGPT Enterprise, 175 Pennsylvania state employees in a year-long pilot reported
+  saving an average of 95 minutes a day on administrative tasks, the state says.
+impact: "95 minutes per day saved, self-reported"
+impact_number: "95 min"
+impact_label: "per day saved on admin tasks, self-reported by 175 Pennsylvania state employees"
+summary: >-
+  Pennsylvania's Office of Administration, working with OpenAI and Carnegie Mellon researchers,
+  gave ChatGPT Enterprise to 175 employees in 14 agencies for writing, research, summarising and IT
+  support, and reported what they said they saved.
+caveat: >-
+  The 95 minutes is the participants' own report, gathered in feedback sessions, interviews and
+  demonstrations rather than measured; there is no comparison group and the announcement was made
+  with the AI vendor.
+domain: work
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Time saved as reported by pilot participants, with no unequipped comparison group"
+effect:
+  relative: null
+  absolute: "Employees reported saving an average of 95 minutes per day on administrative tasks"
+reach: "175 employees from 14 agencies"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-03-21
+  added: 2026-12-14
+  updated: 2026-12-14
+sources:
+  - title: "Pennsylvania Office of Administration: Shapiro Administration Leads the Way in Responsible, Ethical Use of AI (21 March 2025)"
+    url: https://www.pa.gov/agencies/oa/newsroom/shapiro-administration-leads-the-way-in-responsible--ethical-use
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the state's own press release about its own pilot, announced jointly with OpenAI
+  (the vendor of ChatGPT Enterprise) and Carnegie Mellon University. The time savings are
+  self-reported. No independent audit.
+what_would_change: "Measured task times for pilot participants against comparable staff without the tool, from the pilot's full report."
+notes: >-
+  verify: the release says the pilot was launched in January 2024 and ran over the course of a
+  year, but gives no exact end date, so achieved dates are left empty and the window is ungraded.
+  verify: the release links a full report that was not read.
+history:
+  - date: 2026-12-14
+    note: "Added by the backfill run."
+rationale: Bundled because the 95-minute figure is participants' own estimate from a pilot that came with training and feedback sessions and had no comparison group.
+receipts:
+  - field: headline
+    quote: Employees reported saving an average of 95 minutes per day on administrative tasks
+    locator: Results list, Time Savings
+    source: 0
+  - field: impact
+    quote: Employees reported saving an average of 95 minutes per day on administrative tasks
+    locator: Results list, Time Savings
+    source: 0
+  - field: impact_number
+    quote: Employees reported saving an average of 95 minutes per day on administrative tasks
+    locator: Results list, Time Savings
+    source: 0
+  - field: effect.absolute
+    quote: Employees reported saving an average of 95 minutes per day on administrative tasks
+    locator: Results list, Time Savings
+    source: 0
+  - field: headline
+    quote: 175 employees from 14 agencies used ChatGPT Enterprise
+    locator: A First-in-the-Nation AI Pilot Program
+    source: 0
+  - field: reach
+    quote: 175 employees from 14 agencies used ChatGPT Enterprise
+    locator: A First-in-the-Nation AI Pilot Program
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: bd59b280218ecff759abe94a193892b1f9102a3e21cb9bc5f3ffb8a69f124ba5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: fail
+  record: pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day/2026-12-14.json
+held:
+  reason: grade-split
+  since: 2026-12-14
+  detail: "window: drafter no grade, verifier pre."
+  record: pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day/2026-12-14.json

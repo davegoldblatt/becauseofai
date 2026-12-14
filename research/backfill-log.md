@@ -1289,3 +1289,26 @@ Looked at and rejected:
 - Mount Sinai PRISM, ConcertAI TriaLinQ: launches; "up to 50%" is a vendor claim with no data.
 - Unlearn digital twins: retrospective reanalyses, not people in a new trial.
 - Every Cure / Penn Castleman adalimumab: single case, covered by every-cure entry.
+
+## 2026-12-14, slice 75: announcements: workplaces and customer service, 2026-02-11 to 2026-05-13
+
+Drafted (6):
+- hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026: GOV.UK evaluation, ~4,500 randomly selected staff, self-estimated 85 min/week (speculative; own report).
+- alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv: randomized, 647 workers, chats 16.8% shorter in AI-eligible chats, ratings down 0.412 (preprint, full text read; window pre).
+- superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent: trade report of NSC pilot; NSC's own page was 403; no dates.
+- all-county-bus-geotab-roscoe-ai-cameras-zero-pedestrian-knockdowns-212-special-needs-vans: vendor case study, 6 knockdowns to 0; no deployment date.
+- mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8: vendor case study, Nov 2024 to Jul 2025; page undated.
+- pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day: state release, self-reported 95 min/day; no end date.
+
+About 14 searches and 17 pages read; short of 20 queries because many results were vendor roundups without an organisation's own page.
+
+Looked at and rejected:
+- Salesforce BCU and Agibank stories (read): rates of resolution and deflection, no dates, process metrics only.
+- Webex AI Agent customer blog (read, Oct 2025): containment and ticket counts, undated, outside the people-number test; Uniting NSW is already an entry.
+- Five9 Advia via CX Today (read): August 2026 results, third-party rewrite of a vendor release.
+- Winnipeg 311 (read): 89% wait drop credited to funding and staffing; chatbot role not separable.
+- Klarna assistant release and FF News copy: NOT READ (stubs).
+- Alibaba after-sales assistant, Microsoft 66-firm experiment, China delivery tool for deaf workers, Estes, DWP, HMRC phase 3: already entries.
+- INSEAD GenAI network field experiment (read): outcomes are network density, no people outcome number checked.
+- NSC 2023-2024 grantee release (read): no numbers.
+- Eltropy credit-union containment releases, Instacart experiment, state pilots in TN and NC: containment or productivity claims not read to a primary page.

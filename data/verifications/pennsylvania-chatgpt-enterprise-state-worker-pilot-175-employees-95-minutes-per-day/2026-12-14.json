@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day",
+  "date": "2026-12-14",
+  "as_of": "2026-12-14",
+  "entry_sha256": "bd59b280218ecff759abe94a193892b1f9102a3e21cb9bc5f3ffb8a69f124ba5",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.pa.gov/agencies/oa/newsroom/shapiro-administration-leads-the-way-in-responsible--ethical-use",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-14T06:01:45.769Z",
+      "final_url": "https://www.pa.gov/agencies/oa/newsroom/shapiro-administration-leads-the-way-in-responsible--ethical-use",
+      "sha256": "b4d057e94bfbb075a9d34b64af8455d06be772c594592efde3523895a1c0b296",
+      "chars": 27592,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Employees reported saving an average of 95 minutes per day on administrative tasks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Employees reported saving an average of 95 minutes per day on administrative tasks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Employees reported saving an average of 95 minutes per day on administrative tasks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Employees reported saving an average of 95 minutes per day on administrative tasks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "175 employees from 14 agencies used ChatGPT Enterprise",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "175 employees from 14 agencies used ChatGPT Enterprise",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-14",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "Participants reported savings from ChatGPT Enterprise delivered with training and implementation support, without a comparison separating these components.",
+      "achieved_dates": {
+        "from": "press-release",
+        "conflicting": false,
+        "note": "The entry leaves achieved dates null, but the release places the year-long pilot after its January 2024 launch and before the March 21, 2025 announcement; an exact end date is absent."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The state reports its own pilot conducted in partnership with OpenAI, whose representative participates in the announcement; the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "Measured-against fails because the release provides self-reported savings without a documented baseline, comparison group, or measured task-time benchmark."
+      },
+      "summary": "The complete press release supports 175 participants from 14 agencies and self-reported average savings of 95 minutes daily during a pilot predating the window. It does not establish savings against a documented comparison."
+    },
+    "error": null,
+    "tokens": {
+      "input": 19179,
+      "output": 649,
+      "total": 19828,
+      "cached": 0,
+      "reasoning": 133
+    },
+    "duration_ms": 17912
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

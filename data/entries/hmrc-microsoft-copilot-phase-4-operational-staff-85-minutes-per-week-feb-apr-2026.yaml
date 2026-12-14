@@ -1,0 +1,107 @@
+id: hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026
+section: because
+rank: 256
+headline: >-
+  Because of Microsoft 365 Copilot, HMRC operational staff randomly given a licence estimated they
+  saved about 85 minutes a week, around 3 to 4% of their working week, in a February to April 2026
+  trial.
+impact: "About 85 minutes saved per week, self-estimated"
+impact_number: "85 min"
+impact_label: "per week saved, self-estimated by HMRC operational staff given Copilot"
+summary: >-
+  HMRC's phase 4 evaluation of Microsoft 365 Copilot gave licences to about 4,500 randomly
+  selected colleagues in frontline and operational roles and surveyed them on time saved.
+caveat: >-
+  The time saving is the licence holders' own survey estimate (2,170 responses), which the report
+  itself calls indicative rather than precise; it has no unlicensed comparison group and does not
+  test whether benefits last.
+domain: work
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: in
+comparison: "Time saved as estimated by HMRC operational staff randomly selected to receive a Copilot licence, in a survey after the trial"
+effect:
+  relative: "Around 3 to 4% of the working week"
+  absolute: "About 85 minutes per full-time equivalent per week"
+reach: "About 4,500 HMRC colleagues in operational roles randomly selected to participate"
+dates:
+  achieved_start: "2026-02"
+  achieved_end: "2026-04"
+  published: 2026-12-10
+  added: 2026-12-14
+  updated: 2026-12-14
+sources:
+  - title: "GOV.UK (HMRC): Evaluating the Impact of Microsoft Copilot in HMRC (phase 4 trial, published 10 December 2026)"
+    url: https://www.gov.uk/government/publications/evaluation-report-phase-4-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is HMRC's own evaluation of its own trial of a Microsoft product, and it goes on to
+  estimate a licence rollout benefit for HMRC. The time savings are self-reported. No independent
+  audit.
+what_would_change: "Measured task times for licence holders against colleagues without licences from the same random selection, rather than survey estimates."
+notes: >-
+  verify: the survey ran 20 April to 8 May 2026 and had 2,170 responses; the report does not give
+  the share of those who held licences versus non-users in the 85 minutes average.
+  verify: the 85-minute average is described as an estimate across respondents, and is in line
+  with phase 3 (about 60 minutes); phase 3 is a separate entry.
+history:
+  - date: 2026-12-14
+    note: "Added by the backfill run."
+rationale: Bundled because the 85-minute figure is the licence holders' own survey estimate with no unlicensed comparison group, even though participants were randomly selected.
+receipts:
+  - field: headline
+    quote: The overall average was estimated at about 85 minutes per full-time equivalent equating to around 3 to 4% of their working week.
+    locator: Key Findings, Time savings
+    source: 0
+  - field: impact
+    quote: The overall average was estimated at about 85 minutes per full-time equivalent equating to around 3 to 4% of their working week.
+    locator: Key Findings, Time savings
+    source: 0
+  - field: impact_number
+    quote: The overall average was estimated at about 85 minutes per full-time equivalent equating to around 3 to 4% of their working week.
+    locator: Key Findings, Time savings
+    source: 0
+  - field: effect.relative
+    quote: The overall average was estimated at about 85 minutes per full-time equivalent equating to around 3 to 4% of their working week.
+    locator: Key Findings, Time savings
+    source: 0
+  - field: effect.absolute
+    quote: The overall average was estimated at about 85 minutes per full-time equivalent equating to around 3 to 4% of their working week.
+    locator: Key Findings, Time savings
+    source: 0
+  - field: reach
+    quote: Approximately 4,500 colleagues in operational roles were randomly selected to participate
+    locator: Introduction, Copilot Trials in HMRC
+    source: 0
+  - field: dates.achieved_start
+    quote: Phase IV ran from February to April 2026.
+    locator: Introduction, Copilot Trials in HMRC
+    source: 0
+  - field: dates.achieved_end
+    quote: Phase IV ran from February to April 2026.
+    locator: Introduction, Copilot Trials in HMRC
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: 8cfefbb577dce456528285a97cad75def38599ee7f99ea2f326ee3cc863110c9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: fail
+  record: hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026/2026-12-14.json
+held:
+  reason: grade-split
+  since: 2026-12-14
+  detail: "attribution: drafter bundled, verifier could not grade."
+  record: hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026/2026-12-14.json
