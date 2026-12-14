@@ -73,3 +73,23 @@ receipts:
     quote: The total recordable incident rate dropped 60% in one year.
     locator: Technology Surfaces Hidden Risks, Drives Down Costs
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: 442e1a3af4c9ce183224a12f05763a3ab2b3111d172efd4c940b8afa4acb8c35
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: pass
+  record: superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent/2026-12-14.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the calendar interval for the reported incident-rate reduction cannot be established.).

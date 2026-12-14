@@ -78,3 +78,22 @@ receipts:
     quote: total safety events per 1,000 miles falling from roughly 7.5 in November 2024 to about 1.8 in July 2025
     locator: Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: a577e945608d84535f66a7660d0cc229b67890d021ed3b8a2a840cb3d85472ae
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: pass
+  record: mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8/2026-12-14.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.

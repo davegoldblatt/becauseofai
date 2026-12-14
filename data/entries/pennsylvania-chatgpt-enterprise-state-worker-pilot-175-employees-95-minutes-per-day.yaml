@@ -75,3 +75,24 @@ receipts:
     quote: 175 employees from 14 agencies used ChatGPT Enterprise
     locator: A First-in-the-Nation AI Pilot Program
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: bd59b280218ecff759abe94a193892b1f9102a3e21cb9bc5f3ffb8a69f124ba5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: fail
+  record: pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day/2026-12-14.json
+held:
+  reason: grade-split
+  since: 2026-12-14
+  detail: "window: drafter no grade, verifier pre."
+  record: pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day/2026-12-14.json

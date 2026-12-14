@@ -95,3 +95,20 @@ receipts:
     quote: Alibaba conducted a randomized field experiment from August 15 to August 31, 2024
     locator: Section 3.4 Experiment Design
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: 8bda1adef47aed8ff746678a606fbeaf9ea6c45f6aba1777d3a9baf1f5bc9dc2
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: pass
+  record: alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv/2026-12-14.json
+  confidence: strict

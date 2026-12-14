@@ -84,3 +84,24 @@ receipts:
     quote: Phase IV ran from February to April 2026.
     locator: Introduction, Copilot Trials in HMRC
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-14
+  content: 8cfefbb577dce456528285a97cad75def38599ee7f99ea2f326ee3cc863110c9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-14
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-14
+    verdict: fail
+  record: hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026/2026-12-14.json
+held:
+  reason: grade-split
+  since: 2026-12-14
+  detail: "attribution: drafter bundled, verifier could not grade."
+  record: hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026/2026-12-14.json
