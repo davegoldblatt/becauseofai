@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel",
+  "date": "2026-12-14",
+  "as_of": "2026-12-14",
+  "entry_sha256": "d945ddfd368a433bdd5da079ebe95f263d49e020f4cd4ffa85c1299f5662cb43",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/104784",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-14T03:47:23.179Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.2196%2F104784%22&format=json&resultType=core",
+      "sha256": "20ed6285550c1ddda2c31338be5281142287550d9c1d9568b80ce7572736f404",
+      "chars": 2476,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Sixty participants were randomly assigned to either an intervention group (both physiotherapy and the AI-assisted program) or a control group (physiotherapy only).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the estimated between-group difference in ODI change at week 12 was not statistically significant (β=-4.1, 95% CI -9.1 to 0.9; P=.11)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The mean ODI score decreased by 8.3 points in the intervention group and by 4.0 points in the control group.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Forty-eight participants completed this study.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for impact."
+  }
+}

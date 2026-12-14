@@ -739,3 +739,16 @@ Dropped: model-accuracy, review, viewpoint, registration (AEA monsoon forecasts,
 - Nature Medicine author correction to the GPT-4 physician-performance RCT (https://www.nature.com/articles/s41591-026-04848-y): check whether any entry citing it has numbers that changed.
 
 Sources that errored: 141 (NBER fetch failure and Crossref 429s).
+
+## 2026-12-14
+
+- AI-assisted physiotherapy for nonspecific low back pain, RCT of 60 (JMIR). [DOI](https://doi.org/10.2196/104784). Abstract now readable; drafted today as a not-because entry (reasonable at best, no dates in the abstract). Missing: full text, achieved dates (registry NCT06420596 shows 2024-07-12 to 2025-06-19).
+- Hospitals using AI to treat more patients without adding beds (news roundup). [GeneOnline](https://www.geneonline.com/hospitals-are-turning-to-ai-to-treat-more-patients-without-adding-more-beds/). Mentions "20% of a nursing shift" saved and doubled sterile processing capacity. Missing: the organisations' own announcements, comparison, dates.
+
+Dropped: medRxiv model and simulation papers, the Gen-AI distress RCT already in the inbox, the anesthesia workflow trial already logged, AEA monsoon registration, ERIC review, Pew survey, opinion and funding pieces. Announcements: nothing else kept.
+
+### Alerts
+
+- columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before 2025-12-14. Re-grade or re-verify.
+
+Sources that errored: 143 (NBER fetch failure and Crossref 429s).
