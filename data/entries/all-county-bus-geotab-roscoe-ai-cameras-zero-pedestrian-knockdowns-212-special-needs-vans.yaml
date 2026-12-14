@@ -1,0 +1,74 @@
+id: all-county-bus-geotab-roscoe-ai-cameras-zero-pedestrian-knockdowns-212-special-needs-vans
+section: because
+rank: 259
+headline: >-
+  Because of Roscoe AI cameras with Geotab alerts, All County Bus says its 212-van fleet carrying
+  special-needs children and preschoolers recorded zero pedestrian knockdowns after six in the
+  two years before.
+impact: "Zero pedestrian knockdowns after 6 in two years, company says"
+impact_number: "6 → 0"
+impact_label: "pedestrian knockdowns in a 212-van special-needs school fleet, company says"
+summary: >-
+  A school-transport operator added AI cameras that alert on forward collisions, pedestrians, lane
+  departures and driver distraction in real time. Geotab's case study says no pedestrian accident
+  has been recorded since.
+caveat: >-
+  A vendor case study with no control fleet, no deployment date, and no count of kilometres or
+  trips; a count of six events in two years followed by zero is a small number and could fall by
+  chance or for other reasons.
+domain: work
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "The same fleet's six pedestrian knockdowns over about two years before deploying the AI cameras"
+effect:
+  relative: null
+  absolute: "Six pedestrian knockdowns over a two-year period before deployment, zero since"
+reach: "212 specialized small vans carrying special-needs children and preschoolers"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-01
+  added: 2026-12-14
+  updated: 2026-12-14
+sources:
+  - title: "Geotab case study: All County Bus ends pedestrian accidents with Geotab and AI dash cam integration (published 22 October 2024, updated 1 May 2026)"
+    url: https://www.geotab.com/case-study/all-county-bus/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Geotab's own marketing case study about a customer using Geotab and its partner's
+  Roscoe cameras, including quotes from the customer and the Geotab reseller. No independent
+  audit.
+what_would_change: "The deployment date, the fleet's miles or trips before and after, and incident records from an independent source."
+notes: >-
+  verify: the page gives no date for the deployment, so achieved dates are empty and the window is
+  ungraded. verify: published is the page's stated update date (1 May 2026); the original was
+  published 22 October 2024.
+history:
+  - date: 2026-12-14
+    note: "Added by the backfill run."
+rationale: Bundled because the cameras came with real-time driver alerts and coaching changes in one programme, compared only with the fleet's own earlier record.
+receipts:
+  - field: headline
+    quote: "All County Bus recorded six pedestrian knockdowns over a two-year period before deploying Mobilize with Roscoe cameras. Since deployment: zero."
+    locator: Zero pedestrian incidents and a safety culture as a result
+    source: 0
+  - field: impact
+    quote: "All County Bus recorded six pedestrian knockdowns over a two-year period before deploying Mobilize with Roscoe cameras. Since deployment: zero."
+    locator: Zero pedestrian incidents and a safety culture as a result
+    source: 0
+  - field: impact_number
+    quote: "All County Bus recorded six pedestrian knockdowns over a two-year period before deploying Mobilize with Roscoe cameras. Since deployment: zero."
+    locator: Zero pedestrian incidents and a safety culture as a result
+    source: 0
+  - field: effect.absolute
+    quote: "All County Bus recorded six pedestrian knockdowns over a two-year period before deploying Mobilize with Roscoe cameras. Since deployment: zero."
+    locator: Zero pedestrian incidents and a safety culture as a result
+    source: 0
+  - field: reach
+    quote: All County Bus operates 212 specialized small vans
+    locator: The challenge
+    source: 0

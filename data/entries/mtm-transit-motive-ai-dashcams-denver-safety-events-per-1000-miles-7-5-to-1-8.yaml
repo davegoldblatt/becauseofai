@@ -1,0 +1,80 @@
+id: mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8
+section: because
+rank: 260
+headline: >-
+  Because of Motive AI dashcams with driver coaching, MTM Transit says safety events per 1,000
+  miles fell from roughly 7.5 in November 2024 to about 1.8 in July 2025 across its paratransit
+  and transit fleet.
+impact: "Safety events per 1,000 miles down from ~7.5 to ~1.8"
+impact_number: "7.5 → 1.8"
+impact_label: "safety events per 1,000 miles, Nov 2024 to Jul 2025, at a disability-transport operator, company says"
+summary: >-
+  MTM Transit, which runs vans, sedans and buses for people with disabilities and older riders,
+  fitted dual-facing AI dashcams and used the video and safety scores to coach drivers. Motive's
+  case study reports the rate of flagged safety events falling over eight months.
+caveat: >-
+  A vendor case study. Safety events are camera-flagged driving behaviours such as tailgating and
+  phone use, not crashes or injuries, and the rate falls while drivers are being coached, so the
+  cameras and the coaching cannot be separated; there is no control fleet.
+domain: work
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "The same fleet's safety events per 1,000 miles in November 2024"
+effect:
+  relative: null
+  absolute: "Total safety events per 1,000 miles fell from roughly 7.5 in November 2024 to about 1.8 in July 2025"
+reach: null
+dates:
+  achieved_start: 2024-11
+  achieved_end: 2025-07
+  published: 2025-08
+  added: 2026-12-14
+  updated: 2026-12-14
+sources:
+  - title: "Motive customer case study: MTM Transit reduces unsafe driving by 86% with Motive AI Dashcams"
+    url: https://gomotive.com/customers/mtm-transit/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Motive's own marketing case study about its product, with quotes from the
+  customer. The page reports that Motive's safety team reviews every safety event video. No
+  independent audit.
+what_would_change: "Crash and injury counts per mile before and after, and a comparison with sites that had no cameras."
+notes: >-
+  verify: the page carries no publication date; published is set to the month after the last data
+  point (July 2025) as a lower bound. verify: the window is pre because the data ended in July 2025,
+  more than twelve months before this entry was added. verify: the page's headline figure of an
+  86% decrease in overall safety events is a different measure from the per-1,000-miles trend and
+  is not used here.
+history:
+  - date: 2026-12-14
+    note: "Added by the backfill run."
+rationale: Bundled because the fall in flagged events happened while the AI cameras, driver coaching and a grace period for new drivers were introduced together, with no comparison fleet.
+receipts:
+  - field: headline
+    quote: total safety events per 1,000 miles falling from roughly 7.5 in November 2024 to about 1.8 in July 2025
+    locator: Results
+    source: 0
+  - field: impact
+    quote: total safety events per 1,000 miles falling from roughly 7.5 in November 2024 to about 1.8 in July 2025
+    locator: Results
+    source: 0
+  - field: impact_number
+    quote: total safety events per 1,000 miles falling from roughly 7.5 in November 2024 to about 1.8 in July 2025
+    locator: Results
+    source: 0
+  - field: effect.absolute
+    quote: total safety events per 1,000 miles falling from roughly 7.5 in November 2024 to about 1.8 in July 2025
+    locator: Results
+    source: 0
+  - field: dates.achieved_start
+    quote: total safety events per 1,000 miles falling from roughly 7.5 in November 2024 to about 1.8 in July 2025
+    locator: Results
+    source: 0
+  - field: dates.achieved_end
+    quote: total safety events per 1,000 miles falling from roughly 7.5 in November 2024 to about 1.8 in July 2025
+    locator: Results
+    source: 0
