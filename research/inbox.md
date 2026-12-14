@@ -752,3 +752,10 @@ Dropped: medRxiv model and simulation papers, the Gen-AI distress RCT already in
 - columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before 2025-12-14. Re-grade or re-verify.
 
 Sources that errored: 143 (NBER fetch failure and Crossref 429s).
+
+## 2026-12-14 (weekly run)
+
+- Google–WMO four-country flood forecasting pilot (Czechia, Nigeria, Uruguay, Viet Nam). [Google Research](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/). Forecast skill only (median KGE 0.57 to 0.73), Google's own evaluation. Missing: any alert that reached people and a measured outcome; relevant to the flood-hub-flash-floods not-yet entry.
+- Bihar early-warning evaluation said to show 30% lower post-flood medical costs where Google forecasts were used. [PreventionWeb](https://www.preventionweb.net/quick/96851). Evaluator and methods unnamed. Missing: the primary evaluation report.
+- Gen-AI vs group intervention for young adults' emotional distress (Psychiatry Research), re-read 2026-12-14: still abstract only, no numbers. [DOI](https://doi.org/10.1016/j.psychres.2026.117669). Missing: full text.
+- PCAVISION AI-assisted multiparametric ultrasound vs MRI (Lancet Digital Health): still HTTP 403. [Article](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext). Missing: readable text, whether the AI changed what patients received.

@@ -22,14 +22,14 @@ grades:
 comparison: "Teams with unrestricted access to ChatGPT-4o mini during trauma simulation scenarios vs teams without LLM access"
 effect:
   relative: null
-  absolute: "Facilitator-rated teamwork median 5.0 without the LLM vs 3.5 with it (P = .08); decision accuracy and response time not improved"
+  absolute: "Facilitator-rated teamwork median 5.0 without the LLM vs 3.5 with it (P = .08; team ratings 5, 5, 5, 5 vs 3, 3, 4, 5, so the Results text's 3.8 is their mean); decision accuracy and response time not improved"
 reach: "41 final-year medical students at the University of Turku"
 dates:
   achieved_start: 2025-01-13
   achieved_end: 2025-04-15
   published: 2026-03-17
   added: 2026-12-12
-  updated: 2026-12-12
+  updated: 2026-12-14
 sources:
   - title: "Gustafsson et al., Integrating Large Language Models Into Trauma Education for Medical Students: Randomized Controlled Pilot Trial (JMIR Medical Education)"
     url: https://doi.org/10.2196/79134
@@ -44,6 +44,8 @@ related: []
 history:
   - date: 2026-12-12
     note: Added by the backfill run.
+  - date: 2026-12-14
+    note: "Corrected: added the four team ratings behind the 3.5 median (3, 3, 4, 5) as receipts and noted that the Results' 3.8 is their mean; no value changed."
 rationale: Whole teams were randomized to the same simulation with or without ChatGPT access, so the arms differ only by the AI tool.
 receipts:
   - field: headline
@@ -73,6 +75,26 @@ receipts:
   - field: dates.achieved_end
     quote: conducted between January 13, 2025, and April 15, 2025
     locator: Methods, Study Design and Setting
+    source: 0
+  - field: headline
+    quote: "Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)"
+    locator: "Results, teamwork (the median of 3, 3, 4, 5 is 3.5)"
+    source: 0
+  - field: impact
+    quote: "Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)"
+    locator: "Results, teamwork (the median of 3, 3, 4, 5 is 3.5)"
+    source: 0
+  - field: impact_number
+    quote: "Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)"
+    locator: "Results, teamwork (the median of 3, 3, 4, 5 is 3.5)"
+    source: 0
+  - field: effect.absolute
+    quote: "Teamwork performance (5, 5, 5, 5 for non-LLM teams and 3, 3, 4, 5 for LLM-assisted teams)"
+    locator: "Results, teamwork (the median of 3, 3, 4, 5 is 3.5)"
+    source: 0
+  - field: effect.absolute
+    quote: "non-LLM teams exhibited higher median collaboration scores (5.0 vs 3.8)"
+    locator: "Results, teamwork"
     source: 0
 drafted:
   vendor: anthropic

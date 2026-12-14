@@ -32,7 +32,7 @@ dates:
   achieved_end: null
   published: 2026-04-09
   added: 2026-12-07
-  updated: 2026-12-07
+  updated: 2026-12-14
 sources:
   - title: "LNER newsroom: Keeping customers moving: The technology helping LNER and Network Rail run an on-time railway (9 April 2026)"
     url: https://www.lner.co.uk/news/keeping-customers-moving-the-technology-helping-lner-and-network-rail-run-an/
@@ -50,6 +50,8 @@ notes: >-
 history:
   - date: 2026-12-07
     note: "Added by the backfill run."
+  - date: 2026-12-14
+    note: "Verified: added the missing receipt for reach (the InterCity 225 fleet name); no value changed."
 rationale: Bundled because the defects were found by AI-assisted monitoring and then fixed by engineers, with no comparison route or period.
 receipts:
   - field: headline
@@ -67,6 +69,10 @@ receipts:
   - field: effect.absolute
     quote: In the last 12 months, PANDAS has driven the removal of 19 overhead line defects that may have otherwise gone unseen.
     locator: Body, paragraph beginning "Both systems are already delivering results"
+    source: 0
+  - field: reach
+    quote: "install equipment across the LNER Azuma and InterCity 225 fleets which monitors the condition of the East Coast Main Line"
+    locator: "Body, opening paragraph (225 is the fleet name, not a count)"
     source: 0
 drafted:
   vendor: anthropic

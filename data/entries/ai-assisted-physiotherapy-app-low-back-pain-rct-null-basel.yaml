@@ -45,6 +45,8 @@ related: []
 history:
   - date: 2026-12-14
     note: Added by the daily scout.
+  - date: 2026-12-14
+    note: "Verified: added the missing receipt for impact (week 12) from the abstract; no value changed."
 rationale: Participants were randomized to the same in-person physiotherapy with or without the AI-assisted program, so the arms differ only by the AI program.
 receipts:
   - field: headline
@@ -62,6 +64,10 @@ receipts:
   - field: reach
     quote: Forty-eight participants completed this study.
     locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: "the estimated between-group difference in ODI change at week 12 was not statistically significant"
+    locator: "Abstract, Results"
     source: 0
 drafted:
   vendor: anthropic

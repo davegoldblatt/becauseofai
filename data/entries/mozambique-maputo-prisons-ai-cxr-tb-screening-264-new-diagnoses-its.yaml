@@ -35,7 +35,7 @@ dates:
   achieved_end: 2024-06
   published: 2026-04-03
   added: 2026-12-13
-  updated: 2026-12-13
+  updated: 2026-12-14
 sources:
   - title: "BMC Global and Public Health: Accelerating tuberculosis diagnosis in Mozambican prisons using digital chest X-rays with computer-aided detection: a longitudinal, comprehensive health intervention (Olotu et al.)"
     url: https://doi.org/10.1186/s44263-026-00256-z
@@ -57,6 +57,8 @@ related: [karnataka-qureai-incidental-tb-lung-nodule-6400-tb-cases-government-pa
 history:
   - date: 2026-12-13
     note: "Added by the backfill run."
+  - date: 2026-12-14
+    note: "Verified: added the missing receipt for impact (264 new diagnoses) from the abstract; no value changed."
 rationale: The AI chest X-ray screening was delivered together with treatment, preventive therapy and other health assessments and compared with prior periods and control prisons, so the package rather than the AI alone was tested (bundled).
 receipts:
   - field: headline
@@ -94,6 +96,10 @@ receipts:
   - field: dates.achieved_end
     quote: From July 11, 2023, through the second quarter of 2024
     locator: Abstract, Methods
+    source: 0
+  - field: impact
+    quote: "Of 7912 individuals screened, 264 new diagnoses of TB disease were notified"
+    locator: "Abstract, Results"
     source: 0
 drafted:
   vendor: anthropic

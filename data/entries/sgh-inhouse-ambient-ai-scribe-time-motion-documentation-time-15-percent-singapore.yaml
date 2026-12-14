@@ -31,7 +31,7 @@ dates:
   achieved_end: 2025-05-30
   published: 2026-03-31
   added: 2026-12-13
-  updated: 2026-12-13
+  updated: 2026-12-14
 sources:
   - title: "JMIR Medical Informatics: Impact of an Ambient AI Scribe Among Clinicians and Patients: Real-World Prospective Observational Time-Motion Study (Tan et al.)"
     url: https://doi.org/10.2196/85580
@@ -48,6 +48,8 @@ related: [mgb-ucsf-ai-scribes-five-academic-centres-ehr-time-jama]
 history:
   - date: 2026-12-13
     note: "Added by the backfill run."
+  - date: 2026-12-14
+    note: "Verified: added the missing receipt for impact (15%) from the abstract; no value changed."
 rationale: The same nine clinicians were observed in matched sessions with and without the scribe, so the comparison largely isolates the scribe's effect on documentation time (isolated).
 receipts:
   - field: headline
@@ -89,6 +91,10 @@ receipts:
   - field: dates.achieved_end
     quote: This study was conducted over 5 months between December 27, 2024, and May 30, 2025.
     locator: Methods, Study Design
+    source: 0
+  - field: impact
+    quote: "Ambient scribe use was associated with a 15.0% reduction in documentation time per consultation"
+    locator: "Abstract, Results"
     source: 0
 drafted:
   vendor: anthropic

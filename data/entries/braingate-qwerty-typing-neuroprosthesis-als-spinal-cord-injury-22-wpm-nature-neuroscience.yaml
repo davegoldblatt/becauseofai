@@ -2,11 +2,11 @@ id: braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature
 section: because
 rank: 241
 headline: >-
-  Because of an AI decoder that reads attempted finger movements from a brain implant, two people with paralysis typed at
-  22 words per minute with a 1.6% word error rate.
-impact: "22 words per minute, 1.6% errors"
+  Because of an AI decoder that reads attempted finger movements from a brain implant, one of two people with paralysis
+  typed at up to 22 words per minute with a 1.6% word error rate; the other peaked at 47 characters per minute.
+impact: "Up to 22 words per minute"
 impact_number: "22 wpm"
-impact_label: "typing speed by brain implant for two people with paralysis, 1.6% word error rate"
+impact_label: "peak typing speed by brain implant for one of two people with paralysis, 1.6% word error rate"
 summary: >-
   A Nature Neuroscience report from the BrainGate trial describes an implanted brain–computer interface in which a
   neural-network decoder and language model turn attempted finger movements on a QWERTY keyboard into text for a
@@ -23,14 +23,14 @@ grades:
 comparison: "Earlier intracortical interfaces (point-and-click, handwriting decoding) as reported by the authors; no control arm and no same-person comparison with eye-gaze devices"
 effect:
   relative: null
-  absolute: "110 characters per minute, 22 words per minute, word error rate 1.6%"
+  absolute: "Peak of 110 characters per minute (22 words per minute, word error rate 1.6%) for participant T18; T17 peaked at 47 characters per minute"
 reach: "Two clinical trial participants with tetraplegia (one with ALS, one with spinal cord injury)"
 dates:
   achieved_start: null
   achieved_end: null
   published: 2026-03-16
   added: 2026-12-10
-  updated: 2026-12-10
+  updated: 2026-12-14
 sources:
   - title: "Jude et al., Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis, Nature Neuroscience 29:2613–2622 (2026)"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13633126
@@ -50,6 +50,8 @@ related: []
 history:
   - date: 2026-12-10
     note: Added by the backfill run.
+  - date: 2026-12-14
+    note: "Corrected: the 22 words per minute was one participant's peak (T18); the headline, impact and absolute effect now say so and give the other participant's peak of 47 characters per minute, with a receipt."
 rationale: No participant had another route to typing at this speed and the paper has no control arm, so the decoder's contribution is the whole result and cannot be isolated by a comparison.
 receipts:
   - field: headline
@@ -71,6 +73,22 @@ receipts:
   - field: reach
     quote: performed well for two iBCI clinical trial participants with tetraplegia
     locator: Abstract
+    source: 0
+  - field: headline
+    quote: "with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute"
+    locator: "Results, communication rates"
+    source: 0
+  - field: impact
+    quote: "with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute"
+    locator: "Results, communication rates"
+    source: 0
+  - field: impact_number
+    quote: "with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute"
+    locator: "Results, communication rates"
+    source: 0
+  - field: effect.absolute
+    quote: "with T17 reaching a peak of 47 characters per minute and T18 reaching 110 characters per minute"
+    locator: "Results, communication rates"
     source: 0
 drafted:
   vendor: anthropic
