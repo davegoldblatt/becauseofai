@@ -1,0 +1,65 @@
+id: ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel
+section: not-because
+rank: 252
+headline: >-
+  Adding an AI-assisted physiotherapy program to in-person physiotherapy did not show clear extra benefit for
+  disability in a randomized trial of 60 adults with low back pain.
+impact: "No clear added benefit on disability at week 12"
+impact_number: "−4.1"
+impact_label: "ODI points between-group difference in change at week 12, not significant"
+summary: >-
+  Adults with subacute or chronic nonspecific low back pain received in-person physiotherapy with or without an
+  AI-assisted home program, and change in Oswestry Disability Index was compared over 12 weeks.
+caveat: >-
+  Only the abstract could be read; 48 of 60 participants completed, and the confidence interval is compatible with
+  both no benefit and a clinically relevant one.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: null
+comparison: "In-person physiotherapy plus an AI-assisted physiotherapy program vs in-person physiotherapy only, randomized"
+effect:
+  relative: null
+  absolute: "Mean ODI fell 8.3 points with the AI program and 4.0 without; between-group difference in change at week 12 β=-4.1 (95% CI -9.1 to 0.9; P=.11)"
+reach: "60 adults with subacute or chronic nonspecific low back pain randomized, 48 completed"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-11
+  added: 2026-12-14
+  updated: 2026-12-14
+sources:
+  - title: "Effect of an AI-Assisted Physiotherapy Program in Patients With Nonspecific Low Back Pain: Randomized Controlled Trial (Journal of Medical Internet Research, abstract via Europe PMC)"
+    url: https://doi.org/10.2196/104784
+    doi: 10.2196/104784
+    type: primary
+conflicts: "None stated in the abstract read."
+what_would_change: "A larger trial with enough participants to show a clear difference in the Oswestry Disability Index, or a confirmed clinically relevant gain."
+notes: >-
+  verify: only the abstract was read, so the source gives no period for the trial and the achieved dates and window grade are left empty.
+  verify: registered as NCT06420596; the registry shows an actual start of 2024-07-12 and completion of 2025-06-19, not used as a receipt.
+  verify: the abstract does not describe the AI component in detail; ai_type is a cautious guess.
+related: []
+history:
+  - date: 2026-12-14
+    note: Added by the daily scout.
+rationale: Participants were randomized to the same in-person physiotherapy with or without the AI-assisted program, so the arms differ only by the AI program.
+receipts:
+  - field: headline
+    quote: Sixty participants were randomly assigned to either an intervention group (both physiotherapy and the AI-assisted program) or a control group (physiotherapy only).
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: the estimated between-group difference in ODI change at week 12 was not statistically significant (β=-4.1, 95% CI -9.1 to 0.9; P=.11)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: The mean ODI score decreased by 8.3 points in the intervention group and by 4.0 points in the control group.
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Forty-eight participants completed this study.
+    locator: Abstract, Results
+    source: 0
