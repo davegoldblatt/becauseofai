@@ -1312,3 +1312,21 @@ Looked at and rejected:
 - INSEAD GenAI network field experiment (read): outcomes are network density, no people outcome number checked.
 - NSC 2023-2024 grantee release (read): no numbers.
 - Eltropy credit-union containment releases, Instacart experiment, state pilots in TN and NC: containment or productivity claims not read to a primary page.
+
+## 2026-12-15, slice 71: announcements: conservation and environment, 2026-02-11 to 2026-05-13
+
+Drafted (5, all speculative; news reports or a university item relaying the organisation's own figures):
+- forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine: WUR item (Sep 2025), 34 actions in six months, 30 hectares saved; no dates.
+- rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts: Deccan Chronicle (Feb 2026), officer's estimate of 270 elephants guided across, 880 alerts.
+- tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026: UDN (Jun 2026), 134 cases, catch rate up nearly 42%.
+- nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025: UDN (Jun 2026), citations from zero in 2023 and 2024 to nine of ten patrolled cases.
+- taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations: Storm Media (Feb 2026), alert events down 59.7%, 56 violations.
+
+Looked at and rejected:
+- Similipal, Skylight impact report, Conkouati, UNEP MARS, Warddeken: already entries.
+- Skylight Argentina XINRUN 579 (read): one interception, no people number. Skylight Panama case study (read): rule-triggered imagery, vessel counts differ across sources.
+- Gajsanket Chhattisgarh (NITI, read): alerts are rule-based buffers, AI role unclear, officer credits the app with 20-30%.
+- Punjab smog (Anadolu, read): minister's claims, AI not separable from other measures.
+- Amazon Conservation page: HTTP 403. Taichung government page: stub. Indonesia fire area drop: sources credit ground operations, not AI.
+- OECD.AI Taiwan page (read): aggregator only. Wildfire cameras: already covered by ALERTCalifornia and APS entries. WhaleSpotter, Guatemala acoustic: launches, no result.
+- About 19 searches and 17 pages read.

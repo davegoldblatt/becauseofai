@@ -1,0 +1,88 @@
+id: forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine
+section: because
+rank: 262
+headline: >-
+  Because of Forest Foresight, an AI system that predicts illegal deforestation, parties in Gabon
+  took 34 actions in six months to stop deforestation, and an illegal gold mine was found in time,
+  saving 30 hectares of forest, Wageningen University says.
+impact: "34 anti-deforestation actions in six months; 30 hectares of forest saved from an illegal gold mine"
+impact_number: "30"
+impact_label: "hectares of forest saved after Forest Foresight flagged an illegal gold mine in Gabon"
+summary: >-
+  Wageningen University & Research describes Forest Foresight, a WWF system that uses satellite radar
+  data and learned patterns of deforestation causes to map where illegal clearing is likely months
+  ahead, so rangers can patrol high-risk areas. In Gabon, involved parties report 34 actions in six
+  months to stop deforestation, and an illegal gold mine found in time, with several gold traders
+  arrested.
+caveat: >-
+  A university news item relaying the WWF programme's own early results. There is no comparison
+  with patrols without the system, no period is given, and the figures are reported by the parties
+  involved.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "None shown; early results from the pilot in Gabon with no comparison area"
+effect:
+  relative: null
+  absolute: "34 actions in six months to stop deforestation in Gabon; an illegal gold mine found in time, saving 30 hectares of forest"
+reach: "Gabon, with testing also in Suriname and Kalimantan; 30 hectares of forest saved near one gold mine"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-09-10
+  added: 2026-12-15
+  updated: 2026-12-15
+sources:
+  - title: "Wageningen University & Research: AI system predicts illegal deforestation, already prevented the clearing of 30 hectares near a gold mine (10 September 2025)"
+    url: https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a university news item relaying the early results of WWF's own Forest Foresight
+  programme, which Wageningen is helping to develop; the Gabon figures are quoted from parties
+  involved in the programme and were not independently audited.
+what_would_change: "A WWF or park-authority report listing each action in Gabon with dates, the area protected and a comparison with similar areas without Forest Foresight."
+notes: >-
+  verify: the item gives no period for the 34 actions beyond "six months" and no date for the gold
+  mine find, so achieved dates and the window grade are left empty. verify: published September
+  2025, before the slice window.
+history:
+  - date: 2026-12-15
+    note: "Added by the backfill run."
+rationale: Bundled because the Forest Foresight risk map and the rangers' patrols and arrests acted together and the item offers no comparison with patrols run without the system.
+receipts:
+  - field: headline
+    quote: we've taken 34 actions in six months to stop deforestation
+    locator: Body, second paragraph
+    source: 0
+  - field: headline
+    quote: an illegal gold mine was discovered in time, saving 30 hectares of forest
+    locator: Body, second paragraph
+    source: 0
+  - field: impact
+    quote: we've taken 34 actions in six months to stop deforestation
+    locator: Body, second paragraph
+    source: 0
+  - field: impact
+    quote: an illegal gold mine was discovered in time, saving 30 hectares of forest
+    locator: Body, second paragraph
+    source: 0
+  - field: impact_number
+    quote: an illegal gold mine was discovered in time, saving 30 hectares of forest
+    locator: Body, second paragraph
+    source: 0
+  - field: effect.absolute
+    quote: we've taken 34 actions in six months to stop deforestation
+    locator: Body, second paragraph
+    source: 0
+  - field: effect.absolute
+    quote: an illegal gold mine was discovered in time, saving 30 hectares of forest
+    locator: Body, second paragraph
+    source: 0
+  - field: reach
+    quote: an illegal gold mine was discovered in time, saving 30 hectares of forest
+    locator: Body, second paragraph
+    source: 0

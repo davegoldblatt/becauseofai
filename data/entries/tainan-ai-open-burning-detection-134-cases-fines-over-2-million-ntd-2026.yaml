@@ -1,0 +1,78 @@
+id: tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026
+section: because
+rank: 264
+headline: >-
+  Because of AI smoke-detection cameras at open-burning hotspots, Tainan's environmental bureau
+  says it has caught 134 open-burning cases since last year, with fines of over NT$2 million.
+impact: "134 open-burning cases caught; fines over NT$2 million"
+impact_number: "134"
+impact_label: "open-burning violations caught in Tainan since last year with AI detection cameras"
+summary: >-
+  Tainan City's Environmental Protection Bureau, as reported by United Daily News, installed an AI
+  automatic smoke and fire recognition system at hotspots in Madou, Annan, South District, Guanmiao,
+  Guiren and Xigang, and upgraded its cameras in 2026. The bureau says the catch rate this year is
+  up nearly 42% on the same period last year.
+caveat: >-
+  A news report of the bureau's own statistics. It does not say how many cases were caught before
+  the cameras, the 42% rise is the bureau's own figure, and the reporting window is "since last
+  year".
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Bureau's own comparison of this year's catch rate with the same period last year"
+effect:
+  relative: "Catch rate up nearly 42% on the same period last year"
+  absolute: "134 open-burning cases caught since last year; fines of over 2 million (NT$)"
+reach: "Tainan City, Taiwan: 134 open-burning violations caught"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-06-25
+  added: 2026-12-15
+  updated: 2026-12-15
+sources:
+  - title: "United Daily News (udn.com): 台南AI天眼監控升級！揪出134件露天燃燒 開罰逾200萬 (25 June 2026)"
+    url: https://udn.com/news/story/7320/9588027
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a news report relaying the Tainan City Environmental Protection Bureau's own
+  statistics about its own AI monitoring programme; the vendor is not named and no independent
+  check was possible.
+what_would_change: "Bureau records of each case with detection source (AI alert versus citizen report), dates, and the pre-camera catch rate at the same sites."
+notes: >-
+  verify: the report says "since last year" without start or end dates, so achieved dates and the
+  window grade are left empty. verify: the source is in Chinese; the fine is in New Taiwan dollars
+  and the report says "over 200萬" (over 2 million).
+history:
+  - date: 2026-12-15
+    note: "Added by the backfill run."
+rationale: Bundled because the AI detection alerts and the bureau's inspections and fines acted together, and the only comparison is the bureau's own year-on-year catch rate.
+receipts:
+  - field: headline
+    quote: 自去年迄今，南市露天燃燒已查獲134件，累計裁罰金額逾200萬
+    locator: Body, second paragraph
+    source: 0
+  - field: impact
+    quote: 自去年迄今，南市露天燃燒已查獲134件，累計裁罰金額逾200萬
+    locator: Body, second paragraph
+    source: 0
+  - field: impact_number
+    quote: 自去年迄今，南市露天燃燒已查獲134件，累計裁罰金額逾200萬
+    locator: Body, second paragraph
+    source: 0
+  - field: effect.relative
+    quote: 今年度露燃查獲率較去年同期更是大幅增長近42%
+    locator: Body, second paragraph
+    source: 0
+  - field: effect.absolute
+    quote: 自去年迄今，南市露天燃燒已查獲134件，累計裁罰金額逾200萬
+    locator: Body, second paragraph
+    source: 0
+  - field: reach
+    quote: 自去年迄今，南市露天燃燒已查獲134件，累計裁罰金額逾200萬
+    locator: Body, second paragraph
+    source: 0
