@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts",
+  "date": "2026-12-15",
+  "as_of": "2026-12-15",
+  "entry_sha256": "39ef6cd54458f050370f1e914e8770dcac0b672c353af8128f49a7299bb48ff3",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-15"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.deccanchronicle.com/amp/nation/ai-cameras-save-270-elephants-in-odisha-1938347",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-15T07:08:13.675Z",
+      "final_url": "https://www.deccanchronicle.com/amp/nation/ai-cameras-save-270-elephants-in-odisha-1938347",
+      "sha256": "cfee3770c317b8adda1291a7d17bfae435f1805c17354bdf8249a9ec21466991",
+      "chars": 3371,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "we received 880 alerts",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "around 270 elephants were safely guided across the tracks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "we received 880 alerts",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-15",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "ongoing"
+      },
+      "attribution_rationale": "The reported outcome concerns AI alerts combined with visual monitoring, forest staff coordination and railway action, with no comparison separating their contributions.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the article dates installation to November 2024 and reports outcomes over the year preceding February 19, 2026."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry discloses departmental self-reporting; the source identifies no vendor funding, employment, equity, patent or licence conflict."
+      },
+      "tests": {
+        "reached_people": false,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The reported beneficiaries are elephants, with no measured benefit to people, and no control, prior-period measurement or other benchmark is supplied."
+      },
+      "summary": "The article relays a government operational estimate of around 270 elephants guided safely across tracks and 880 alerts. It supplies neither a measured human benefit nor a comparison establishing a reduction in collisions or deaths."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12838,
+      "output": 839,
+      "total": 13677,
+      "cached": 0,
+      "reasoning": 350
+    },
+    "duration_ms": 20285
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "fails-test",
+    "detail": "Failed: reached people (The reported beneficiaries are elephants, with no measured benefit to people, and no control, prior-period measurement or other benchmark is supplied.)."
+  }
+}

@@ -1,0 +1,104 @@
+id: rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts
+section: because
+rank: 263
+headline: >-
+  Because of AI-enabled cameras along railway tracks in Odisha's Rourkela Forest Division, at least
+  270 elephants were kept from harm over the past year, forest department sources said in February
+  2026.
+impact: "At least 270 elephants kept safe from train collisions; around 880 alerts"
+impact_number: "270"
+impact_label: "elephants guided across railway tracks after AI camera alerts in Rourkela Forest Division, Odisha"
+summary: >-
+  Deccan Chronicle reports forest department sources saying AI cameras installed at four
+  accident-prone railway stretches in Sundargarh district generated around 880 alerts when elephants
+  approached the tracks, letting forest staff coordinate with railway control rooms to slow or halt
+  trains.
+caveat: >-
+  A news report quoting a forest officer's own estimate. There is no count of elephant deaths
+  before the cameras, so "270 saved" is an estimate of animals guided across, not a measured fall
+  in collisions.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None shown; the officer's own estimate with no pre-installation collision count"
+effect:
+  relative: null
+  absolute: "At least 270 elephants estimated to have been prevented from dying; around 880 alerts in one year"
+reach: "Rourkela Forest Division, Sundargarh district, Odisha, India: at least 270 elephants"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-19
+  added: 2026-12-15
+  updated: 2026-12-15
+sources:
+  - title: "Deccan Chronicle: AI Cameras Save 270 Elephants in Odisha (19 February 2026)"
+    url: https://www.deccanchronicle.com/amp/nation/ai-cameras-save-270-elephants-in-odisha-1938347
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a news report relaying what forest department sources and the Divisional Forest
+  Officer said about their own AI camera deployment; the camera vendor is not named and no
+  independent check was possible.
+what_would_change: "Forest department and railway records of each alert, the train stoppages and elephant crossings, with collision counts on the same lines before installation."
+notes: >-
+  verify: the report says the system was installed in November 2024 and counts "over the past year"
+  without giving start and end dates, so achieved dates and the window grade are left empty.
+  verify: the count is an estimate by the officer ("we estimate"), not a measured outcome.
+history:
+  - date: 2026-12-15
+    note: "Added by the backfill run."
+rationale: Bundled because the AI camera alert and the railway control room's decision to slow or halt trains acted together and the report gives no comparison with the same lines before the cameras.
+receipts:
+  - field: headline
+    quote: helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year
+    locator: Body, first paragraph
+    source: 0
+  - field: impact
+    quote: we received 880 alerts
+    locator: Body, quote of the Divisional Forest Officer
+    source: 0
+  - field: impact
+    quote: around 270 elephants were safely guided across the tracks
+    locator: Body, quote of the Divisional Forest Officer
+    source: 0
+  - field: impact_number
+    quote: helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.absolute
+    quote: helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.absolute
+    quote: we received 880 alerts
+    locator: Body, quote of the Divisional Forest Officer
+    source: 0
+  - field: reach
+    quote: helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year
+    locator: Body, first paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-15
+  content: 39ef6cd54458f050370f1e914e8770dcac0b672c353af8128f49a7299bb48ff3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-15
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-15
+    verdict: fail
+  record: rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts/2026-12-15.json
+held:
+  reason: fails-test
+  since: 2026-12-15
+  detail: "Failed: reached people (The reported beneficiaries are elephants, with no measured benefit to people, and no control, prior-period measurement or other benchmark is supplied.)."
+  record: rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts/2026-12-15.json

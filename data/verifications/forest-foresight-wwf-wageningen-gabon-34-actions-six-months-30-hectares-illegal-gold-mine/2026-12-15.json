@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine",
+  "date": "2026-12-15",
+  "as_of": "2026-12-15",
+  "entry_sha256": "a787d2ba3c7fcab434f695c69066f285aa34b6eff990883e9236ed9a4e5e2a6c",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-15"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-15T07:07:40.091Z",
+      "final_url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+      "sha256": "6c54e0889fdbfadb3ff861790aac3c7a929004d7f7dd94d009a4ac834a1c7e7a",
+      "chars": 4975,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "we've taken 34 actions in six months to stop deforestation",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "an illegal gold mine was discovered in time, saving 30 hectares of forest",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "we've taken 34 actions in six months to stop deforestation",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "an illegal gold mine was discovered in time, saving 30 hectares of forest",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "an illegal gold mine was discovered in time, saving 30 hectares of forest",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "we've taken 34 actions in six months to stop deforestation",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "an illegal gold mine was discovered in time, saving 30 hectares of forest",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "an illegal gold mine was discovered in time, saving 30 hectares of forest",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-15",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The report attributes results to AI-guided ranger and park-management actions as a package, but provides no comparison separating their contributions.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source reports an undated six-month period, with results already achieved by September 10, 2025."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Wageningen reports on a system it helps develop, using results reported by programme participants; the entry discloses this involvement."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Real patrol and conservation actions are reported, but no measured comparator or calendar dates for the benefit period are supplied."
+      },
+      "summary": "The complete university news article reports 34 actions in six months and 30 hectares saved through AI-guided conservation work. It supplies neither a measured comparison nor achieved dates, and the reported results predate the assessment window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13259,
+      "output": 638,
+      "total": 13897,
+      "cached": 0,
+      "reasoning": 134
+    },
+    "duration_ms": 16475
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

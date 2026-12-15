@@ -1,0 +1,101 @@
+id: nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025
+section: because
+rank: 265
+headline: >-
+  Because of AI cameras and drones watching rice-growing areas, Nantou County in Taiwan went from
+  no citations for straw burning to citing nine of ten cases patrolled last year, the county
+  reports.
+impact: "Straw-burning citation rate rose from zero to 90%"
+impact_number: "0 → 90%"
+impact_label: "straw-burning violations cited in Nantou County after AI cameras, from none in 2023 and 2024"
+summary: >-
+  United Daily News reports that Nantou County's environmental bureau installed high-point AI
+  cameras that recognise smoke and flames in rice areas and hotspots, with drones, and alerts
+  inspectors to go to the site. In 2023 and 2024 complaints were received but the burner had usually
+  left by arrival and no citations were issued.
+caveat: >-
+  A news report of the county bureau's own account. The 90% is nine of ten cases patrolled in one
+  year, a very small count, and the report does not show what share of burning was detected.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "The county's own earlier years (2023 and 2024), when patrols relied on citizen complaints and no citations were issued"
+effect:
+  relative: "Citation rate from zero to 90%"
+  absolute: "Nine of ten patrolled cases cited last year, against zero citations in 2023 and 2024"
+reach: "Nantou County, Taiwan: rice-growing areas and open-burning hotspots"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-06-25
+  added: 2026-12-15
+  updated: 2026-12-15
+sources:
+  - title: "United Daily News (udn.com): 南投數位監控偷燒稻草 告發率9成 (25 June 2026)"
+    url: https://udn.com/news/story/7325/9586670
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a news report relaying Nantou County Environmental Protection Bureau's own account
+  of its own AI monitoring programme; the vendor is not named and no independent check was
+  possible.
+what_would_change: "Bureau records of every complaint and patrol with dates, and a count of burning events detected by the cameras versus those cited."
+notes: >-
+  verify: the report says "last year" (去年) without dates, so achieved dates and the window grade
+  are left empty. verify: the source is in Chinese; the comparison years 2023 and 2024 are
+  described in the report with 14 and 10 complaints and zero citations.
+history:
+  - date: 2026-12-15
+    note: "Added by the backfill run."
+rationale: Bundled because the AI cameras, the drones and the inspectors' response acted together, and the comparison is the county's own earlier years without the cameras.
+receipts:
+  - field: headline
+    quote: 違規案件告發率從零提高至九成
+    locator: Body, first paragraph
+    source: 0
+  - field: headline
+    quote: 去年巡查十件有九件成功告發
+    locator: Body, third paragraph
+    source: 0
+  - field: impact
+    quote: 違規案件告發率從零提高至九成
+    locator: Body, first paragraph
+    source: 0
+  - field: impact_number
+    quote: 違規案件告發率從零提高至九成
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.relative
+    quote: 違規案件告發率從零提高至九成
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.absolute
+    quote: 去年巡查十件有九件成功告發
+    locator: Body, third paragraph
+    source: 0
+  - field: effect.absolute
+    quote: 派員到場時行為人多已離開，告發件數零
+    locator: Body, second paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-15
+  content: ab09b19230db7f41e80219b2ad866edb3b0bc6e8a04f7cd6fc3b612b181ff327
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-15
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-15
+    verdict: pass
+  record: nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025/2026-12-15.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.

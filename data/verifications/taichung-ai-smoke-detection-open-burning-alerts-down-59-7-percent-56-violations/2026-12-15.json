@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations",
+  "date": "2026-12-15",
+  "as_of": "2026-12-15",
+  "entry_sha256": "d7e2f3cdc32b133b7d5b71aaf00b03747cf256576fb1ca6f9c54536ea5d2546f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-15"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.storm.mg/article/11106220",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-15T07:08:34.346Z",
+      "final_url": "https://www.storm.mg/article/11106220",
+      "sha256": "d9434633dcb51ae1a08fee13461900413e184d0c0ca8b2774bae2e144a5d0ce4",
+      "chars": 16396,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "已大幅下降 59.7%",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "共 56 件違規事件",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "已大幅下降 59.7%",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "共 56 件違規事件",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "已大幅下降 59.7%",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "已大幅下降 59.7%",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "共 56 件違規事件",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "共 56 件違規事件",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  }
+}

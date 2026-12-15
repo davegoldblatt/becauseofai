@@ -1,0 +1,95 @@
+id: taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations
+section: because
+rank: 266
+headline: >-
+  Because of an AI smoke-detection monitoring system, Taichung's environmental bureau says open-burning
+  alert events have fallen 59.7% since the system was introduced, with 56 violations caught.
+impact: "Open-burning alert events down 59.7%; 56 violations caught"
+impact_number: "−59.7%"
+impact_label: "open-burning alert events in Taichung since the AI smoke-detection system was introduced"
+summary: >-
+  Storm Media reports that Taichung's Environmental Protection Bureau introduced an AI smoke
+  judgement monitoring system in 2022; inspectors get automatic coordinates and images and reach the
+  site, in one case within minutes of a farmer lighting a fire. The bureau says repeat offenders
+  number only one.
+caveat: >-
+  A news report of the bureau's own statistics. It does not say whether the fall in alerts reflects
+  less burning or other changes, and complaint numbers also fell, so the AI's share is unknown.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Bureau's own count of open-burning alert events before and after the system's introduction"
+effect:
+  relative: "Open-burning alert events down 59.7%"
+  absolute: "56 violations caught and penalised through the system"
+reach: "Taichung City, Taiwan: 56 violations caught"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-26
+  added: 2026-12-15
+  updated: 2026-12-15
+sources:
+  - title: "Storm Media (storm.mg): 台中AI科技法眼守護天空 露天燃燒案件連年下降 (26 February 2026)"
+    url: https://www.storm.mg/article/11106220
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a news report relaying the Taichung City Environmental Protection Bureau's own
+  statistics about its own AI monitoring programme; the vendor is not named and no independent
+  check was possible.
+what_would_change: "Bureau records of annual alert counts and violations with dates, and a comparison with burning measured by satellite or complaints over the same years."
+notes: >-
+  verify: the report says the system was introduced in year 111 of the Republic calendar (2022) and
+  gives results "to date" without end dates, so achieved dates and the window grade are left
+  empty. verify: the source is in Chinese.
+history:
+  - date: 2026-12-15
+    note: "Added by the backfill run."
+rationale: Bundled because the AI alerts and the inspectors' dispatch and penalties acted together, and the only comparison is the bureau's own before-and-after count of alert events.
+receipts:
+  - field: headline
+    quote: 已大幅下降 59.7%
+    locator: Body, first paragraph
+    source: 0
+  - field: headline
+    quote: 共 56 件違規事件
+    locator: Body, second paragraph
+    source: 0
+  - field: impact
+    quote: 已大幅下降 59.7%
+    locator: Body, first paragraph
+    source: 0
+  - field: impact
+    quote: 共 56 件違規事件
+    locator: Body, second paragraph
+    source: 0
+  - field: impact_number
+    quote: 已大幅下降 59.7%
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.relative
+    quote: 已大幅下降 59.7%
+    locator: Body, first paragraph
+    source: 0
+  - field: effect.absolute
+    quote: 共 56 件違規事件
+    locator: Body, second paragraph
+    source: 0
+  - field: reach
+    quote: 共 56 件違規事件
+    locator: Body, second paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-15
+  content: d7e2f3cdc32b133b7d5b71aaf00b03747cf256576fb1ca6f9c54536ea5d2546f
+held:
+  reason: ungrounded
+  since: 2026-12-15
+  detail: "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  record: taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations/2026-12-15.json
