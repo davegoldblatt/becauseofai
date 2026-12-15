@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T14:23:00.668Z",
-  "since": "2026-12-13T14:23:00Z",
+  "generated_at": "2026-12-15T14:11:30.362Z",
+  "since": "2026-12-14T14:11:30Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 135,
-    "held": 179,
+    "published": 136,
+    "held": 183,
     "counts": {
       "because": 33,
       "not-because": 13,
@@ -12,148 +12,43 @@
     },
     "lower_levels": {
       "reasonable": 12,
-      "speculative": 72
+      "speculative": 73
     },
     "changed": [
       {
-        "id": "alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv",
-        "headline": "Because of an agentic AI system handling eligible chats under human supervision, Alibaba Taobao customer service chats were 16.8% shorter in AI-eligible chats, but customer ratings fell 0.412 points, in a randomized field experiment in August 2024.",
-        "change": "added",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv"
-      },
-      {
-        "id": "all-county-bus-geotab-roscoe-ai-cameras-zero-pedestrian-knockdowns-212-special-needs-vans",
-        "headline": "Because of Roscoe AI cameras with Geotab alerts, All County Bus says its 212-van fleet carrying special-needs children and preschoolers recorded zero pedestrian knockdowns after six in the two years before.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/all-county-bus-geotab-roscoe-ai-cameras-zero-pedestrian-knockdowns-212-special-needs-vans"
-      },
-      {
-        "id": "hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026",
-        "headline": "Because of Microsoft 365 Copilot, HMRC operational staff randomly given a licence estimated they saved about 85 minutes a week, around 3 to 4% of their working week, in a February to April 2026 trial.",
+        "id": "forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine",
+        "headline": "Because of Forest Foresight, an AI system that predicts illegal deforestation, parties in Gabon took 34 actions in six months to stop deforestation, and an illegal gold mine was found in time, saving 30 hectares of forest, Wageningen University says.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8",
-        "headline": "Because of Motive AI dashcams with driver coaching, MTM Transit says safety events per 1,000 miles fell from roughly 7.5 in November 2024 to about 1.8 in July 2025 across its paratransit and transit fleet.",
+        "id": "nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025",
+        "headline": "Because of AI cameras and drones watching rice-growing areas, Nantou County in Taiwan went from no citations for straw burning to citing nine of ten cases patrolled last year, the county reports.",
         "change": "added",
         "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8"
+        "url": "https://becauseofai.org/entry/nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025"
       },
       {
-        "id": "pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day",
-        "headline": "Because of ChatGPT Enterprise, 175 Pennsylvania state employees in a year-long pilot reported saving an average of 95 minutes a day on administrative tasks, the state says.",
+        "id": "rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts",
+        "headline": "Because of AI-enabled cameras along railway tracks in Odisha's Rourkela Forest Division, at least 270 elephants were kept from harm over the past year, forest department sources said in February 2026.",
+        "change": "added",
+        "state": "held (fails-test)",
+        "url": null
+      },
+      {
+        "id": "taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations",
+        "headline": "Because of an AI smoke-detection monitoring system, Taichung's environmental bureau says open-burning alert events have fallen 59.7% since the system was introduced, with 56 violations caught.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026",
+        "headline": "Because of AI smoke-detection cameras at open-burning hotspots, Tainan's environmental bureau says it has caught 134 open-burning cases since last year, with fines of over NT$2 million.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
-      },
-      {
-        "id": "superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent",
-        "headline": "Because of AI video motion analytics found a hidden shoulder-strain hazard, Superior Tube Products' total recordable incident rate dropped 60% in one year, according to a National Safety Council pilot report.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/superior-tube-3motionai-video-ergonomics-nsc-pilot-recordable-incident-rate-down-60-percent"
-      },
-      {
-        "id": "ai-assisted-physiotherapy-app-low-back-pain-rct-null-basel",
-        "headline": "Adding an AI-assisted physiotherapy program to in-person physiotherapy did not show clear extra benefit for disability in a randomized trial of 60 adults with low back pain.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "braingate-qwerty-typing-neuroprosthesis-als-spinal-cord-injury-22-wpm-nature-neuroscience",
-        "headline": "Because of an AI decoder that reads attempted finger movements from a brain implant, one of two people with paralysis typed at up to 22 words per minute with a 1.6% word error rate; the other peaked at 47 characters per minute.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "chatgpt-4o-mini-trauma-simulation-final-year-medical-students-cluster-rct-null-turku",
-        "headline": "Giving final-year medical student teams ChatGPT during trauma simulations did not improve decisions or speed, and the teams without it scored higher on teamwork (median 5.0 against 3.5) in a randomized pilot of 41 students.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
-        "headline": "A ChatGPT-4 coach did not reduce procrastination significantly more than a human coach in a randomized pilot of 62 German university students, and 43.1% reported unwanted negative effects.",
-        "change": "changed",
-        "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null"
-      },
-      {
-        "id": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
-        "headline": "After one tertiary centre added AI computer-aided detection to colonoscopy equipment, the overall adenoma detection rate rose from 53.9% to 61.3% across 2,327 colonoscopies by 24 endoscopists.",
-        "change": "changed",
-        "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists"
-      },
-      {
-        "id": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
-        "headline": "Because of AI monitoring on LNER trains, Network Rail engineers removed 19 overhead line defects that might otherwise have gone unseen on the East Coast Main Line, LNER says.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "madlad-ml-dispatch-low-acuity-ambulance-prioritisation-rct-sweden",
-        "headline": "A machine-learning risk tool at two Swedish ambulance dispatch centres raised the share of resource-constrained situations in which the first free ambulance went to the sicker patient from 62.5% to 68.3% across 1,245 situations (the paper's author summary gives the control figure as 62.8%).",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its",
-        "headline": "Screening with digital chest X-rays read by AI (Qure.ai) in three Maputo prisons found 264 new TB diagnoses among 7,912 people screened, and TB case notifications rose about 52% in those prisons while falling in two control prisons.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent",
-        "headline": "Because of AI cooling optimisation, NTT says chillers at its Bonn data centre used 19.1% less energy in the pilot's first months.",
-        "change": "changed",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent"
-      },
-      {
-        "id": "sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore",
-        "headline": "An in-house ambient AI scribe cut documentation time per outpatient consultation by 15.0% (5.3 to 4.5 minutes) across 169 observed consultations by nine clinicians at Singapore General Hospital.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc",
-        "headline": "Adults with type 2 diabetes at community health centers who used T2.coach, an app that analyses their self-monitoring data to set personal goals, had HbA1c 0.61 percentage points lower than usual-care patients at 12 months in a 300-person randomized trial.",
-        "change": "changed",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc"
-      },
-      {
-        "id": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent",
-        "headline": "Because of AI leak detection, Swedish utility VA SYD brought non-revenue water down from 10% to 8%, Siemens reports (its own summary says \"under 8%\").",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide",
-        "headline": "Adding AI polyp detection (CADe) to Texture and Color Enhancement Imaging did not raise adenomas found per colonoscopy in two South Australian hospitals: 1.71 in both groups, 100 patients with CADe against 163 historical controls.",
-        "change": "changed",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/young-cade-plus-txi-adenoma-detection-historical-control-null-adelaide"
-      },
-      {
-        "id": "yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct",
-        "headline": "Because of AI, inpatients with type 2 diabetes in Yueyang who could ask an LLM question-answering system about their condition left hospital with fasting glucose 1.0 mmol/L lower than patients given nurse education alone, in a randomized trial of 123 patients.",
-        "change": "added",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct"
       }
     ],
     "held_list": [
@@ -590,6 +485,13 @@
         "reason": "grade-split",
         "since": "2026-11-16",
         "detail": "attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
+      },
+      {
+        "id": "forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine",
+        "headline": "Because of Forest Foresight, an AI system that predicts illegal deforestation, parties in Gabon took 34 actions in six months to stop deforestation, and an illegal gold mine was found in time, saving 30 hectares of forest, Wageningen University says.",
+        "reason": "grade-split",
+        "since": "2026-12-15",
+        "detail": "window: drafter no grade, verifier pre."
       },
       {
         "id": "gaihmc-family-communication-chatbot-ltc-nurses-burnout-taiwan",
@@ -1159,6 +1061,13 @@
         "detail": "source 0 could not be read in full (HTTP 403); receipts for headline, effect.relative, effect.absolute, reach, dates.achieved_start, dates.achieved_end could not be checked."
       },
       {
+        "id": "rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts",
+        "headline": "Because of AI-enabled cameras along railway tracks in Odisha's Rourkela Forest Division, at least 270 elephants were kept from harm over the past year, forest department sources said in February 2026.",
+        "reason": "fails-test",
+        "since": "2026-12-15",
+        "detail": "Failed: reached people (The reported beneficiaries are elephants, with no measured benefit to people, and no control, prior-period measurement or other benchmark is supplied.)."
+      },
+      {
         "id": "rzx-ai-blood-cell-morphology-technologists-rct",
         "headline": "Because of AI, medical laboratory technologists at a Chinese teaching hospital who trained for two weeks on an AI platform with real-time probability feedback scored higher on a blood cell morphology test than colleagues who used textbooks and atlases, in a randomised study of 52 technologists.",
         "reason": "grade-split",
@@ -1269,6 +1178,20 @@
         "reason": "grade-split",
         "since": "2026-12-09",
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
+        "id": "taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations",
+        "headline": "Because of an AI smoke-detection monitoring system, Taichung's environmental bureau says open-burning alert events have fallen 59.7% since the system was introduced, with 56 violations caught.",
+        "reason": "ungrounded",
+        "since": "2026-12-15",
+        "detail": "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+      },
+      {
+        "id": "tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026",
+        "headline": "Because of AI smoke-detection cameras at open-burning hotspots, Tainan's environmental bureau says it has caught 134 open-burning cases since last year, with fines of over NT$2 million.",
+        "reason": "grade-split",
+        "since": "2026-12-15",
+        "detail": "attribution: drafter bundled, verifier ai-vs-ai; window: drafter no grade, verifier ongoing."
       },
       {
         "id": "tampa-general-hyro-voice-agents-call-abandonment-34-to-14-9-percent",
@@ -1470,20 +1393,12 @@
       "record": "computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists/2026-12-14.json"
     },
     {
-      "id": "endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife",
-      "date": "2026-12-13",
-      "result": "published",
-      "reason": null,
-      "detail": "The abstract and registry support a randomized trial of 696 patients with no significant primary ADR improvement, conducted in 2022–2023 with ADR registered as the primary endpoint before enrollment. They do not establish equivalence or absence of secondary benefits.",
-      "record": "endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife/2026-12-13.json"
-    },
-    {
-      "id": "endomind-cade-private-practice-colonoscopy-adr-rct-null-germany",
-      "date": "2026-12-13",
-      "result": "published",
-      "reason": null,
-      "detail": "The randomized trial supports an ADR of 34.5% with AI versus 32.9% without displayed AI detections among 914 patients, with no statistically significant difference. Its limited power means the null result does not establish absence of benefit.",
-      "record": "endomind-cade-private-practice-colonoscopy-adr-rct-null-germany/2026-12-13.json"
+      "id": "forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine",
+      "date": "2026-12-15",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine/2026-12-15.json"
     },
     {
       "id": "hmrc-microsoft-copilot-phase-4-operational-staff-85-minutes-per-week-feb-apr-2026",
@@ -1526,6 +1441,14 @@
       "record": "mtm-transit-motive-ai-dashcams-denver-safety-events-per-1000-miles-7-5-to-1-8/2026-12-14.json"
     },
     {
+      "id": "nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025",
+      "date": "2026-12-15",
+      "result": "published",
+      "reason": null,
+      "detail": "The article reports nine citations from ten patrols in 2025 after the monitoring package, compared with zero citations in 2023 and 2024. It establishes an operational enforcement outcome, but provides neither an independent comparison nor measured reductions in burning, pollution or health harms.",
+      "record": "nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025/2026-12-15.json"
+    },
+    {
       "id": "ntt-bonn-etalytics-ai-chiller-optimisation-cooling-energy-19-percent",
       "date": "2026-12-14",
       "result": "published",
@@ -1540,6 +1463,14 @@
       "reason": "grade-split",
       "detail": "window: drafter no grade, verifier pre.",
       "record": "pennsylvania-chatgpt-enterprise-state-worker-pilot-175-employees-95-minutes-per-day/2026-12-14.json"
+    },
+    {
+      "id": "rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts",
+      "date": "2026-12-15",
+      "result": "held",
+      "reason": "fails-test",
+      "detail": "Failed: reached people (The reported beneficiaries are elephants, with no measured benefit to people, and no control, prior-period measurement or other benchmark is supplied.).",
+      "record": "rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts/2026-12-15.json"
     },
     {
       "id": "sgh-inhouse-ambient-ai-scribe-time-motion-documentation-time-15-percent-singapore",
@@ -1564,6 +1495,22 @@
       "reason": null,
       "detail": "The registry reports 300 randomized participants and a 12-month HbA1c difference of −0.61 percentage points (p=0.0085), with explicit machine-learning and expert-system components. The result supports the intervention package rather than AI alone; the entry's caveat understates the explicit AI descr",
       "record": "t2coach-computational-self-monitoring-diabetes-hba1c-rct-columbia-fqhc/2026-12-14.json"
+    },
+    {
+      "id": "taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations",
+      "date": "2026-12-15",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source tex",
+      "record": "taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations/2026-12-15.json"
+    },
+    {
+      "id": "tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026",
+      "date": "2026-12-15",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "attribution: drafter bundled, verifier ai-vs-ai; window: drafter no grade, verifier ongoing.",
+      "record": "tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026/2026-12-15.json"
     },
     {
       "id": "va-syd-siemens-siwa-leak-finder-non-revenue-water-10-to-8-percent",
@@ -1598,13 +1545,11 @@
     }
   ],
   "leads_added": [
-    "Google–WMO four-country flood forecasting pilot (Czechia, Nigeria, Uruguay, Viet Nam). [Google Research](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/). Forecast skill only (median KGE 0.57 to 0.73), Google's own evaluation. Missing: any alert that reached people and a measured outcome; relevant to the flood-hub-flash-floods not-yet entry.",
-    "Bihar early-warning evaluation said to show 30% lower post-flood medical costs where Google forecasts were used. [PreventionWeb](https://www.preventionweb.net/quick/96851). Evaluator and methods unnamed. Missing: the primary evaluation report.",
-    "Gen-AI vs group intervention for young adults' emotional distress (Psychiatry Research), re-read 2026-12-14: still abstract only, no numbers. [DOI](https://doi.org/10.1016/j.psychres.2026.117669). Missing: full text.",
-    "PCAVISION AI-assisted multiparametric ultrasound vs MRI (Lancet Digital Health): still HTTP 403. [Article](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext). Missing: readable text, whether the AI changed what patients received.",
-    "AI-assisted physiotherapy for nonspecific low back pain, RCT of 60 (JMIR). [DOI](https://doi.org/10.2196/104784). Abstract now readable; drafted today as a not-because entry (reasonable at best, no dates in the abstract). Missing: full text, achieved dates (registry NCT06420596 shows 2024-07-12 to 2025-06-19).",
-    "Hospitals using AI to treat more patients without adding beds (news roundup). [GeneOnline](https://www.geneonline.com/hospitals-are-turning-to-ai-to-treat-more-patients-without-adding-more-beds/). Mentions \"20% of a nursing shift\" saved and doubled sterile processing capacity. Missing: the organisations' own announcements, comparison, dates.",
-    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-14. Re-grade or re-verify."
+    "Web-based chatbot for overseas adult children of parents with dementia, waitlist RCT (JMIR Aging). [DOI](https://doi.org/10.2196/87336). Reader returned NOT READ (empty stub). Missing: readable text, outcomes, achieved dates, absolute numbers.",
+    "Scaling LLM feedback on student misconceptions, randomized (arXiv cs.CY). [arXiv](https://arxiv.org/abs/2612.21169). Preprint; unread today. Missing: whether it reached real students, outcome, dates.",
+    "Gamification and AI health coaching pilot for diabetes, randomized, n=88, completed 2025-10-31 (ClinicalTrials.gov). [NCT05344859](https://clinicaltrials.gov/study/NCT05344859). Feasibility pilot; missing: posted outcome results.",
+    "SafeSigns chatbot for adolescent dating violence (AEA RCT Registry). [Registry](https://www.socialscienceregistry.org/trials/20218). Ongoing to 2028-04-30, a protocol to watch.",
+    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) falls before 2025-12-15. Re-grade or re-verify."
   ],
   "x": {
     "username": "",
@@ -1614,40 +1559,40 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-13",
+    "day": "2026-12-14",
     "pageviews": 37,
-    "visits": 22,
+    "visits": 35,
     "top_paths": [
       {
         "path": "/",
-        "views": 12
-      },
-      {
-        "path": "/changelog",
-        "views": 4
-      },
-      {
-        "path": "/method",
-        "views": 4
-      },
-      {
-        "path": "/entry/waymo-injury-crashes",
-        "views": 2
-      },
-      {
-        "path": "/entry/infermedica-ai-triage-vs-manchester-esi-ed-istanbul-18000-patients",
-        "views": 2
+        "views": 13
       },
       {
         "path": "/not-because-of-ai",
+        "views": 2
+      },
+      {
+        "path": "/entry/ai-generated-forensic-images-medical-students-reasoning",
         "views": 1
       },
       {
-        "path": "/entry/veolia-france-ai-aeration-control-wastewater-plants-electricity-quasi-experiment",
+        "path": "/entry/waymo-injury-crashes",
         "views": 1
       },
       {
-        "path": "/entry/masai-ai-mammography",
+        "path": "/entry/utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies",
+        "views": 1
+      },
+      {
+        "path": "/entry/rentosertib-phase-3",
+        "views": 1
+      },
+      {
+        "path": "/entry/aim-chd-ai-secondary-prevention-fuwai-rct",
+        "views": 1
+      },
+      {
+        "path": "/entry/nestle-zest-ai-surplus-redistribution-fareshare",
         "views": 1
       }
     ]
