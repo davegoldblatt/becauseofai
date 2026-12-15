@@ -759,3 +759,18 @@ Sources that errored: 143 (NBER fetch failure and Crossref 429s).
 - Bihar early-warning evaluation said to show 30% lower post-flood medical costs where Google forecasts were used. [PreventionWeb](https://www.preventionweb.net/quick/96851). Evaluator and methods unnamed. Missing: the primary evaluation report.
 - Gen-AI vs group intervention for young adults' emotional distress (Psychiatry Research), re-read 2026-12-14: still abstract only, no numbers. [DOI](https://doi.org/10.1016/j.psychres.2026.117669). Missing: full text.
 - PCAVISION AI-assisted multiparametric ultrasound vs MRI (Lancet Digital Health): still HTTP 403. [Article](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext). Missing: readable text, whether the AI changed what patients received.
+
+## 2026-12-15
+
+- Web-based chatbot for overseas adult children of parents with dementia, waitlist RCT (JMIR Aging). [DOI](https://doi.org/10.2196/87336). Reader returned NOT READ (empty stub). Missing: readable text, outcomes, achieved dates, absolute numbers.
+- Scaling LLM feedback on student misconceptions, randomized (arXiv cs.CY). [arXiv](https://arxiv.org/abs/2612.21169). Preprint; unread today. Missing: whether it reached real students, outcome, dates.
+- Gamification and AI health coaching pilot for diabetes, randomized, n=88, completed 2025-10-31 (ClinicalTrials.gov). [NCT05344859](https://clinicaltrials.gov/study/NCT05344859). Feasibility pilot; missing: posted outcome results.
+- SafeSigns chatbot for adolescent dating violence (AEA RCT Registry). [Registry](https://www.socialscienceregistry.org/trials/20218). Ongoing to 2028-04-30, a protocol to watch.
+
+Dropped: model-accuracy, in-silico and simulation papers, reviews, viewpoints, editorials, opinion and funding pieces, Lancet Digital Health CADe diagnostic-accuracy paper. Announcements: nothing kept; none gave an organisation's own number about people from AI in real use.
+
+### Alerts
+
+- columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before 2025-12-15. Re-grade or re-verify.
+
+Sources that errored: 107 (NBER fetch failure and Crossref 429s).
