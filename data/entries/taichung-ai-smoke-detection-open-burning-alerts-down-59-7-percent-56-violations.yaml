@@ -83,3 +83,13 @@ receipts:
     quote: 共 56 件違規事件
     locator: Body, second paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-15
+  content: d7e2f3cdc32b133b7d5b71aaf00b03747cf256576fb1ca6f9c54536ea5d2546f
+held:
+  reason: ungrounded
+  since: 2026-12-15
+  detail: "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  record: taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations/2026-12-15.json

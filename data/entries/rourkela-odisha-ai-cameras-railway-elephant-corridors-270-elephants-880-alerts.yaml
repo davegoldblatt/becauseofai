@@ -81,3 +81,24 @@ receipts:
     quote: helped prevent the deaths of at least 270 elephants in Sundargarh district over the past year
     locator: Body, first paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-15
+  content: 39ef6cd54458f050370f1e914e8770dcac0b672c353af8128f49a7299bb48ff3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-15
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-15
+    verdict: fail
+  record: rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts/2026-12-15.json
+held:
+  reason: fails-test
+  since: 2026-12-15
+  detail: "Failed: reached people (The reported beneficiaries are elephants, with no measured benefit to people, and no control, prior-period measurement or other benchmark is supplied.)."
+  record: rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts/2026-12-15.json

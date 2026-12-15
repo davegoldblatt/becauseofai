@@ -80,3 +80,22 @@ receipts:
     quote: 派員到場時行為人多已離開，告發件數零
     locator: Body, second paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-15
+  content: ab09b19230db7f41e80219b2ad866edb3b0bc6e8a04f7cd6fc3b612b181ff327
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-15
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-15
+    verdict: pass
+  record: nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025/2026-12-15.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.

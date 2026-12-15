@@ -76,3 +76,24 @@ receipts:
     quote: 自去年迄今，南市露天燃燒已查獲134件，累計裁罰金額逾200萬
     locator: Body, second paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-15
+  content: da2db7c453471114eed836a43900980c2650f4e43e12170dc537c029b1c236aa
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-15
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-15
+    verdict: fail
+  record: tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026/2026-12-15.json
+held:
+  reason: grade-split
+  since: 2026-12-15
+  detail: "attribution: drafter bundled, verifier ai-vs-ai; window: drafter no grade, verifier ongoing."
+  record: tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026/2026-12-15.json

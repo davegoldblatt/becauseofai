@@ -86,3 +86,24 @@ receipts:
     quote: an illegal gold mine was discovered in time, saving 30 hectares of forest
     locator: Body, second paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-15
+  content: a787d2ba3c7fcab434f695c69066f285aa34b6eff990883e9236ed9a4e5e2a6c
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-15
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-15
+    verdict: fail
+  record: forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine/2026-12-15.json
+held:
+  reason: grade-split
+  since: 2026-12-15
+  detail: "window: drafter no grade, verifier pre."
+  record: forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine/2026-12-15.json
