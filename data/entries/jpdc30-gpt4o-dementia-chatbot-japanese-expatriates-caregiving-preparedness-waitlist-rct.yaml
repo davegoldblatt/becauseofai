@@ -1,0 +1,90 @@
+id: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct
+section: because
+rank: 268
+headline: >-
+  A Japanese-language GPT-4o dementia chatbot raised caregiving preparedness by 0.46 points over a waitlist in a
+  randomized trial of 56 Japanese expatriates in China whose parents have dementia; filial anxiety did not change.
+impact: "More prepared to take on a caregiving role after one month with the chatbot"
+impact_number: "+0.46"
+impact_label: "points of caregiving preparedness over waitlist (0–4 scale)"
+summary: >-
+  Japanese expatriates living in China with a parent with dementia in Japan were randomized to use a free GPT-4o
+  chatbot for one month or to wait. Those who used it felt more ready to take on caregiving; their anxiety about their
+  parent was unchanged.
+caveat: >-
+  An exploratory trial of a small self-referred snowball sample, with a self-reported outcome and two preparedness
+  items written for the study; it measures felt readiness, not care given or any outcome for the parent.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Use of the J-PDC30 GPT-4o dementia chatbot for 1 month vs a waitlist control, randomized 2:1"
+effect:
+  relative: null
+  absolute: "Caregiving preparedness improved by 0.46 points (95% CI 0.19 to 0.73) over the control group, Cohen d 0.64; no effect on filial anxiety"
+reach: "56 Japanese expatriates in China with a relative with dementia in Japan (37 chatbot, 19 waitlist)"
+dates:
+  achieved_start: 2025-03
+  achieved_end: null
+  published: 2026-12-14
+  added: 2026-12-16
+  updated: 2026-12-16
+sources:
+  - title: "Cheng and Du, When Parents Have Dementia and Are Far Away: A Web-Based Chatbot for Overseas Adult Children, Randomized Waitlist-Controlled Trial and Acceptability Study (JMIR Aging, full text via Europe PMC)"
+    url: https://doi.org/10.2196/87336
+    doi: 10.2196/87336
+    type: primary
+conflicts: "Funded by the Research Grants Council of Hong Kong; the funder had no role. Conflicts of interest: none declared. The author is also the developer of the PDC30 chatbot and ran the trial alone."
+what_would_change: "A larger, preregistered trial with a validated preparedness measure and follow-up showing that the readiness translates into support actually given to the parent."
+notes: >-
+  verify: the source gives recruitment dates (March to June 2025) and a one-month intervention but no exact end date, so achieved_end is left empty.
+  verify: the sample was self-referred through one expatriate's network; the study calls itself exploratory.
+related: []
+history:
+  - date: 2026-12-16
+    note: Added by the daily scout.
+rationale: Participants were randomized to the chatbot or a waitlist, so the arms differ only by access to the AI chatbot.
+receipts:
+  - field: headline
+    quote: improving it by 0.46 (95% CI 0.19-0.73) points over the control group
+    locator: Results
+    source: 0
+  - field: impact_number
+    quote: improving it by 0.46 (95% CI 0.19-0.73) points over the control group
+    locator: Results
+    source: 0
+  - field: effect.absolute
+    quote: this effect was equivalent to a Cohen d of 0.64
+    locator: Results
+    source: 0
+  - field: reach
+    quote: Between March and June 2025, a snowball sample of 57 individuals was recruited through Akira and her network.
+    locator: Results, Participants
+    source: 0
+  - field: dates.achieved_start
+    quote: Between March and June 2025, a snowball sample of 57 individuals was recruited through Akira and her network.
+    locator: Results, Participants
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: c88b5fd5533bab70600f93de90bf35efda6a843bdb9c898b92236b97a42ff74d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: fail
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
+held:
+  reason: ungrounded
+  since: 2026-12-16
+  detail: "reach (receipt 4): unsupported, The quote counts 57 recruits, whereas the entry counts 56 randomized participants; the latter and the 37/19 allocation are confirmed in subsequent sentences.."
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json

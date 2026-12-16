@@ -774,3 +774,15 @@ Dropped: model-accuracy, in-silico and simulation papers, reviews, viewpoints, e
 - columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) falls before 2025-12-15. Re-grade or re-verify.
 
 Sources that errored: 107 (NBER fetch failure and Crossref 429s).
+
+## 2026-12-16
+- Service use after introduction of AI-enabled prior authorization in Medicare (JAMA). [link](https://jamanetwork.com/journals/jama/fullarticle/2855989). Population-level outcome, possible not-because or harm; needs full text, comparison and dates.
+- Clinician-reported major errors during deployment of an ambient AI scribe in Norwegian outpatient care (NEJM AI). [link](https://ai.nejm.org/doi/full/10.1056/AIcs2600962). Real deployment; needs full text to see whether a benefit measure and comparison exist.
+- LLM-based conversational AI care service for older adults living alone, 10-month national pilot (Annals of Geriatric Medicine and Research). [link](https://doi.org/10.4235/agmr.26.0077). Only the landing page could be read; needs the full text, comparison and dates.
+- AI-enabled agentic outreach for colonoscopy prep, 50% ready without a staff call (Becker's, announcement). [link](https://www.beckershospitalreview.com/healthcare-information-technology/ai/50-of-patients-ready-for-colonoscopy-wit). Needs the health system's own page and a comparison.
+- Choices About Genetic Testing And Learning Your Risk With Smart Technology, randomized, n=51 (ClinicalTrials.gov). [NCT06184867](https://clinicaltrials.gov/study/NCT06184867). Results posted; not yet read.
+
+### Alerts
+- columbia-star-birth: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.
+- Source errors: NBER fetch failed and Crossref returned 429 on many retraction checks, so those were not checked today.
