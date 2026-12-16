@@ -81,3 +81,24 @@ receipts:
     quote: undergoing X-ray, ultrasound or computed tomography between May 2025 and June 2025
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: 87b862435f0114ad805742a627b983ff57aa703dd881c6a7e3f23ddfd1ee7ded
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: fail
+  record: llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong/2026-12-16.json
+held:
+  reason: grade-split
+  since: 2026-12-16
+  detail: "evidence: drafter B, verifier could not grade."
+  record: llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong/2026-12-16.json
