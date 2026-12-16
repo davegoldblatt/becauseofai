@@ -67,3 +67,24 @@ receipts:
     quote: Between March and June 2025, a snowball sample of 57 individuals was recruited through Akira and her network.
     locator: Results, Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: c88b5fd5533bab70600f93de90bf35efda6a843bdb9c898b92236b97a42ff74d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: fail
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
+held:
+  reason: ungrounded
+  since: 2026-12-16
+  detail: "reach (receipt 4): unsupported, The quote counts 57 recruits, whereas the entry counts 56 randomized participants; the latter and the 37/19 allocation are confirmed in subsequent sentences.."
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
