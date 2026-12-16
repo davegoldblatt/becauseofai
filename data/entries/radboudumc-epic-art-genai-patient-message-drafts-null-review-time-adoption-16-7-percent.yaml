@@ -1,0 +1,79 @@
+id: radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent
+section: not-because
+rank: 255
+headline: >-
+  Epic's generative AI tool for drafting replies to patient messages (Art) did
+  not shorten review and drafting times at a Dutch academic hospital: 237
+  clinicians generated 8,410 drafts, adoption averaged 16.7%, and perceived
+  efficiency fell.
+impact: "No time saved by AI-drafted patient message replies (preprint)"
+impact_number: "16.7%"
+impact_label: "average adoption of AI draft replies across four departments; review and drafting times similar with and without the tool"
+summary: >-
+  A six-month hybrid effectiveness-implementation study of Epic's Augmented
+  Response Technology in four departments of Radboud University Medical Center
+  found that review and drafting times were similar for users with and without
+  the tool. Adoption started high and fell, and clinicians' perceived clinical
+  efficiency declined.
+caveat: >-
+  A preprint; only the abstract page could be read, and survey measures are
+  self-reported. The study gives no calendar dates for the six months, and
+  the effect on patients was not measured.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: isolated
+  window: null
+comparison: "Epic Augmented Response Technology (Art) GenAI draft replies to patient messages vs usual replies without drafts, efficiency indicators from Epic for users with and without Art, four departments, six months"
+effect:
+  relative: "Review and drafting times were similar for users with and without Art, indicating minimal differences"
+  absolute: "Adoption averaged 16.7% across departments"
+reach: "237 unique healthcare professionals in four clinical departments (dermatology, medical oncology, otorhinolaryngology, pulmonology) at Radboud University Medical Center, 8,410 drafts"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-03-02
+  added: 2026-12-16
+  updated: 2026-12-16
+sources:
+  - title: "medRxiv preprint: AI-Generated Responses to Patient's Messages: Effectiveness, Feasibility and Implementation (Bladder et al.)"
+    url: https://www.medrxiv.org/content/10.64898/2026.03.02.26347175v1
+    doi: 10.64898/2026.03.02.26347175
+    type: primary
+conflicts: >-
+  The authors declare no competing interest. The tool tested is a product of
+  Epic Systems; funding came from the Dutch medical sector plan for research and
+  education, and the funder took no part in the study.
+what_would_change: "A longer evaluation or a controlled comparison that shows measurable time savings for clinicians using the drafts."
+notes: >-
+  Filed under not-because: review and drafting times did not differ. verify:
+  the source gives no period for the six-month study, so achieved dates and
+  the window grade are left empty. verify: only the abstract page of the
+  preprint was read; the comparison is between users with and without Art
+  rather than a randomized allocation, so evidence is graded C.
+history:
+  - date: 2026-12-16
+    note: "Added by the backfill run."
+rationale: The comparison is between hospital staff with and without access to the Art drafting tool in the same setting, which isolates the tool but is not randomized (isolated).
+receipts:
+  - field: headline
+    quote: 237 unique HCPs generated a total of 8,410 drafts
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: Adoption was initially high but decreased over time, averaging 16.7% across departments.
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: Adoption was initially high but decreased over time, averaging 16.7% across departments.
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Adoption was initially high but decreased over time, averaging 16.7% across departments.
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 237 unique HCPs generated a total of 8,410 drafts
+    locator: Abstract, Results
+    source: 0

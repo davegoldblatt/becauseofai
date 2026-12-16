@@ -1,0 +1,93 @@
+id: ai-cade-gastric-neoplasm-egd-multicenter-rct-null-24-hospitals-china
+section: not-because
+rank: 253
+headline: >-
+  AI assistance during upper endoscopy did not significantly raise the detection
+  of gastric neoplasms after pathological review (1.42% vs 1.25%) in a
+  29,514-patient randomized trial at 24 Chinese hospitals.
+impact: "No significant gain in gastric neoplasm detection (RCT)"
+impact_number: "1.42% vs 1.25%"
+impact_label: "gastric neoplasm detection after pathology review, AI-assisted vs non-assisted endoscopy, not significant"
+summary: >-
+  In a multicenter randomized trial at 24 hospitals in China, patients were
+  randomized to AI-assisted or non-assisted esophagogastroduodenoscopy. The
+  primary outcome, gastric neoplasm detection after pathologic review, did not
+  differ significantly, though AI cut the number of blind spots.
+caveat: >-
+  Only the abstract could be read. Detection was higher with AI on the original
+  pathology reports (4.06% vs 3.57%) but not after pathologic review, and the
+  authors call for further real-world studies.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "AI-assisted vs non-assisted esophagogastroduodenoscopy, randomized, 24 hospitals in China, primary outcome detection rate of gastric neoplasms after pathologic review"
+effect:
+  relative: "Detection after pathological review RR 1.13 (95% CI 0.92-1.38), P = .25, not significant"
+  absolute: "Gastric neoplasm detection after pathological review 1.42% with AI vs 1.25% without"
+reach: "29,514 patients enrolled in the intention-to-treat cohort at 24 hospitals in China"
+dates:
+  achieved_start: 2021-12-21
+  achieved_end: 2023-11-11
+  published: 2026-03-09
+  added: 2026-12-16
+  updated: 2026-12-16
+sources:
+  - title: "Gastroenterology: Effect of a Computer-Aided Device for Detecting Gastric Neoplasms: A Multicenter, Randomized Controlled Trial (Dong et al.)"
+    url: https://doi.org/10.1053/j.gastro.2025.12.020
+    doi: 10.1053/j.gastro.2025.12.020
+    type: primary
+conflicts: >-
+  The abstract lists no funding or author disclosures, so none could be checked
+  here; the AI system is a computer-aided device developed in China and the
+  authors may be tied to its developers.
+what_would_change: "A trial showing a significant gain in gastric neoplasm detection after pathologic review, or real-world studies in routine practice."
+notes: >-
+  Filed under not-because: the primary outcome did not differ. verify: only the
+  abstract was read, so dates, funding and author ties come from the abstract
+  or are unchecked. verify: published date 2026-03-09 is the PubMed date shown
+  in the reader output.
+related: [ai-lci-vs-lci-colonoscopy-neoplasia-detection-rct-null-brazil, endomind-cade-private-practice-colonoscopy-adr-rct-null-germany]
+history:
+  - date: 2026-12-16
+    note: "Added by the backfill run."
+rationale: Both arms had the same endoscopy, differing only in whether the AI device assisted, so the randomized comparison isolates the AI aid (isolated).
+receipts:
+  - field: headline
+    quote: AI did not improve detection rate of gastric neoplasm after pathological review (RR, 1.13; 0.92-1.38; 1.42 vs 1.25%; P = .25)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: In the ITT cohort, 29,514 patients were enrolled.
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: Participants from 24 hospitals in China from December 21, 2021, to November 11, 2023
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: AI did not improve detection rate of gastric neoplasm after pathological review (RR, 1.13; 0.92-1.38; 1.42 vs 1.25%; P = .25)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: AI did not improve detection rate of gastric neoplasm after pathological review (RR, 1.13; 0.92-1.38; 1.42 vs 1.25%; P = .25)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: AI did not improve detection rate of gastric neoplasm after pathological review (RR, 1.13; 0.92-1.38; 1.42 vs 1.25%; P = .25)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: In the ITT cohort, 29,514 patients were enrolled.
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Participants from 24 hospitals in China from December 21, 2021, to November 11, 2023
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: Participants from 24 hospitals in China from December 21, 2021, to November 11, 2023
+    locator: Abstract, Methods
+    source: 0

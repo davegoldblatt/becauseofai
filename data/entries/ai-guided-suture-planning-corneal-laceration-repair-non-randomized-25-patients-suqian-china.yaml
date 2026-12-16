@@ -1,0 +1,89 @@
+id: ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china
+section: because
+rank: 267
+headline: >-
+  AI-guided suture planning for corneal laceration repair was followed by lower
+  astigmatism (cylinder 2.023 D vs 3.542 D) than conventional suturing in 25
+  patients at two Chinese eye departments.
+impact: "Less astigmatism after AI-planned corneal suturing (small non-randomized study)"
+impact_number: "2.023 D vs 3.542 D"
+impact_label: "postoperative astigmatism (cylinder), AI-guided vs conventional corneal suturing"
+summary: >-
+  In a prospective, non-randomized study, 25 patients with full-thickness corneal
+  lacerations were sutured either conventionally or with an AI system that
+  identified the wound and generated suture points. The AI-guided group had
+  lower cylinder and better corneal surface indices at follow-up.
+caveat: >-
+  Only 25 patients, and the surgeon chose whether to use the AI system, so
+  selection bias cannot be excluded; the authors call for randomized trials.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: isolated
+  window: pre
+comparison: "Corneal laceration suturing guided by an AI wound-recognition and suture-planning system (n = 11) vs conventional suturing by the surgeon alone (n = 14), allocated by the surgeon's choice, followed at least 6 months"
+effect:
+  relative: "Best-corrected visual acuity 0.677 vs 0.331 and cylinder 2.023 D vs 3.542 D, AI-guided vs conventional (both P < 0.05)"
+  absolute: "Cylinder 2.023 D with AI-guided suturing vs 3.542 D with conventional suturing"
+reach: "25 patients with corneal lacerations at two eye departments in Jiangsu, China (11 AI-guided, 14 conventional)"
+dates:
+  achieved_start: 2021-09
+  achieved_end: 2023-11
+  published: 2026-03-06
+  added: 2026-12-16
+  updated: 2026-12-16
+sources:
+  - title: "Scientific Reports: AI-guided surgical decision support system for corneal laceration repair: a prospective, non-randomized controlled feasibility study (Zheng et al.)"
+    url: https://doi.org/10.1038/s41598-026-42805-4
+    doi: 10.1038/s41598-026-42805-4
+    type: primary
+conflicts: >-
+  The authors developed the AI system they tested; the paper reports funding
+  from the Jiangsu Province Traditional Chinese Medicine Technology Development
+  Program. The study had no clinical trial registration (the ethics committee
+  waived it).
+what_would_change: "A randomized trial of AI-guided corneal suturing with a prespecified visual acuity or astigmatism endpoint."
+notes: >-
+  verify: the abstract labels BCVA as logMAR yet reports the AI group as
+  "higher" (0.677 vs 0.331), which only makes sense as decimal acuity; the
+  unit is inconsistent in the paper. verify: grade C taken because the study is
+  small and non-randomized with surgeon-chosen allocation. verify: published
+  date 2026-03-06 is the PubMed date.
+history:
+  - date: 2026-12-16
+    note: "Added by the backfill run."
+rationale: The two groups differed only in whether the surgeon used the AI suture-planning system, with comparable baseline characteristics, but allocation was the surgeon's choice (isolated).
+receipts:
+  - field: headline
+    quote: "Cyl: 2.023 D vs. 3.542 D, P  < 0.05"
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: "25 consecutive patients were managed with either conventional suturing ( n  = 14) or AI-guided planning ( n  = 11)"
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: "Cyl: 2.023 D vs. 3.542 D, P  < 0.05"
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: "a higher BCVA (0.677 vs. 0.331 logMAR, P  < 0.05) and reduced astigmatism (Cyl: 2.023 D vs. 3.542 D, P  < 0.05)"
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: "Cyl: 2.023 D vs. 3.542 D, P  < 0.05"
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: "25 consecutive patients were managed with either conventional suturing ( n  = 14) or AI-guided planning ( n  = 11)"
+    locator: Abstract
+    source: 0
+  - field: dates.achieved_start
+    quote: "From September 2021 to November 2023, 25 patients with corneal lacerations who underwent primary suturing"
+    locator: Methods, Participants
+    source: 0
+  - field: dates.achieved_end
+    quote: "From September 2021 to November 2023, 25 patients with corneal lacerations who underwent primary suturing"
+    locator: Methods, Participants
+    source: 0
