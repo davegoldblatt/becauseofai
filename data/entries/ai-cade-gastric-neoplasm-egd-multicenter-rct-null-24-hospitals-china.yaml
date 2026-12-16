@@ -91,3 +91,24 @@ receipts:
     quote: Participants from 24 hospitals in China from December 21, 2021, to November 11, 2023
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: 3ff476b26ae5e8130ba5f6c01269dbd4405c8d188ddef4f5f8dc12161210efe1
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: fail
+  record: ai-cade-gastric-neoplasm-egd-multicenter-rct-null-24-hospitals-china/2026-12-16.json
+held:
+  reason: grade-split
+  since: 2026-12-16
+  detail: "evidence: drafter A, verifier could not grade."
+  record: ai-cade-gastric-neoplasm-egd-multicenter-rct-null-24-hospitals-china/2026-12-16.json

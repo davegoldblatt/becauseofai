@@ -81,3 +81,22 @@ receipts:
     quote: Recruitment took place between 13 December 2022 and 27 April 2023
     locator: Methods, Study Design
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: 7f139e33ed5273951e32849e9fba74109eb95ca1f190c5101b00cf89059eab7f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: pass
+  record: wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london/2026-12-16.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."

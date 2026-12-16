@@ -60,7 +60,7 @@ receipts:
     locator: Abstract
     source: 0
   - field: headline
-    quote: "25 consecutive patients were managed with either conventional suturing ( n  = 14) or AI-guided planning ( n  = 11)"
+    quote: 25 consecutive patients were managed with either conventional suturing ( n  = 14) or AI-guided planning ( n  = 11)
     locator: Abstract
     source: 0
   - field: impact_number
@@ -76,14 +76,35 @@ receipts:
     locator: Abstract
     source: 0
   - field: reach
-    quote: "25 consecutive patients were managed with either conventional suturing ( n  = 14) or AI-guided planning ( n  = 11)"
+    quote: 25 consecutive patients were managed with either conventional suturing ( n  = 14) or AI-guided planning ( n  = 11)
     locator: Abstract
     source: 0
   - field: dates.achieved_start
-    quote: "From September 2021 to November 2023, 25 patients with corneal lacerations who underwent primary suturing"
+    quote: From September 2021 to November 2023, 25 patients with corneal lacerations who underwent primary suturing
     locator: Methods, Participants
     source: 0
   - field: dates.achieved_end
-    quote: "From September 2021 to November 2023, 25 patients with corneal lacerations who underwent primary suturing"
+    quote: From September 2021 to November 2023, 25 patients with corneal lacerations who underwent primary suturing
     locator: Methods, Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: 4a2f5671469a1eac8f6b57fdcad026e673ccd2bd72b9169e79049263ca4c4a5c
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: fail
+  record: ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china/2026-12-16.json
+held:
+  reason: grade-split
+  since: 2026-12-16
+  detail: "evidence: drafter C, verifier could not grade."
+  record: ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china/2026-12-16.json

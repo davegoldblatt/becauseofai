@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london",
+  "date": "2026-12-16",
+  "as_of": "2026-12-16",
+  "entry_sha256": "7f139e33ed5273951e32849e9fba74109eb95ca1f190c5101b00cf89059eab7f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-16"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1177/00207640251415507",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-16T05:25:56.209Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13569919/fullTextXML",
+      "sha256": "043ba2af5f2776ee141f631046f6a21db278cef40dba850a2fc5f0dddb5b418f",
+      "chars": 39194,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "99 consented, and 76 were randomized (2:1)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "followed up over 12 weeks while receiving standard care",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "99 consented, and 76 were randomized (2:1)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "99 consented, and 76 were randomized (2:1)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Recruitment took place between 13 December 2022 and 27 April 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-16",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison tested the full Wysa app, including its AI conversation tools, therapeutic exercises, videos, and safety functionality, plus standard care against standard care alone.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods give recruitment from 13 December 2022 to 27 April 2023; results give data collection from 13 December 2022 to 31 July 2023."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The entry discloses Wysa employment and advisory relationships, proprietary code, and the lead author's company interests."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports 76 randomized patients, 12-week follow-up, and no statistically significant depression benefit, with substantial uncertainty from low recruitment and attrition. It tests the full app package rather than isolating the AI component, and reports regression estimates beyond descriptive means."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22029,
+      "output": 547,
+      "total": 22576,
+      "cached": 0,
+      "reasoning": 67
+    },
+    "duration_ms": 14100
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The source supports 76 randomized patients, 12-week follow-up, and no statistically significant depression benefit, with substantial uncertainty from low recruitment and attrition. It tests the full app package rather than isolating the AI component, and reports regression estimates beyond descriptive means.",
+    "confidence": "speculative",
+    "relaxed": [
+      "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "bundled"
+      }
+    ]
+  }
+}

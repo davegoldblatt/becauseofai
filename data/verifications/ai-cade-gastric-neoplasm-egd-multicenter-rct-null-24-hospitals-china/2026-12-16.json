@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-cade-gastric-neoplasm-egd-multicenter-rct-null-24-hospitals-china",
+  "date": "2026-12-16",
+  "as_of": "2026-12-16",
+  "entry_sha256": "3ff476b26ae5e8130ba5f6c01269dbd4405c8d188ddef4f5f8dc12161210efe1",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-16"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1053/j.gastro.2025.12.020",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-16T05:20:58.026Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1053%2Fj.gastro.2025.12.020%22&format=json&resultType=core",
+      "sha256": "d24136a4a7edc050e7493113951da8baa551559b08454cf6f8851fc780db33d5",
+      "chars": 1981,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "AI did not improve detection rate of gastric neoplasm after pathological review (RR, 1.13; 0.92-1.38; 1.42 vs 1.25%; P = .25)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In the ITT cohort, 29,514 patients were enrolled.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Participants from 24 hospitals in China from December 21, 2021, to November 11, 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "AI did not improve detection rate of gastric neoplasm after pathological review (RR, 1.13; 0.92-1.38; 1.42 vs 1.25%; P = .25)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "AI did not improve detection rate of gastric neoplasm after pathological review (RR, 1.13; 0.92-1.38; 1.42 vs 1.25%; P = .25)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "AI did not improve detection rate of gastric neoplasm after pathological review (RR, 1.13; 0.92-1.38; 1.42 vs 1.25%; P = .25)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "In the ITT cohort, 29,514 patients were enrolled.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Participants from 24 hospitals in China from December 21, 2021, to November 11, 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Participants from 24 hospitals in China from December 21, 2021, to November 11, 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-16",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Participants were randomized to AI-assisted versus nonassisted esophagogastroduodenoscopy, isolating AI assistance.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract gives December 21, 2021, through November 11, 2023."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract provides no funding or author disclosures; the entry acknowledges this absence but only speculates about developer ties."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the reported randomized comparison, numerical results, enrollment, and achieved dates, including no statistically significant improvement after pathological review. Evidence grade A cannot be established because preregistration of the primary endpoint is not confirmed by the supplied text."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13098,
+      "output": 576,
+      "total": 13674,
+      "cached": 0,
+      "reasoning": 84
+    },
+    "duration_ms": 14925
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter A, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "A",
+        "verifier": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china",
+  "date": "2026-12-16",
+  "as_of": "2026-12-16",
+  "entry_sha256": "4a2f5671469a1eac8f6b57fdcad026e673ccd2bd72b9169e79049263ca4c4a5c",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-16"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1038/s41598-026-42805-4",
+      "ok": true,
+      "method": "unpaywall:europepmc",
+      "fetched_at": "2026-12-16T05:23:46.750Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13083971/fullTextXML",
+      "sha256": "2d79b126f1e537123fcffd95367f8494738ce7dd087236986a74791ea67374a3",
+      "chars": 48999,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Cyl: 2.023 D vs. 3.542 D, P  < 0.05",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "25 consecutive patients were managed with either conventional suturing ( n  = 14) or AI-guided planning ( n  = 11)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Cyl: 2.023 D vs. 3.542 D, P  < 0.05",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "a higher BCVA (0.677 vs. 0.331 logMAR, P  < 0.05) and reduced astigmatism (Cyl: 2.023 D vs. 3.542 D, P  < 0.05)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Cyl: 2.023 D vs. 3.542 D, P  < 0.05",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "25 consecutive patients were managed with either conventional suturing ( n  = 14) or AI-guided planning ( n  = 11)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "From September 2021 to November 2023, 25 patients with corneal lacerations who underwent primary suturing",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "From September 2021 to November 2023, 25 patients with corneal lacerations who underwent primary suturing",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-16",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison was conventional suturing versus the same clinical procedure with AI planning, although surgeon-selected allocation permits confounding.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "September 2021–November 2023 dates enrollment and primary suturing; outcomes were assessed after at least six months of follow-up, without exact outcome collection dates."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry discloses author development and government funding; the paper declares no competing interests and identifies no vendor, commercial funding, equity, patent, or licence."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The evidence vocabulary has no matching category for this small, non-randomized controlled academic study."
+      },
+      "summary": "The source supports the reported sample sizes and lower postoperative cylinder with AI planning, but surgeon-selected allocation limits causal inference. No supplied evidence grade fits this study, and its enrollment dates do not specify exact outcome collection dates."
+    },
+    "error": null,
+    "tokens": {
+      "input": 23643,
+      "output": 670,
+      "total": 24313,
+      "cached": 0,
+      "reasoning": 157
+    },
+    "duration_ms": 16140
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter C, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "C",
+        "verifier": null
+      }
+    ]
+  }
+}

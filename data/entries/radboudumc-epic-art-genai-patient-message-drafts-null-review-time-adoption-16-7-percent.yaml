@@ -77,3 +77,24 @@ receipts:
     quote: 237 unique HCPs generated a total of 8,410 drafts
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: dcc6c24d933385ed02296239c8814bbbdc0cf9d0caf5c4e92e12628e1f9028c0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: fail
+  record: radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent/2026-12-16.json
+held:
+  reason: grade-split
+  since: 2026-12-16
+  detail: "evidence: drafter C, verifier could not grade."
+  record: radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent/2026-12-16.json
