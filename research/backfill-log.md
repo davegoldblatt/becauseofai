@@ -1330,3 +1330,22 @@ Looked at and rejected:
 - Amazon Conservation page: HTTP 403. Taichung government page: stub. Indonesia fire area drop: sources credit ground operations, not AI.
 - OECD.AI Taiwan page (read): aggregator only. Wildfire cameras: already covered by ALERTCalifornia and APS entries. WhaleSpotter, Guatemala acoustic: launches, no result.
 - About 19 searches and 17 pages read.
+
+## 2026-12-16, slice 76: papers and trial results, 2026-03-02 to 2026-03-09
+
+Drafted 4 (3 not-because, 1 because):
+- ai-cade-gastric-neoplasm-egd-multicenter-rct-null-24-hospitals-china: Gastroenterology RCT, 29,514 patients, no gain after pathology review (abstract only, reasonable).
+- wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london: NHS waitlist RCT, 76 randomized, depression change similar; Wysa staff among authors.
+- radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent: preprint, Epic Art drafts, no time saved, adoption 16.7%; no dates given, window empty.
+- ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china: 25 patients, surgeon-chosen allocation, evidence C.
+
+Read and rejected:
+- ID LIVER-ML steatotic liver (medRxiv): retrospective model validation, AUC only.
+- Hybrid ML cardiovascular RCT (La Clinica terapeutica): abstract only, ML vs ML, no AI-free comparison, unclear what reached patients.
+- GoGoband enuresis alarm (NCT05214131): terminated, 16 enrolled, role of AI not described, no analysis.
+- Implantable epilepsy conversational device (medRxiv): 13 inpatients, outcome is algorithm precision.
+- Agentic irAE system (medRxiv): chart-note annotation by trial staff, retrospective plus silent deployment.
+- Tissue viability ML (J Tissue Viability): physiology measurement, no patient benefit.
+- Lung sliding with Marine corpsmen: reader study on de-identified clips.
+- Not read, rejected on title/abstract: protocols (MS game, CHAT-AF-S, My Heart Counts, visual impairment screening, Malaysia CXR), reviews, benchmarks and retrospective prediction models (hip fracture, COVID, readmission, ECG-ASCVD and the rest of the medRxiv model-development list), vignette LLM bias study.
+- 11 candidates read in full or abstract; the other 75 were protocols, reviews, or model-only work.

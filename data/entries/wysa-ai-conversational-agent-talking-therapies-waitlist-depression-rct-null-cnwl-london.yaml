@@ -1,0 +1,102 @@
+id: wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london
+section: not-because
+rank: 254
+headline: >-
+  An AI mental health chatbot (Wysa) showed no evidence of treating depression
+  in 76 randomized NHS Talking Therapies patients on a waiting list; depression
+  change over 12 weeks was similar in both arms.
+impact: "No difference in depression change vs waitlist (small RCT)"
+impact_number: "76 patients"
+impact_label: "randomized to Wysa chatbot or waitlist; depression change similar in both arms"
+summary: >-
+  In a randomized trial at the Central and North West London NHS Foundation
+  Trust, patients waiting for Talking Therapies were given the Wysa AI
+  conversational agent or kept on the waitlist. Depression change over 12 weeks
+  was similar between arms, and so were the secondary outcomes.
+caveat: >-
+  Only 76 of 625 invited patients were randomized and 30 were lost to follow-up,
+  so the trial could not rule out a modest benefit; the authors say sample size
+  limited the analysis. Engagement was hurt by limits of the conversational
+  agent.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Access to the Wysa AI conversational agent app plus standard care vs waitlist control with standard care, 2:1 randomization, 12-week follow-up, patients waiting for NHS Talking Therapies"
+effect:
+  relative: "Mean change in depression score was similar in both arms; the authors found no evidence that Wysa treats depression in this study"
+  absolute: "Reported only as descriptive means with large standard deviations; no between-arm difference"
+reach: "76 patients randomized, waiting for Talking Therapies at Central and North West London NHS Foundation Trust"
+dates:
+  achieved_start: 2022-12-13
+  achieved_end: null
+  published: 2026-03-05
+  added: 2026-12-16
+  updated: 2026-12-16
+sources:
+  - title: "International Journal of Social Psychiatry: Real-World Testing of an Artificial Intelligence Conversational Agent as an Early Intervention and Support Tool in the Mental Health Referral Care Pathway: A Mixed-Methods Study (Meinert et al.)"
+    url: https://doi.org/10.1177/00207640251415507
+    doi: 10.1177/00207640251415507
+    type: primary
+conflicts: >-
+  One author is an employee of Wysa Limited and another is a non-contracted
+  adviser to it; both reviewed the final manuscript, though the academic authors
+  kept editorial control. The code is the property of Wysa Ltd. The lead author
+  is co-founder and chief executive of Gnosis Health Limited, a digital health
+  company whose shareholders include two of the authors' universities. Funding
+  came from NIHR and NHSX (AI in Health and Care Award).
+what_would_change: "A larger trial with enough patients to detect a modest difference in depression scores between Wysa and waitlist."
+notes: >-
+  Filed under not-because: depression change did not differ between arms.
+  verify: the achieved end date is not stated for the trial as a whole; only
+  the recruitment window (13 December 2022 to 27 April 2023) and the 12-week
+  follow-up are given, so achieved_end is left empty. verify: published date
+  2026-03-05 is the online date shown in the article header; the issue date is
+  September 2026.
+related: [rosie-chatbot-maternal-null]
+history:
+  - date: 2026-12-16
+    note: "Added by the backfill run."
+rationale: Patients in both arms received the same standard care while waiting, and only the intervention arm had the Wysa chatbot, so the waitlist comparison isolates the AI app (isolated).
+receipts:
+  - field: headline
+    quote: 99 consented, and 76 were randomized (2:1)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: followed up over 12 weeks while receiving standard care
+    locator: Methods, Study Design
+    source: 0
+  - field: impact_number
+    quote: 99 consented, and 76 were randomized (2:1)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 99 consented, and 76 were randomized (2:1)
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Recruitment took place between 13 December 2022 and 27 April 2023
+    locator: Methods, Study Design
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: 7f139e33ed5273951e32849e9fba74109eb95ca1f190c5101b00cf89059eab7f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: pass
+  record: wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london/2026-12-16.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
