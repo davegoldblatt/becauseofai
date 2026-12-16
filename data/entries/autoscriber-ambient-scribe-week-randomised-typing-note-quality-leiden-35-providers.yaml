@@ -1,0 +1,99 @@
+id: autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers
+section: because
+rank: 270
+headline: >-
+  Because of AI, notes written with the Autoscriber ambient scribe at a Dutch university hospital needed a median of 351
+  modifications, against a median of 1079 characters typed per note in weeks without it, across 529 consultations by 35
+  providers.
+impact: "Less typing per medical note"
+impact_number: "351 vs 1,079"
+impact_label: "median edits to an AI-drafted note, vs median characters typed per note without the scribe"
+summary: >-
+  Leiden University Medical Center randomised 26 weeks into scribe-allowed and scribe-not-allowed weeks (2:1) and
+  compared the edits needed to finish an AI-drafted note with the characters typed in a note written by hand, and counted
+  note errors with a language model.
+caveat: >-
+  The two workload measures are different units (edits vs characters typed), note quality was counted by a language
+  model, and two authors work for the scribe's maker; only the preprint abstract could be read.
+domain: work
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Weeks when providers could use the Autoscriber ambient scribe vs weeks when they could not, randomised 2:1 over 26 weeks"
+effect:
+  relative: null
+  absolute: "Median 351 modifications to the Autoscriber summary in intervention weeks vs median 1079 characters typed per note in control weeks; 387 consultations in intervention weeks and 142 in control weeks"
+reach: "35 healthcare providers from 14 specialties at Leiden University Medical Center, the Netherlands"
+dates:
+  achieved_start: 2024-11-01
+  achieved_end: 2025-04-30
+  published: 2026-02-24
+  added: 2026-12-16
+  updated: 2026-12-16
+sources:
+  - title: "medRxiv preprint: Impact of an ambient digital scribe on typing and note quality: the AutoscriberValidate study (Bauer et al.), abstract"
+    url: https://www.medrxiv.org/content/10.64898/2026.02.19.26346634v1
+    doi: 10.64898/2026.02.19.26346634
+    type: primary
+conflicts: >-
+  Martijn Bauer is a part-time employee of Autoscriber B.V. and Liza King is a full-time employee; the preprint states
+  they have commercial interests and that a third author had final responsibility for analysis and reporting. No funding.
+  A preprint, not peer reviewed.
+what_would_change: "A peer-reviewed version with a like-for-like workload measure (time or keystrokes in both arms) and clinician-rated note quality, or an independent replication."
+notes: >-
+  Placed as reasonable at best: only the abstract was read.
+  Window argued as pre: the study ran 1 November 2024 to 30 April 2025, before the window that opened in December 2025.
+  verify: the abstract compares modifications in intervention weeks with characters typed in control weeks, which are not the same unit; the entry states both as written.
+  verify: the abstract does not state whether the study was registered; evidence is B, not A.
+  verify: the 529 consultations in the headline is 387 plus 142 as the abstract gives them.
+history:
+  - date: 2026-12-16
+    note: Added by the backfill run.
+rationale: Providers were randomised by week to have the ambient scribe or not, so the comparison between intervention and control weeks isolates the scribe's contribution.
+receipts:
+  - field: headline
+    quote: median number of characters typed per medical note was 1079 in control weeks
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: the median number of modifications necessary to produce the medical note was 351 in intervention weeks
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: 35 healthcare providers from 14 different specialties recorded 387 consultations in intervention weeks, and 142 in control weeks
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: the median number of modifications necessary to produce the medical note was 351 in intervention weeks
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: median number of characters typed per medical note was 1079 in control weeks
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: the median number of modifications necessary to produce the medical note was 351 in intervention weeks
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: median number of characters typed per medical note was 1079 in control weeks
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 35 healthcare providers from 14 different specialties recorded 387 consultations in intervention weeks, and 142 in control weeks
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 35 healthcare providers from 14 different specialties recorded 387 consultations in intervention weeks, and 142 in control weeks
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Between 1 November 2024 and 30 April 2025, 35 healthcare providers
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_end
+    quote: Between 1 November 2024 and 30 April 2025, 35 healthcare providers
+    locator: Abstract, Results
+    source: 0
