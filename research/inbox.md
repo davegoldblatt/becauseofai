@@ -780,7 +780,7 @@ Sources that errored: 107 (NBER fetch failure and Crossref 429s).
 - Clinician-reported major errors during deployment of an ambient AI scribe in Norwegian outpatient care (NEJM AI). [link](https://ai.nejm.org/doi/full/10.1056/AIcs2600962). Real deployment; needs full text to see whether a benefit measure and comparison exist.
 - LLM-based conversational AI care service for older adults living alone, 10-month national pilot (Annals of Geriatric Medicine and Research). [link](https://doi.org/10.4235/agmr.26.0077). Only the landing page could be read; needs the full text, comparison and dates.
 - AI-enabled agentic outreach for colonoscopy prep, 50% ready without a staff call (Becker's, announcement). [link](https://www.beckershospitalreview.com/healthcare-information-technology/ai/50-of-patients-ready-for-colonoscopy-wit). Needs the health system's own page and a comparison.
-- Choices About Genetic Testing And Learning Your Risk With Smart Technology, randomized, n=51 (ClinicalTrials.gov). [NCT06184867](https://clinicaltrials.gov/study/NCT06184867). Results posted; not yet read.
+- Choices About Genetic Testing And Learning Your Risk With Smart Technology (CATALYST), randomized pilot, Rutgers (ClinicalTrials.gov). [NCT06184867](https://clinicaltrials.gov/study/NCT06184867). Read 2026-12-16: genetic testing completed by 11 of 15 with the chatbot vs 1 of 13 with a letter, 6 months, tiny pilot. Missing: the record never says the conversational agent uses AI or an LLM, so the AI test is unmet; needs the paper or a statement of the model.
 
 ### Alerts
 - columbia-star-birth: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
