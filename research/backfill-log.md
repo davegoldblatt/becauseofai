@@ -1349,3 +1349,20 @@ Read and rejected:
 - Lung sliding with Marine corpsmen: reader study on de-identified clips.
 - Not read, rejected on title/abstract: protocols (MS game, CHAT-AF-S, My Heart Counts, visual impairment screening, Malaysia CXR), reviews, benchmarks and retrospective prediction models (hip fracture, COVID, readmission, ECG-ASCVD and the rest of the medRxiv model-development list), vignette LLM bias study.
 - 11 candidates read in full or abstract; the other 75 were protocols, reviews, or model-only work.
+
+## 2026-12-16, slice 78: papers and trial results, 2026-02-23 to 2026-03-02
+
+Drafted 2:
+- llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong: randomised trial, 120 patients, 95% vs 46% self-rated understanding above 50% (abstract only, reasonable at best).
+- autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers: week-randomised scribe study, 351 edits vs 1079 characters typed per note (abstract only; two authors work for the vendor).
+
+Read and rejected:
+- GPT-4 discharge letters crossover (JMIR): participants were standardized patients (actors), not real patients.
+- Agentic irAE system (medRxiv): chart annotation by trial staff, retrospective plus silent deployment.
+- CBTpro NCT05127837: clinician training with simulated patients, outcome is clinician skill.
+- Scoliosis decision tool NCT05913206: decision-making survey of parents, no AI result.
+- Smart stethoscope feasibility (medRxiv): 50 patients, feasibility and accuracy only, no dated comparison; one new MR case.
+- PET/CT LLM agent (medRxiv): retrospective accuracy on 170 scans.
+- Bronchoscopy AI image recognition RCT (BMC Med Educ): resident training, not patients.
+- Not read, rejected on title/abstract: Onco-Shikshak, CPX-MATE (education platforms, no patients), the medRxiv model-development and prediction list, reviews, protocols, surveys, benchmarks.
+- Fewer than fifteen read: the remaining 59 candidates were model-only, retrospective, review or protocol items by title and snippet.

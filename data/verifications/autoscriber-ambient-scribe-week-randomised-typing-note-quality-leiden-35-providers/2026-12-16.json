@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers",
+  "date": "2026-12-16",
+  "as_of": "2026-12-16",
+  "entry_sha256": "a9a394ab55551582e8e87c6652dc1458392016bf7bdea4a47b86004a58eb8d8c",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-16"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.02.19.26346634v1",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-16T16:27:12.689Z",
+      "final_url": "https://www.medrxiv.org/content/10.64898/2026.02.19.26346634v1",
+      "sha256": "047802c525070d47091db26808a4b94f4118f8508a7c5166c880158fe92df606",
+      "chars": 9495,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "median number of characters typed per medical note was 1079 in control weeks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the median number of modifications necessary to produce the medical note was 351 in intervention weeks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "35 healthcare providers from 14 different specialties recorded 387 consultations in intervention weeks, and 142 in control weeks",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the median number of modifications necessary to produce the medical note was 351 in intervention weeks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "median number of characters typed per medical note was 1079 in control weeks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "the median number of modifications necessary to produce the medical note was 351 in intervention weeks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "median number of characters typed per medical note was 1079 in control weeks",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "35 healthcare providers from 14 different specialties recorded 387 consultations in intervention weeks, and 142 in control weeks",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "35 healthcare providers from 14 different specialties recorded 387 consultations in intervention weeks, and 142 in control weeks",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Between 1 November 2024 and 30 April 2025, 35 healthcare providers",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Between 1 November 2024 and 30 April 2025, 35 healthcare providers",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-16",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Weeks randomized to allow Autoscriber were compared with weeks when the same providers could not use it.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract gives 1 November 2024 through 30 April 2025."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Two authors are Autoscriber employees with stated commercial interests, as disclosed in the entry."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the reported numbers and dates, although modifications and characters typed are different workload measures. Randomization is stated, but a preregistered primary endpoint is not established, so evidence grade A cannot be confirmed and the other evidence categories do not fit."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14578,
+      "output": 606,
+      "total": 15184,
+      "cached": 0,
+      "reasoning": 84
+    },
+    "duration_ms": 16766
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

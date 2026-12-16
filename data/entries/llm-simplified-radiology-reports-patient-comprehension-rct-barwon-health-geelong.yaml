@@ -1,0 +1,104 @@
+id: llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong
+section: because
+rank: 269
+headline: >-
+  Because of AI, 95% of patients who also got an LLM-simplified version of their radiology report said they understood
+  more than half of it, against 46% of those who got only the formal report, in a randomised trial of 120 patients at an
+  Australian health service.
+impact: "More patients understood their radiology report"
+impact_number: "95% vs 46%"
+impact_label: "of patients reporting understanding above 50% of their radiology report, with vs without an LLM-simplified version"
+summary: >-
+  A single-site randomised trial at Barwon Health, Victoria, gave patients having an X-ray, ultrasound or CT either the
+  formal radiology report alone or the formal report plus an LLM-simplified version, and asked them to rate their
+  understanding.
+caveat: >-
+  Understanding is self-rated on a Likert scale, one health service, about two months of recruitment, and only the
+  preprint abstract could be read.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Formal radiology report plus an LLM-simplified version vs the formal radiology report only, 1:1 randomisation"
+effect:
+  relative: "95% reported an understanding level greater than 50%, compared with 46% without the simplified report"
+  absolute: "59 of 120 patients were randomised to receive both the formal and LLM-simplified reports"
+reach: "120 patients undergoing X-ray, ultrasound or CT at one health service in Victoria, Australia"
+dates:
+  achieved_start: 2025-05
+  achieved_end: 2025-06
+  published: 2026-02-25
+  added: 2026-12-16
+  updated: 2026-12-16
+sources:
+  - title: "medRxiv preprint: Patient-centric radiology: Utilising large language models (LLMs) to improve patient communication and education (Yip et al.), abstract"
+    url: https://www.medrxiv.org/content/10.64898/2026.02.23.26346923v1
+    doi: 10.64898/2026.02.23.26346923
+    type: primary
+conflicts: "The preprint declares no conflicts of interest and no funding. It is a preprint and has not been peer reviewed."
+what_would_change: "A peer-reviewed version with the trial registration and full methods, or a multi-site replication measuring understanding with a tested instrument."
+notes: >-
+  Placed as reasonable at best: only the abstract on the preprint page was read.
+  Window argued as pre: recruitment ran May to June 2025, before the window that opened in December 2025.
+  verify: no trial registry id appears in the text read, so evidence is B, not A.
+  verify: the abstract says "59/120 patients" received both reports; the other arm size is not stated and is not written here.
+history:
+  - date: 2026-12-16
+    note: Added by the backfill run.
+rationale: The arms differed only in whether patients also received an LLM-simplified version of the same radiology report, so the comparison isolates the AI output.
+receipts:
+  - field: headline
+    quote: with 95% reporting an understanding level greater than 50%, compared with 46% without the simplified report
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: 59/120 patients were randomised to receive both the formal and LLM-simplified radiology reports
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: with 95% reporting an understanding level greater than 50%, compared with 46% without the simplified report
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: with 95% reporting an understanding level greater than 50%, compared with 46% without the simplified report
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 59/120 patients were randomised to receive both the formal and LLM-simplified radiology reports
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 59/120 patients were randomised to receive both the formal and LLM-simplified radiology reports
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: undergoing X-ray, ultrasound or computed tomography between May 2025 and June 2025
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: undergoing X-ray, ultrasound or computed tomography between May 2025 and June 2025
+    locator: Abstract, Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-16
+  content: 87b862435f0114ad805742a627b983ff57aa703dd881c6a7e3f23ddfd1ee7ded
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-16
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-16
+    verdict: fail
+  record: llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong/2026-12-16.json
+held:
+  reason: grade-split
+  since: 2026-12-16
+  detail: "evidence: drafter B, verifier could not grade."
+  record: llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong/2026-12-16.json

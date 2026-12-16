@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong",
+  "date": "2026-12-16",
+  "as_of": "2026-12-16",
+  "entry_sha256": "87b862435f0114ad805742a627b983ff57aa703dd881c6a7e3f23ddfd1ee7ded",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-16"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.02.23.26346923v1",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-16T16:27:40.711Z",
+      "final_url": "https://www.medrxiv.org/content/10.64898/2026.02.23.26346923v1",
+      "sha256": "90a58a0272305f8654d3ecf0eda66036e0a7418114638106899b92657fdb2111",
+      "chars": 10398,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "with 95% reporting an understanding level greater than 50%, compared with 46% without the simplified report",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "59/120 patients were randomised to receive both the formal and LLM-simplified radiology reports",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "with 95% reporting an understanding level greater than 50%, compared with 46% without the simplified report",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "with 95% reporting an understanding level greater than 50%, compared with 46% without the simplified report",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "59/120 patients were randomised to receive both the formal and LLM-simplified radiology reports",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "59/120 patients were randomised to receive both the formal and LLM-simplified radiology reports",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "undergoing X-ray, ultrasound or computed tomography between May 2025 and June 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "undergoing X-ray, ultrasound or computed tomography between May 2025 and June 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-16",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomised arms compared the formal report plus an LLM-simplified version with the formal report alone.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract dates the trial to May–June 2025."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The source declares no competing interests or funding, as the entry reports."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the reported patient counts, self-rated comprehension percentages, comparison and dates. Evidence grade is null because a preregistered primary endpoint is not established, and the randomised trial does not fit the other evidence categories."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14642,
+      "output": 507,
+      "total": 15149,
+      "cached": 0,
+      "reasoning": 49
+    },
+    "duration_ms": 13238
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}
