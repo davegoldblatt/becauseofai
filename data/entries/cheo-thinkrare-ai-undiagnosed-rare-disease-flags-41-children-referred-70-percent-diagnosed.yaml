@@ -1,0 +1,99 @@
+id: cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed
+section: because
+rank: 278
+headline: >-
+  Because of AI, ThinkRare at CHEO in Ottawa flagged 41 children for genetic
+  testing, and 70% of those with results were diagnosed with a rare disease.
+impact: "41 children referred; 70% of those with results diagnosed"
+impact_number: "70%"
+impact_label: "of flagged children with genetic results diagnosed with a rare disease"
+summary: >-
+  CHEO Research Institute says its ThinkRare algorithm, which scans the hospital
+  record for children who may have an undiagnosed rare genetic condition and
+  alerts the care team, has led to 41 referrals to genetics, most of them
+  resulting in a diagnosis.
+caveat: >-
+  The institute's own news release: no comparison with referrals before ThinkRare
+  or with clinician-chosen referrals, no period, and the 70% is of those with
+  results so far, not of all 41.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None stated: the release reports outcomes for flagged children but no baseline referral rate or control group"
+effect:
+  relative: null
+  absolute: "41 children referred to genetics; of those with results, 70% diagnosed with a rare disease"
+reach: "41 children identified by ThinkRare and referred to CHEO Genetics"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-27
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "CHEO Research Institute news: CHEO Research Institute's breakthrough ThinkRare algorithm launches national expansion"
+    url: https://www.cheoresearch.ca/about-us/media/news/cheo-research-institutes-breakthrough-thinkrare-algorithm-launches-national-expansion/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the CHEO Research Institute's own news release about an
+  algorithm it developed and is seeking funding to expand. No independent audit.
+what_would_change: "A published evaluation with the period, the number of children alerted, and how many would have been referred without the alert."
+notes: >-
+  verify: the release gives no dates for the implementation or the referrals, so
+  dates and the window grade are left empty.
+  verify: the number of children with results is not stated, so what the 70% is
+  a share of is unknown.
+history:
+  - date: 2026-12-17
+    note: "Added by the backfill run."
+rationale: Diagnoses are reported only for children ThinkRare flagged, with no comparison to referral without the tool, so the algorithm's contribution is bundled with clinicians' own review of each alert.
+receipts:
+  - field: headline
+    quote: Since its implementation, 41 children identified by ThinkRare have been referred to CHEO Genetics for genetic testing.
+    locator: News release, paragraph 7
+    source: 0
+  - field: headline
+    quote: Of those with results, 70% have been diagnosed with a rare disease
+    locator: News release, paragraph 7
+    source: 0
+  - field: impact
+    quote: 41 children identified by ThinkRare have been referred to CHEO Genetics for genetic testing
+    locator: News release, paragraph 7
+    source: 0
+  - field: impact_number
+    quote: Of those with results, 70% have been diagnosed with a rare disease
+    locator: News release, paragraph 7
+    source: 0
+  - field: effect.absolute
+    quote: Of those with results, 70% have been diagnosed with a rare disease
+    locator: News release, paragraph 7
+    source: 0
+  - field: reach
+    quote: 41 children identified by ThinkRare have been referred to CHEO Genetics for genetic testing
+    locator: News release, paragraph 7
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 0f15b09fdb8ccb5e696d70dd6b7d97f10ee4a6813163efe4a7afdae8b3ad28d5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed/2026-12-17.json

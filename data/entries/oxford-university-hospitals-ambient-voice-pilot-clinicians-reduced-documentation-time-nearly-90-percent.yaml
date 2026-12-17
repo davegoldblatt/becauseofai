@@ -1,0 +1,98 @@
+id: oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent
+section: because
+rank: 276
+headline: >-
+  Because of AI, nearly 90% of clinicians in an Oxford University Hospitals
+  ambient voice pilot reported less documentation time, with over half saving 30
+  minutes or more a day.
+impact: "Nearly 90% of pilot clinicians reported reduced documentation time"
+impact_number: "~90%"
+impact_label: "of clinicians reported reduced documentation time, per the trust"
+summary: >-
+  In a February 2026 news item, Oxford University Hospitals NHS Foundation Trust
+  reports that clinicians who tested four ambient voice (AI scribe) products in
+  inpatient and outpatient settings mostly said documentation took less time,
+  and that 99.7% of patients consented to its use.
+caveat: >-
+  The trust's own news item summarising staff-reported experience: no baseline
+  measurement, comparison group, sample size or dates are given in it, and the
+  time saved is self-reported.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Clinicians' own report of documentation time while using ambient voice tools; no measured baseline is described"
+effect:
+  relative: null
+  absolute: "Over half of clinicians saving 30 minutes or more each day"
+reach: "Clinicians across inpatient and outpatient settings at Oxford University Hospitals; 99.7% of patients consented to its use"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-23
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "Oxford University Hospitals news: Successful AVT pilot at OUH shows promising results for staff and patients"
+    url: https://www.ouh.nhs.uk/news/articles/2361/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the hospital trust's own news item about its own pilot, quoting
+  its own digital innovation director. It does not name the four vendors. No
+  independent audit.
+what_would_change: "The full evaluation report with measured before and after documentation times, respondent numbers and the pilot dates."
+notes: >-
+  verify: the news item gives no pilot dates, so dates and the window grade are
+  left empty.
+  verify: "nearly 90%" and "over half saving 30 minutes" are the trust's
+  summary of staff survey answers; the news item does not give the number of
+  respondents.
+history:
+  - date: 2026-12-17
+    note: "Added by the backfill run."
+rationale: The figures are clinicians' own reports across four different tools with no measured baseline, so the AI's effect is bundled with the choice of who took part and cannot be separated.
+receipts:
+  - field: headline
+    quote: Nearly 90% of clinicians reported reduced documentation time, with over half saving 30 minutes or more each day.
+    locator: News item, quote from the TheHill Director
+    source: 0
+  - field: impact
+    quote: Nearly 90% of clinicians reported reduced documentation time
+    locator: News item, quote from the TheHill Director
+    source: 0
+  - field: impact_number
+    quote: Nearly 90% of clinicians reported reduced documentation time
+    locator: News item, quote from the TheHill Director
+    source: 0
+  - field: effect.absolute
+    quote: over half saving 30 minutes or more each day
+    locator: News item, quote from the TheHill Director
+    source: 0
+  - field: reach
+    quote: 99.7% consenting to its use during the pilot
+    locator: News item, quote from the TheHill Director
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 849e4609d6e9a8f56384c0fd652804d7995eb749082a70698bf31a21dc0a511a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent/2026-12-17.json

@@ -1,0 +1,95 @@
+id: boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed
+section: because
+rank: 279
+headline: >-
+  Because of AI, Boston Children's Hospital says its "co-pilot geneticist" has
+  helped diagnose more than 40 rare conditions that had previously gone
+  unresolved.
+impact: "40+ previously unresolved rare conditions diagnosed"
+impact_number: "40+"
+impact_label: "rare conditions diagnosed that had gone unresolved, per OpenAI's account"
+summary: >-
+  In a May 2026 case study published by OpenAI, Boston Children's Hospital says
+  an AI tool that combines genetic data, clinical features and the literature has
+  produced more than 40 diagnoses for families who had no answer.
+caveat: >-
+  A vendor-written case study quoting the hospital: no period, no comparison, no
+  description of how each diagnosis was confirmed, and no count of patients
+  reviewed, so the share of cases solved is unknown.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None stated: previously unresolved cases that later received a diagnosis; no control group or baseline rate"
+effect:
+  relative: null
+  absolute: "More than 40 diagnoses made that were previously thought impossible"
+reach: "Families of children with previously unresolved rare conditions at Boston Children's Hospital"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-29
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "OpenAI: Boston Children's uses AI to unlock new diagnoses"
+    url: https://openai.com/index/boston-childrens-hospital/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a case study published by OpenAI, the vendor of the ChatGPT
+  product the hospital uses, with quotes from the hospital's Chief Innovation
+  Officer, and it describes a collaboration with OpenAI. It is an account of the
+  organisations' own work. No independent audit.
+what_would_change: "A peer-reviewed or hospital-published evaluation with the number of cases reviewed, the period, and how each diagnosis was confirmed."
+notes: >-
+  verify: the case study gives no period for the diagnoses, so dates and the
+  window grade are left empty.
+  verify: the page also reports 60,000 hours saved and $7M+ redeployed labour;
+  those are staff-time figures and are not used here.
+  verify: the diagnoses are credited to a "co-pilot geneticist" combining
+  genetic data, phenotypes and literature; the page does not say which model.
+history:
+  - date: 2026-12-17
+    note: "Added by the backfill run."
+rationale: The diagnoses are credited to an AI co-pilot used by clinicians with no comparison to what they would have found otherwise, so the tool's share is bundled with the genetics team's own work.
+receipts:
+  - field: headline
+    quote: more than 40 diagnoses have been made to date that were previously thought impossible
+    locator: Section "Advancing rare disease diagnosis and genetic research"
+    source: 0
+  - field: impact
+    quote: helped diagnose more than 40 rare conditions that had previously gone unresolved
+    locator: Introduction
+    source: 0
+  - field: impact_number
+    quote: more than 40 diagnoses have been made to date that were previously thought impossible
+    locator: Section "Advancing rare disease diagnosis and genetic research"
+    source: 0
+  - field: effect.absolute
+    quote: more than 40 diagnoses have been made to date that were previously thought impossible
+    locator: Section "Advancing rare disease diagnosis and genetic research"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 7ffe430a56856ba894cb14d510bd322af74862534e2b1cecadae2dc5188e48f2
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed/2026-12-17.json

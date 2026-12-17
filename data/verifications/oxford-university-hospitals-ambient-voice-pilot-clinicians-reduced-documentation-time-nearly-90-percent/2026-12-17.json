@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent",
+  "date": "2026-12-17",
+  "as_of": "2026-12-17",
+  "entry_sha256": "849e4609d6e9a8f56384c0fd652804d7995eb749082a70698bf31a21dc0a511a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-17"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.ouh.nhs.uk/news/articles/2361/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-17T23:11:38.163Z",
+      "final_url": "https://www.ouh.nhs.uk/news/articles/2361/",
+      "sha256": "dedfda9b4b9982e1b036d98efc4c1e084dd4b38b02bc464a102c74f056c703ac",
+      "chars": 34547,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Nearly 90% of clinicians reported reduced documentation time, with over half saving 30 minutes or more each day.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Nearly 90% of clinicians reported reduced documentation time",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Nearly 90% of clinicians reported reduced documentation time",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "over half saving 30 minutes or more each day",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "99.7% consenting to its use during the pilot",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-17",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "The article reports clinicians' perceived savings with AVT but describes no comparison that establishes isolated, bundled, only-path, or AI-versus-AI attribution.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source supplies only its publication date, not the pilot dates."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The trust reports its own pilot through its own digital innovation leadership, as disclosed in the entry."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No measured baseline or defined comparator is described, and the pilot's achieved dates cannot be established."
+      },
+      "summary": "The complete trust news item supports all quoted numerical claims as self-reported pilot findings. It supplies neither a measured comparison nor pilot dates, and does not establish a clean attribution grade."
+    },
+    "error": null,
+    "tokens": {
+      "input": 21122,
+      "output": 653,
+      "total": 21775,
+      "cached": 0,
+      "reasoning": 196
+    },
+    "duration_ms": 15765
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}
