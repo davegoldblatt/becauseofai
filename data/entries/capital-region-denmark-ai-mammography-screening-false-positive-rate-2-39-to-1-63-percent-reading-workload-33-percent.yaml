@@ -84,3 +84,23 @@ receipts:
     quote: (November 18, 2021, to October 17, 2022)
     locator: Abstract, Materials and Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: a5acb338b5bddc69c2b7837fae41513adad1d49b22a0b3f85939da7e4ffd15a0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: pass
+  record: capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent/2026-12-17.json
+  confidence: reasonable
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.

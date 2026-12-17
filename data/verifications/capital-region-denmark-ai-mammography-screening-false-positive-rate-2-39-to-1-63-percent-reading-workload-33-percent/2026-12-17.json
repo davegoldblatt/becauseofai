@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent",
+  "date": "2026-12-17",
+  "as_of": "2026-12-17",
+  "entry_sha256": "a5acb338b5bddc69c2b7837fae41513adad1d49b22a0b3f85939da7e4ffd15a0",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-17"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1148/radiol.232479",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-17T23:11:07.837Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1148%2Fradiol.232479%22&format=json&resultType=core",
+      "sha256": "bcabd0da09d1727b478ac25c44622f776005b6477bd79583730bf869a444cc12",
+      "chars": 2412,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the false-positive rate decreased (2.39% [1452 of 60 751] vs 1.63% [950 of 58 246]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The reading workload was reduced by 33.5% (38 977 of 116 492 reads).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the false-positive rate decreased (2.39% [1452 of 60 751] vs 1.63% [950 of 58 246]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "The reading workload was reduced by 33.5% (38 977 of 116 492 reads).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "the false-positive rate decreased (2.39% [1452 of 60 751] vs 1.63% [950 of 58 246]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "In total, 60 751 and 58 246 women were screened before and after AI system implementation, respectively",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "(November 18, 2021, to October 17, 2022)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "(November 18, 2021, to October 17, 2022)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-17",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The before-and-after comparison tests AI triage and decision support together with a change from universal double reading to selective single reading.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract dates the post-implementation screening cohort to November 18, 2021–October 17, 2022; the later outcome-retrieval period is follow-up."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract shows no conflict disclosures; the entry acknowledges that funding and author disclosures could not be read."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the reported false-positive rates, workload reduction, cohort sizes, and screening dates in a large observational comparison. It does not isolate AI from the accompanying reading-protocol changes, and full disclosures are unavailable."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12924,
+      "output": 597,
+      "total": 13521,
+      "cached": 0,
+      "reasoning": 61
+    },
+    "duration_ms": 14394
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The abstract supports the reported false-positive rates, workload reduction, cohort sizes, and screening dates in a large observational comparison. It does not isolate AI from the accompanying reading-protocol changes, and full disclosures are unavailable.",
+    "confidence": "reasonable",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document.",
+      "The achieved dates come from the abstract; the methods were not available."
+    ]
+  }
+}

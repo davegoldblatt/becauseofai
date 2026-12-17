@@ -72,3 +72,24 @@ receipts:
     quote: more than 40 diagnoses have been made to date that were previously thought impossible
     locator: Section "Advancing rare disease diagnosis and genetic research"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 7ffe430a56856ba894cb14d510bd322af74862534e2b1cecadae2dc5188e48f2
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed/2026-12-17.json

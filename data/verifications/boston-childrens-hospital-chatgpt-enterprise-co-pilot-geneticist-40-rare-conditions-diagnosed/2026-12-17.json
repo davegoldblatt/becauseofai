@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed",
+  "date": "2026-12-17",
+  "as_of": "2026-12-17",
+  "entry_sha256": "7ffe430a56856ba894cb14d510bd322af74862534e2b1cecadae2dc5188e48f2",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-17"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://openai.com/index/boston-childrens-hospital/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-17T23:10:46.161Z",
+      "final_url": "https://openai.com/index/boston-childrens-hospital/",
+      "sha256": "9cda10f0b575ac2db7350505efa8fc3eb0954f4e1e0ce95ebe5a4182f4d3017e",
+      "chars": 6974,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "more than 40 diagnoses have been made to date that were previously thought impossible",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "helped diagnose more than 40 rare conditions that had previously gone unresolved",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "more than 40 diagnoses have been made to date that were previously thought impossible",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "more than 40 diagnoses have been made to date that were previously thought impossible",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-17",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": null
+      },
+      "attribution_rationale": "No evaluated comparison establishes whether AI's contribution was isolated, bundled, uniquely available, or compared with another AI.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the source gives no diagnostic achievement period."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "OpenAI publishes this account of its customer's work and describes ongoing collaboration with the hospital."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Previously unresolved cases describe case histories rather than a measured comparator; no achievement dates are provided."
+      },
+      "summary": "The complete vendor account reports more than 40 previously unresolved diagnoses delivered to families using an identifiable AI system. It supplies neither a measured comparison nor achievement dates, so the entry does not pass all four tests."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13261,
+      "output": 773,
+      "total": 14034,
+      "cached": 0,
+      "reasoning": 346
+    },
+    "duration_ms": 19405
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      }
+    ]
+  }
+}

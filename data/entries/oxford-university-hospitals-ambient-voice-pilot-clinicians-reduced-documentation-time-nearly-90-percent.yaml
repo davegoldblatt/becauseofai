@@ -75,3 +75,24 @@ receipts:
     quote: 99.7% consenting to its use during the pilot
     locator: News item, quote from the TheHill Director
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 849e4609d6e9a8f56384c0fd652804d7995eb749082a70698bf31a21dc0a511a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent/2026-12-17.json

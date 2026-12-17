@@ -76,3 +76,24 @@ receipts:
     quote: 41 children identified by ThinkRare have been referred to CHEO Genetics for genetic testing
     locator: News release, paragraph 7
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 0f15b09fdb8ccb5e696d70dd6b7d97f10ee4a6813163efe4a7afdae8b3ad28d5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed/2026-12-17.json
