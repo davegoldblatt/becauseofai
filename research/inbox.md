@@ -786,3 +786,19 @@ Sources that errored: 107 (NBER fetch failure and Crossref 429s).
 - columbia-star-birth: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.
 - Source errors: NBER fetch failed and Crossref returned 429 on many retraction checks, so those were not checked today.
+
+## 2026-12-17
+
+- Aarogya Aarohan, IISc AI oral cancer screening on smartphones, more than 80,000 screened, about 85% sensitivity, referral recommended in about 3.5% of 35,000 pilot screens (The Hindu, news rewrite). [link](https://www.thehindu.com/news/national/karnataka/iiscs-ai-enabled-oral-cancer-screening-initiative-reaches-80000-people-across-india/article71827377.ece). Reached people, but no comparison and no dates. Missing: IISc or ICPH's own announcement or a paper, what the AI changed in referrals, achieved dates.
+- Coach McLungs asthma shared decision-making, stepped-wedge cluster RCT, n=8,855, results posted 2026-12-17 (ClinicalTrials.gov). [NCT05059210](https://clinicaltrials.gov/study/NCT05059210). Read: the record does not say the tool uses AI (it is described as an evidence-based virtual intervention with decision support), so the AI test is unmet. Missing: a statement of AI use.
+- AI assistance and ICD-10 code selection, within-chart randomized study (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.14.26370446v1). Coding task, no patient outcome; probably not an entry.
+- Maharashtra, 5,000 farmers report 30% higher sugarcane yield with AI-based farming (Chini Mandi, announcement). [link](https://www.chinimandi.com/maharashtra-5000-farmers-report-30-higher-sugarcane-yield-using-ai-based-farming/). Self-reported; missing: the programme's own report, comparison, season dates.
+
+Dropped: protocols and registrations in development (AEA 17602, 19968, 19803, 18990; JMIR protocol), the SocArXiv feedback-medium preprint (perceptions), an Author Correction, opinion, surveys and funding pieces.
+
+### Alerts
+
+- waymo-injury-crashes: https://waymo.com/safety/impact/ now reports data through 2026-09; the entry's achieved end is 2026-06. Check whether to extend the window and numbers.
+- columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) is before the 12-month window. Re-grade or re-verify.
+
+Sources that errored: 107 (FDA press feed 401, Crossref 429s, NBER), so retraction checks were partial.
