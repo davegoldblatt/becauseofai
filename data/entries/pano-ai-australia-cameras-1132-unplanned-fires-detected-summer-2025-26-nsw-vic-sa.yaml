@@ -1,0 +1,93 @@
+id: pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa
+section: because
+rank: 274
+headline: >-
+  Because of Pano AI smoke-detection cameras, Australian agencies were alerted to
+  1,132 unplanned fires over summer, 667 of them in NSW, says the company.
+impact: "1,132 unplanned fires detected over summer"
+impact_number: "1,132"
+impact_label: "unplanned fires detected by AI cameras in one Australian summer"
+summary: >-
+  An AAP report on Pano AI's findings says its AI cameras in New South Wales,
+  Victoria and South Australia identified 1,132 unplanned fires over summer, and
+  that a Forestry Corporation NSW manager described overnight lightning ignitions
+  being found and dealt with before they grew.
+caveat: >-
+  The count is the vendor's own, reported in a news article. It says how many
+  fires the cameras identified, not how many would have been missed or how much
+  damage was avoided; there is no comparison with a period or area without the
+  cameras.
+domain: disaster
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None stated; the article gives a count of fires the cameras identified, with no comparison against detection without the cameras."
+effect:
+  relative: null
+  absolute: "The technology identified 1,132 unplanned fires during summer, including 667 in NSW."
+reach: "Fire agencies and forestry operators in NSW, Victoria and South Australia using Pano AI cameras"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-04-21
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "SmartCompany (AAP): AI cameras helped put out more than 1,100 bushfires over summer, 21 April 2026"
+    url: https://www.smartcompany.com.au/artificial-intelligence/ai-cameras-helped-put-out-1100-bushfires-summer-pano/
+    type: primary
+    announcement: true
+conflicts: >-
+  The figures were revealed by Pano AI, the vendor of the cameras, and are
+  reported in a news article; the Forestry Corporation NSW quote is from a
+  customer of the vendor. No independent audit of the count.
+what_would_change: "Agency incident logs showing, for a stated set of fires, the camera alert time against the first call or sighting, or an independent evaluation."
+notes: >-
+  verify: the article says "over summer" without giving dates, so dates and the
+  window grade are left empty.
+  verify: the article does not say how many of the 1,132 were first detected by
+  the cameras rather than by people.
+history:
+  - date: 2026-12-17
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the cameras are one part of a response that includes human review and fire crews, and the article gives no comparison of outcomes with and without the cameras.
+receipts:
+  - field: headline
+    quote: The technology identified 1,132 unplanned fires during summer, including 667 in NSW.
+    locator: Article body
+    source: 0
+  - field: impact
+    quote: The technology identified 1,132 unplanned fires during summer, including 667 in NSW.
+    locator: Article body
+    source: 0
+  - field: impact_number
+    quote: The technology identified 1,132 unplanned fires during summer, including 667 in NSW.
+    locator: Article body
+    source: 0
+  - field: effect.absolute
+    quote: The technology identified 1,132 unplanned fires during summer, including 667 in NSW.
+    locator: Article body
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: f12014161fdaedf5fbee19d9a6c6fde2ff5da66abcb920967924d0e4700b26c9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
+  record: pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa/2026-12-17.json

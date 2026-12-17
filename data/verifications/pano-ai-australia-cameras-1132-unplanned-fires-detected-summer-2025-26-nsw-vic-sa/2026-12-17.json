@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa",
+  "date": "2026-12-17",
+  "as_of": "2026-12-17",
+  "entry_sha256": "f12014161fdaedf5fbee19d9a6c6fde2ff5da66abcb920967924d0e4700b26c9",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-17"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.smartcompany.com.au/artificial-intelligence/ai-cameras-helped-put-out-1100-bushfires-summer-pano/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-17T16:37:51.257Z",
+      "final_url": "https://www.smartcompany.com.au/artificial-intelligence/ai-cameras-helped-put-out-1100-bushfires-summer-pano/",
+      "sha256": "940270289a486960201c765a66f3aff02b8a672cdca31d3f7b8e6a543cd1335b",
+      "chars": 5859,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The technology identified 1,132 unplanned fires during summer, including 667 in NSW.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The technology identified 1,132 unplanned fires during summer, including 667 in NSW.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The technology identified 1,132 unplanned fires during summer, including 667 in NSW.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The technology identified 1,132 unplanned fires during summer, including 667 in NSW.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-17",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": null,
+        "window": "in"
+      },
+      "attribution_rationale": "The detection count has no comparison arm or prior-period benchmark, so the text cannot establish an attribution grade.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry supplies no achieved dates; the article places detections in the Australian summer preceding April 21, 2026, but gives no exact boundaries."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Pano AI supplied the findings, and supporting comments come from its commercial officer and a customer."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The 1,132 detections have no comparator; the separate vendor claim about aerial-support timing does not benchmark that count."
+      },
+      "summary": "The complete news article supports the vendor-reported count of 1,132 fires, including 667 in NSW, during summer 2025–26. It does not establish comparative detection performance or quantify damage avoided."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13383,
+      "output": 672,
+      "total": 14055,
+      "cached": 0,
+      "reasoning": 223
+    },
+    "duration_ms": 16716
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": null
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "in"
+      }
+    ]
+  }
+}
