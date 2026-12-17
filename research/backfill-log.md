@@ -1380,3 +1380,22 @@ Read and rejected:
 - Facial rehab telemedicine app (41805548): not readable (stub, Europe PMC 503).
 - Rejected on title and snippet: melanoma CAD validation, tiered EWS and CAIRO3 (retrospective models), hip fracture benchmark, sow oestrus and other non-human or model-only items, surveys, reviews, protocols.
 - Fewer than fifteen read: about 40 of the 48 candidates were model-only or retrospective by title.
+
+## 2026-12-17, slice 79: announcements: screening and public health programmes, 2025-11-12 to 2026-02-11
+
+Drafted (2):
+- pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal: ISGlobal release, AI-read cervical images plus HPV self-testing, over 500 CIN3+ among nearly 49,000 women in nine countries (speculative; no arm without AI; the Lancet DOI page would not read).
+- autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv: EADV abstract via ASCO Post, follow-up 27% to 12%, 2,851 clinician hours saved (speculative; no dates; biopsy figures look reversed, not used).
+
+Read and rejected:
+- Imperial/Google NHS breast AI (Nature Cancer): mainly retrospective on 2015-16 scans; live part only reports read times.
+- Aberdeen GEMINI/Mia release: dated March 2024, outside the window.
+- CodeBlue Malaysia lung health initiative, Kenya 80 AI X-ray units: Malaysia already an entry; Kenya reports a rollout with no results.
+- Swiss TPH CAD TB trial (Lesotho, South Africa): both arms use AI, no AI-versus-none number.
+- Sutter Health nodule tracking (AMA): July 2025, tracking workflow, AI role not isolated.
+- Google/Taiwan AI-on-DM blog: staff processing time only, no result for people.
+- LSHTM Tanzania DR page: HTTP 403; Tanzania already an entry.
+- Eliminate TB Ethiopia brief: HTTP 404; Ethiopia already an entry.
+- Already entries: Delhi slum TB, Goa lung, Punjab breast, MASAI, NHS DERM.
+- Rwanda/Gates-OpenAI, Telangana, Korea screening plan, England DR consultation: plans or policy, no results.
+- Fewer than fifteen pages read and about fifteen queries run; later results were repeats of the above.
