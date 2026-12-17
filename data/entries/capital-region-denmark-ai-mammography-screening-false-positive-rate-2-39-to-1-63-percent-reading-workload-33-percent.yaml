@@ -1,0 +1,86 @@
+id: capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent
+section: because
+rank: 277
+headline: >-
+  Because of AI, breast screening in Denmark's Capital Region cut the
+  false-positive rate from 2.39% to 1.63% and breast radiologists' reading
+  workload by 33.5% once AI was in routine use.
+impact: "False-positive rate 2.39% to 1.63%; reading workload down 33.5%"
+impact_number: "1.63%"
+impact_label: "false-positive rate with AI in screening, down from 2.39%"
+summary: >-
+  A Radiology paper compared 60,751 women screened with double reading before an
+  AI system with 58,246 screened after, when likely-normal screenings were
+  single read and the rest read by two radiologists with AI decision support, in
+  the Capital Region of Denmark.
+caveat: >-
+  A retrospective before-and-after comparison of two screening cohorts, not a
+  randomized trial; the screening interval also differed between the cohorts,
+  and the abstract was the only text read.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Women aged 50-69 screened after AI system implementation against women screened before it with double reading, same programme"
+effect:
+  relative: "Reading workload reduced by 33.5%"
+  absolute: "False-positive rate 1.63% with AI vs 2.39% before"
+reach: "58,246 women screened after AI implementation, compared with 60,751 before, in the Capital Region of Denmark"
+dates:
+  achieved_start: 2021-11-18
+  achieved_end: 2022-10-17
+  published: 2024-06-01
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "Lauritzen et al., Radiology 2024: Early Indicators of the Impact of Using AI in Mammography Screening for Breast Cancer (abstract via Europe PMC)"
+    url: https://doi.org/10.1148/radiol.232479
+    type: primary
+conflicts: "none found in the abstract; the full text, including funding and author disclosures, could not be read."
+what_would_change: null
+notes: >-
+  verify: only the abstract was read, so the numbers and dates come from the
+  abstract and the entry is at best reasonable.
+  verify: the abstract text as printed has lost some of its statistics (the
+  cancer detection rate is not legible), so no detection figure is claimed.
+  verify: the paper is from 2024, before this slice's window; the result is
+  included because it is a deployed system in a screening programme.
+history:
+  - date: 2026-12-17
+    note: "Added by the backfill run."
+rationale: The same screening programme is compared across two consecutive periods with AI in routine use only in the second, so other changes between the periods and the longer screening interval are bundled with the AI.
+receipts:
+  - field: headline
+    quote: the false-positive rate decreased (2.39% [1452 of 60 751] vs 1.63% [950 of 58 246]
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: The reading workload was reduced by 33.5% (38 977 of 116 492 reads).
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: the false-positive rate decreased (2.39% [1452 of 60 751] vs 1.63% [950 of 58 246]
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: The reading workload was reduced by 33.5% (38 977 of 116 492 reads).
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: the false-positive rate decreased (2.39% [1452 of 60 751] vs 1.63% [950 of 58 246]
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: In total, 60 751 and 58 246 women were screened before and after AI system implementation, respectively
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: (November 18, 2021, to October 17, 2022)
+    locator: Abstract, Materials and Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: (November 18, 2021, to October 17, 2022)
+    locator: Abstract, Materials and Methods
+    source: 0

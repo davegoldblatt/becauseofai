@@ -1415,3 +1415,21 @@ Read and rejected:
 - Corti cardiac arrest, Seattle 911 triage, Valencia and Wellington ambulance models: older figures, simulations, or disputed with no published numbers.
 - Google flood hub, Android earthquake alerts, heat early warning: already entries, no AI-specific measured result, or pilots in development.
 - Fewer than fifteen pages read; many results were repeats, rewrites, or simulations. About fifteen queries run.
+
+## 2026-12-17, slice 77: announcements: hospitals and health systems, 2025-11-12 to 2026-02-11
+
+Drafted (4):
+- oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent: OUH news item, 23 Feb 2026, staff-reported time saved; no dates, speculative.
+- capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent: Radiology 2024 abstract (before and after, 2021-22); from before the window, abstract only.
+- cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed: CHEO Research Institute release, 27 Feb 2026; no dates.
+- boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed: OpenAI case study, 29 May 2026; vendor-written, no dates.
+
+Rejected or not read:
+- Becker's, Radiology Business, Digital Health, HTN, JMIR (Changi chest X-ray, Abridge group, ED scribe), NHS England stroke page: HTTP 403 or empty stub, not read.
+- Flok AI physio clinic, Cambridgeshire: 2025 pilot, trade press only (403), figure also mixed with other measures.
+- Houston Methodist virtual nursing, Henry Ford virtual nursing: read; no AI-attributed outcome number.
+- GEMINI Grampian (Glasgow release): AI run in parallel as simulated scenarios, did not change care.
+- RWJBarnabas deterioration index, Brainomix stroke, Adventist Rideout, Springhill: already entries or 403.
+- University Hospitals Cleveland chest X-ray trial, UC Davis colonoscopy tool: announced after the window or no outcome number.
+- Providence St. Joseph AI mammography, vendor claims on falls (AvaSure, Qventus): vendor or secondary sources, not read.
+- About eighteen queries run and eight pages read; many pages blocked.
