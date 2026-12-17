@@ -76,3 +76,13 @@ receipts:
     quote: between October 20, 2024, and February 19, 2025
     locator: Methods, Study design and overall workflow
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 4da75953ac1df303747439fbe121df0bc5cd89c8567d63a83829e5d8a2bdcfb6
+held:
+  reason: ungrounded
+  since: 2026-12-17
+  detail: "dates.achieved_start: the quote is not in source 0 (quote not found in the source text); dates.achieved_end: the quote is not in source 0 (quote not found in the source text)."
+  record: ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening/2026-12-17.json

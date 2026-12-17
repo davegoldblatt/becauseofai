@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening",
+  "date": "2026-12-17",
+  "as_of": "2026-12-17",
+  "entry_sha256": "4da75953ac1df303747439fbe121df0bc5cd89c8567d63a83829e5d8a2bdcfb6",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-17"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1007/s00198-026-07907-9",
+      "ok": true,
+      "method": "unpaywall:pdf",
+      "fetched_at": "2026-12-17T01:26:14.298Z",
+      "final_url": "https://link.springer.com/content/pdf/10.1007/s00198-026-07907-9.pdf",
+      "sha256": "e2fff7787f87f7dad02927c2b8a03784558593676122bedef839d55b86581c1c",
+      "chars": 61338,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The AI algorithm identified VFs in 566 patients (14%, mean age 78 ± 10; 62% women)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The AI algorithm identified VFs in 566 patients (14%, mean age 78 ± 10; 62% women)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The AI algorithm identified VFs in 566 patients (14%, mean age 78 ± 10; 62% women)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "49% were considered in need of further osteoporosis evaluation/treatment",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "3971 unique patients (mean age 72 ± 11 years; 51% female) underwent 5147 CT scans",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "between October 20, 2024, and February 19, 2025",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "between October 20, 2024, and February 19, 2025",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "dates.achieved_start: the quote is not in source 0 (quote not found in the source text); dates.achieved_end: the quote is not in source 0 (quote not found in the source text)."
+  }
+}
