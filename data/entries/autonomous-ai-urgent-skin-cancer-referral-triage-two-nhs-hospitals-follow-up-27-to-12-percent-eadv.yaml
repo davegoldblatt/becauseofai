@@ -84,3 +84,23 @@ receipts:
     quote: The system implementation was evaluated for 16 months.
     locator: Background and Study Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 694aaae8f882a733f7b8f2f3fa4ba5ab2d3d4872b67209aec75edcc89df718da
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: pass
+  record: autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv/2026-12-17.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because neither the study's calendar dates nor an identifiable benefit date is given.).

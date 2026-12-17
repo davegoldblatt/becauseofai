@@ -91,3 +91,24 @@ receipts:
     quote: between 2022 and 2025
     locator: Study description paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 472dd1bb5bed924fefbf003fd9b0b9045874e9a947a671bcc9eedfc8ed04ade2
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier B; window: drafter pre, verifier could not grade."
+  record: pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal/2026-12-17.json
