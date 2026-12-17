@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia",
+  "date": "2026-12-17",
+  "as_of": "2026-12-17",
+  "entry_sha256": "e19bf289b8d4079230ea3f8084407adf1c5e20a5f9763129c921d0a662dc19ae",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-17"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://glamadelaide.com.au/after-detecting-nearly-90-fires-ai-bushfire-technology-arrives-in-adelaide-hills/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-17T16:37:35.004Z",
+      "final_url": "https://glamadelaide.com.au/after-detecting-nearly-90-fires-ai-bushfire-technology-arrives-in-adelaide-hills/",
+      "sha256": "7280fcf4249cac87dd363826cc4442969bfd010fc4d8ba04671824161283febc",
+      "chars": 6541,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-17",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "No comparison is reported; detections came from a package combining AI, satellite technology and human verification.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source mentions the past three fire danger seasons without identifying their calendar dates."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Government officials report results from their own forestry camera programme, and the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No comparator is reported, and the three fire danger seasons are not assigned calendar dates."
+      },
+      "summary": "The article supports nearly 90 real-world fire detections over three seasons and intelligence delivered to responders. It provides no comparative measurement, established achieved dates, or measured reduction in damage."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13405,
+      "output": 520,
+      "total": 13925,
+      "cached": 0,
+      "reasoning": 95
+    },
+    "duration_ms": 14406
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The article supports nearly 90 real-world fire detections over three seasons and intelligence delivered to responders. It provides no comparative measurement, established achieved dates, or measured reduction in damage.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a news, not a study, a registry record, or an official report.",
+      "Not measured against something or dated yet (No comparator is reported, and the three fire danger seasons are not assigned calendar dates.).",
+      "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."
+    ],
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      }
+    ]
+  }
+}

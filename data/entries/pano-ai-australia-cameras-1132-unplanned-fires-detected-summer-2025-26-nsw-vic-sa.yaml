@@ -70,3 +70,24 @@ receipts:
     quote: The technology identified 1,132 unplanned fires during summer, including 667 in NSW.
     locator: Article body
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: f12014161fdaedf5fbee19d9a6c6fde2ff5da66abcb920967924d0e4700b26c9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
+  record: pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa/2026-12-17.json

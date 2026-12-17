@@ -70,3 +70,24 @@ receipts:
     quote: Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires
     locator: Article body, paragraph on the Limestone Coast network
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: e19bf289b8d4079230ea3f8084407adf1c5e20a5f9763129c921d0a662dc19ae
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: pass
+  record: limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia/2026-12-17.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not measured against something or dated yet (No comparator is reported, and the three fire danger seasons are not assigned calendar dates.).
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."
