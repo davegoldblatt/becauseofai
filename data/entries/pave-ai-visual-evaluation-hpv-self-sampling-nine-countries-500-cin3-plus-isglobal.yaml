@@ -1,0 +1,114 @@
+id: pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal
+section: because
+rank: 272
+headline: >-
+  Because of AI-read cervical images added to self-collected HPV tests, over 500
+  cases of severe precancerous lesions (CIN3+) were identified among nearly
+  49,000 women with valid results in nine low-resource countries.
+impact: "Over 500 severe cervical precancers (CIN3+) found among nearly 49,000 women"
+impact_number: "500+"
+impact_label: "severe cervical precancers (CIN3+) found among nearly 49,000 women in nine countries"
+summary: >-
+  The PAVE consortium enrolled women aged 25 to 49 for self-collected HPV
+  testing. HPV-positive women had cervical images taken with a portable
+  colposcope, read by a deep-learning algorithm, and then biopsy. The algorithm's
+  rating, with the HPV type, sorted women by risk of severe precancer.
+caveat: >-
+  Cross-sectional study with no arm screened without the AI, and the source is
+  the institute's own press release, so what the AI added over HPV testing alone
+  is not shown here.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: pre
+comparison: "No comparison group: the study reports severe-lesion risk by HPV type and by the algorithm's rating, within the same screened women"
+effect:
+  relative: "The risk of severe lesions increased with both HPV type and the severity of abnormalities the AI system detected"
+  absolute: "Over 500 cases of CIN3+ among nearly 49,000 women with valid results"
+reach: "More than 50,000 women aged 25 to 49 enrolled in Brazil, Cambodia, Dominican Republic, El Salvador, Eswatini, Honduras, Malawi, Nigeria and Tanzania"
+dates:
+  achieved_start: 2022
+  achieved_end: 2025
+  published: 2026-11-04
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "ISGlobal press release on EurekAlert: AI-supported screening strategy could improve cervical cancer detection in low-resource settings (Lancet Obstetrics, Gynaecology & Women's Health, 2026)"
+    url: https://www.eurekalert.org/news-releases/1150233
+    type: primary
+    announcement: true
+conflicts: "The source is the research institute's own press release about its own study. The release's disclosures list NIH grants, a contract with the NCI, and an author whose salary was partly funded by Liger Medical, the maker of the colposcope used for imaging."
+what_would_change: "The full paper's methods and tables, with the AI-assisted risk groups compared against HPV testing alone for finding CIN3+."
+notes: >-
+  verify: the release dates enrolment 2022 to 2025; benefit dates beyond that
+  are not given, and the window is graded pre as the cautious choice.
+  verify: the release gives no comparison without the AI, so evidence is D.
+  verify: the release date is taken from the ecancer item of 4 November 2026.
+history:
+  - date: 2026-12-17
+    note: "Added by the backfill run."
+rationale: The study compares risk of severe lesions by HPV type and algorithm rating within the same women, with no arm without the AI, and the AI was one part of a self-sampling and genotyping package, so attribution is bundled.
+receipts:
+  - field: headline
+    quote: We identified over 500 cases of severe precancerous lesions
+    locator: Quote from the first author
+    source: 0
+  - field: headline
+    quote: Among nearly 49,000 women with valid results
+    locator: Quote from the first author
+    source: 0
+  - field: impact
+    quote: We identified over 500 cases of severe precancerous lesions
+    locator: Quote from the first author
+    source: 0
+  - field: impact
+    quote: Among nearly 49,000 women with valid results
+    locator: Quote from the first author
+    source: 0
+  - field: impact_number
+    quote: We identified over 500 cases of severe precancerous lesions
+    locator: Quote from the first author
+    source: 0
+  - field: effect.absolute
+    quote: We identified over 500 cases of severe precancerous lesions
+    locator: Quote from the first author
+    source: 0
+  - field: effect.absolute
+    quote: Among nearly 49,000 women with valid results
+    locator: Quote from the first author
+    source: 0
+  - field: reach
+    quote: The study enrolled more than 50,000 women aged 25 to 49 years
+    locator: Study description paragraph
+    source: 0
+  - field: dates.achieved_start
+    quote: between 2022 and 2025
+    locator: Study description paragraph
+    source: 0
+  - field: dates.achieved_end
+    quote: between 2022 and 2025
+    locator: Study description paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 472dd1bb5bed924fefbf003fd9b0b9045874e9a947a671bcc9eedfc8ed04ade2
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: fail
+  record: pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal/2026-12-17.json
+held:
+  reason: grade-split
+  since: 2026-12-17
+  detail: "evidence: drafter D, verifier B; window: drafter pre, verifier could not grade."
+  record: pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal/2026-12-17.json

@@ -1,0 +1,106 @@
+id: autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv
+section: because
+rank: 273
+headline: >-
+  Because of an autonomous AI triaging urgent suspected skin cancer referrals at
+  two NHS hospitals, patients needing follow-up care fell from 27% to 12%, and
+  the pathway saved about 2,851 clinician hours.
+impact: "Follow-up care needed fell from 27% to 12% of patients"
+impact_number: "27% → 12%"
+impact_label: "of urgent skin cancer referrals needing follow-up, with AI-assisted triage"
+summary: >-
+  Two NHS hospital sites used a CE-marked autonomous AI to classify smartphone
+  images of skin lesions in the urgent suspected skin cancer pathway for 16
+  months. Benign cases were discharged without clinician review and higher-risk
+  ones went to a teledermatologist.
+caveat: >-
+  A conference abstract reported by a news outlet: the report does not name the
+  comparison arm for every figure, six false-negative cases were discharged by
+  the AI-assisted pathway, and no dates are given.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Face-to-face, teledermatology alone, and AI-assisted teledermatology pathways at the same hospital"
+effect:
+  relative: "Patients requiring follow-up care fell from 27% to 12%"
+  absolute: "About 2,851 clinician hours saved, about 8,553 additional face-to-face dermatology appointments"
+reach: "94% of urgent suspected cancer referrals at two NHS hospital sites over 16 months"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-10-05
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "The ASCO Post: Autonomous AI Triaged Urgent Suspected Skin Cancer Referrals in Real-World Implementation Study (EADV Congress 2026, abstract P2827)"
+    url: https://www.ascopost.com/news/october-2026/autonomous-ai-triaged-urgent-suspected-skin-cancer-referrals-in-real-world-implementation-study/
+    type: primary
+    announcement: true
+conflicts: "The source is a news report of a conference abstract by the hospital's own clinicians about their own deployment. It discloses that the study was partly supported by a grant from La Roche-Posay (L'Oreal Dermatological Beauty) and that the AI device was funded by Chelsea & Westminster Hospital NHS Foundation Trust."
+what_would_change: "The full abstract or paper, with which pathway each percentage compares against, the study dates, and an independent audit of the discharged cases."
+notes: >-
+  verify: the source gives a period of 16 months but no dates, so dates and the
+  window grade are left empty.
+  verify: the source's biopsy-rate figures read "43% vs 27%" for AI versus
+  face-to-face, which looks reversed or mislabelled; no biopsy number is used.
+  verify: the source does not name the device or its maker.
+history:
+  - date: 2026-12-17
+    note: "Added by the backfill run."
+rationale: The comparison is the AI-assisted teledermatology pathway against face-to-face and teledermatology pathways at the same hospital, but the AI worked inside a pathway with teledermatologists and the pathway was what was measured, so attribution is bundled.
+receipts:
+  - field: headline
+    quote: Autonomous AI reduced the number of patients requiring follow-up care from 27% to 12%.
+    locator: Key Findings
+    source: 0
+  - field: headline
+    quote: The AI-assisted pathway saved approximately 2,851 clinician hours
+    locator: Key Findings
+    source: 0
+  - field: impact
+    quote: Autonomous AI reduced the number of patients requiring follow-up care from 27% to 12%.
+    locator: Key Findings
+    source: 0
+  - field: impact_number
+    quote: Autonomous AI reduced the number of patients requiring follow-up care from 27% to 12%.
+    locator: Key Findings
+    source: 0
+  - field: effect.relative
+    quote: Autonomous AI reduced the number of patients requiring follow-up care from 27% to 12%.
+    locator: Key Findings
+    source: 0
+  - field: effect.absolute
+    quote: The AI-assisted pathway saved approximately 2,851 clinician hours, which amounted to about 8,553 additional face-to-face dermatology appointments
+    locator: Key Findings
+    source: 0
+  - field: reach
+    quote: Ninety-four percent of urgent suspected cancer referrals were managed through the AI-assisted teledermatology pathway
+    locator: Key Findings
+    source: 0
+  - field: reach
+    quote: The system implementation was evaluated for 16 months.
+    locator: Background and Study Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-17
+  content: 694aaae8f882a733f7b8f2f3fa4ba5ab2d3d4872b67209aec75edcc89df718da
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-17
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-17
+    verdict: pass
+  record: autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv/2026-12-17.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because neither the study's calendar dates nor an identifiable benefit date is given.).
