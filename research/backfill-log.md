@@ -1399,3 +1399,19 @@ Read and rejected:
 - Already entries: Delhi slum TB, Goa lung, Punjab breast, MASAI, NHS DERM.
 - Rwanda/Gates-OpenAI, Telangana, Korea screening plan, England DR consultation: plans or policy, no results.
 - Fewer than fifteen pages read and about fifteen queries run; later results were repeats of the above.
+
+## 2026-12-17, slice 81: announcements: emergency response and weather, 2025-11-12 to 2026-02-11
+
+Drafted (2):
+- pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa: AAP/SmartCompany report of Pano AI's count, 1,132 unplanned fires over summer, 667 in NSW (speculative; vendor figure, no dates, no comparison).
+- limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia: SA Government announcement via Glam Adelaide, nearly 90 unplanned fires over three seasons (speculative; no dates, no comparison).
+
+Read and rejected:
+- NSW Government bush fire technology release: "nearly 4,000 fires" detected, but credits "high-definition cameras" generally, so the AI's part is not isolated.
+- NOAA NHC AI hurricane Q&A: forecast guidance, no number about people.
+- Douglas County Sheriff release (May 2025): no result number. Denver7 Bear Creek Fire: June 2025 event, no number for people.
+- GovTech OCFA Black Star Canyon fire: December 2024, outside the window, already ALERTCalifornia-type.
+- Axios Douglas County, Fast Company Pano, SA premier release: HTTP 403 or 404, not read.
+- Corti cardiac arrest, Seattle 911 triage, Valencia and Wellington ambulance models: older figures, simulations, or disputed with no published numbers.
+- Google flood hub, Android earthquake alerts, heat early warning: already entries, no AI-specific measured result, or pilots in development.
+- Fewer than fifteen pages read; many results were repeats, rewrites, or simulations. About fifteen queries run.

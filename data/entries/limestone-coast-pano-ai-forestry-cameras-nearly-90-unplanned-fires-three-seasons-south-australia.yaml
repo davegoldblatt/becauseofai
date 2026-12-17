@@ -1,0 +1,72 @@
+id: limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia
+section: because
+rank: 275
+headline: >-
+  Because of AI-powered detection cameras, a forestry camera network in South
+  Australia's Limestone Coast has detected nearly 90 unplanned fires over three
+  fire danger seasons.
+impact: "Nearly 90 unplanned fires detected over three seasons"
+impact_number: "~90"
+impact_label: "unplanned fires detected by AI cameras on the Limestone Coast over three fire seasons"
+summary: >-
+  A report on a South Australian Government announcement says the eight Pano AI
+  cameras across the Limestone Coast forestry region detected nearly 90 unplanned
+  fires over three fire danger seasons, and that a ninth camera has been switched
+  on at Mount Crawford.
+caveat: >-
+  A government announcement reported by a news site, giving a count of
+  detections only. It does not say how many were found before people saw them,
+  or what damage was avoided, and there is no comparison without the cameras.
+domain: disaster
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None stated; the announcement gives a count of detections with no comparison against detection without the cameras."
+effect:
+  relative: null
+  absolute: "Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires"
+reach: "Limestone Coast forestry region, South Australia"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-17
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "Glam Adelaide: After detecting nearly 90 fires, AI bushfire technology arrives in Adelaide Hills"
+    url: https://glamadelaide.com.au/after-detecting-nearly-90-fires-ai-bushfire-technology-arrives-in-adelaide-hills/
+    type: primary
+    announcement: true
+conflicts: >-
+  The figure comes from a South Australian Government announcement about its
+  own forestry camera programme, reported by a news site; the cameras are
+  supplied by the vendor Pano AI. No independent audit.
+what_would_change: "Alert logs for a stated set of fires showing camera alert time against first report, or an independent evaluation."
+notes: >-
+  verify: the source gives no calendar dates for the three seasons, so dates and
+  the window grade are left empty.
+  verify: published date is the day the page was read; the page itself shows no
+  publication date.
+history:
+  - date: 2026-12-17
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the cameras work together with human verification and fire crews, and the announcement gives no comparison of outcomes with and without the cameras.
+receipts:
+  - field: headline
+    quote: Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires
+    locator: Article body, paragraph on the Limestone Coast network
+    source: 0
+  - field: impact
+    quote: Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires
+    locator: Article body, paragraph on the Limestone Coast network
+    source: 0
+  - field: impact_number
+    quote: Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires
+    locator: Article body, paragraph on the Limestone Coast network
+    source: 0
+  - field: effect.absolute
+    quote: Over the past three fire danger seasons, that network has detected nearly 90 unplanned fires
+    locator: Article body, paragraph on the Limestone Coast network
+    source: 0
