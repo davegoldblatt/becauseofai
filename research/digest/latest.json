@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T14:11:05.128Z",
-  "since": "2026-12-15T14:11:05Z",
+  "generated_at": "2026-12-17T14:11:29.636Z",
+  "since": "2026-12-16T14:11:29Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 137,
-    "held": 187,
+    "published": 138,
+    "held": 191,
     "counts": {
       "because": 33,
       "not-because": 13,
@@ -12,43 +12,43 @@
     },
     "lower_levels": {
       "reasonable": 12,
-      "speculative": 74
+      "speculative": 75
     },
     "changed": [
       {
-        "id": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct",
-        "headline": "A Japanese-language GPT-4o dementia chatbot raised caregiving preparedness by 0.46 points over a waitlist in a randomized trial of 56 Japanese expatriates in China whose parents have dementia; filial anxiety did not change.",
+        "id": "autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv",
+        "headline": "Because of an autonomous AI triaging urgent suspected skin cancer referrals at two NHS hospitals, patients needing follow-up care fell from 27% to 12%, and the pathway saved about 2,851 clinician hours.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv"
+      },
+      {
+        "id": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal",
+        "headline": "Because of AI-read cervical images added to self-collected HPV tests, over 500 cases of severe precancerous lesions (CIN3+) were identified among nearly 49,000 women with valid results in nine low-resource countries.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening",
+        "headline": "Because of AI, routine CT scans taken for other reasons at a Swedish university hospital flagged vertebral fractures that radiologists confirmed in 14% of patients, and about half of those needed osteoporosis follow-up.",
         "change": "added",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "ai-cade-gastric-neoplasm-egd-multicenter-rct-null-24-hospitals-china",
-        "headline": "AI assistance during upper endoscopy did not significantly raise the detection of gastric neoplasms after pathological review (1.42% vs 1.25%) in a 29,514-patient randomized trial at 24 Chinese hospitals.",
+        "id": "autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers",
+        "headline": "Because of AI, notes written with the Autoscriber ambient scribe at a Dutch university hospital needed a median of 351 modifications, against a median of 1079 characters typed per note in weeks without it, across 529 consultations by 35 providers.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china",
-        "headline": "AI-guided suture planning for corneal laceration repair was followed by lower astigmatism (cylinder 2.023 D vs 3.542 D) than conventional suturing in 25 patients at two Chinese eye departments.",
+        "id": "llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong",
+        "headline": "Because of AI, 95% of patients who also got an LLM-simplified version of their radiology report said they understood more than half of it, against 46% of those who got only the formal report, in a randomised trial of 120 patients at an Australian health service.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
-      },
-      {
-        "id": "radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent",
-        "headline": "Epic's generative AI tool for drafting replies to patient messages (Art) did not shorten review and drafting times at a Dutch academic hospital: 237 clinicians generated 8,410 drafts, adoption averaged 16.7%, and perceived efficiency fell.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london",
-        "headline": "An AI mental health chatbot (Wysa) showed no evidence of treating depression in 76 randomized NHS Talking Therapies patients on a waiting list; depression change over 12 weeks was similar in both arms.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london"
       }
     ],
     "held_list": [
@@ -193,6 +193,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening",
+        "headline": "Because of AI, routine CT scans taken for other reasons at a Swedish university hospital flagged vertebral fractures that radiologists confirmed in 14% of patients, and about half of those needed osteoporosis follow-up.",
+        "reason": "ungrounded",
+        "since": "2026-12-17",
+        "detail": "dates.achieved_start: the quote is not in source 0 (quote not found in the source text); dates.achieved_end: the quote is not in source 0 (quote not found in the source text)."
+      },
+      {
         "id": "ai-virtual-patient-dental-undergraduates-communication-osce-rct",
         "headline": "Because of AI, fourth-year dental students who practised patient interviews on an AI virtual-patient system scored higher on an OSCE of inquiry completeness than students who practised with peer role-play, in a randomized trial of 60 students.",
         "reason": "grade-split",
@@ -254,6 +261,13 @@
         "reason": "grade-split",
         "since": "2026-12-07",
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier ongoing."
+      },
+      {
+        "id": "autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers",
+        "headline": "Because of AI, notes written with the Autoscriber ambient scribe at a Dutch university hospital needed a median of 351 modifications, against a median of 1079 characters typed per note in weeks without it, across 529 consultations by 35 providers.",
+        "reason": "grade-split",
+        "since": "2026-12-16",
+        "detail": "evidence: drafter B, verifier could not grade."
       },
       {
         "id": "autoweed-ai-spot-spraying-sugarcane-herbicide",
@@ -739,6 +753,13 @@
         "detail": "evidence: drafter A, verifier could not grade."
       },
       {
+        "id": "llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong",
+        "headline": "Because of AI, 95% of patients who also got an LLM-simplified version of their radiology report said they understood more than half of it, against 46% of those who got only the formal report, in a randomised trial of 120 patients at an Australian health service.",
+        "reason": "grade-split",
+        "since": "2026-12-16",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
         "id": "lner-network-rail-pandas-aivr-ai-overhead-line-track-defects-east-coast-main-line",
         "headline": "Because of AI monitoring on LNER trains, Network Rail engineers removed 19 overhead line defects that might otherwise have gone unseen on the East Coast Main Line, LNER says.",
         "reason": "grade-split",
@@ -982,6 +1003,13 @@
         "reason": "grade-split",
         "since": "2026-11-19",
         "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
+        "id": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal",
+        "headline": "Because of AI-read cervical images added to self-collected HPV tests, over 500 cases of severe precancerous lesions (CIN3+) were identified among nearly 49,000 women with valid results in nine low-resource countries.",
+        "reason": "grade-split",
+        "since": "2026-12-17",
+        "detail": "evidence: drafter D, verifier B; window: drafter pre, verifier could not grade."
       },
       {
         "id": "penda-ai-consult-clinician-learning-effect-red-flags-cluster-rct-preprint",
@@ -1381,12 +1409,28 @@
       "record": "ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china/2026-12-16.json"
     },
     {
-      "id": "forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine",
-      "date": "2026-12-15",
+      "id": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening",
+      "date": "2026-12-17",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "dates.achieved_start: the quote is not in source 0 (quote not found in the source text); dates.achieved_end: the quote is not in source 0 (quote not found in the source text).",
+      "record": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening/2026-12-17.json"
+    },
+    {
+      "id": "autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv",
+      "date": "2026-12-17",
+      "result": "published",
+      "reason": null,
+      "detail": "The complete news report supports the quoted percentages, hours saved, appointment capacity, and pathway reach. It does not establish when the benefits occurred or isolate AI's contribution from the overall pathway.",
+      "record": "autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv/2026-12-17.json"
+    },
+    {
+      "id": "autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers",
+      "date": "2026-12-16",
       "result": "held",
       "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier pre.",
-      "record": "forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine/2026-12-15.json"
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers/2026-12-16.json"
     },
     {
       "id": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct",
@@ -1397,12 +1441,20 @@
       "record": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json"
     },
     {
-      "id": "nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025",
-      "date": "2026-12-15",
-      "result": "published",
-      "reason": null,
-      "detail": "The article reports nine citations from ten patrols in 2025 after the monitoring package, compared with zero citations in 2023 and 2024. It establishes an operational enforcement outcome, but provides neither an independent comparison nor measured reductions in burning, pollution or health harms.",
-      "record": "nantou-ai-cameras-straw-burning-citation-rate-zero-to-nine-in-ten-2025/2026-12-15.json"
+      "id": "llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong",
+      "date": "2026-12-16",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong/2026-12-16.json"
+    },
+    {
+      "id": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal",
+      "date": "2026-12-17",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier B; window: drafter pre, verifier could not grade.",
+      "record": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal/2026-12-17.json"
     },
     {
       "id": "radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent",
@@ -1411,30 +1463,6 @@
       "reason": "grade-split",
       "detail": "evidence: drafter C, verifier could not grade.",
       "record": "radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent/2026-12-16.json"
-    },
-    {
-      "id": "rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts",
-      "date": "2026-12-15",
-      "result": "held",
-      "reason": "fails-test",
-      "detail": "Failed: reached people (The reported beneficiaries are elephants, with no measured benefit to people, and no control, prior-period measurement or other benchmark is supplied.).",
-      "record": "rourkela-odisha-ai-cameras-railway-elephant-corridors-270-elephants-880-alerts/2026-12-15.json"
-    },
-    {
-      "id": "taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations",
-      "date": "2026-12-15",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source tex",
-      "record": "taichung-ai-smoke-detection-open-burning-alerts-down-59-7-percent-56-violations/2026-12-15.json"
-    },
-    {
-      "id": "tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026",
-      "date": "2026-12-15",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "attribution: drafter bundled, verifier ai-vs-ai; window: drafter no grade, verifier ongoing.",
-      "record": "tainan-ai-open-burning-detection-134-cases-fines-over-2-million-ntd-2026/2026-12-15.json"
     },
     {
       "id": "wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london",
@@ -1447,14 +1475,7 @@
   ],
   "announced": [],
   "leads_added": [
-    "Service use after introduction of AI-enabled prior authorization in Medicare (JAMA). [link](https://jamanetwork.com/journals/jama/fullarticle/2855989). Population-level outcome, possible not-because or harm; needs full text, comparison and dates.",
-    "Clinician-reported major errors during deployment of an ambient AI scribe in Norwegian outpatient care (NEJM AI). [link](https://ai.nejm.org/doi/full/10.1056/AIcs2600962). Real deployment; needs full text to see whether a benefit measure and comparison exist.",
-    "LLM-based conversational AI care service for older adults living alone, 10-month national pilot (Annals of Geriatric Medicine and Research). [link](https://doi.org/10.4235/agmr.26.0077). Only the landing page could be read; needs the full text, comparison and dates.",
-    "AI-enabled agentic outreach for colonoscopy prep, 50% ready without a staff call (Becker's, announcement). [link](https://www.beckershospitalreview.com/healthcare-information-technology/ai/50-of-patients-ready-for-colonoscopy-wit). Needs the health system's own page and a comparison.",
-    "Choices About Genetic Testing And Learning Your Risk With Smart Technology, randomized, n=51 (ClinicalTrials.gov). [NCT06184867](https://clinicaltrials.gov/study/NCT06184867). Results posted; not yet read.",
-    "columbia-star-birth: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
-    "fortell-ai-hearing-aids: same stale window (achieved 2025-11); re-grade or re-verify.",
-    "Source errors: NBER fetch failed and Crossref returned 429 on many retraction checks, so those were not checked today."
+    "Choices About Genetic Testing And Learning Your Risk With Smart Technology (CATALYST), randomized pilot, Rutgers (ClinicalTrials.gov). [NCT06184867](https://clinicaltrials.gov/study/NCT06184867). Read 2026-12-16: genetic testing completed by 11 of 15 with the chatbot vs 1 of 13 with a letter, 6 months, tiny pilot. Missing: the record never says the conversational agent uses AI or an LLM, so the AI test is unmet; needs the paper or a statement of the model."
   ],
   "x": {
     "username": "",
@@ -1464,40 +1485,40 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-15",
-    "pageviews": 74,
-    "visits": 66,
+    "day": "2026-12-16",
+    "pageviews": 29,
+    "visits": 24,
     "top_paths": [
       {
         "path": "/",
-        "views": 14
+        "views": 19
+      },
+      {
+        "path": "/entry/utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies",
+        "views": 2
+      },
+      {
+        "path": "/changelog",
+        "views": 1
+      },
+      {
+        "path": "/entry/hurricane-melissa-2025",
+        "views": 1
+      },
+      {
+        "path": "/entry/mgb-ucsf-ai-scribes-five-academic-centres-ehr-time-jama",
+        "views": 1
       },
       {
         "path": "/not-because-of-ai",
-        "views": 5
+        "views": 1
       },
       {
-        "path": "/entry/gb-0895-phase-3",
-        "views": 3
+        "path": "/entry/computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
+        "views": 1
       },
       {
-        "path": "/entry/aim-chd-ai-secondary-prevention-fuwai-rct",
-        "views": 2
-      },
-      {
-        "path": "/entry/rwjbarnabas-ai-rapid-response",
-        "views": 2
-      },
-      {
-        "path": "/entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time",
-        "views": 2
-      },
-      {
-        "path": "/entry/kenya-ai-consult-null",
-        "views": 2
-      },
-      {
-        "path": "/entry/polyu-ai-dual-horizon-chiller-control-hong-kong-government-office-18-percent",
+        "path": "/entry/chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
         "views": 1
       }
     ]
