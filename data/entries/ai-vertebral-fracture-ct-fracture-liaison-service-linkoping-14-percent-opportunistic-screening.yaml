@@ -1,0 +1,78 @@
+id: ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening
+section: because
+rank: 271
+headline: >-
+  Because of AI, routine CT scans taken for other reasons at a Swedish university hospital flagged vertebral fractures that
+  radiologists confirmed in 14% of patients, and about half of those needed osteoporosis follow-up.
+impact: "14% had a vertebral fracture found"
+impact_number: "14%"
+impact_label: "of older CT patients had an AI-flagged vertebral fracture confirmed by a radiologist"
+summary: >-
+  An AI algorithm screened every thoracic or abdominal CT of patients aged 50 and over for vertebral fractures over four
+  months, radiologists confirmed the flags, and a fracture liaison service triaged who needed osteoporosis follow-up.
+caveat: >-
+  A single-hospital observational implementation with no randomized control arm; the comparison is how many of the same
+  fractures appeared in routine radiology reports, and the study counts patients identified and triaged, not fractures
+  prevented.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "AI-flagged, radiologist-confirmed vertebral fractures on all eligible CT scans vs the fractures documented in the original radiology reports for the same scans, with triage by the hospital's fracture liaison service"
+effect:
+  relative: null
+  absolute: "49% of radiologist-confirmed vertebral fracture patients were judged to need further osteoporosis evaluation or treatment after clinical triage"
+reach: "3971 unique patients aged 50 and over who had CT scans at Linköping University Hospital, Sweden"
+dates:
+  achieved_start: 2024-10-20
+  achieved_end: 2025-02-19
+  published: 2026-03-10
+  added: 2026-12-17
+  updated: 2026-12-17
+sources:
+  - title: "Woisetschläger et al., Clinical implementation of AI for vertebral fracture detection in CT aligned with fracture liaison services: high prevalence of undiagnosed vertebral fractures (Osteoporosis International)"
+    url: https://doi.org/10.1007/s00198-026-07907-9
+    doi: 10.1007/s00198-026-07907-9
+    type: primary
+conflicts: "The algorithm is a commercial product (FLAMINGO, IB Lab); IB Lab and the PACS vendor Sectra Imtec helped with implementation and monitoring and are thanked in the acknowledgements. Funding came from Vinnova (AIDA/Medtech4Health), Region Östergötland ALF grants and Linköping medical society. One author reports honoraria from UCB, Amgen, Sandoz and AstraZeneca and an advisory board role for UCB; the others declare none."
+what_would_change: "Follow-up showing that the flagged patients started treatment and had fewer subsequent fractures than comparable patients not flagged."
+notes: >-
+  verify: the study period (20 October 2024 to 19 February 2025) is more than twelve months before the added date, so the window is pre.
+  verify: evidence B and attribution bundled are the drafter's call; the study is single-arm with the radiology reports as the benchmark, and the AI sits inside a workflow with radiologist review and a liaison service.
+  verify: the paper reports the radiologist-documented share of fractures (42%) in the results; it is not used as a receipt here.
+related: []
+history:
+  - date: 2026-12-17
+    note: Added by the backfill run.
+rationale: The same scans were read by the radiologists as routine and screened by the AI, so the fractures found by the AI-triggered workflow can be set against those documented in routine reports, though the AI, review and referral pathway are one package.
+receipts:
+  - field: headline
+    quote: The AI algorithm identified VFs in 566 patients (14%, mean age 78 ± 10; 62% women)
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: The AI algorithm identified VFs in 566 patients (14%, mean age 78 ± 10; 62% women)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: The AI algorithm identified VFs in 566 patients (14%, mean age 78 ± 10; 62% women)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 49% were considered in need of further osteoporosis evaluation/treatment
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 3971 unique patients (mean age 72 ± 11 years; 51% female) underwent 5147 CT scans
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: between October 20, 2024, and February 19, 2025
+    locator: Methods, Study design and overall workflow
+    source: 0
+  - field: dates.achieved_end
+    quote: between October 20, 2024, and February 19, 2025
+    locator: Methods, Study design and overall workflow
+    source: 0

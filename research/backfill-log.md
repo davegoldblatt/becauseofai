@@ -1366,3 +1366,17 @@ Read and rejected:
 - Bronchoscopy AI image recognition RCT (BMC Med Educ): resident training, not patients.
 - Not read, rejected on title/abstract: Onco-Shikshak, CPX-MATE (education platforms, no patients), the medRxiv model-development and prediction list, reviews, protocols, surveys, benchmarks.
 - Fewer than fifteen read: the remaining 59 candidates were model-only, retrospective, review or protocol items by title and snippet.
+
+## 2026-12-17, slice 74: papers and trial results, 2026-03-09 to 2026-03-16
+
+Drafted (1):
+- ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening: FLAMINGO AI on 3971 patients' CTs at Linköping, fractures confirmed in 14%, 49% needing follow-up (Osteoporos Int, full text).
+
+Read and rejected:
+- Endocuff + CADe tandem RCT (WJGPT, 41809213): the DOI resolved to an unrelated 2017 paper, nothing to quote.
+- IMPACT-BP (NCT05492955): combination hypertension programme, no AI system the number describes.
+- REMODEL infliximab (NCT04974099): Bayesian PK dosing, not AI; 6 patients, terminated pilot.
+- Renal ultrasound DL feedback for medical students (JMIR Med Educ): OSCE gain not significant (p=.06, .15) against prior-year cohorts; education pilot.
+- Facial rehab telemedicine app (41805548): not readable (stub, Europe PMC 503).
+- Rejected on title and snippet: melanoma CAD validation, tiered EWS and CAIRO3 (retrospective models), hip fracture benchmark, sow oestrus and other non-human or model-only items, surveys, reviews, protocols.
+- Fewer than fifteen read: about 40 of the 48 candidates were model-only or retrospective by title.
