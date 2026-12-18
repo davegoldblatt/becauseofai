@@ -1,0 +1,82 @@
+id: amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne
+section: not-because
+rank: 256
+headline: >-
+  Amanda, a GPT-4-based relationship chatbot, did no better than a writing task
+  on most outcomes among 258 adults in couples (130 vs 128 randomized), though
+  13 of 14 outcomes improved in both groups.
+impact: "No difference from a writing task"
+impact_number: "13 of 14"
+impact_label: "outcomes improved in both arms, with no significant difference between chatbot and writing task for most"
+summary: >-
+  In a preregistered online randomized trial, adults in romantic relationships
+  used the Amanda chatbot or completed a conflict-reappraisal writing task once,
+  and were followed up two weeks later.
+caveat: >-
+  Participants were online Prolific volunteers with no clinical diagnosis, and
+  the chatbot sometimes gave generic replies and did not consistently flag
+  safety concerns.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Amanda GPT-4-based chatbot vs a conflict-reappraisal writing task, randomized online, with immediate and two-week follow-up"
+effect:
+  relative: "There were no significant group differences for most outcomes; improvements over time were seen in both conditions"
+  absolute: "13 of 14 outcome variables improved significantly over time"
+reach: "258 adults in romantic relationships recruited through Prolific, 130 to the chatbot and 128 to the writing task"
+dates:
+  achieved_start: 2024-07-11
+  achieved_end: 2024-08-01
+  published: 2025-09-24
+  added: 2026-12-18
+  updated: 2026-12-18
+sources:
+  - title: "PLOS Mental Health: The efficacy, feasibility, and technical outcomes of a GPT-4o-based chatbot Amanda for relationship support: A randomized controlled trial (Vowels et al.)"
+    url: https://doi.org/10.1371/journal.pmen.0000411
+    doi: 10.1371/journal.pmen.0000411
+    type: primary
+conflicts: >-
+  One author owns Hatch Data and Mental Health and is paid for seeing clients
+  there; the paper says that company did not fund the study.
+what_would_change: "A multi-session trial in couples seeking help that shows the chatbot beating the writing task on relationship satisfaction."
+notes: >-
+  Filed under not-because: apart from one communication-pattern measure
+  immediately after the session, the two conditions did not differ. verify:
+  the abstract calls the model GPT-4-based while the title says GPT-4o; the
+  window is pre because data were collected in 2024.
+history:
+  - date: 2026-12-18
+    note: "Added by the backfill run."
+rationale: Both arms were single-session online self-help tasks of similar length, differing in whether participants talked to the chatbot or wrote, so the comparison isolates the chatbot against an evidence-based writing task.
+receipts:
+  - field: headline
+    quote: 'A total of 258 participants were randomly assigned to engage with either Amanda ( n  = 130) or a writing task ( n  = 128)'
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: 'significant improvements across 13 of 14 outcome variables'
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: 'significant improvements across 13 of 14 outcome variables'
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: 'significant improvements across 13 of 14 outcome variables'
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: 'A total of 258 participants were randomly assigned to engage with either Amanda ( n  = 130) or a writing task ( n  = 128)'
+    locator: Abstract
+    source: 0
+  - field: dates.achieved_start
+    quote: 'data were collected between July 11 th , 2024 and August 1 st , 2024'
+    locator: Methods, Procedure
+    source: 0
+  - field: dates.achieved_end
+    quote: 'data were collected between July 11 th , 2024 and August 1 st , 2024'
+    locator: Methods, Procedure
+    source: 0

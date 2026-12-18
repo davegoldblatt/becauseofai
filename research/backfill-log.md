@@ -1433,3 +1433,18 @@ Rejected or not read:
 - University Hospitals Cleveland chest X-ray trial, UC Davis colonoscopy tool: announced after the window or no outcome number.
 - Providence St. Joseph AI mammography, vendor claims on falls (AvaSure, Qventus): vendor or secondary sources, not read.
 - About eighteen queries run and eight pages read; many pages blocked.
+
+## 2026-12-18, slice 82: papers and trial results, 2026-02-09 to 2026-02-16
+
+Drafted:
+- fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing: RCT, 1424 + 638 cancer patients, full text; no trial dates, window empty.
+- amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne: preregistered RCT, 258 adults, null vs writing task (not-because), dated July 2024.
+
+Rejected or not read:
+- ASSIST-HF SIRIO (JACC): publisher page empty stub, not read.
+- NCT05936099 (adolescent tobacco intervention): registry record names no AI.
+- NCT04948268 (adaptive ML text messages, young adults): feasibility pilot with several arms; results not cleanly about the ML; skipped.
+- NCT06067009 (CKD dyads), PROSA prostate MRI (concordance only), NAION ML model, autism subtypes preprint: no people-outcome from AI in use.
+- Dental education Pakistan RCT: education study, not read in full.
+- Meta-analysis, protocols (AID-PE), reviews, and retrospective model-validation papers: set aside.
+- Only 6 candidates read of 12 flagged randomized; the rest were plainly models, reviews or protocols.
