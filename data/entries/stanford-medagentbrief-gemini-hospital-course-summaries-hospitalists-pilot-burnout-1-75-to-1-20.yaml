@@ -1,0 +1,107 @@
+id: stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20
+section: because
+rank: 281
+headline: >-
+  At Stanford, hospitalists used an AI-drafted hospital course summary in 219
+  of 384 discharges (57%), and their work-exhaustion burnout score fell from
+  1.75 to 1.20 during an 11-physician prospective pilot.
+impact: "Burnout score down from 1.75 to 1.20 (pilot)"
+impact_number: "1.75 → 1.20"
+impact_label: "physician work-exhaustion burnout score, baseline vs with AI-drafted hospital course summaries"
+summary: >-
+  Eleven hospitalists on one Stanford inpatient unit received nightly drafts of
+  discharge-summary hospital courses from an agentic Gemini 2.5 Pro workflow;
+  they used the AI content in a majority of discharges, rated most unedited
+  drafts as carrying no harm potential, and reported lower burnout than at baseline.
+caveat: >-
+  A single-arm pilot on one unit, read from the preprint abstract only; the
+  burnout comparison is against the same physicians' earlier period, with no
+  control group, and time savings varied between physicians.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: isolated
+  window: pre
+comparison: "The same hospitalists' baseline period (April 9 to July 31, 2025) vs the deployment period of AI-drafted hospital course summaries, burnout on the Stanford Professional Fulfillment Index Work Exhaustion Scale"
+effect:
+  relative: "Physician burnout scores decreased significantly (1.75 vs 1.20; P = .03)"
+  absolute: "Physicians used AI content in 219 of 384 discharges (57%); 71% of physicians saw reductions in median documentation time, up to 2.9 minutes"
+reach: "11 attending hospitalist physicians on one Stanford inpatient unit, 1274 summaries generated"
+dates:
+  achieved_start: 2025-08-01
+  achieved_end: 2025-10-11
+  published: 2026-02-06
+  added: 2026-12-18
+  updated: 2026-12-18
+sources:
+  - title: "medRxiv preprint: Safety and Utility of an Agentic Large Language Model-Based Hospital Course Summarizer: A Prospective Real-World Pilot Study (Grolleau et al.)"
+    url: https://www.medrxiv.org/content/10.64898/2026.02.05.26345607v1
+    doi: 10.64898/2026.02.05.26345607
+    type: primary
+conflicts: >-
+  The authors declare no competing interest. The tool was built and run by
+  Stanford's own clinical and technology teams, who also evaluated it; funding
+  came from NIH, Stanford institutes and the Josiah Macy Jr. Foundation.
+what_would_change: "A controlled or multi-unit evaluation showing the same burnout and documentation-time reductions."
+notes: >-
+  Physicians rated 88% of unedited summaries as having no harm potential and
+  1% as likely to cause moderate harm; omissions (25%) and inaccuracies (20%)
+  were noted on reviewed feedback. Those are not in the headline.
+  verify: only the abstract page of the preprint was read; the full text was
+  not printed by the reader.
+  verify: the project was a quality improvement initiative, a preprint not yet
+  peer reviewed.
+history:
+  - date: 2026-12-18
+    note: "Added by the backfill run."
+rationale: The same eleven physicians are compared with their own baseline period, which separates the AI summaries from physician mix but not from other changes over time (isolated).
+receipts:
+  - field: headline
+    quote: Of 384 discharges, physicians utilized AI content in 219 (57%) cases.
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: Physician burnout scores decreased significantly (1.75 vs 1.20; P = .03).
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: Single-arm prospective pilot study of 11 attending hospitalist physicians at one inpatient unit from August 1 to October 11, 2025
+    locator: Abstract, Design, Setting, and Participants
+    source: 0
+  - field: impact
+    quote: Physician burnout scores decreased significantly (1.75 vs 1.20; P = .03).
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: Physician burnout scores decreased significantly (1.75 vs 1.20; P = .03).
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: Physician burnout scores decreased significantly (1.75 vs 1.20; P = .03).
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Of 384 discharges, physicians utilized AI content in 219 (57%) cases.
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 71% of physicians saw reductions in median documentation time (up to 2.9 minutes).
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Single-arm prospective pilot study of 11 attending hospitalist physicians at one inpatient unit from August 1 to October 11, 2025
+    locator: Abstract, Design, Setting, and Participants
+    source: 0
+  - field: reach
+    quote: The system generated 1274 summaries.
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Single-arm prospective pilot study of 11 attending hospitalist physicians at one inpatient unit from August 1 to October 11, 2025
+    locator: Abstract, Design, Setting, and Participants
+    source: 0
+  - field: dates.achieved_end
+    quote: Single-arm prospective pilot study of 11 attending hospitalist physicians at one inpatient unit from August 1 to October 11, 2025
+    locator: Abstract, Design, Setting, and Participants
+    source: 0

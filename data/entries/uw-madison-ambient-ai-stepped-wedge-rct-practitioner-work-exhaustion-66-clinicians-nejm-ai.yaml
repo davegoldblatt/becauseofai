@@ -1,0 +1,110 @@
+id: uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai
+section: because
+rank: 282
+headline: >-
+  In a randomised stepped-wedge trial of 66 outpatient practitioners in two
+  US states, using an ambient AI scribe lowered work exhaustion and
+  interpersonal disengagement by 0.44 points, with 27,092 of 71,487 notes
+  generated using ambient AI.
+impact: "Work exhaustion down 0.44 points (RCT, 66 clinicians)"
+impact_number: "−0.44"
+impact_label: "points of work exhaustion and interpersonal disengagement with ambient AI use (randomised stepped-wedge trial)"
+summary: >-
+  University of Wisconsin researchers randomly assigned 66 practitioners to
+  three six-week start sequences of an ambient AI scribe and measured burnout
+  and fulfilment on the Stanford Professional Fulfillment Index; work exhaustion
+  fell significantly while professional fulfilment did not rise significantly.
+caveat: >-
+  Read from the journal abstract and the registry record only; the abstract's
+  results line is cut off after the confidence interval, professional
+  fulfilment did not rise significantly, and the practitioners knew when they
+  were using the tool.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Practitioners using the ambient AI scribe vs the same practitioners before their randomised start week, in a stepped-wedge individually randomised design, Stanford Professional Fulfillment Index work exhaustion and interpersonal disengagement"
+effect:
+  relative: "Work exhaustion and interpersonal disengagement fell by 0.44 points (95% confidence interval -0.62 to -0.25) with ambient AI use"
+  absolute: "27,092 of 71,487 notes (38%) were generated using ambient AI"
+reach: "66 health care practitioners in ambulatory clinics in two states, University of Wisconsin Health"
+dates:
+  achieved_start: 2024-08-15
+  achieved_end: 2025-03-27
+  published: 2025-11-26
+  added: 2026-12-18
+  updated: 2026-12-18
+sources:
+  - title: "NEJM AI: A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being (Afshar et al.)"
+    url: https://doi.org/10.1056/aioa2500945
+    doi: 10.1056/aioa2500945
+    type: primary
+  - title: "ClinicalTrials.gov NCT06517082: Ambient AI for Provider Well-Being"
+    url: https://clinicaltrials.gov/study/NCT06517082
+    type: primary
+conflicts: >-
+  The trial was run and funded by the University of Wisconsin Hospital and
+  Clinics and an NIH Clinical and Translational Science Award; the abstract
+  names no vendor and the full conflict statement was not read.
+what_would_change: "A multi-site replication, or the full paper showing the burnout effect held across clinics and specialties."
+notes: >-
+  Documentation time decreased without compromising diagnosis, billing
+  compliance, or note quality, per the abstract; not in the headline.
+  verify: only the abstract was read, so the full conflict-of-interest
+  statement and vendor name are unchecked.
+  verify: dates are the registry's start and primary completion dates.
+history:
+  - date: 2026-12-18
+    note: "Added by the backfill run."
+rationale: Practitioners were randomly assigned to when they started the ambient AI scribe in a stepped-wedge design, so the comparison isolates the scribe's effect on their burnout scores (isolated).
+receipts:
+  - field: headline
+    quote: Sixty-six health care practitioners were randomly assigned to three 6-week sequences of ambient AI.
+    locator: Abstract, Methods
+    source: 0
+  - field: headline
+    quote: (-0.44 points; 95% confidence interval [CI], -0.62 to -0.25; P
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: A total of 71,487 notes were authored, of which 27,092 (38%) were generated using ambient AI.
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: A 24-week, stepped-wedge, individually randomized pragmatic trial was conducted across ambulatory clinics in two states.
+    locator: Abstract, Methods
+    source: 0
+  - field: impact
+    quote: (-0.44 points; 95% confidence interval [CI], -0.62 to -0.25; P
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: Sixty-six health care practitioners were randomly assigned to three 6-week sequences of ambient AI.
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: (-0.44 points; 95% confidence interval [CI], -0.62 to -0.25; P
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: (-0.44 points; 95% confidence interval [CI], -0.62 to -0.25; P
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: A total of 71,487 notes were authored, of which 27,092 (38%) were generated using ambient AI.
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Sixty-six health care practitioners were randomly assigned to three 6-week sequences of ambient AI.
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: '"date": "2024-08-15",'
+    locator: statusModule, startDateStruct
+    source: 1
+  - field: dates.achieved_end
+    quote: '"date": "2025-03-27",'
+    locator: statusModule, primaryCompletionDateStruct
+    source: 1

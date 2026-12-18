@@ -1,0 +1,117 @@
+id: northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10
+section: not-because
+rank: 257
+headline: >-
+  A machine-learning system that personalised text messages for young adults
+  with depression or anxiety who were not seeking treatment did not lower
+  distress more than non-personalised messages: 23.52 against 23.54 on the
+  Kessler scale among 120 enrolled.
+impact: "No distress gain from ML-personalised texts (RCT, 120 enrolled)"
+impact_number: "23.52 vs 23.54"
+impact_label: "mean Kessler distress score, personalised vs non-personalised messaging, no coaching arms"
+summary: >-
+  A Northwestern feasibility trial randomised young adults recruited through
+  Mental Health America's screeners to personalised (machine-learning) text
+  messaging, the same messaging without personalisation, or an active control;
+  the registry's posted primary outcome shows nearly identical mean distress
+  scores in the two no-coaching messaging arms.
+caveat: >-
+  A feasibility trial read from the registry record only: arms are small, the
+  record posts means without a statistical test, and the coaching arms hold
+  only a handful of participants.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Adaptive text-message intervention that used machine learning to tailor messages and timing vs the same intervention without tailoring (and an active-control arm sending psychoeducation links), randomised, with Kessler distress score at follow-up"
+effect:
+  relative: "Mean Kessler distress score was 23.52 in the adaptive arm and 23.54 in the non-personalised arm"
+  absolute: "Kessler Psychological Distress Scale means of 23.52 and 23.54 (higher is worse) at the 16-week time frame, no coaching arms"
+reach: "120 young adults enrolled through Mental Health America's online screeners, United States"
+dates:
+  achieved_start: 2023-10-27
+  achieved_end: 2024-10-23
+  published: 2026-02-09
+  added: 2026-12-18
+  updated: 2026-12-18
+sources:
+  - title: "ClinicalTrials.gov NCT04948268: Digital Mental Health Service for Non-Treatment Seeking Young Adults (results posted 9 February 2026)"
+    url: https://clinicaltrials.gov/study/NCT04948268
+    type: primary
+conflicts: >-
+  The sponsor is Northwestern University, whose investigator designed the
+  intervention; the record lists NIH grant R34MH124960 as the study identifier.
+  No vendor is named.
+what_would_change: "A peer-reviewed report with the full analysis showing lower distress or longer engagement with the personalised messages."
+notes: >-
+  Filed under not-because: the registered primary outcome (Kessler distress)
+  shows no difference between personalised and non-personalised messaging.
+  Engagement length was also a primary outcome and was similar (means of
+  51.4 and 54.2 days) but is not in the headline.
+  verify: the registry gives no statistical test; the means are as posted.
+  verify: the registry describes it as a feasibility trial, so the evidence
+  grade A rests on randomisation and registered primary outcomes, not power.
+  verify: the end date is the registry's primary completion date.
+history:
+  - date: 2026-12-18
+    note: "Added by the backfill run."
+rationale: The two messaging arms received the same messages and symptom tracking and differed only in whether machine learning tailored them, so the comparison isolates the AI (isolated).
+receipts:
+  - field: headline
+    quote: '"value": "23.52",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale, OG000 (adaptive, no coaching)
+    source: 0
+  - field: headline
+    quote: '"value": "23.54",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale, OG001 (non-personalized, no coaching)
+    source: 0
+  - field: headline
+    quote: '"count": 120,'
+    locator: designModule, enrollmentInfo
+    source: 0
+  - field: impact
+    quote: '"count": 120,'
+    locator: designModule, enrollmentInfo
+    source: 0
+  - field: impact_number
+    quote: '"value": "23.52",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale, OG000
+    source: 0
+  - field: impact_number
+    quote: '"value": "23.54",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale, OG001
+    source: 0
+  - field: effect.relative
+    quote: '"value": "23.52",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale, OG000
+    source: 0
+  - field: effect.relative
+    quote: '"value": "23.54",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale, OG001
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "23.52",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale, OG000
+    source: 0
+  - field: effect.absolute
+    quote: '"value": "23.54",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale, OG001
+    source: 0
+  - field: effect.absolute
+    quote: '"timeFrame": "16 weeks",'
+    locator: resultsSection, outcomeMeasures, primary outcome Kessler Psychological Distress Scale
+    source: 0
+  - field: reach
+    quote: '"count": 120,'
+    locator: designModule, enrollmentInfo
+    source: 0
+  - field: dates.achieved_start
+    quote: '"date": "2023-10-27",'
+    locator: statusModule, startDateStruct
+    source: 0
+  - field: dates.achieved_end
+    quote: '"date": "2024-10-23",'
+    locator: statusModule, primaryCompletionDateStruct
+    source: 0

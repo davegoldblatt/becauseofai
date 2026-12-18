@@ -1,0 +1,95 @@
+id: path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults
+section: because
+rank: 283
+headline: >-
+  In an exploratory randomised trial of 316 UK adults, an AI-powered
+  CBT-informed chat app (PATH) gave significantly lower anxiety and depression
+  scores than an NHS self-help website at two weeks, with effects maintained at
+  twelve weeks.
+impact: "Lower anxiety and depression than NHS self-help site (RCT, 316 adults)"
+impact_number: "316"
+impact_label: "UK adults randomised to an AI mental health app or an NHS self-help website; anxiety and depression significantly lower at two weeks"
+summary: >-
+  An exploratory randomised trial compared the PATH AI app, with CBT-informed
+  chat therapy and interactive tools, against an NHS self-help website, and
+  found significantly lower GAD-7 and PHQ-9 scores in the app group at two
+  weeks, maintained at twelve weeks.
+caveat: >-
+  Only the abstract could be read: it gives effect sizes in words rather than
+  numbers, attrition was higher in the app group (33.0% against 18.5%), and
+  later results are partly among those who kept using the app.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "PATH AI-powered mental health app (CBT-informed chat therapy and interactive tools) vs an NHS self-help website, GAD-7 anxiety and PHQ-9 depression scores at baseline, two, eight and twelve weeks"
+effect:
+  relative: "Significantly lower GAD-7 and PHQ-9 scores in the app group at two weeks, with medium effect sizes; effects maintained at twelve weeks"
+  absolute: "Of the 316 randomized participants, 235 completed the post-intervention assessment, with attrition of 33.0% in the intervention group vs 18.5% in the control group"
+reach: "316 UK-based participants aged 19-70 randomised"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-01
+  added: 2026-12-18
+  updated: 2026-12-18
+sources:
+  - title: "Journal of Affective Disorders: An exploratory randomized controlled trial of an AI-enabled mental health intervention for generalized anxiety (Allen et al.)"
+    url: https://doi.org/10.1016/j.jad.2026.121275
+    doi: 10.1016/j.jad.2026.121275
+    type: primary
+conflicts: >-
+  The abstract states no funding or competing interests; the app is a named
+  product (PATH) and its developer's ties to the authors were not visible in
+  the text read.
+what_would_change: "A peer-reviewed full report with numeric effect sizes, a pre-registered primary endpoint, and an independent replication."
+notes: >-
+  verify: the source gives no period for the trial, so achieved dates and the
+  window grade are left empty.
+  verify: only the abstract was read; funding, vendor ties, registration and
+  the numeric effect sizes were not visible, so evidence is graded B.
+  verify: the abstract reports that those who discontinued the app still showed
+  medium improvements in anxiety at eight weeks.
+history:
+  - date: 2026-12-18
+    note: "Added by the backfill run."
+rationale: Both arms were self-help for anxiety and depression and differed in whether the AI chat app or a static NHS website was used, so the comparison isolates the app's AI-driven chat component only partly (isolated).
+receipts:
+  - field: headline
+    quote: A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: At two weeks, the intervention group showed significantly lower GAD-7 and PHQ-9 scores compared to control, with medium effect sizes.
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: Effects were maintained at twelve weeks, with moderate to large effect sizes.
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: At two weeks, the intervention group showed significantly lower GAD-7 and PHQ-9 scores compared to control, with medium effect sizes.
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: Effects were maintained at twelve weeks, with moderate to large effect sizes.
+    locator: Abstract
+    source: 0
+  - field: impact
+    quote: A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: Of the 316 randomized participants, 235 completed the post-intervention assessment (33.0% attrition in the intervention group vs. 18.5% in the control group).
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).
+    locator: Abstract
+    source: 0

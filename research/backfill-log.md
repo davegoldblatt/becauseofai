@@ -1448,3 +1448,21 @@ Rejected or not read:
 - Dental education Pakistan RCT: education study, not read in full.
 - Meta-analysis, protocols (AID-PE), reviews, and retrospective model-validation papers: set aside.
 - Only 6 candidates read of 12 flagged randomized; the rest were plainly models, reviews or protocols.
+
+## 2026-12-18, slice 84: papers and trial results, 2026-02-02 to 2026-02-09
+
+Drafted:
+- northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10: registry results, 120 young adults, ML-personalised texts vs non-personalised, distress 23.52 vs 23.54 (not-because).
+- stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20: single-arm pilot, 11 hospitalists, burnout 1.75 to 1.20; preprint abstract only.
+- uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai: NEJM AI abstract plus registry dates, 66 practitioners, work exhaustion down 0.44 points.
+- path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults: abstract only, 316 adults; no period given, window empty.
+
+Rejected or not read:
+- Sci Rep CoMET deterioration RCT (10.1038/s41598-026-39051-z): already an entry (UVA null).
+- NCT05936099 (adolescent tobacco intervention): registry record names no AI.
+- Australian CADe availability study: already an entry (tertiary-centre before-after).
+- Urogynecology chatbot transcripts: qualitative secondary analysis, no outcome.
+- Nature Medicine cardiology LLM: clinician-rated cases, not patients in real use.
+- HYPERMARKER: protocol, data collection not begun. PaiX Net, EchoFocus pediatric echo: retrospective model evaluations.
+- Other candidates were model validations, reviews, or surveys; not read.
+- Ten candidates read in full or abstract; the rest were plainly models, reviews or protocols.
