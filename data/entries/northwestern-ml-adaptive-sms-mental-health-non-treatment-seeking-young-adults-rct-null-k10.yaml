@@ -115,3 +115,20 @@ receipts:
     quote: '"date": "2024-10-23",'
     locator: statusModule, primaryCompletionDateStruct
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-18
+  content: 1bef80bd15e07752c8cb7cf7a90325e5fc2027581a6f6279f271d02613a5df3c
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-18
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-18
+    verdict: pass
+  record: northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10/2026-12-18.json
+  confidence: strict

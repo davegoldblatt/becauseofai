@@ -93,3 +93,24 @@ receipts:
     quote: A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).
     locator: Abstract
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-18
+  content: 3e6fc9679033da9e2dbdf789f90c2722ca526c5fa623ca1f363d8552f3411076
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-18
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-18
+    verdict: fail
+  record: path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults/2026-12-18.json
+held:
+  reason: grade-split
+  since: 2026-12-18
+  detail: "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
+  record: path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults/2026-12-18.json

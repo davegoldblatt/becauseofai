@@ -108,3 +108,22 @@ receipts:
     quote: '"date": "2025-03-27",'
     locator: statusModule, primaryCompletionDateStruct
     source: 1
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-18
+  content: 0136e6c4e5083bd7827b288cf4f65282be5a2865603da89e673f72461d74f85b
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-18
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-18
+    verdict: pass
+  record: uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai/2026-12-18.json
+  confidence: reasonable
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.

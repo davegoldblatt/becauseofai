@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai",
+  "date": "2026-12-18",
+  "as_of": "2026-12-18",
+  "entry_sha256": "0136e6c4e5083bd7827b288cf4f65282be5a2865603da89e673f72461d74f85b",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-18"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1056/aioa2500945",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-18T16:47:52.796Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1056%2Faioa2500945%22&format=json&resultType=core",
+      "sha256": "94dfb629440ea9b7bf6849d3a28304b6b4a15ca7059bc1ef73ea90daa91e3bb5",
+      "chars": 2209,
+      "truncated": false,
+      "partial": true
+    },
+    {
+      "index": 1,
+      "url": "https://clinicaltrials.gov/study/NCT06517082",
+      "ok": true,
+      "method": "clinicaltrials",
+      "fetched_at": "2026-12-18T16:47:52.916Z",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT06517082?format=json",
+      "sha256": "c3fcc29fa82071e49c47f5bf387edb7b83cdd49884807f6304c8e5135ad21ed5",
+      "chars": 11083,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Sixty-six health care practitioners were randomly assigned to three 6-week sequences of ambient AI.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "(-0.44 points; 95% confidence interval [CI], -0.62 to -0.25; P",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 71,487 notes were authored, of which 27,092 (38%) were generated using ambient AI.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A 24-week, stepped-wedge, individually randomized pragmatic trial was conducted across ambulatory clinics in two states.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "(-0.44 points; 95% confidence interval [CI], -0.62 to -0.25; P",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Sixty-six health care practitioners were randomly assigned to three 6-week sequences of ambient AI.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "(-0.44 points; 95% confidence interval [CI], -0.62 to -0.25; P",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "(-0.44 points; 95% confidence interval [CI], -0.62 to -0.25; P",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "A total of 71,487 notes were authored, of which 27,092 (38%) were generated using ambient AI.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Sixty-six health care practitioners were randomly assigned to three 6-week sequences of ambient AI.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 1,
+      "quote": "\"date\": \"2024-08-15\",",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 1,
+      "quote": "\"date\": \"2025-03-27\",",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-18",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        },
+        {
+          "source": 1,
+          "kind": "registry-record",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized staggered introduction compares practitioners' usual documentation before introduction with documentation using ambient AI afterward.",
+      "achieved_dates": {
+        "from": "registry",
+        "conflicting": false,
+        "note": "The registry gives actual study start on 2024-08-15 and actual primary and study completion on 2025-03-27."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Academic and NIH funding is disclosed in the source and entry; no vendor funding, ownership, employment, patent, or licence conflict is shown."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract and registry support a randomized trial involving 66 practitioners, a 0.44-point reduction in exhaustion/disengagement, and 27,092 AI-generated notes among 71,487 notes. The achieved dates precede the window; the full paper and vendor conflict disclosures were not supplied."
+    },
+    "error": null,
+    "tokens": {
+      "input": 16065,
+      "output": 752,
+      "total": 16817,
+      "cached": 0,
+      "reasoning": 87
+    },
+    "duration_ms": 18153
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The abstract and registry support a randomized trial involving 66 practitioners, a 0.44-point reduction in exhaustion/disengagement, and 27,092 AI-generated notes among 71,487 notes. The achieved dates precede the window; the full paper and vendor conflict disclosures were not supplied.",
+    "confidence": "reasonable",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document."
+    ]
+  }
+}

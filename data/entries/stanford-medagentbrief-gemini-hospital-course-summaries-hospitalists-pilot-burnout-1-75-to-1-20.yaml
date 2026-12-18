@@ -105,3 +105,23 @@ receipts:
     quote: Single-arm prospective pilot study of 11 attending hospitalist physicians at one inpatient unit from August 1 to October 11, 2025
     locator: Abstract, Design, Setting, and Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-18
+  content: 2783ba4b1d4c691a1ff5986192bd6e4d9e9d1338522b7a79fa458ea1847078f9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-18
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-18
+    verdict: pass
+  record: stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20/2026-12-18.json
+  confidence: reasonable
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.

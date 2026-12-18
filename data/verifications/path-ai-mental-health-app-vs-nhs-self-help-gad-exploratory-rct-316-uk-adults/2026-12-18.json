@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults",
+  "date": "2026-12-18",
+  "as_of": "2026-12-18",
+  "entry_sha256": "3e6fc9679033da9e2dbdf789f90c2722ca526c5fa623ca1f363d8552f3411076",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-18"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.jad.2026.121275",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-18T16:46:25.756Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.jad.2026.121275%22&format=json&resultType=core",
+      "sha256": "1158d18e04b010e87fea6f045cad40698ceed6fdc95da81e72c281684dc8f50b",
+      "chars": 1930,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "At two weeks, the intervention group showed significantly lower GAD-7 and PHQ-9 scores compared to control, with medium effect sizes.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Effects were maintained at twelve weeks, with moderate to large effect sizes.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "At two weeks, the intervention group showed significantly lower GAD-7 and PHQ-9 scores compared to control, with medium effect sizes.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Effects were maintained at twelve weeks, with moderate to large effect sizes.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Of the 316 randomized participants, 235 completed the post-intervention assessment (33.0% attrition in the intervention group vs. 18.5% in the control group).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 316 UK-based participants (aged 19-70) were randomized to either the intervention group (PATH) or a control group (NHS self-help website).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-18",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "PATH combined AI-powered chat therapy and interactive tools and was compared with an NHS self-help website, so the comparison tests the app package.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the abstract supplies follow-up intervals but no calendar dates for the trial."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract provides no funding, employment, equity, or other conflict disclosures; naming PATH alone does not establish a conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Trial calendar dates cannot be established from publication timing or follow-up intervals; randomization is stated, but preregistration of a primary endpoint is not established, preventing an A evidence grade."
+      },
+      "summary": "The abstract supports the participant counts, attrition percentages, and reported improvements at two and twelve weeks for the PATH package versus NHS self-help. It does not establish trial calendar dates, preregistration, or the AI component's separate contribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12897,
+      "output": 644,
+      "total": 13541,
+      "cached": 0,
+      "reasoning": 114
+    },
+    "duration_ms": 15889
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      },
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "bundled"
+      }
+    ]
+  }
+}
