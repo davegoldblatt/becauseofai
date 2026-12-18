@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
+  "date": "2026-12-18",
+  "as_of": "2026-12-18",
+  "entry_sha256": "2f2baf5a10870e3350fadf80d5c073ddd672f4a8d4ecc7ce3c093c3d203b9a75",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-18"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s12967-026-07738-6",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-18T07:21:01.489Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs12967-026-07738-6%22&format=json&resultType=core",
+      "sha256": "2a922117051c962c52ee29631d470d6045f79b2afe644c066f2606df23ba53b2",
+      "chars": 2759,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "empathy (4.42 ± 0.53 vs. 3.88 ± 0.67, P  = 0.002)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "exhaustion (1.85 ± 0.91 vs. 2.40 ± 1.22, P  < 0.01)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "a total of 1424 eligible patients were included in Sub-trial 1",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "For Sub-trial 2, 638 eligible patients were included",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 150 RHPs participated in this study",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for impact."
+  }
+}

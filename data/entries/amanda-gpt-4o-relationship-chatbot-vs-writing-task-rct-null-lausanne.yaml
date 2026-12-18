@@ -53,30 +53,47 @@ history:
 rationale: Both arms were single-session online self-help tasks of similar length, differing in whether participants talked to the chatbot or wrote, so the comparison isolates the chatbot against an evidence-based writing task.
 receipts:
   - field: headline
-    quote: 'A total of 258 participants were randomly assigned to engage with either Amanda ( n  = 130) or a writing task ( n  = 128)'
+    quote: A total of 258 participants were randomly assigned to engage with either Amanda ( n  = 130) or a writing task ( n  = 128)
     locator: Abstract
     source: 0
   - field: headline
-    quote: 'significant improvements across 13 of 14 outcome variables'
+    quote: significant improvements across 13 of 14 outcome variables
     locator: Abstract
     source: 0
   - field: impact_number
-    quote: 'significant improvements across 13 of 14 outcome variables'
+    quote: significant improvements across 13 of 14 outcome variables
     locator: Abstract
     source: 0
   - field: effect.absolute
-    quote: 'significant improvements across 13 of 14 outcome variables'
+    quote: significant improvements across 13 of 14 outcome variables
     locator: Abstract
     source: 0
   - field: reach
-    quote: 'A total of 258 participants were randomly assigned to engage with either Amanda ( n  = 130) or a writing task ( n  = 128)'
+    quote: A total of 258 participants were randomly assigned to engage with either Amanda ( n  = 130) or a writing task ( n  = 128)
     locator: Abstract
     source: 0
   - field: dates.achieved_start
-    quote: 'data were collected between July 11 th , 2024 and August 1 st , 2024'
+    quote: data were collected between July 11 th , 2024 and August 1 st , 2024
     locator: Methods, Procedure
     source: 0
   - field: dates.achieved_end
-    quote: 'data were collected between July 11 th , 2024 and August 1 st , 2024'
+    quote: data were collected between July 11 th , 2024 and August 1 st , 2024
     locator: Methods, Procedure
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-18
+  content: 88fe411f9870ea5827e48ea2e2b85d1f0e8f92e903eb1aee87dfe0cc30a7c8e6
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-18
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-18
+    verdict: pass
+  record: amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne/2026-12-18.json
+  confidence: strict

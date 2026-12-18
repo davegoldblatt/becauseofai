@@ -55,34 +55,44 @@ history:
 rationale: Both arms were radiology providers with the same patients and scenarios, differing in whether the chatbot handled routine communication, so the comparison isolates the chatbot's contribution.
 receipts:
   - field: headline
-    quote: 'RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)'
+    quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: 'RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)'
+    quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: 'RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)'
+    quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: 'empathy (4.42 ± 0.53 vs. 3.88 ± 0.67, P  = 0.002)'
+    quote: empathy (4.42 ± 0.53 vs. 3.88 ± 0.67, P  = 0.002)
     locator: Results, Evaluation of dialogue quality
     source: 0
   - field: effect.absolute
-    quote: 'exhaustion (1.85 ± 0.91 vs. 2.40 ± 1.22, P  < 0.01)'
+    quote: exhaustion (1.85 ± 0.91 vs. 2.40 ± 1.22, P  < 0.01)
     locator: Results, Efficiency evaluation of REC assistance
     source: 0
   - field: reach
-    quote: 'a total of 1424 eligible patients were included in Sub-trial 1'
+    quote: a total of 1424 eligible patients were included in Sub-trial 1
     locator: Methods, Randomized controlled trial
     source: 0
   - field: reach
-    quote: 'For Sub-trial 2, 638 eligible patients were included'
+    quote: For Sub-trial 2, 638 eligible patients were included
     locator: Methods, Randomized controlled trial
     source: 0
   - field: reach
-    quote: 'A total of 150 RHPs participated in this study'
+    quote: A total of 150 RHPs participated in this study
     locator: Methods, Randomized controlled trial
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-18
+  content: 2f2baf5a10870e3350fadf80d5c073ddd672f4a8d4ecc7ce3c093c3d203b9a75
+held:
+  reason: ungrounded
+  since: 2026-12-18
+  detail: No receipt for impact.
+  record: fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-18.json
