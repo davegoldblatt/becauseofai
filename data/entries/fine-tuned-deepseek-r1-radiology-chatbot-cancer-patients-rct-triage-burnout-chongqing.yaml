@@ -1,0 +1,98 @@
+id: fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing
+section: because
+rank: 280
+headline: >-
+  Because of AI, cancer patients rated radiology appointment-triage answers as
+  more factual when a fine-tuned DeepSeek R1 chatbot helped the nurse (4.12 vs
+  3.39), in a randomized trial at three tertiary hospitals.
+impact: "Triage factuality 4.12 vs 3.39"
+impact_number: "4.12 vs 3.39"
+impact_label: "patient-rated factuality of appointment triage, nurse plus chatbot vs nurse alone"
+summary: >-
+  Two randomized sub-trials at three tertiary hospitals compared radiology
+  staff working with a fine-tuned DeepSeek R1 chatbot against staff working
+  alone, with patients rating dialogue quality and staff rating their burnout.
+caveat: >-
+  Outcomes are Likert ratings, burnout was self-assessed once at the end of the
+  trial, and the chatbot scored lower on empathy than radiologists in clinic
+  consultations.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: null
+comparison: "Radiology health providers plus the fine-tuned DeepSeek R1 chatbot (REC) vs providers alone, 1:1 randomized, appointment triage, pre-examination preparation and radiology clinic sub-trials"
+effect:
+  relative: "Patient-rated factuality in appointment triage was higher with the chatbot (4.12 vs 3.39, P < 0.001); in radiologist consultations empathy was lower with the chatbot (3.88 vs 4.42, P = 0.002)"
+  absolute: "Provider emotional exhaustion score was 1.85 with the chatbot vs 2.40 without"
+reach: "1424 cancer patients in sub-trial 1 and 638 in sub-trial 2, and 150 radiology health providers, at three tertiary hospitals"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-02-14
+  added: 2026-12-18
+  updated: 2026-12-18
+sources:
+  - title: "Journal of Translational Medicine: A fine-tuned large language model chatbot for multi-scenario radiology cancer care: randomized controlled trial on interaction optimization, emotional support, and provider burnout reduction (Liu et al.)"
+    url: https://doi.org/10.1186/s12967-026-07738-6
+    doi: 10.1186/s12967-026-07738-6
+    type: primary
+conflicts: >-
+  The authors report no conflict of interest; funding is from the Natural
+  Science Foundation of Chongqing. The chatbot was built by the study team.
+what_would_change: "A trial with dated enrolment, objective outcomes such as waiting time, and longitudinal burnout measurement."
+notes: >-
+  verify: the paper gives no calendar period for the trial, so the achieved
+  dates and the window grade are left empty. verify: it was prospectively
+  registered (ChiCTR2500102740, 2025-05-26) but outcomes are Likert ratings
+  and the burnout measure is a modified Maslach inventory; the reported
+  sample sizes and the P values in the abstract and tables differ slightly in
+  places.
+history:
+  - date: 2026-12-18
+    note: "Added by the backfill run."
+rationale: Both arms were radiology providers with the same patients and scenarios, differing in whether the chatbot handled routine communication, so the comparison isolates the chatbot's contribution.
+receipts:
+  - field: headline
+    quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: empathy (4.42 ± 0.53 vs. 3.88 ± 0.67, P  = 0.002)
+    locator: Results, Evaluation of dialogue quality
+    source: 0
+  - field: effect.absolute
+    quote: exhaustion (1.85 ± 0.91 vs. 2.40 ± 1.22, P  < 0.01)
+    locator: Results, Efficiency evaluation of REC assistance
+    source: 0
+  - field: reach
+    quote: a total of 1424 eligible patients were included in Sub-trial 1
+    locator: Methods, Randomized controlled trial
+    source: 0
+  - field: reach
+    quote: For Sub-trial 2, 638 eligible patients were included
+    locator: Methods, Randomized controlled trial
+    source: 0
+  - field: reach
+    quote: A total of 150 RHPs participated in this study
+    locator: Methods, Randomized controlled trial
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-18
+  content: 2f2baf5a10870e3350fadf80d5c073ddd672f4a8d4ecc7ce3c093c3d203b9a75
+held:
+  reason: ungrounded
+  since: 2026-12-18
+  detail: No receipt for impact.
+  record: fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-18.json
