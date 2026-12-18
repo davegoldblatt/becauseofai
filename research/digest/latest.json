@@ -1,51 +1,72 @@
 {
-  "generated_at": "2026-12-17T14:11:29.636Z",
-  "since": "2026-12-16T14:11:29Z",
+  "generated_at": "2026-12-18T14:13:12.753Z",
+  "since": "2026-12-17T14:13:12Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 138,
-    "held": 191,
+    "published": 141,
+    "held": 196,
     "counts": {
       "because": 33,
-      "not-because": 13,
+      "not-because": 14,
       "not-yet": 5
     },
     "lower_levels": {
-      "reasonable": 12,
-      "speculative": 75
+      "reasonable": 13,
+      "speculative": 76
     },
     "changed": [
       {
-        "id": "autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv",
-        "headline": "Because of an autonomous AI triaging urgent suspected skin cancer referrals at two NHS hospitals, patients needing follow-up care fell from 27% to 12%, and the pathway saved about 2,851 clinician hours.",
+        "id": "amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne",
+        "headline": "Amanda, a GPT-4-based relationship chatbot, did no better than a writing task on most outcomes among 258 adults in couples (130 vs 128 randomized), though 13 of 14 outcomes improved in both groups.",
         "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv"
+        "state": "published",
+        "url": "https://becauseofai.org/entry/amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne"
       },
       {
-        "id": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal",
-        "headline": "Because of AI-read cervical images added to self-collected HPV tests, over 500 cases of severe precancerous lesions (CIN3+) were identified among nearly 49,000 women with valid results in nine low-resource countries.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening",
-        "headline": "Because of AI, routine CT scans taken for other reasons at a Swedish university hospital flagged vertebral fractures that radiologists confirmed in 14% of patients, and about half of those needed osteoporosis follow-up.",
+        "id": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
+        "headline": "Because of AI, cancer patients rated radiology appointment-triage answers as more factual when a fine-tuned DeepSeek R1 chatbot helped the nurse (4.12 vs 3.39), in a randomized trial at three tertiary hospitals.",
         "change": "added",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers",
-        "headline": "Because of AI, notes written with the Autoscriber ambient scribe at a Dutch university hospital needed a median of 351 modifications, against a median of 1079 characters typed per note in weeks without it, across 529 consultations by 35 providers.",
+        "id": "boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed",
+        "headline": "Because of AI, Boston Children's Hospital says its \"co-pilot geneticist\" has helped diagnose more than 40 rare conditions that had previously gone unresolved.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong",
-        "headline": "Because of AI, 95% of patients who also got an LLM-simplified version of their radiology report said they understood more than half of it, against 46% of those who got only the formal report, in a randomised trial of 120 patients at an Australian health service.",
+        "id": "capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent",
+        "headline": "Because of AI, breast screening in Denmark's Capital Region cut the false-positive rate from 2.39% to 1.63% and breast radiologists' reading workload by 33.5% once AI was in routine use.",
+        "change": "added",
+        "state": "published as reasonable",
+        "url": "https://becauseofai.org/entry/capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent"
+      },
+      {
+        "id": "cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed",
+        "headline": "Because of AI, ThinkRare at CHEO in Ottawa flagged 41 children for genetic testing, and 70% of those with results were diagnosed with a rare disease.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent",
+        "headline": "Because of AI, nearly 90% of clinicians in an Oxford University Hospitals ambient voice pilot reported less documentation time, with over half saving 30 minutes or more a day.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia",
+        "headline": "Because of AI-powered detection cameras, a forestry camera network in South Australia's Limestone Coast has detected nearly 90 unplanned fires over three fire danger seasons.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia"
+      },
+      {
+        "id": "pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa",
+        "headline": "Because of Pano AI smoke-detection cameras, Australian agencies were alerted to 1,132 unplanned fires over summer, 667 of them in NSW, says the company.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
@@ -284,6 +305,13 @@
         "detail": "attribution: drafter bundled, verifier could not grade."
       },
       {
+        "id": "boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed",
+        "headline": "Because of AI, Boston Children's Hospital says its \"co-pilot geneticist\" has helped diagnose more than 40 rare conditions that had previously gone unresolved.",
+        "reason": "grade-split",
+        "since": "2026-12-17",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
         "id": "boston-google-project-green-light-ai-signal-retiming-delay-inrix",
         "headline": "Because of Google's AI signal-timing recommendations, Boston reports an average 13.5% reduction in delay at retimed intersections.",
         "reason": "grade-split",
@@ -373,6 +401,13 @@
         "reason": "grade-split",
         "since": "2026-12-08",
         "detail": "window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed",
+        "headline": "Because of AI, ThinkRare at CHEO in Ottawa flagged 41 children for genetic testing, and 70% of those with results were diagnosed with a rare disease.",
+        "reason": "grade-split",
+        "since": "2026-12-17",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
       },
       {
         "id": "china-delivery-platform-ai-calling-tool-deaf-workers",
@@ -513,6 +548,13 @@
         "reason": "grade-split",
         "since": "2026-11-16",
         "detail": "attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
+      },
+      {
+        "id": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
+        "headline": "Because of AI, cancer patients rated radiology appointment-triage answers as more factual when a fine-tuned DeepSeek R1 chatbot helped the nurse (4.12 vs 3.39), in a randomized trial at three tertiary hospitals.",
+        "reason": "ungrounded",
+        "since": "2026-12-18",
+        "detail": "No receipt for impact."
       },
       {
         "id": "forest-foresight-wwf-wageningen-gabon-34-actions-six-months-30-hectares-illegal-gold-mine",
@@ -998,11 +1040,25 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent",
+        "headline": "Because of AI, nearly 90% of clinicians in an Oxford University Hospitals ambient voice pilot reported less documentation time, with over half saving 30 minutes or more a day.",
+        "reason": "grade-split",
+        "since": "2026-12-17",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
         "id": "paics-fetal-intracranial-malformation-ultrasound-crossover-rct",
         "headline": "AI assistance during real prenatal ultrasound scans of high-risk pregnancies at five Chinese centres raised sonographers' sensitivity for fetal intracranial malformations by 0.087 without losing specificity.",
         "reason": "grade-split",
         "since": "2026-11-19",
         "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
+        "id": "pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa",
+        "headline": "Because of Pano AI smoke-detection cameras, Australian agencies were alerted to 1,132 unplanned fires over summer, 667 of them in NSW, says the company.",
+        "reason": "grade-split",
+        "since": "2026-12-17",
+        "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
       },
       {
         "id": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal",
@@ -1393,28 +1449,20 @@
   },
   "verifications": [
     {
-      "id": "ai-cade-gastric-neoplasm-egd-multicenter-rct-null-24-hospitals-china",
-      "date": "2026-12-16",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "ai-cade-gastric-neoplasm-egd-multicenter-rct-null-24-hospitals-china/2026-12-16.json"
-    },
-    {
-      "id": "ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china",
-      "date": "2026-12-16",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter C, verifier could not grade.",
-      "record": "ai-guided-suture-planning-corneal-laceration-repair-non-randomized-25-patients-suqian-china/2026-12-16.json"
-    },
-    {
       "id": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening",
       "date": "2026-12-17",
       "result": "held",
       "reason": "ungrounded",
       "detail": "dates.achieved_start: the quote is not in source 0 (quote not found in the source text); dates.achieved_end: the quote is not in source 0 (quote not found in the source text).",
       "record": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening/2026-12-17.json"
+    },
+    {
+      "id": "amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne",
+      "date": "2026-12-18",
+      "result": "published",
+      "reason": null,
+      "detail": "The preregistered randomized trial supports improvement on 13 of 14 outcomes across both arms and no significant between-group differences for most outcomes during July–August 2024. It does not establish equivalence or an added benefit from Amanda, and its per-protocol analysis excluded participants",
+      "record": "amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne/2026-12-18.json"
     },
     {
       "id": "autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv",
@@ -1425,28 +1473,60 @@
       "record": "autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv/2026-12-17.json"
     },
     {
-      "id": "autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers",
-      "date": "2026-12-16",
+      "id": "boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed",
+      "date": "2026-12-17",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "autoscriber-ambient-scribe-week-randomised-typing-note-quality-leiden-35-providers/2026-12-16.json"
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed/2026-12-17.json"
     },
     {
-      "id": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct",
-      "date": "2026-12-16",
+      "id": "capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent",
+      "date": "2026-12-17",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports the reported false-positive rates, workload reduction, cohort sizes, and screening dates in a large observational comparison. It does not isolate AI from the accompanying reading-protocol changes, and full disclosures are unavailable.",
+      "record": "capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent/2026-12-17.json"
+    },
+    {
+      "id": "cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed",
+      "date": "2026-12-17",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed/2026-12-17.json"
+    },
+    {
+      "id": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
+      "date": "2026-12-18",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "reach (receipt 4): unsupported, The quote counts 57 recruits, whereas the entry counts 56 randomized participants; the latter and the 37/19 allocation are confirmed in subsequent sentences..",
-      "record": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json"
+      "detail": "No receipt for impact.",
+      "record": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-18.json"
     },
     {
-      "id": "llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong",
-      "date": "2026-12-16",
+      "id": "limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia",
+      "date": "2026-12-17",
+      "result": "published",
+      "reason": null,
+      "detail": "The article supports nearly 90 real-world fire detections over three seasons and intelligence delivered to responders. It provides no comparative measurement, established achieved dates, or measured reduction in damage.",
+      "record": "limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia/2026-12-17.json"
+    },
+    {
+      "id": "oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent",
+      "date": "2026-12-17",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "llm-simplified-radiology-reports-patient-comprehension-rct-barwon-health-geelong/2026-12-16.json"
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
+      "record": "oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent/2026-12-17.json"
+    },
+    {
+      "id": "pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa",
+      "date": "2026-12-17",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in.",
+      "record": "pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa/2026-12-17.json"
     },
     {
       "id": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal",
@@ -1455,27 +1535,16 @@
       "reason": "grade-split",
       "detail": "evidence: drafter D, verifier B; window: drafter pre, verifier could not grade.",
       "record": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal/2026-12-17.json"
-    },
-    {
-      "id": "radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent",
-      "date": "2026-12-16",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter C, verifier could not grade.",
-      "record": "radboudumc-epic-art-genai-patient-message-drafts-null-review-time-adoption-16-7-percent/2026-12-16.json"
-    },
-    {
-      "id": "wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london",
-      "date": "2026-12-16",
-      "result": "published",
-      "reason": null,
-      "detail": "The source supports 76 randomized patients, 12-week follow-up, and no statistically significant depression benefit, with substantial uncertainty from low recruitment and attrition. It tests the full app package rather than isolating the AI component, and reports regression estimates beyond descripti",
-      "record": "wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london/2026-12-16.json"
     }
   ],
   "announced": [],
   "leads_added": [
-    "Choices About Genetic Testing And Learning Your Risk With Smart Technology (CATALYST), randomized pilot, Rutgers (ClinicalTrials.gov). [NCT06184867](https://clinicaltrials.gov/study/NCT06184867). Read 2026-12-16: genetic testing completed by 11 of 15 with the chatbot vs 1 of 13 with a letter, 6 months, tiny pilot. Missing: the record never says the conversational agent uses AI or an LLM, so the AI test is unmet; needs the paper or a statement of the model."
+    "Aarogya Aarohan, IISc AI oral cancer screening on smartphones, more than 80,000 screened, about 85% sensitivity, referral recommended in about 3.5% of 35,000 pilot screens (The Hindu, news rewrite). [link](https://www.thehindu.com/news/national/karnataka/iiscs-ai-enabled-oral-cancer-screening-initiative-reaches-80000-people-across-india/article71827377.ece). Reached people, but no comparison and no dates. Missing: IISc or ICPH's own announcement or a paper, what the AI changed in referrals, achieved dates.",
+    "Coach McLungs asthma shared decision-making, stepped-wedge cluster RCT, n=8,855, results posted 2026-12-17 (ClinicalTrials.gov). [NCT05059210](https://clinicaltrials.gov/study/NCT05059210). Read: the record does not say the tool uses AI (it is described as an evidence-based virtual intervention with decision support), so the AI test is unmet. Missing: a statement of AI use.",
+    "AI assistance and ICD-10 code selection, within-chart randomized study (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.14.26370446v1). Coding task, no patient outcome; probably not an entry.",
+    "Maharashtra, 5,000 farmers report 30% higher sugarcane yield with AI-based farming (Chini Mandi, announcement). [link](https://www.chinimandi.com/maharashtra-5000-farmers-report-30-higher-sugarcane-yield-using-ai-based-farming/). Self-reported; missing: the programme's own report, comparison, season dates.",
+    "waymo-injury-crashes: https://waymo.com/safety/impact/ now reports data through 2026-09; the entry's achieved end is 2026-06. Check whether to extend the window and numbers.",
+    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) is before the 12-month window. Re-grade or re-verify."
   ],
   "x": {
     "username": "",
@@ -1485,41 +1554,41 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-16",
-    "pageviews": 29,
-    "visits": 24,
+    "day": "2026-12-17",
+    "pageviews": 79,
+    "visits": 47,
     "top_paths": [
       {
         "path": "/",
-        "views": 19
-      },
-      {
-        "path": "/entry/utsw-llm-human-in-the-loop-trial-prescreening-39182-patients-26-studies",
-        "views": 2
-      },
-      {
-        "path": "/changelog",
-        "views": 1
-      },
-      {
-        "path": "/entry/hurricane-melissa-2025",
-        "views": 1
-      },
-      {
-        "path": "/entry/mgb-ucsf-ai-scribes-five-academic-centres-ehr-time-jama",
-        "views": 1
+        "views": 45
       },
       {
         "path": "/not-because-of-ai",
-        "views": 1
+        "views": 5
       },
       {
-        "path": "/entry/computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
-        "views": 1
+        "path": "/method",
+        "views": 4
       },
       {
-        "path": "/entry/chatgpt4-vs-human-coach-procrastination-students-pilot-rct-null",
-        "views": 1
+        "path": "/about",
+        "views": 3
+      },
+      {
+        "path": "/not-yet",
+        "views": 2
+      },
+      {
+        "path": "/entry/waymo-injury-crashes",
+        "views": 2
+      },
+      {
+        "path": "/entry/hurricane-melissa-2025",
+        "views": 2
+      },
+      {
+        "path": "/entry/octopus-energy-arlo-ai-email-assistant-customer-satisfaction",
+        "views": 2
       }
     ]
   },
