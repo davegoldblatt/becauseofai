@@ -1466,3 +1466,18 @@ Rejected or not read:
 - HYPERMARKER: protocol, data collection not begun. PaiX Net, EchoFocus pediatric echo: retrospective model evaluations.
 - Other candidates were model validations, reviews, or surveys; not read.
 - Ten candidates read in full or abstract; the rest were plainly models, reviews or protocols.
+
+## 2026-12-18, slice 80: papers and trial results, 2026-02-16 to 2026-02-23
+
+Drafted: none (0 drafted).
+
+Rejected or not read:
+- NCT05844566 (ZODIAC lipid decision support, Imperial): rule-based decision support, record names no AI or machine learning.
+- NCT05777187 (ML delirium CDS, 7,412 patients): already an entry (mount-sinai-ai-cds-postoperative-delirium-rct-null).
+- Smart stethoscope in general practice (medRxiv 2026.02.21.26346766): 50 patients, but only sensitivity/specificity against known diagnoses and one new case; accuracy as the outcome.
+- Kidney stone CT deep learning pilot (10.1007/s11255-026-05057-9): anonymised slices, no patients' outcomes; accuracy only.
+- Generative AI preanesthetic consultations (10.1016/j.jclinane.2026.112163): simulated patient, not real patients.
+- Local CAD for TB and silicosis in ex-miners (10.5334/aogh.5064): dataset bias analysis, no deployment result.
+- nAMD fluid AI characterisation (10.1038/s41598-026-40138-w): secondary analysis of trial images, not AI used on patients.
+- Epic chart summarizer protocol (medRxiv 2026.02.20.26346503): protocol, no results; the UCLA entry exists.
+- Remaining candidates (model development, UK Biobank cohorts, reviews, surveys, protocols): judged from title and snippet, not read.
