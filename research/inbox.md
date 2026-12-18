@@ -802,3 +802,18 @@ Dropped: protocols and registrations in development (AEA 17602, 19968, 19803, 18
 - columbia-star-birth and fortell-ai-hearing-aids: window is "in" but the achieved date (2025-11) is before the 12-month window. Re-grade or re-verify.
 
 Sources that errored: 107 (FDA press feed 401, Crossref 429s, NBER), so retraction checks were partial.
+
+## 2026-12-18
+
+- Clinical Arena, AI guideline assistant vs manual search, randomised crossover, 156 doctors (arXiv). [link](https://arxiv.org/abs/2612.29127). Written vignettes with no patients, so "reached people" is unmet; time ratio 0.74, fully correct 58% v 46%. Missing: any patient-level deployment.
+- LLM assistance and physician decision-making, three-country RCT (npj Digital Medicine; preprint read). [link](https://doi.org/10.1038/s41746-026-03111-5). Standardized vignettes, no patients. Same gap.
+- Ambient AI scribe and patient experience across three health systems, pre-post (JMIR Medical Informatics). [link](https://doi.org/10.2196/105281). Only the abstract could be read; descriptive survey contrast with no control. Missing: full text and what the scribe changed for patients.
+- Computer-aided detection with nurse pre-reading for capsule endoscopy, diagnostic accuracy and reading time (Lancet Digital Health). [link](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext). Reading-time outcome, accuracy study; full text not read. Missing: patient outcome.
+- Automated retinal image analysis and 2-year recall for screening negatives, North-East London, shadow mode (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1). Retrospective shadow-mode analysis, not in live use. Probably not an entry.
+
+Dropped: announcements already in the inbox (IISc Aarogya Aarohan, Maharashtra sugarcane), market reports, opinion, surveys, protocols and registrations, prediction-model papers, reviews.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- Source errors: 162 source fetches failed today (mostly the Crossref retraction checks), so those were not checked.
