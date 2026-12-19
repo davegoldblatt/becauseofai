@@ -83,3 +83,24 @@ receipts:
     quote: Of 1077 patients enrolled, 68 were excluded due to inadequate bowel preparation, leaving 1009 patients for analysis
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: de08301a2bf6c9faf44b5c6bc622334fcff8363d395a182560e045655c1f23c0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-19.json
+held:
+  reason: fails-test
+  since: 2026-12-19
+  detail: "The source shows a conflict of interest the entry does not state: Medtronic supplied devices free of charge, and Spada disclosed consultancy fees from Medtronic; the entry does not disclose these ties."
+  record: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-19.json

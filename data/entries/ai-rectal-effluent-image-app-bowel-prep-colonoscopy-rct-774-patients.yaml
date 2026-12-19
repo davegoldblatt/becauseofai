@@ -85,3 +85,24 @@ receipts:
     quote: Overall, 774 patients were eligible and randomized
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 5cdabf34830bb713cb6c07b9fbc8d98e70646178999df7bc9f953841174d3515
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: ai-rectal-effluent-image-app-bowel-prep-colonoscopy-rct-774-patients/2026-12-19.json
+held:
+  reason: grade-split
+  since: 2026-12-19
+  detail: "evidence: drafter B, verifier could not grade."
+  record: ai-rectal-effluent-image-app-bowel-prep-colonoscopy-rct-774-patients/2026-12-19.json

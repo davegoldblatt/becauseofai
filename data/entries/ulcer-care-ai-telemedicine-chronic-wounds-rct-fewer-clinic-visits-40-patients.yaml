@@ -89,3 +89,13 @@ receipts:
     quote: between July 2023 and February 2024
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 7a59922de07dd9472c6ac77c1d940f84c330bd118811b3ba3434e9ba6841b45b
+held:
+  reason: ungrounded
+  since: 2026-12-19
+  detail: No receipt for impact.
+  record: ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients/2026-12-19.json
