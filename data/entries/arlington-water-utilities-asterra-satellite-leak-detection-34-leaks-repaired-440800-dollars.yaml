@@ -1,0 +1,76 @@
+id: arlington-water-utilities-asterra-satellite-leak-detection-34-leaks-repaired-440800-dollars
+section: because
+rank: 289
+headline: >-
+  Because of satellite leak-detection analytics, Arlington Water Utilities in
+  Texas says it saved an estimated $440,800 in lost water costs and 1,130,567
+  gallons of water.
+impact: "$440,800 in lost water costs avoided"
+impact_number: "$440,800"
+impact_label: "estimated lost water costs avoided by satellite leak detection in Arlington, TX"
+summary: >-
+  Arlington Water Utilities piloted ASTERRA, which combines satellite data with an
+  algorithm to flag points of interest, and says the leads led to detected and
+  repaired leaks that saved an estimated $440,800 and 1,130,567 gallons.
+caveat: >-
+  The city's own account of a pilot it is still evaluating; the savings are
+  estimates, there is no control area, and the page calls the analytics an
+  "algorithm" without detailing the model.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "None shown; the city contrasts the satellite leads with its earlier practice of waiting for citizens to report surfaced leaks"
+effect:
+  relative: null
+  absolute: "Estimated $440,800 in lost water costs and 1,130,567 gallons of water saved"
+reach: "Arlington Water Utilities, a distribution system with 1,470 miles of water mains"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11-21
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "City of Arlington, TX: Arlington Water Utilities Uses Satellites to Detect Leaks, Save Water (21 November 2025)"
+    url: https://www.arlingtontx.gov/News-Articles/2025/November/Arlington-Water-Utilities-Uses-Satellites-to-Detect-Leaks-Save-Water
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the city utility's own news post about its own pilot of a vendor
+  product (ASTERRA); the savings are the utility's estimates and no independent
+  audit is cited.
+what_would_change: "Metered water loss in the pilot zones before and after repair, and a comparison with leaks found by the crew's usual acoustic methods."
+notes: >-
+  verify: the page says the work began "this past March" and gives results "this
+  year" without naming the year, so achieved dates and the window grade are left
+  empty. verify: the page describes ASTERRA as satellite data plus an algorithm;
+  it does not use the word AI. A second pilot (Paradigm) uses people to analyse
+  the satellite data and is not part of this entry.
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: Bundled because the savings come from satellite leads plus crew investigation and repair, with no control zone or metered before-and-after to isolate the algorithm.
+receipts:
+  - field: headline
+    quote: Overall, ASTERRA saved an estimated, $440,800 in lost water costs and 1,130,567 gallons of water.
+    locator: Body, paragraph beginning "This year, ASTERRA has provided"
+    source: 0
+  - field: impact
+    quote: Overall, ASTERRA saved an estimated, $440,800 in lost water costs and 1,130,567 gallons of water.
+    locator: Body, paragraph beginning "This year, ASTERRA has provided"
+    source: 0
+  - field: impact_number
+    quote: Overall, ASTERRA saved an estimated, $440,800 in lost water costs and 1,130,567 gallons of water.
+    locator: Body, paragraph beginning "This year, ASTERRA has provided"
+    source: 0
+  - field: effect.absolute
+    quote: Overall, ASTERRA saved an estimated, $440,800 in lost water costs and 1,130,567 gallons of water.
+    locator: Body, paragraph beginning "This year, ASTERRA has provided"
+    source: 0
+  - field: reach
+    quote: Arlington Water Utilities is responsible for a water distribution system that includes 1,470 miles of water mains.
+    locator: Body, second paragraph
+    source: 0

@@ -1,0 +1,75 @@
+id: hailey-idaho-civilsense-ai-leak-detection-22-undetected-leaks-59-million-gallons-year
+section: because
+rank: 290
+headline: >-
+  Because of AI leak detection, Hailey, Idaho found 22 previously undetected
+  leaks losing 59 million gallons of water a year, Oldcastle Infrastructure
+  reports.
+impact: "22 hidden leaks found"
+impact_number: "22"
+impact_label: "previously undetected water leaks found by AI acoustic analysis in Hailey, Idaho"
+summary: >-
+  Oldcastle Infrastructure's CivilSense, an AI analysing acoustic sensor data,
+  was deployed on a 62-mile section of Hailey's water network and flagged leaks
+  that the city had not found, assessed as losing about 59 million gallons a year.
+caveat: >-
+  The vendor's own case study of its own product; the loss volume is assessed
+  from nominal AWWA values rather than metered, and the page does not say the
+  leaks have been repaired or water saved.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "None shown; the leaks were previously undetected by the city's existing methods"
+effect:
+  relative: null
+  absolute: "22 previously undetected leaks assessed as losing a combined 59.2 million gallons of water a year"
+reach: "City of Hailey, Idaho, population a little over 9,900; AI deployed on 62 miles of its water distribution network"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11-18
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Oldcastle Infrastructure: New leak detection technology saves Hailey 59M gallons of water annually (case study)"
+    url: https://oldcastleinfrastructure.com/study/leak-detection-technology-saves-hailey/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the vendor Oldcastle Infrastructure's own case study of its own
+  CivilSense product (the AI is described as powered by FIDO Tech); no
+  independent audit.
+what_would_change: "Metered volumes recovered after repair, and non-revenue water for the network before and after, published by the city."
+notes: >-
+  verify: the page gives no calendar period for the deployment, and its date
+  (18 November 2025) is taken from the search listing, not the page text, so
+  achieved dates and the window grade are left empty. verify: the title says
+  "saves" but the text only assesses the volume the leaks were losing.
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: Bundled because the finding combines field-crew sensor deployment, correlation checks and the AI's analysis, with no comparison isolating the AI.
+receipts:
+  - field: headline
+    quote: found 22 previously undetected leaks that were losing a total of 59 million gallons of clean water every year.
+    locator: Opening paragraph
+    source: 0
+  - field: impact
+    quote: found 22 previously undetected leaks that were losing a total of 59 million gallons of clean water every year.
+    locator: Opening paragraph
+    source: 0
+  - field: impact_number
+    quote: found 22 previously undetected leaks that were losing a total of 59 million gallons of clean water every year.
+    locator: Opening paragraph
+    source: 0
+  - field: effect.absolute
+    quote: the leaks were assessed to be losing a combined volume of around 59.2M gallons of water every year.
+    locator: The outcome
+    source: 0
+  - field: reach
+    quote: deployed a new AI-driven leak detection technology on 62 miles of its water distribution network
+    locator: Opening paragraph
+    source: 0
