@@ -1516,3 +1516,19 @@ Rejected or not read (about 14 queries and 13 pages read; fewer than the floor, 
 - Greenville Water, Oldcastle Georgia page: 404. Bidgely (BusinessWire), Waseda Enudge paper: 403.
 - Already entries: Thames Water, VA SYD, ApaVital, FLUIX, NTT Bonn, MIT NW23, R-Zero, Veolia.
 - Overstory, ORNL arcing tools, Penn State cooling software, Schneider studies: launches, simulations or vendor claims with no measured result for people.
+
+## 2026-12-19, slice 83: announcements: roads, vehicles, rail, and aviation, 2025-11-12 to 2026-02-11
+
+Drafted (4), all speculative-level:
+- swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims: Swiss Re page and Waymo post (Dec 2026), 95.2% fewer injury claims vs zip-matched human drivers; full study not read.
+- westchester-buspatrol-ai-stop-arm-cameras-illegal-passing-down-23-8-percent: county release (Jul 2026), citations 17,867 to 13,621; school years only, no dates.
+- samsara-safety-report-ai-dash-cams-coaching-crash-rate-73-percent-lower-30-months-175-plus-vehicle-fleets: Samsara release (Oct 2025), 73% lower crash rate; vendor aggregate, no dates.
+- tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa: Electrek (Jan 2026), 9 crashes in about 500,000 miles; not-because, outlet's own calculation.
+
+Rejected or not read (about 14 queries and 9 pages read; short of the floor):
+- San Jose LYT, Moreton Bay, LNER pantograph, Dubai RTA, Waymo hub, IIHS Waymo, Aurora: already entries.
+- Seattle Green Light (GeekWire), Assaia report (Passenger Terminal Today): 403, not read.
+- Howard County bus cameras (WMAR): "50% over four years" is BusPatrol's figure in a TV piece, no dates. Pittsburgh, Brevard: not read.
+- Baidu Apollo Go: company safety claims, no accident rate. Netradyne, Nauto, Lytx: vendor claims, not read.
+- Preteckt and Stanislaus transit maintenance: breakdowns of buses, undated. FRA rail trespass AI: detection accuracy only.
+- British Airways, NATS, Norfolk Southern: 2025 or no dated figure for people.

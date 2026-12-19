@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "samsara-safety-report-ai-dash-cams-coaching-crash-rate-73-percent-lower-30-months-175-plus-vehicle-fleets",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "39d42a2bbef70abdfbf6e7c8ea4bba4d3280b81cbb1777251d96d1142afc5d66",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.motor.com/2025/10/ai-enabled-fleets-reduce-crash-rates-by-75-in-30-months",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T19:52:56.079Z",
+      "final_url": "http://www.motor.com/2025/10/ai-enabled-fleets-reduce-crash-rates-by-75-in-30-months/",
+      "sha256": "17b8d37586e29af18b9c4af7695392041663ed6d23d1b9ebbae463cd47a98cd4",
+      "chars": 5014,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "see a 73% decrease over 30 months",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "see a 73% decrease over 30 months",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "see a 73% decrease over 30 months",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "see a 73% decrease over 30 months",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The report, which analyzed data from more than 2,600 fleets across North America, the UK, Western EU, and Mexico",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The comparison tracks fleet crash reductions over 30 months using a package of AI cameras, in-cab alerts, and coaching without separating their contributions.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source gives relative tenure of 30 months but no calendar dates for the measured benefits."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Samsara authored the release and analyzed aggregated data from its own customers; the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because publication and relative tenure do not establish when the measured benefits occurred."
+      },
+      "summary": "The release supports the reported 73% crash-rate decrease over 30 months for fleets with 175-plus vehicles using the complete AI safety package and an analysis covering more than 2,600 fleets. It provides no calendar dates for those outcomes or independent comparison establishing causality."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13112,
+      "output": 582,
+      "total": 13694,
+      "cached": 0,
+      "reasoning": 97
+    },
+    "duration_ms": 15182
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The release supports the reported 73% crash-rate decrease over 30 months for fleets with 175-plus vehicles using the complete AI safety package and an analysis covering more than 2,600 fleets. It provides no calendar dates for those outcomes or independent comparison establishing causality.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a press release, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because publication and relative tenure do not establish when the measured benefits occurred.)."
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+id: swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims
+section: because
+rank: 294
+headline: >-
+  Because of the Waymo Driver, Swiss Re found 95.2% fewer bodily injury liability claims and 93.7%
+  fewer property damage claims than human drivers in the same zip codes across 220.7 million
+  driverless miles.
+impact: "95.2% fewer bodily injury claims"
+impact_number: "95.2%"
+impact_label: "fewer bodily injury liability claims than human drivers in the same zip codes, 220.7M driverless miles"
+summary: >-
+  The reinsurer Swiss Re compared third-party auto liability claims from Waymo's fully autonomous
+  miles in five US metro regions with its insured-driver benchmark matched by zip code.
+caveat: >-
+  Claims are a proxy for responsibility in a collision, the Waymo miles are surface streets only
+  while the human baseline includes highways, and the data come from Waymo's own operation with
+  Waymo's cooperation. The study covers one operator; Swiss Re says other providers may differ.
+domain: transport
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Insured human drivers in the same zip codes, from Swiss Re's benchmark of more than 300 billion insured miles"
+effect:
+  relative: "93.7% fewer property damage claims and 95.2% fewer bodily injury claims"
+  absolute: null
+reach: "220.7 million fully autonomous miles in Atlanta, Austin, Los Angeles, Phoenix and the San Francisco Bay Area"
+dates:
+  achieved_start: 2019-01-01
+  achieved_end: 2026-03-31
+  published: 2026-12-10
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Swiss Re: 220 million autonomous miles: What insurance claims data shows about Waymo's safety"
+    url: https://www.swissre.com/reinsurance/insights/waymo-safety.html
+    type: primary
+  - title: "Waymo blog: Over 220 Million Miles Later: New Swiss Re Study (10 December 2026)"
+    url: https://waymo.com/blog/2026/12/swissre220milestudy/
+    type: primary
+    announcement: true
+conflicts: >-
+  Swiss Re is the author of the study, but Waymo and Swiss Re have worked together on this research
+  programme since 2022, and the Waymo Driver data are supplied by Waymo, whose own blog is the source
+  of the date range. The full study was not read, only Swiss Re's summary page and Waymo's post.
+what_would_change: "Raw claim counts and a method that separates freeway from surface-street exposure, checked by a party with no tie to Waymo."
+notes: >-
+  verify: the full Swiss Re study could not be read; claim counts are not in the pages read. verify:
+  the window is set to pre because most of the 2019 to March 2026 miles fall before the last twelve
+  months; the data run to within the window, so ongoing is arguable. verify: the achieved dates are
+  the range of the miles analysed, taken from Waymo's post, not from Swiss Re's own page.
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: The comparison is against insured human drivers matched by zip code, so it isolates who was driving, but it is observational and the human baseline includes highway driving.
+receipts:
+  - field: headline
+    quote: 93.7% fewer property damage claims and 95.2% fewer bodily injury claims
+    locator: Key takeaways
+    source: 0
+  - field: impact
+    quote: 93.7% fewer property damage claims and 95.2% fewer bodily injury claims
+    locator: Key takeaways
+    source: 0
+  - field: impact_number
+    quote: 93.7% fewer property damage claims and 95.2% fewer bodily injury claims
+    locator: Key takeaways
+    source: 0
+  - field: effect.relative
+    quote: 93.7% fewer property damage claims and 95.2% fewer bodily injury claims
+    locator: Key takeaways
+    source: 0
+  - field: reach
+    quote: analyzing third-party auto liability claims across 220.7 million fully autonomous miles driven in five major U.S. metropolitan regions
+    locator: About the study
+    source: 0
+  - field: dates.achieved_start
+    quote: driven between January 1, 2019 and March 31, 2026
+    locator: Opening paragraph
+    source: 1
+  - field: dates.achieved_end
+    quote: driven between January 1, 2019 and March 31, 2026
+    locator: Opening paragraph
+    source: 1
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 020c177474a41a2c794a0a1f6e10e496f50d8f9288c15c0523e9ad07ec41825d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: pass
+  record: swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims/2026-12-19.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - Source 1 is a press release, not a study, a registry record, or an official report.
+    - The achieved dates come from the press release.
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
+    - "The two checkers disagreed on window: the drafter said pre and the verifier said ongoing. The entry shows the more cautious of the two, pre."

@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "020c177474a41a2c794a0a1f6e10e496f50d8f9288c15c0523e9ad07ec41825d",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T19:53:12.064Z",
+      "final_url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "sha256": "1cfd44132038cd95fb5bceb478258900a9e88dd277ec5d1c3dbb3b1eeeff55c2",
+      "chars": 3364,
+      "truncated": false
+    },
+    {
+      "index": 1,
+      "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T19:53:12.210Z",
+      "final_url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+      "sha256": "0ec42fdea24b70e3fd2b5ab47e5ed848eb42f1aed99f0e3734f08f17182291be",
+      "chars": 9843,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "93.7% fewer property damage claims and 95.2% fewer bodily injury claims",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "93.7% fewer property damage claims and 95.2% fewer bodily injury claims",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "93.7% fewer property damage claims and 95.2% fewer bodily injury claims",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "93.7% fewer property damage claims and 95.2% fewer bodily injury claims",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "analyzing third-party auto liability claims across 220.7 million fully autonomous miles driven in five major U.S. metropolitan regions",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 1,
+      "quote": "driven between January 1, 2019 and March 31, 2026",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 1,
+      "quote": "driven between January 1, 2019 and March 31, 2026",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": false,
+      "source_kind": "other",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "other",
+          "full_text": false
+        },
+        {
+          "source": 1,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": "ongoing"
+      },
+      "attribution_rationale": "The comparison evaluates Waymo's complete autonomous vehicle operation against insured human drivers, without isolating AI from the vehicles and operating conditions.",
+      "achieved_dates": {
+        "from": "press-release",
+        "conflicting": false,
+        "note": "Source 1 explicitly gives January 1, 2019 through March 31, 2026; its separate June 2026 dataset does not conflict with this study period."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Waymo publishes source 1 and describes its research partnership with Swiss Re; the entry discloses that relationship and the operational data's provenance."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The sources support the reported claim reductions across 220.7 million autonomous miles against a zip-code-matched human benchmark, with new exposure inside the window. They support bundled attribution and an ongoing window, while the full study's methods and results were not supplied."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14977,
+      "output": 680,
+      "total": 15657,
+      "cached": 0,
+      "reasoning": 122
+    },
+    "duration_ms": 16711
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The sources support the reported claim reductions across 220.7 million autonomous miles against a zip-code-matched human benchmark, with new exposure inside the window. They support bundled attribution and an ongoing window, while the full study's methods and results were not supplied.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document.",
+      "Source 1 is a press release, not a study, a registry record, or an official report.",
+      "The achieved dates come from the press release.",
+      "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled.",
+      "The two checkers disagreed on window: the drafter said pre and the verifier said ongoing. The entry shows the more cautious of the two, pre."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "bundled"
+      },
+      {
+        "grade": "window",
+        "drafter": "pre",
+        "verifier": "ongoing"
+      }
+    ]
+  }
+}
