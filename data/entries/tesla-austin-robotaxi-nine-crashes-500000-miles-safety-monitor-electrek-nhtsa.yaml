@@ -1,0 +1,84 @@
+id: tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa
+section: not-because
+rank: 284
+headline: >-
+  Tesla's Austin robotaxis, each with a safety monitor aboard, reported 9 crashes in about 500,000
+  miles, roughly one every 55,000 miles, against one police-reported crash per 500,000 miles for US
+  drivers, by one news analysis.
+impact: "1 crash per ~55,000 miles"
+impact_number: "1 per 55,000 mi"
+impact_label: "robotaxi crash rate, Austin, July to November 2025, against 1 per 500,000 miles for human drivers (Electrek's analysis)"
+summary: >-
+  Electrek combined Tesla's NHTSA Standing General Order crash reports with the robotaxi mileage in
+  Tesla's Q4 2025 earnings report and found a crash rate several times the human average.
+caveat: >-
+  A news outlet's own calculation from a rough mileage chart; narratives are redacted, Tesla may not
+  be at fault in some crashes, and police-reported human crashes are an imperfect baseline.
+domain: transport
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "US human drivers' average of about one police-reported crash every 500,000 miles, per NHTSA data as cited by Electrek"
+effect:
+  relative: "About 9 times the police-reported crash rate of the average human driver, by Electrek's calculation"
+  absolute: "Roughly one crash every 55,000 miles against one every 500,000 miles"
+reach: "Tesla robotaxi fleet in Austin, Texas, about 500,000 miles"
+dates:
+  achieved_start: 2025-07
+  achieved_end: 2025-11
+  published: 2026-01-29
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Electrek: Tesla's own Robotaxi data confirms crash rate 3x worse than humans even with monitor (29 January 2026)"
+    url: https://electrek.co/2026/01/29/teslas-own-robotaxi-data-confirms-crash-rate-3x-worse-than-humans-even-with-monitor/
+    type: primary
+conflicts: >-
+  The source is a news report by a publication that is openly critical of Tesla and carries affiliate
+  links; the rate is the outlet's own calculation, not a figure published by Tesla or NHTSA.
+what_would_change: "A rate from Tesla's or NHTSA's own mileage and crash counts with fault assigned, and later months, which Electrek says show fewer crashes."
+notes: >-
+  verify: the headline says 3x worse while the body calculates about 9 times the police-reported
+  rate and says a rate adjusted for unreported crashes is still worse; the body figures are used.
+  verify: the mileage is approximate, read from a chart. verify: the headline's 3x is not used.
+  verify: every car had a safety monitor, so this is not driverless performance; attribution is
+  bundled.
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: Bundled because the supervised robotaxi service, including its safety monitors, is compared with an average human-driver crash rate that is not matched for place or crash definition.
+receipts:
+  - field: headline
+    quote: Tesla has reported 9 crashes involving its robotaxi fleet in Austin, Texas between July and November 2025
+    locator: The data
+    source: 0
+  - field: impact
+    quote: That works out to roughly one crash every 55,000 miles.
+    locator: The data
+    source: 0
+  - field: impact_number
+    quote: That works out to roughly one crash every 55,000 miles.
+    locator: The data
+    source: 0
+  - field: effect.relative
+    quote: Tesla’s robotaxis are crashing at a rate 9 times higher than the average human driver
+    locator: The data
+    source: 0
+  - field: effect.absolute
+    quote: human drivers in the United States average approximately one police-reported crash every 500,000 miles
+    locator: The data
+    source: 0
+  - field: reach
+    quote: the fleet has traveled approximately 500,000 miles as of November 2025
+    locator: The data
+    source: 0
+  - field: dates.achieved_start
+    quote: Tesla has reported 9 crashes involving its robotaxi fleet in Austin, Texas between July and November 2025
+    locator: The data
+    source: 0
+  - field: dates.achieved_end
+    quote: Tesla has reported 9 crashes involving its robotaxi fleet in Austin, Texas between July and November 2025
+    locator: The data
+    source: 0

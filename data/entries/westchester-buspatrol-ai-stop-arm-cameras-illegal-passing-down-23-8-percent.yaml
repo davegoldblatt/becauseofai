@@ -1,0 +1,77 @@
+id: westchester-buspatrol-ai-stop-arm-cameras-illegal-passing-down-23-8-percent
+section: because
+rank: 295
+headline: >-
+  Because of AI-powered stop-arm cameras on school buses, Westchester County reports illegal
+  school bus passing violations fell 23.8% in the programme's first full year.
+impact: "23.8% fewer illegal bus passings"
+impact_number: "23.8%"
+impact_label: "fewer illegal school bus passing violations in the first full year, county says"
+summary: >-
+  Westchester County, New York, put BusPatrol AI stop-arm cameras on buses in 22 school districts;
+  its annual report counts enforceable citations falling from 17,867 to 13,621 between the
+  2024-2025 school year and June of 2025-2026.
+caveat: >-
+  The county's own report on a programme run with the vendor. The 2025-2026 count runs only through
+  June, citations measure enforcement as well as behaviour, and no crashes or injuries are counted.
+domain: transport
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "The previous school year's enforceable citations in the same programme"
+effect:
+  relative: "23.8% reduction in illegal school bus passing violations"
+  absolute: "Citations requiring enforcement declined from 17,867 to 13,621"
+reach: "School buses in 22 participating school districts"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-07-23
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Westchester County: School Bus Safety Program Reduces Illegal School Bus Passing by Nearly 24% (23 July 2026)"
+    url: https://www.westchestercountyny.gov/all-press-releases/westchester-county-school-bus-safety-program-reduces-illegal-school-bus-passing-by-nearly-24
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the county's own press release about its programme with the vendor BusPatrol, which
+  supplies the cameras at no cost to districts. The release says violations are reviewed by law
+  enforcement before citations are issued. No independent audit.
+what_would_change: "Counts of near misses or injuries to students at stops, and violations on routes without cameras over the same period."
+notes: >-
+  verify: the release gives school years, not calendar dates, so achieved dates and the window grade
+  are left empty. verify: the release is from July 2026, outside the slice window; the benefit
+  happened earlier. verify: citations that need enforcement are a count of cameras' detections, so a
+  fall may also reflect changes in enforcement or camera coverage.
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: Bundled because the cameras, law-enforcement review, fines and public education arrived together in one programme and are compared only with the previous school year.
+receipts:
+  - field: headline
+    quote: showing a 23.8% reduction in illegal school bus passing violations during the program's first full year
+    locator: Opening paragraph
+    source: 0
+  - field: impact
+    quote: showing a 23.8% reduction in illegal school bus passing violations during the program's first full year
+    locator: Opening paragraph
+    source: 0
+  - field: impact_number
+    quote: showing a 23.8% reduction in illegal school bus passing violations during the program's first full year
+    locator: Opening paragraph
+    source: 0
+  - field: effect.relative
+    quote: showing a 23.8% reduction in illegal school bus passing violations during the program's first full year
+    locator: Opening paragraph
+    source: 0
+  - field: effect.absolute
+    quote: citations requiring enforcement declined from 17,867 during the 2024-2025 school year to 13,621 through June of the 2025-2026 school year
+    locator: Second paragraph
+    source: 0
+  - field: reach
+    quote: The School Bus Safety Program currently serves students in 22 participating school districts
+    locator: Participating districts paragraph
+    source: 0

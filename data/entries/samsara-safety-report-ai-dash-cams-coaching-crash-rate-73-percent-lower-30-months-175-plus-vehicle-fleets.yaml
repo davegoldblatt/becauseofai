@@ -1,0 +1,72 @@
+id: samsara-safety-report-ai-dash-cams-coaching-crash-rate-73-percent-lower-30-months-175-plus-vehicle-fleets
+section: because
+rank: 296
+headline: >-
+  Because of dual-facing AI dash cams, in-cab alerts and AI coaching, Samsara reports fleets of 175
+  or more vehicles saw a 73% decrease in crash rate over 30 months.
+impact: "73% lower crash rate over 30 months"
+impact_number: "73%"
+impact_label: "decrease in crash rate over 30 months for large fleets using the full AI safety system, vendor says"
+summary: >-
+  Samsara's first Safety Report benchmarks anonymised data from more than 2,600 customer fleets in
+  North America, the UK, Western Europe and Mexico and compares crash rates at 30 months with the
+  start of use.
+caveat: >-
+  Vendor-analysed aggregate of its own customers, with no control fleets, no raw counts and fleets
+  that chose the full package; cameras, alerts and coaching cannot be separated.
+domain: transport
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "The same fleets' crash rate before adopting the system"
+effect:
+  relative: "73% decrease in crash rate over 30 months for fleets with 175-plus vehicles using the full AI safety solution"
+  absolute: null
+reach: "More than 2,600 fleets across North America, the UK, Western Europe and Mexico"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-10-30
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "MOTOR (Samsara release): AI-Enabled Fleets Reduce Crash Rates by 75% in 30 Months (30 October 2025)"
+    url: https://www.motor.com/2025/10/ai-enabled-fleets-reduce-crash-rates-by-75-in-30-months
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Samsara's own press release, republished by MOTOR, about its own product. The
+  analysis was done by Samsara on its customers' data. No independent audit.
+what_would_change: "Crash counts per million miles with a matched comparison group of fleets not using the system, reported by an insurer or regulator."
+notes: >-
+  verify: the release gives no calendar dates for the 30-month tenure, so achieved dates and the
+  window grade are left empty. verify: the release headline says ~75% while the body gives 73% for
+  175-plus-vehicle fleets with the full solution; 73% is used. verify: published 30 October 2025,
+  just before the slice window.
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: Bundled because the 73% belongs to fleets using cameras, alerts and coaching together, measured against their own earlier crash rate with no comparison fleet.
+receipts:
+  - field: headline
+    quote: see a 73% decrease over 30 months
+    locator: Key findings, second bullet
+    source: 0
+  - field: impact
+    quote: see a 73% decrease over 30 months
+    locator: Key findings, second bullet
+    source: 0
+  - field: impact_number
+    quote: see a 73% decrease over 30 months
+    locator: Key findings, second bullet
+    source: 0
+  - field: effect.relative
+    quote: see a 73% decrease over 30 months
+    locator: Key findings, second bullet
+    source: 0
+  - field: reach
+    quote: The report, which analyzed data from more than 2,600 fleets across North America, the UK, Western EU, and Mexico
+    locator: Second paragraph
+    source: 0
