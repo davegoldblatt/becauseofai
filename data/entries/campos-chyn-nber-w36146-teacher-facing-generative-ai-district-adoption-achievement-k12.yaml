@@ -48,10 +48,20 @@ history:
 rationale: Districts are compared before and after adoption against not-yet-adopting districts, but adoption coincides with training and changed instruction, so the AI platform is bundled with those changes.
 receipts:
   - field: impact_number
-    quote: "with gains reaching 0.066 standard deviations two years after adoption"
+    quote: with gains reaching 0.066 standard deviations two years after adoption
     locator: Abstract
     source: 0
   - field: effect.relative
-    quote: "district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption"
+    quote: district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption
     locator: Abstract
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 6013c1d83d900b2e56c2cbc2788a3caacbd5badd1ba514e440476aa4b50d775a
+held:
+  reason: ungrounded
+  since: 2026-12-19
+  detail: No receipt for headline.
+  record: campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12/2026-12-19.json

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "008c3b694ae91d34ae40fc9662077b2b1e612e9125aceb450de566182cc4287b",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370621v1",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T17:16:21.601Z",
+      "final_url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370621v1",
+      "sha256": "ccea604df74ca731dcb409f8f1f5861bf9fd90bd5fd5795fc80196e080715027",
+      "chars": 9132,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "AI assignment increased daily contact volume by 0.77 contacts",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "AI assignment increased daily contact volume by 0.77 contacts (95% confidence interval [CI] 0.02 to 1.53; p=0.044)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The analytical population comprised 29 nurses contributing 806 working days.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for headline."
+  }
+}

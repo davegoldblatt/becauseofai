@@ -47,14 +47,24 @@ history:
 rationale: Randomized crossover periods of AI-assisted documentation versus usual practice in the same nurses isolate the scribe's effect on contacts per day.
 receipts:
   - field: impact_number
-    quote: "AI assignment increased daily contact volume by 0.77 contacts"
+    quote: AI assignment increased daily contact volume by 0.77 contacts
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "AI assignment increased daily contact volume by 0.77 contacts (95% confidence interval [CI] 0.02 to 1.53; p=0.044)"
+    quote: AI assignment increased daily contact volume by 0.77 contacts (95% confidence interval [CI] 0.02 to 1.53; p=0.044)
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "The analytical population comprised 29 nurses contributing 806 working days."
+    quote: The analytical population comprised 29 nurses contributing 806 working days.
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 008c3b694ae91d34ae40fc9662077b2b1e612e9125aceb450de566182cc4287b
+held:
+  reason: ungrounded
+  since: 2026-12-19
+  detail: No receipt for headline.
+  record: ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day/2026-12-19.json

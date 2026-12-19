@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "6013c1d83d900b2e56c2cbc2788a3caacbd5badd1ba514e440476aa4b50d775a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.nber.org/papers/w36146",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T17:16:21.921Z",
+      "final_url": "https://www.nber.org/papers/w36146",
+      "sha256": "b5edc47413c7f01ff5279428f3a3e6bd0dd055920232a925f0ea7b4bb88d78e3",
+      "chars": 4752,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "with gains reaching 0.066 standard deviations two years after adoption",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "No receipt for headline."
+  }
+}
