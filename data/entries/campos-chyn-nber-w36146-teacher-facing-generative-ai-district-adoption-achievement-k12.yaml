@@ -1,0 +1,57 @@
+id: campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12
+section: because
+rank: 293
+headline: >-
+  Because school districts adopted teacher-facing generative AI platforms, student achievement in
+  maths and English rose by 0.066 standard deviations after two years, and by 0.136 in middle
+  schools, in a nationwide difference-in-differences working paper.
+impact: "Higher student achievement after district AI adoption"
+impact_number: "+0.066 SD"
+impact_label: "student achievement two years after district adoption of a teacher-facing AI platform"
+summary: >-
+  Procurement records linked to school-level achievement show gains in mathematics and English
+  language arts after districts adopted teacher AI platforms, with larger gains in middle schools.
+caveat: >-
+  An observational staggered-adoption design in a working paper, not a randomized trial; adoption
+  came with training, and the abstract gives no calendar dates for the period measured.
+domain: education
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "School districts before versus after adopting a teacher-facing AI platform, compared with districts not yet adopting (staggered difference-in-differences)"
+effect:
+  relative: "district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption"
+  absolute: null
+reach: null
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-01
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER Working Paper 36146)"
+    url: https://www.nber.org/papers/w36146
+    type: primary
+conflicts: "A working paper, not peer reviewed. The abstract states no vendor ties; it notes funding from Chicago Booth's Center for Applied Artificial Intelligence and uses platform data from a leading teacher-facing vendor."
+what_would_change: null
+notes: >-
+  verify: only the abstract page was read; the number of districts and students and the period are not stated there, so reach and dates are left empty.
+  verify: the published date is given only as "December 2026"; 2026-12-01 is a placeholder for the month.
+  verify: adoption came with training and differentiated instruction, so attribution is bundled.
+related: []
+history:
+  - date: 2026-12-19
+    note: Added by the daily scout.
+rationale: Districts are compared before and after adoption against not-yet-adopting districts, but adoption coincides with training and changed instruction, so the AI platform is bundled with those changes.
+receipts:
+  - field: impact_number
+    quote: "with gains reaching 0.066 standard deviations two years after adoption"
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: "district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption"
+    locator: Abstract
+    source: 0
