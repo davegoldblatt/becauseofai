@@ -1234,6 +1234,25 @@ Looked at and rejected:
 - Videolaryngoscopy simulation trial, risk-of-bias LLM validation, ECG sepsis model, ARVC, CHD echo, and other model-validation or protocol or review items: accuracy only or no people reached.
 - Short run: 10 papers read, below the floor of fifteen; the rest of the 78 candidates were titles of reviews, protocols and model scores.
 
+## 2026-12-19, slice 85: announcements: schools and tutoring, 2025-11-12 to 2026-02-11
+
+Drafted (5):
+- rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv: arXiv abstract, about 1,000 students in 11 Ghana schools, effect size 0.37 on math growth vs control schools (reasonable at best; abstract only, assignment method not stated).
+- unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points: UNICEF page, 384 students, +35.7 points maths proficiency vs control (speculative; own report).
+- unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent: UNICEF page, 1,046 students, 16.9 per cent maths skills increase vs comparison (speculative).
+- unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points: UNICEF page, 952 students, +11.2 points numeracy vs control (speculative).
+- georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent: Georgia Tech news post, A/B in online AI course, A grades 66% vs 62% (speculative; university's own post).
+
+Rejected:
+- Newark Khan Academy white paper: effect of Khan Academy usage generally, not Khanmigo or an AI step.
+- Ukraine Mriia 2025 results: platform usage counts only; AI tools just piloted.
+- DepEd and Microsoft Reading Progress release: "100% progressed" in 3 districts, no comparison or numbers on what the tool did.
+- Hong Kong EdUHK EASE (Xinhua): no outcome number in the text.
+- Ghana national AI pilot (completeaitraining): adoption rates only, no learning outcome.
+- Brisk impact study page: teacher self-reported survey, vendor-commissioned.
+- Providence Khan case study, Estonia AI Leap, Amira vendor pages, SchoolAI, MagicSchool: vendor or plan, not read or no outcome; Louisiana, North Dakota and Hamilton County Amira/Khanmigo are already entries.
+- Short of the floor: 13 searches and 9 pages read this run.
+
 ## 2026-12-12, slice 72: papers and trial results, 2026-03-16 to 2026-03-23
 
 Drafted (3):

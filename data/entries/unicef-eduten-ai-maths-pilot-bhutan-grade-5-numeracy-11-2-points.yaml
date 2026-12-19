@@ -1,0 +1,94 @@
+id: unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points
+section: because
+rank: 287
+headline: >-
+  In a 10-week pilot in Bhutan, UNICEF reports Grade 5 students using the AI-powered
+  Eduten platform outperformed their control group peers by 11.2 percentage points in
+  numeracy skills and 4.6 percentage points in arithmetic fluency.
+impact: "Grade 5 numeracy up 11.2 points vs control group with an AI maths platform (Bhutan pilot)"
+impact_number: "+11.2 pts"
+impact_label: "numeracy skills gain over control group for Grade 5 students using the Eduten AI platform in Bhutan"
+summary: >-
+  A UNICEF report page on a 10-week pilot with Bhutan's Ministry of Education and Skills
+  Development says Grade 5 students using Eduten outperformed control group peers in
+  numeracy and arithmetic fluency, and that the ministry is scaling it to all Grade 5 students.
+caveat: >-
+  UNICEF's own summary page of a pilot it supported; it gives no calendar dates and no
+  assessment details, and the page does not say how control classes were chosen.
+domain: education
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Grade 5 students using Eduten vs control group peers on regular lessons, numeracy skills and arithmetic fluency"
+effect:
+  relative: "Outperformed control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency"
+  absolute: "Not stated on the page; the figures are differences in percentage points between groups"
+reach: "952 Grade 5 students using Eduten in Bhutan"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2024-11
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "UNICEF: Transforming Maths Learning in Bhutan"
+    url: https://www.unicef.org/innovation/reports/transforming-maths-learning-bhutan
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is UNICEF's own report page about a pilot it ran with Bhutan's Ministry of
+  Education and Skills Development, Eduten Ltd. and the Finnish Ministry of Foreign
+  Affairs; the platform is made by Eduten, which UNICEF has promoted. No independent
+  evaluation was read.
+what_would_change: "The full Bhutan Digital Learning Study Report (linked from the page) read for the assessment, how control classes were chosen, and dates; or an independent evaluation."
+notes: >-
+  verify: the page gives a 10-week pilot and a November 2024 publication date but no calendar dates for the pilot, so dates and window are left empty.
+  verify: a UNICEF consolidated page lists different figures (35.7 and 51.4 percentage points) that belong to the Lao PDR pilot; only the Bhutan page is used here.
+related: [unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points, unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent]
+history:
+  - date: 2026-12-19
+    note: Added by the backfill run.
+rationale: Eduten users were compared with control group peers, but the platform came with teacher training and aligned activities, so the comparison is of the package.
+receipts:
+  - field: headline
+    quote: outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: impact
+    quote: outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: impact_number
+    quote: outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: effect.relative
+    quote: outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: reach
+    quote: The pilot engaged 952 students with Eduten
+    locator: Highlights, paragraph 1
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 80046b8c3c4d3a8ff2afa55a8aee3f08a6fe49ace9c50289d27cd548b212c6d9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: pass
+  record: unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points/2026-12-19.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because no calendar dates for the benefit are given.).

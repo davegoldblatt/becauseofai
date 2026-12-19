@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "3a8dd404fcad49d0d5c2c0c98be73c37749f2bd817eb71e3813a8ac0f9260479",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.unicef.org/laos/reports/transforming-maths-learning-lao-pdr",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T07:01:35.412Z",
+      "final_url": "https://www.unicef.org/laos/reports/transforming-maths-learning-lao-pdr",
+      "sha256": "f25fa452a1e2c5f6946e968adf0155e59aff4efae6e4cddb7610be6390523cbc",
+      "chars": 3076,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to their peers",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to their peers",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to their peers",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to their peers",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The pilot engaged 384 students across 10 schools and one teacher training college",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": false,
+      "source_kind": "program-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "program-report",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison tests weekly remedial lessons using Eduten, supported by infrastructure and training, against the regular curriculum.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the page supplies a 12-week duration but no calendar dates for the pilot."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "UNICEF authored the page and helped implement and support the pilot, which the entry discloses."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The pilot's calendar dates are absent; its completed results were reported in June 2025, before the assessment window."
+      },
+      "summary": "The report landing page supports the reported proficiency and fluency differences and participation counts for an AI-containing remedial package versus regular instruction. It does not provide pilot calendar dates, assignment methods, or enough assessment detail to independently evaluate the results."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12771,
+      "output": 731,
+      "total": 13502,
+      "cached": 0,
+      "reasoning": 258
+    },
+    "duration_ms": 17990
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

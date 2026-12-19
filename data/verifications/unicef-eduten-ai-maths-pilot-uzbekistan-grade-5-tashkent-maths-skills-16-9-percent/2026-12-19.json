@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "aa2f0853e8750df722af7f8ccb2162b2a53a5420512a7b21ee5254b3dee3c448",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.unicef.org/innovation/reports/transforming-maths-learning-uzbekistan",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T07:01:53.463Z",
+      "final_url": "https://www.unicef.org/innovation/reports/transforming-maths-learning-uzbekistan",
+      "sha256": "b0d2ae33d9c08e3c518172cff3d996f1e338d786b7b5433fd146cf9da192bdd9",
+      "chars": 2771,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "with a 16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The pilot engaged 1,046 Grade 5 students across 17 public schools in Tashkent",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "with a 16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "with a 16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "with a 16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The pilot engaged 1,046 Grade 5 students across 17 public schools in Tashkent",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "527 of whom used Eduten during one weekly maths lesson",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "reach: the quote is not in source 0 (quote not found in the source text)."
+  }
+}

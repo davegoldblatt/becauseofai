@@ -1,0 +1,92 @@
+id: unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent
+section: because
+rank: 286
+headline: >-
+  In a 12-week pilot across 17 public schools in Tashkent, UNICEF reports Grade 5
+  students who used the AI-powered Eduten platform in one weekly maths lesson showed a
+  16.9 per cent increase in maths skills, against a comparison group on regular instruction.
+impact: "16.9% increase in Grade 5 maths skills with an AI platform vs regular lessons (Tashkent pilot)"
+impact_number: "+16.9%"
+impact_label: "increase in maths skills for Grade 5 students using the Eduten AI platform in Tashkent, UNICEF pilot"
+summary: >-
+  A UNICEF report page on a pilot with Uzbekistan's Ministry of Preschool and School
+  Education says Grade 5 students who used Eduten in one weekly maths lesson improved
+  more than a comparison group given regular instruction.
+caveat: >-
+  UNICEF's own summary page of a pilot it supported; it gives no calendar dates, no
+  assessment details, and does not say whether the 16.9 per cent is relative to the
+  comparison group or to the students' own starting level.
+domain: education
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Grade 5 students using Eduten in one weekly maths lesson vs a comparison group receiving regular instruction, maths skills and arithmetic fluency"
+effect:
+  relative: "16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency in the treatment group"
+  absolute: "Not stated on the page"
+reach: "1,046 Grade 5 students across 17 public schools in Tashkent, 527 of them using Eduten"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-06
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "UNICEF: Transforming Maths Learning in Uzbekistan"
+    url: https://www.unicef.org/innovation/reports/transforming-maths-learning-uzbekistan
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is UNICEF's own report page about a pilot it enabled with the Ministry of
+  Preschool and School Education; the platform is made by Eduten, which UNICEF has
+  promoted. No independent evaluation was read.
+what_would_change: "The full pilot report (linked from the page) read for the assessment, how the comparison group was formed, and dates; or an independent evaluation."
+notes: >-
+  verify: the page gives a 12-week pilot and a June 2025 publication date but no calendar dates for the pilot, so dates and window are left empty.
+  verify: the page says the treatment group "demonstrated significantly higher improvement" but does not define the 16.9 per cent base.
+related: [unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points, unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points]
+history:
+  - date: 2026-12-19
+    note: Added by the backfill run.
+rationale: A comparison group on regular instruction was measured against Eduten users, but the platform came with teacher training and curriculum alignment, so the comparison is of the package.
+receipts:
+  - field: headline
+    quote: with a 16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: headline
+    quote: The pilot engaged 1,046 Grade 5 students across 17 public schools in Tashkent
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: impact
+    quote: with a 16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: impact_number
+    quote: with a 16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: effect.relative
+    quote: with a 16.9 per cent increase in maths skills and 10.2 per cent improvement in arithmetic fluency
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: reach
+    quote: The pilot engaged 1,046 Grade 5 students across 17 public schools in Tashkent
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: reach
+    quote: 527 of whom used Eduten during one weekly maths lesson
+    locator: Highlights, paragraph 1
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: aa2f0853e8750df722af7f8ccb2162b2a53a5420512a7b21ee5254b3dee3c448
+held:
+  reason: ungrounded
+  since: 2026-12-19
+  detail: "reach: the quote is not in source 0 (quote not found in the source text)."
+  record: unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent/2026-12-19.json

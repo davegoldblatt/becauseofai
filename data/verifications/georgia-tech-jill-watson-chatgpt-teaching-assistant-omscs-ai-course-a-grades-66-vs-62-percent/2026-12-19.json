@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "839f31e72ce5e79eb83be4e3dc924381381e89b9fac2c5bfb2b8ea9ce7db91b8",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.cc.gatech.edu/news/georgia-techs-jill-watson-outperforms-chatgpt-real-classrooms",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T07:00:47.965Z",
+      "final_url": "https://www.cc.gatech.edu/news/georgia-techs-jill-watson-outperforms-chatgpt-real-classrooms",
+      "sha256": "8db1af477d496eb51afff75c82e62d2c94520e56199332bc4f64043d0ec5495e",
+      "chars": 6958,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "students with Jill saw more A grades (66% vs. 62%) and fewer C grades (3% vs. 7%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "students with Jill saw more A grades (66% vs. 62%) and fewer C grades (3% vs. 7%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "students with Jill saw more A grades (66% vs. 62%) and fewer C grades (3% vs. 7%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "students with Jill saw more A grades (66% vs. 62%) and fewer C grades (3% vs. 7%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "deployed in the OMSCS artificial intelligence course, serving more than 600 students",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "ai-vs-ai",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison tested access to Jill Watson against no Jill Watson access while both groups could use ChatGPT.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source dates deployment to since 2023 but does not date the grade experiment."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Georgia Tech reports on its own researchers' system, whose team works under Beyond Question LLC; the entry discloses these relationships and funding."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The grade experiment has no stated dates; deployment since 2023 does not establish when the measured benefit occurred."
+      },
+      "summary": "The university's own report supports the grade percentages and deployment reach, but does not establish randomization, preregistration, statistical significance, or experiment dates. The reported results predate the assessment window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13606,
+      "output": 692,
+      "total": 14298,
+      "cached": 0,
+      "reasoning": 221
+    },
+    "duration_ms": 17245
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier C; attribution: drafter isolated, verifier ai-vs-ai; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": "C"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "ai-vs-ai"
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}
