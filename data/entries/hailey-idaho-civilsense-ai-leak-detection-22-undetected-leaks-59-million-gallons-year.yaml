@@ -73,3 +73,24 @@ receipts:
     quote: deployed a new AI-driven leak detection technology on 62 miles of its water distribution network
     locator: Opening paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 08c707e0925eaf285f6e758f491d213a0cde37348ebcb2e0e85a3c6b90b15264
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: pass
+  record: hailey-idaho-civilsense-ai-leak-detection-22-undetected-leaks-59-million-gallons-year/2026-12-19.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not measured against something or dated yet (No measured comparison establishes the detection benefit against existing methods; previously undetected leaks alone do not provide one, and deployment and discovery dates are absent.).
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."

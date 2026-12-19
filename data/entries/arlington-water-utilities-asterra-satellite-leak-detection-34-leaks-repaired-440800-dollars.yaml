@@ -74,3 +74,24 @@ receipts:
     quote: Arlington Water Utilities is responsible for a water distribution system that includes 1,470 miles of water mains.
     locator: Body, second paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 85f4ec66002acf039f77960329ee64f2102c588723803a21772f40fdf503c9af
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: arlington-water-utilities-asterra-satellite-leak-detection-34-leaks-repaired-440800-dollars/2026-12-19.json
+held:
+  reason: grade-split
+  since: 2026-12-19
+  detail: "window: drafter no grade, verifier pre."
+  record: arlington-water-utilities-asterra-satellite-leak-detection-34-leaks-repaired-440800-dollars/2026-12-19.json

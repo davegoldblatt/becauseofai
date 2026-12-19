@@ -82,3 +82,24 @@ receipts:
     quote: A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.
     locator: Body, paragraph beginning "LeakTracer has already proven effective"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: e8e96702cc25e25d613319a68b4188e708d4c5aad5d6c238312171dee244bf62
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: pass
+  record: nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities/2026-12-19.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - The achieved dates come from the press release.
+    - Not measured against something yet (No control, prior-period measurement, or other benchmark is reported.).

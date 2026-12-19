@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "hailey-idaho-civilsense-ai-leak-detection-22-undetected-leaks-59-million-gallons-year",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "08c707e0925eaf285f6e758f491d213a0cde37348ebcb2e0e85a3c6b90b15264",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://oldcastleinfrastructure.com/study/leak-detection-technology-saves-hailey/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T15:42:19.011Z",
+      "final_url": "https://oldcastleinfrastructure.com/study/civilsense-leak-detection-hailey/",
+      "sha256": "bffb599d91990af203eb944ca091721e3598d7496e531ba01834df7ca347488c",
+      "chars": 6045,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "found 22 previously undetected leaks that were losing a total of 59 million gallons of clean water every year.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "found 22 previously undetected leaks that were losing a total of 59 million gallons of clean water every year.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "found 22 previously undetected leaks that were losing a total of 59 million gallons of clean water every year.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "the leaks were assessed to be losing a combined volume of around 59.2M gallons of water every year.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "deployed a new AI-driven leak detection technology on 62 miles of its water distribution network",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The reported findings came from a package of AI analysis, acoustic sensors and field crews, without a comparison separating their contributions.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source does not date deployment or leak discovery, and 2019–2023 describes the earlier NRW estimates."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Oldcastle Infrastructure reports results for its own CivilSense product, which the entry discloses."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No measured comparison establishes the detection benefit against existing methods; previously undetected leaks alone do not provide one, and deployment and discovery dates are absent."
+      },
+      "summary": "The vendor reports 22 previously undetected leaks and estimated annual losses of about 59.2 million gallons from a municipal deployment. The source supplies no measured comparator, achieved dates, or verified water savings after repair."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13247,
+      "output": 679,
+      "total": 13926,
+      "cached": 8704,
+      "reasoning": 196
+    },
+    "duration_ms": 16729
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The vendor reports 22 previously undetected leaks and estimated annual losses of about 59.2 million gallons from a municipal deployment. The source supplies no measured comparator, achieved dates, or verified water savings after repair.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.",
+      "Not measured against something or dated yet (No measured comparison establishes the detection benefit against existing methods; previously undetected leaks alone do not provide one, and deployment and discovery dates are absent.).",
+      "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."
+    ],
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      }
+    ]
+  }
+}
