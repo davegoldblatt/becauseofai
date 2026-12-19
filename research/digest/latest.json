@@ -1,75 +1,82 @@
 {
-  "generated_at": "2026-12-18T14:13:12.753Z",
-  "since": "2026-12-17T14:13:12Z",
+  "generated_at": "2026-12-19T14:11:07.159Z",
+  "since": "2026-12-18T14:11:07Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 141,
-    "held": 196,
+    "published": 145,
+    "held": 201,
     "counts": {
       "because": 33,
-      "not-because": 14,
+      "not-because": 15,
       "not-yet": 5
     },
     "lower_levels": {
-      "reasonable": 13,
-      "speculative": 76
+      "reasonable": 15,
+      "speculative": 77
     },
     "changed": [
       {
-        "id": "amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne",
-        "headline": "Amanda, a GPT-4-based relationship chatbot, did no better than a writing task on most outcomes among 258 adults in couples (130 vs 128 randomized), though 13 of 14 outcomes improved in both groups.",
+        "id": "georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent",
+        "headline": "In an online Georgia Tech artificial intelligence course, students with access to the Jill Watson ChatGPT-based teaching assistant earned A grades at 66% versus 62% for students without it, and C grades at 3% versus 7%.",
         "change": "added",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne"
+        "state": "held (grade-split)",
+        "url": null
       },
       {
-        "id": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
-        "headline": "Because of AI, cancer patients rated radiology appointment-triage answers as more factual when a fine-tuned DeepSeek R1 chatbot helped the nurse (4.12 vs 3.39), in a randomized trial at three tertiary hospitals.",
+        "id": "rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv",
+        "headline": "In a school-level controlled study of about 1,000 students across 11 schools in Ghana, students who used the Rori WhatsApp AI math tutor had math growth scores with an effect size of 0.37 higher than students in control schools.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points",
+        "headline": "In a 10-week pilot in Bhutan, UNICEF reports Grade 5 students using the AI-powered Eduten platform outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points"
+      },
+      {
+        "id": "unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points",
+        "headline": "In a 12-week pilot in Lao PDR, UNICEF reports Grade 3 students who used the AI-driven Eduten platform for remedial maths improved 35.7 percentage points in maths proficiency compared with peers following the regular curriculum.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent",
+        "headline": "In a 12-week pilot across 17 public schools in Tashkent, UNICEF reports Grade 5 students who used the AI-powered Eduten platform in one weekly maths lesson showed a 16.9 per cent increase in maths skills, against a comparison group on regular instruction.",
         "change": "added",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed",
-        "headline": "Because of AI, Boston Children's Hospital says its \"co-pilot geneticist\" has helped diagnose more than 40 rare conditions that had previously gone unresolved.",
+        "id": "northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10",
+        "headline": "A machine-learning system that personalised text messages for young adults with depression or anxiety who were not seeking treatment did not lower distress more than non-personalised messages: 23.52 against 23.54 on the Kessler scale among 120 enrolled.",
+        "change": "added",
+        "state": "published",
+        "url": "https://becauseofai.org/entry/northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10"
+      },
+      {
+        "id": "path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults",
+        "headline": "In an exploratory randomised trial of 316 UK adults, an AI-powered CBT-informed chat app (PATH) gave significantly lower anxiety and depression scores than an NHS self-help website at two weeks, with effects maintained at twelve weeks.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent",
-        "headline": "Because of AI, breast screening in Denmark's Capital Region cut the false-positive rate from 2.39% to 1.63% and breast radiologists' reading workload by 33.5% once AI was in routine use.",
+        "id": "stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20",
+        "headline": "At Stanford, hospitalists used an AI-drafted hospital course summary in 219 of 384 discharges (57%), and their work-exhaustion burnout score fell from 1.75 to 1.20 during an 11-physician prospective pilot.",
         "change": "added",
         "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent"
+        "url": "https://becauseofai.org/entry/stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20"
       },
       {
-        "id": "cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed",
-        "headline": "Because of AI, ThinkRare at CHEO in Ottawa flagged 41 children for genetic testing, and 70% of those with results were diagnosed with a rare disease.",
+        "id": "uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai",
+        "headline": "In a randomised stepped-wedge trial of 66 outpatient practitioners in two US states, using an ambient AI scribe lowered work exhaustion and interpersonal disengagement by 0.44 points, with 27,092 of 71,487 notes generated using ambient AI.",
         "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent",
-        "headline": "Because of AI, nearly 90% of clinicians in an Oxford University Hospitals ambient voice pilot reported less documentation time, with over half saving 30 minutes or more a day.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia",
-        "headline": "Because of AI-powered detection cameras, a forestry camera network in South Australia's Limestone Coast has detected nearly 90 unplanned fires over three fire danger seasons.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia"
-      },
-      {
-        "id": "pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa",
-        "headline": "Because of Pano AI smoke-detection cameras, Australian agencies were alerted to 1,132 unplanned fires over summer, 667 of them in NSW, says the company.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
+        "state": "published as reasonable",
+        "url": "https://becauseofai.org/entry/uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai"
       }
     ],
     "held_list": [
@@ -606,6 +613,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent",
+        "headline": "In an online Georgia Tech artificial intelligence course, students with access to the Jill Watson ChatGPT-based teaching assistant earned A grades at 66% versus 62% for students without it, and C grades at 3% versus 7%.",
+        "reason": "grade-split",
+        "since": "2026-12-19",
+        "detail": "evidence: drafter B, verifier C; attribution: drafter isolated, verifier ai-vs-ai; window: drafter no grade, verifier pre."
+      },
+      {
         "id": "gi-genius-lynch-syndrome-tandem-colonoscopy-rct-null",
         "headline": "AI-assisted colonoscopy (GI Genius) did not significantly raise incremental adenoma detection in Lynch syndrome (33.3% vs 11.1%) in a randomized tandem trial of 100 patients.",
         "reason": "grade-split",
@@ -1061,6 +1075,13 @@
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
       },
       {
+        "id": "path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults",
+        "headline": "In an exploratory randomised trial of 316 UK adults, an AI-powered CBT-informed chat app (PATH) gave significantly lower anxiety and depression scores than an NHS self-help website at two weeks, with effects maintained at twelve weeks.",
+        "reason": "grade-split",
+        "since": "2026-12-18",
+        "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
+      },
+      {
         "id": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal",
         "headline": "Because of AI-read cervical images added to self-collected HPV tests, over 500 cases of severe precancerous lesions (CIN3+) were identified among nearly 49,000 women with valid results in nine low-resource countries.",
         "reason": "grade-split",
@@ -1164,6 +1185,13 @@
         "reason": "grade-split",
         "since": "2026-12-06",
         "detail": "window: drafter no grade, verifier in."
+      },
+      {
+        "id": "rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv",
+        "headline": "In a school-level controlled study of about 1,000 students across 11 schools in Ghana, students who used the Rori WhatsApp AI math tutor had math growth scores with an effect size of 0.37 higher than students in control schools.",
+        "reason": "grade-split",
+        "since": "2026-12-19",
+        "detail": "window: drafter no grade, verifier pre."
       },
       {
         "id": "rosie-chatbot-maternal-null",
@@ -1348,6 +1376,20 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points",
+        "headline": "In a 12-week pilot in Lao PDR, UNICEF reports Grade 3 students who used the AI-driven Eduten platform for remedial maths improved 35.7 percentage points in maths proficiency compared with peers following the regular curriculum.",
+        "reason": "grade-split",
+        "since": "2026-12-19",
+        "detail": "window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent",
+        "headline": "In a 12-week pilot across 17 public schools in Tashkent, UNICEF reports Grade 5 students who used the AI-powered Eduten platform in one weekly maths lesson showed a 16.9 per cent increase in maths skills, against a comparison group on regular instruction.",
+        "reason": "ungrounded",
+        "since": "2026-12-19",
+        "detail": "reach: the quote is not in source 0 (quote not found in the source text)."
+      },
+      {
         "id": "urogynecology-chatgpt-4o-peri-visit-decisional-conflict-rct-null",
         "headline": "Letting urogynecology patients ask ChatGPT-4o about their problem before or after the first visit did not change how uncertain they felt about their decisions, in a randomized trial of 125 patients.",
         "reason": "grade-split",
@@ -1449,52 +1491,12 @@
   },
   "verifications": [
     {
-      "id": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening",
-      "date": "2026-12-17",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "dates.achieved_start: the quote is not in source 0 (quote not found in the source text); dates.achieved_end: the quote is not in source 0 (quote not found in the source text).",
-      "record": "ai-vertebral-fracture-ct-fracture-liaison-service-linkoping-14-percent-opportunistic-screening/2026-12-17.json"
-    },
-    {
       "id": "amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne",
       "date": "2026-12-18",
       "result": "published",
       "reason": null,
       "detail": "The preregistered randomized trial supports improvement on 13 of 14 outcomes across both arms and no significant between-group differences for most outcomes during July–August 2024. It does not establish equivalence or an added benefit from Amanda, and its per-protocol analysis excluded participants",
       "record": "amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne/2026-12-18.json"
-    },
-    {
-      "id": "autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv",
-      "date": "2026-12-17",
-      "result": "published",
-      "reason": null,
-      "detail": "The complete news report supports the quoted percentages, hours saved, appointment capacity, and pathway reach. It does not establish when the benefits occurred or isolate AI's contribution from the overall pathway.",
-      "record": "autonomous-ai-urgent-skin-cancer-referral-triage-two-nhs-hospitals-follow-up-27-to-12-percent-eadv/2026-12-17.json"
-    },
-    {
-      "id": "boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed",
-      "date": "2026-12-17",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
-      "record": "boston-childrens-hospital-chatgpt-enterprise-co-pilot-geneticist-40-rare-conditions-diagnosed/2026-12-17.json"
-    },
-    {
-      "id": "capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent",
-      "date": "2026-12-17",
-      "result": "published",
-      "reason": null,
-      "detail": "The abstract supports the reported false-positive rates, workload reduction, cohort sizes, and screening dates in a large observational comparison. It does not isolate AI from the accompanying reading-protocol changes, and full disclosures are unavailable.",
-      "record": "capital-region-denmark-ai-mammography-screening-false-positive-rate-2-39-to-1-63-percent-reading-workload-33-percent/2026-12-17.json"
-    },
-    {
-      "id": "cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed",
-      "date": "2026-12-17",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
-      "record": "cheo-thinkrare-ai-undiagnosed-rare-disease-flags-41-children-referred-70-percent-diagnosed/2026-12-17.json"
     },
     {
       "id": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
@@ -1505,46 +1507,88 @@
       "record": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-18.json"
     },
     {
-      "id": "limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia",
-      "date": "2026-12-17",
+      "id": "georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier C; attribution: drafter isolated, verifier ai-vs-ai; window: drafter no grade, verifier pre.",
+      "record": "georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent/2026-12-19.json"
+    },
+    {
+      "id": "northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10",
+      "date": "2026-12-18",
       "result": "published",
       "reason": null,
-      "detail": "The article supports nearly 90 real-world fire detections over three seasons and intelligence delivered to responders. It provides no comparative measurement, established achieved dates, or measured reduction in damage.",
-      "record": "limestone-coast-pano-ai-forestry-cameras-nearly-90-unplanned-fires-three-seasons-south-australia/2026-12-17.json"
+      "detail": "The registry supports 120 enrolled and 16-week distress means of 23.52 versus 23.54 among 29 and 24 participants with available data in the no-coaching arms. These descriptive means, without a statistical comparison in a trial powered for feasibility, do not establish equivalent efficacy or absence ",
+      "record": "northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10/2026-12-18.json"
     },
     {
-      "id": "oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent",
-      "date": "2026-12-17",
+      "id": "path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults",
+      "date": "2026-12-18",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
-      "record": "oxford-university-hospitals-ambient-voice-pilot-clinicians-reduced-documentation-time-nearly-90-percent/2026-12-17.json"
+      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.",
+      "record": "path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults/2026-12-18.json"
     },
     {
-      "id": "pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa",
-      "date": "2026-12-17",
+      "id": "rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv",
+      "date": "2026-12-19",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in.",
-      "record": "pano-ai-australia-cameras-1132-unplanned-fires-detected-summer-2025-26-nsw-vic-sa/2026-12-17.json"
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv/2026-12-19.json"
     },
     {
-      "id": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal",
-      "date": "2026-12-17",
+      "id": "stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20",
+      "date": "2026-12-18",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports all cited numbers and dates in a single-arm quality improvement pilot with baseline comparisons. It establishes an association with lower physician burnout, but cannot establish causality or an in-window benefit.",
+      "record": "stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20/2026-12-18.json"
+    },
+    {
+      "id": "unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points",
+      "date": "2026-12-19",
+      "result": "published",
+      "reason": null,
+      "detail": "The report landing page supports the reported 11.2- and 4.6-percentage-point advantages and participation of 952 students. It does not provide pilot calendar dates, assessment methods, or control-group allocation details.",
+      "record": "unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points/2026-12-19.json"
+    },
+    {
+      "id": "unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points",
+      "date": "2026-12-19",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier B; window: drafter pre, verifier could not grade.",
-      "record": "pave-ai-visual-evaluation-hpv-self-sampling-nine-countries-500-cin3-plus-isglobal/2026-12-17.json"
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points/2026-12-19.json"
+    },
+    {
+      "id": "unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "reach: the quote is not in source 0 (quote not found in the source text).",
+      "record": "unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent/2026-12-19.json"
+    },
+    {
+      "id": "uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai",
+      "date": "2026-12-18",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract and registry support a randomized trial involving 66 practitioners, a 0.44-point reduction in exhaustion/disengagement, and 27,092 AI-generated notes among 71,487 notes. The achieved dates precede the window; the full paper and vendor conflict disclosures were not supplied.",
+      "record": "uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai/2026-12-18.json"
     }
   ],
   "announced": [],
   "leads_added": [
-    "Aarogya Aarohan, IISc AI oral cancer screening on smartphones, more than 80,000 screened, about 85% sensitivity, referral recommended in about 3.5% of 35,000 pilot screens (The Hindu, news rewrite). [link](https://www.thehindu.com/news/national/karnataka/iiscs-ai-enabled-oral-cancer-screening-initiative-reaches-80000-people-across-india/article71827377.ece). Reached people, but no comparison and no dates. Missing: IISc or ICPH's own announcement or a paper, what the AI changed in referrals, achieved dates.",
-    "Coach McLungs asthma shared decision-making, stepped-wedge cluster RCT, n=8,855, results posted 2026-12-17 (ClinicalTrials.gov). [NCT05059210](https://clinicaltrials.gov/study/NCT05059210). Read: the record does not say the tool uses AI (it is described as an evidence-based virtual intervention with decision support), so the AI test is unmet. Missing: a statement of AI use.",
-    "AI assistance and ICD-10 code selection, within-chart randomized study (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.14.26370446v1). Coding task, no patient outcome; probably not an entry.",
-    "Maharashtra, 5,000 farmers report 30% higher sugarcane yield with AI-based farming (Chini Mandi, announcement). [link](https://www.chinimandi.com/maharashtra-5000-farmers-report-30-higher-sugarcane-yield-using-ai-based-farming/). Self-reported; missing: the programme's own report, comparison, season dates.",
-    "waymo-injury-crashes: https://waymo.com/safety/impact/ now reports data through 2026-09; the entry's achieved end is 2026-06. Check whether to extend the window and numbers.",
-    "columbia-star-birth and fortell-ai-hearing-aids: window is \"in\" but the achieved date (2025-11) is before the 12-month window. Re-grade or re-verify."
+    "Clinical Arena, AI guideline assistant vs manual search, randomised crossover, 156 doctors (arXiv). [link](https://arxiv.org/abs/2612.29127). Written vignettes with no patients, so \"reached people\" is unmet; time ratio 0.74, fully correct 58% v 46%. Missing: any patient-level deployment.",
+    "LLM assistance and physician decision-making, three-country RCT (npj Digital Medicine; preprint read). [link](https://doi.org/10.1038/s41746-026-03111-5). Standardized vignettes, no patients. Same gap.",
+    "Ambient AI scribe and patient experience across three health systems, pre-post (JMIR Medical Informatics). [link](https://doi.org/10.2196/105281). Only the abstract could be read; descriptive survey contrast with no control. Missing: full text and what the scribe changed for patients.",
+    "Computer-aided detection with nurse pre-reading for capsule endoscopy, diagnostic accuracy and reading time (Lancet Digital Health). [link](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext). Reading-time outcome, accuracy study; full text not read. Missing: patient outcome.",
+    "Automated retinal image analysis and 2-year recall for screening negatives, North-East London, shadow mode (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1). Retrospective shadow-mode analysis, not in live use. Probably not an entry.",
+    "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
+    "waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.",
+    "Source errors: 162 source fetches failed today (mostly the Crossref retraction checks), so those were not checked."
   ],
   "x": {
     "username": "",
@@ -1554,41 +1598,41 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-17",
-    "pageviews": 79,
-    "visits": 47,
+    "day": "2026-12-18",
+    "pageviews": 27,
+    "visits": 24,
     "top_paths": [
       {
         "path": "/",
-        "views": 45
+        "views": 9
       },
       {
-        "path": "/not-because-of-ai",
-        "views": 5
-      },
-      {
-        "path": "/method",
-        "views": 4
-      },
-      {
-        "path": "/about",
+        "path": "/entry/bellevue-ai-safer-signals-near-misses",
         "views": 3
       },
       {
-        "path": "/not-yet",
+        "path": "/entry/ucd-als-speech-bci",
         "views": 2
       },
       {
-        "path": "/entry/waymo-injury-crashes",
+        "path": "/changelog",
         "views": 2
       },
       {
-        "path": "/entry/hurricane-melissa-2025",
-        "views": 2
+        "path": "/entry/dwp-microsoft-365-copilot-trial-comparison-group-time-saved",
+        "views": 1
       },
       {
-        "path": "/entry/octopus-energy-arlo-ai-email-assistant-customer-satisfaction",
-        "views": 2
+        "path": "/entry/gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day",
+        "views": 1
+      },
+      {
+        "path": "/entry/nhs-england-ai-chest-xray-lung-cancer-faster-reporting",
+        "views": 1
+      },
+      {
+        "path": "/entry/honolulu-civcheck-ai-permit-review-decision-time",
+        "views": 1
       }
     ]
   },
