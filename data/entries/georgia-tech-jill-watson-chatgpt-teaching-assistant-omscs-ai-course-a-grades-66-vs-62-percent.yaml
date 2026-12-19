@@ -73,3 +73,24 @@ receipts:
     quote: deployed in the OMSCS artificial intelligence course, serving more than 600 students
     locator: Field-Tested in Georgia and Beyond, paragraph 1
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 839f31e72ce5e79eb83be4e3dc924381381e89b9fac2c5bfb2b8ea9ce7db91b8
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent/2026-12-19.json
+held:
+  reason: grade-split
+  since: 2026-12-19
+  detail: "evidence: drafter B, verifier C; attribution: drafter isolated, verifier ai-vs-ai; window: drafter no grade, verifier pre."
+  record: georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent/2026-12-19.json

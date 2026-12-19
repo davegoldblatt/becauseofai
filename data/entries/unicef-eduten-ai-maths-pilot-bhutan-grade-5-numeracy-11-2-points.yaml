@@ -72,3 +72,23 @@ receipts:
     quote: The pilot engaged 952 students with Eduten
     locator: Highlights, paragraph 1
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 80046b8c3c4d3a8ff2afa55a8aee3f08a6fe49ace9c50289d27cd548b212c6d9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: pass
+  record: unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points/2026-12-19.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because no calendar dates for the benefit are given.).

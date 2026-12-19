@@ -73,3 +73,24 @@ receipts:
     quote: The pilot engaged 384 students across 10 schools and one teacher training college
     locator: Highlights, paragraph 1
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 3a8dd404fcad49d0d5c2c0c98be73c37749f2bd817eb71e3813a8ac0f9260479
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points/2026-12-19.json
+held:
+  reason: grade-split
+  since: 2026-12-19
+  detail: "window: drafter no grade, verifier pre."
+  record: unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points/2026-12-19.json

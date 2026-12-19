@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "fedf8220c10716fbfb0f85afe9579ac0364a13a67a7bdaa835e4cc9c55944659",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://arxiv.org/abs/2402.09809",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T07:01:05.596Z",
+      "final_url": "https://arxiv.org/abs/2402.09809",
+      "sha256": "bf7c5613b9b5f2261d5b25a6cd4b2fe880ab57d90b3d37877f4aa3860cf14ced",
+      "chars": 4903,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "approximately 1,000 students in grades 3-9 across 11 schools in Ghana",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the math growth scores were substantially higher for the treatment group with an effect size of 0.37",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "the math growth scores were substantially higher for the treatment group with an effect size of 0.37",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the math growth scores were substantially higher for the treatment group with an effect size of 0.37",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "the math growth scores were substantially higher for the treatment group with an effect size of 0.37",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "the results were statistically significant (p < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "approximately 1,000 students in grades 3-9 across 11 schools in Ghana",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison tests regular instruction plus two weekly Rori sessions against regular instruction alone, combining AI tutoring with additional instructional time.",
+      "achieved_dates": {
+        "from": "not-found",
+        "conflicting": false,
+        "note": "The abstract specifies eight months of intervention without calendar dates; results were already reported in 2024, before the current window."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry discloses developer employment, but the supplied source text contains no affiliations or conflict disclosures establishing it."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because no calendar dates for the intervention or outcomes are supplied."
+      },
+      "summary": "The abstract supports the reported reach, effect size of 0.37, and p < 0.001 against control schools. It does not establish randomization, preregistration, calendar dates of delivery, or developer affiliations."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13378,
+      "output": 596,
+      "total": 13974,
+      "cached": 0,
+      "reasoning": 122
+    },
+    "duration_ms": 14853
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

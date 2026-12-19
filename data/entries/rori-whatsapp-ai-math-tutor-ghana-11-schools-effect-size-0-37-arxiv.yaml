@@ -80,3 +80,24 @@ receipts:
     quote: approximately 1,000 students in grades 3-9 across 11 schools in Ghana
     locator: Abstract
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: fedf8220c10716fbfb0f85afe9579ac0364a13a67a7bdaa835e4cc9c55944659
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv/2026-12-19.json
+held:
+  reason: grade-split
+  since: 2026-12-19
+  detail: "window: drafter no grade, verifier pre."
+  record: rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv/2026-12-19.json

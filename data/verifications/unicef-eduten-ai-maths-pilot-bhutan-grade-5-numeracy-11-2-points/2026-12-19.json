@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "80046b8c3c4d3a8ff2afa55a8aee3f08a6fe49ace9c50289d27cd548b212c6d9",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.unicef.org/innovation/reports/transforming-maths-learning-bhutan",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T07:01:20.572Z",
+      "final_url": "https://www.unicef.org/innovation/reports/transforming-maths-learning-bhutan",
+      "sha256": "ecfc3a669716b15a5b52e97f2789f07cbfead8aa5065b2a68ac1178241a58c75",
+      "chars": 2556,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The pilot engaged 952 students with Eduten",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": false,
+      "source_kind": "program-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "program-report",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The comparison tests Eduten with teacher-coordinated, tailored pedagogical activities against control peers, without separating the AI contribution.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source gives a 10-week duration and publication month but no calendar dates for the pilot."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "UNICEF reports on its own partnership pilot involving the platform vendor, Eduten Ltd.; the entry discloses this."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because no calendar dates for the benefit are given."
+      },
+      "summary": "The report landing page supports the reported 11.2- and 4.6-percentage-point advantages and participation of 952 students. It does not provide pilot calendar dates, assessment methods, or control-group allocation details."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12671,
+      "output": 580,
+      "total": 13251,
+      "cached": 8704,
+      "reasoning": 110
+    },
+    "duration_ms": 14716
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The report landing page supports the reported 11.2- and 4.6-percentage-point advantages and participation of 952 students. It does not provide pilot calendar dates, assessment methods, or control-group allocation details.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.",
+      "Not dated yet (The dated test fails because no calendar dates for the benefit are given.)."
+    ]
+  }
+}
