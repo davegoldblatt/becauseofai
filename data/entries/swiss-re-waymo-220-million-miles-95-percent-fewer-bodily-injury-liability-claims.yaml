@@ -83,3 +83,26 @@ receipts:
     quote: driven between January 1, 2019 and March 31, 2026
     locator: Opening paragraph
     source: 1
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 020c177474a41a2c794a0a1f6e10e496f50d8f9288c15c0523e9ad07ec41825d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: pass
+  record: swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims/2026-12-19.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - Source 1 is a press release, not a study, a registry record, or an official report.
+    - The achieved dates come from the press release.
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
+    - "The two checkers disagreed on window: the drafter said pre and the verifier said ongoing. The entry shows the more cautious of the two, pre."

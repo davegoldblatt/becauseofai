@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "70069d6ae3cf54fb4ae4d67161dcc2866c67b001d8649385fcd7f6a73c4ac04e",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://electrek.co/2026/01/29/teslas-own-robotaxi-data-confirms-crash-rate-3x-worse-than-humans-even-with-monitor/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-19T19:53:29.550Z",
+      "final_url": "https://electrek.co/2026/01/29/teslas-own-robotaxi-data-confirms-crash-rate-3x-worse-than-humans-even-with-monitor/",
+      "sha256": "177497181b9ca62792f99380636efaa0e4314b8dadb5187365a016e12279f5ac",
+      "chars": 7539,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Tesla has reported 9 crashes involving its robotaxi fleet in Austin, Texas between July and November 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "That works out to roughly one crash every 55,000 miles.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "That works out to roughly one crash every 55,000 miles.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Tesla’s robotaxis are crashing at a rate 9 times higher than the average human driver",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "human drivers in the United States average approximately one police-reported crash every 500,000 miles",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "the fleet has traveled approximately 500,000 miles as of November 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Tesla has reported 9 crashes involving its robotaxi fleet in Austin, Texas between July and November 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Tesla has reported 9 crashes involving its robotaxi fleet in Austin, Texas between July and November 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison evaluates autonomous vehicles with human safety monitors against human drivers, so it measures the combined package.",
+      "achieved_dates": {
+        "from": "report-body",
+        "conflicting": false,
+        "note": "The article explicitly dates the nine crashes to July–November 2025 and the cumulative mileage to November 2025."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry discloses affiliate income, which the source confirms, but the text establishes no vendor funding, employment, equity holding, or other specified study conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The article supports the reported crash counts, approximate mileage, calculated rates, and dates for supervised robotaxi operations. Its small news analysis fits none of the defined evidence grades and cannot establish fault or isolate AI from safety monitors."
+    },
+    "error": null,
+    "tokens": {
+      "input": 14040,
+      "output": 584,
+      "total": 14624,
+      "cached": 0,
+      "reasoning": 101
+    },
+    "duration_ms": 14517
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter C, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "C",
+        "verifier": null
+      }
+    ]
+  }
+}

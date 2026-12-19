@@ -75,3 +75,24 @@ receipts:
     quote: The School Bus Safety Program currently serves students in 22 participating school districts
     locator: Participating districts paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: d834f2520fdf04e153091643228a57ad7245b7c1a79e343cc830e875eba30474
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: westchester-buspatrol-ai-stop-arm-cameras-illegal-passing-down-23-8-percent/2026-12-19.json
+held:
+  reason: grade-split
+  since: 2026-12-19
+  detail: "window: drafter no grade, verifier ongoing."
+  record: westchester-buspatrol-ai-stop-arm-cameras-illegal-passing-down-23-8-percent/2026-12-19.json

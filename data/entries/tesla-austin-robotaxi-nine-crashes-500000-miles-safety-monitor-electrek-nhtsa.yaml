@@ -82,3 +82,24 @@ receipts:
     quote: Tesla has reported 9 crashes involving its robotaxi fleet in Austin, Texas between July and November 2025
     locator: The data
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 70069d6ae3cf54fb4ae4d67161dcc2866c67b001d8649385fcd7f6a73c4ac04e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa/2026-12-19.json
+held:
+  reason: grade-split
+  since: 2026-12-19
+  detail: "evidence: drafter C, verifier could not grade."
+  record: tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa/2026-12-19.json

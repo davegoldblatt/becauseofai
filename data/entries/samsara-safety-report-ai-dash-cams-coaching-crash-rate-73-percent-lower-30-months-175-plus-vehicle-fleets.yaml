@@ -70,3 +70,23 @@ receipts:
     quote: The report, which analyzed data from more than 2,600 fleets across North America, the UK, Western EU, and Mexico
     locator: Second paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 39d42a2bbef70abdfbf6e7c8ea4bba4d3280b81cbb1777251d96d1142afc5d66
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: pass
+  record: samsara-safety-report-ai-dash-cams-coaching-crash-rate-73-percent-lower-30-months-175-plus-vehicle-fleets/2026-12-19.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because publication and relative tenure do not establish when the measured benefits occurred.).
