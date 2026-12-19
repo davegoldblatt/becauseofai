@@ -1,0 +1,75 @@
+id: georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent
+section: because
+rank: 288
+headline: >-
+  In an online Georgia Tech artificial intelligence course, students with access to the
+  Jill Watson ChatGPT-based teaching assistant earned A grades at 66% versus 62% for
+  students without it, and C grades at 3% versus 7%.
+impact: "66% vs 62% A grades with an AI teaching assistant (Georgia Tech online AI course)"
+impact_number: "66% vs 62%"
+impact_label: "A grades for students with the Jill Watson AI teaching assistant vs without, Georgia Tech online course"
+summary: >-
+  A Georgia Tech College of Computing news post says a controlled A/B experiment in the
+  online master's AI course compared students with and without Jill Watson, all of whom
+  could use ChatGPT, and found slightly better grades with it.
+caveat: >-
+  The university's own news post about its researchers' system; it does not say how
+  students were assigned or whether the grade difference is statistically significant,
+  and calls the improvement slight.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "OMSCS artificial intelligence course students with access to Jill Watson vs students without it, all of whom could use ChatGPT, final grade distribution"
+effect:
+  relative: "More A grades (66% vs. 62%) and fewer C grades (3% vs. 7%) for students with Jill Watson"
+  absolute: "Not stated beyond the two grade shares"
+reach: "More than 600 students in the OMSCS artificial intelligence course, plus an English course at Wiregrass Georgia Technical College"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-09-19
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Georgia Tech College of Computing: Georgia Tech's Jill Watson Outperforms ChatGPT in Real Classrooms"
+    url: https://www.cc.gatech.edu/news/georgia-techs-jill-watson-outperforms-chatgpt-real-classrooms
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Georgia Tech's own news post about a system built by its researchers;
+  the team works under Beyond Question LLC, an AI-based educational technology startup,
+  and the project is funded by the NSF AI-ALOE Institute and the Gates Foundation.
+what_would_change: "The peer-reviewed paper reporting the A/B experiment, with assignment method, sample sizes per arm, dates and a significance test."
+notes: >-
+  verify: the post says "Since 2023" for deployment but gives no dates for the A/B experiment, so dates and window are left empty.
+  verify: the reach figure of 600 students is for the course deployment, not necessarily the two arms of the experiment.
+  verify: the post's accuracy figures for Jill Watson on test questions are not used; they are not about students.
+related: [macquarie-virtual-peer-chatbot-psychology-exam-scores]
+history:
+  - date: 2026-12-19
+    note: Added by the backfill run.
+rationale: The two groups differed by access to Jill Watson while all students could use ChatGPT, so the comparison isolates the teaching assistant, though assignment is not described.
+receipts:
+  - field: headline
+    quote: students with Jill saw more A grades (66% vs. 62%) and fewer C grades (3% vs. 7%)
+    locator: Field-Tested in Georgia and Beyond, findings list
+    source: 0
+  - field: impact
+    quote: students with Jill saw more A grades (66% vs. 62%) and fewer C grades (3% vs. 7%)
+    locator: Field-Tested in Georgia and Beyond, findings list
+    source: 0
+  - field: impact_number
+    quote: students with Jill saw more A grades (66% vs. 62%) and fewer C grades (3% vs. 7%)
+    locator: Field-Tested in Georgia and Beyond, findings list
+    source: 0
+  - field: effect.relative
+    quote: students with Jill saw more A grades (66% vs. 62%) and fewer C grades (3% vs. 7%)
+    locator: Field-Tested in Georgia and Beyond, findings list
+    source: 0
+  - field: reach
+    quote: deployed in the OMSCS artificial intelligence course, serving more than 600 students
+    locator: Field-Tested in Georgia and Beyond, paragraph 1
+    source: 0

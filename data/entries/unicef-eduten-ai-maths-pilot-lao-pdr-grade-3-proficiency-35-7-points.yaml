@@ -1,0 +1,75 @@
+id: unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points
+section: because
+rank: 285
+headline: >-
+  In a 12-week pilot in Lao PDR, UNICEF reports Grade 3 students who used the AI-driven
+  Eduten platform for remedial maths improved 35.7 percentage points in maths proficiency
+  compared with peers following the regular curriculum.
+impact: "Grade 3 maths proficiency up 35.7 points vs peers on the regular curriculum (Lao PDR pilot)"
+impact_number: "+35.7 pts"
+impact_label: "maths proficiency improvement vs control group, Grade 3 students using the Eduten AI platform in Lao PDR"
+summary: >-
+  A UNICEF report page on a pilot with Lao PDR's Ministry of Education and Sports says
+  Grade 3 students given weekly remedial maths lessons on Eduten improved more in maths
+  and arithmetic than a control group.
+caveat: >-
+  UNICEF's own summary page of a pilot it supported; the page gives neither calendar
+  dates nor the assessment method, and the size of the stated differences is large for a
+  12-week pilot, so the full report should be checked.
+domain: education
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Grade 3 students given weekly remedial maths lessons on Eduten vs peers following the regular curriculum, maths proficiency and arithmetic fluency"
+effect:
+  relative: "Improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to peers"
+  absolute: "Not stated on the page; the figures are differences in percentage points between groups"
+reach: "384 students across 10 schools and one teacher training college in Lao PDR"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-06
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "UNICEF: Transforming Maths Learning in Lao PDR"
+    url: https://www.unicef.org/laos/reports/transforming-maths-learning-lao-pdr
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is UNICEF's own report page about a pilot it ran with the Ministry of
+  Education and Sports; the platform is made by Eduten, a company UNICEF has promoted
+  as a Blue Unicorn. No independent evaluation was read.
+what_would_change: "The full pilot report (linked from the page) read for the assessment, assignment method and dates, or an independent evaluation."
+notes: >-
+  verify: the page gives a 12-week pilot and a June 2025 publication date but no calendar dates for the pilot, so dates and window are left empty.
+  verify: the page says "improved by" for the treatment group "compared to their peers"; it is unclear whether the figures are a difference in gains or a gain.
+  verify: the page describes Eduten as AI-driven; what the AI does is not detailed.
+related: [unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent, unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points]
+history:
+  - date: 2026-12-19
+    note: Added by the backfill run.
+rationale: Students in the pilot used Eduten for weekly lessons while a control group followed the regular curriculum, but the platform came with teacher training and curriculum adaptation, so the comparison is of the package.
+receipts:
+  - field: headline
+    quote: improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to their peers
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: impact
+    quote: improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to their peers
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: impact_number
+    quote: improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to their peers
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: effect.relative
+    quote: improved by 35.7 percentage points in maths proficiency and 51.4 percentage points in arithmetic fluency compared to their peers
+    locator: Highlights, paragraph 1
+    source: 0
+  - field: reach
+    quote: The pilot engaged 384 students across 10 schools and one teacher training college
+    locator: Highlights, paragraph 1
+    source: 0

@@ -1,0 +1,82 @@
+id: rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv
+section: because
+rank: 284
+headline: >-
+  In a school-level controlled study of about 1,000 students across 11 schools in
+  Ghana, students who used the Rori WhatsApp AI math tutor had math growth scores
+  with an effect size of 0.37 higher than students in control schools.
+impact: "0.37 effect size on math growth with an AI tutor on WhatsApp (Ghana, 11 schools)"
+impact_number: "+0.37 SD"
+impact_label: "effect size on math growth scores for students using the Rori WhatsApp AI tutor, vs control schools in Ghana"
+summary: >-
+  An arXiv paper by researchers at Rising Academies, the tutor's developer, and
+  collaborators compares schools whose students used Rori, an AI-powered conversational
+  math tutor on WhatsApp, with control schools that kept regular math instruction.
+caveat: >-
+  Read from the arXiv abstract only; the abstract does not say how schools were assigned
+  or whether the trial was registered, and the authors say the results cover only year 1
+  and should be interpreted judiciously.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "Schools assigned to Rori (two 30-minute sessions per week in addition to regular math instruction) vs control schools with regular math instruction, math growth scores"
+effect:
+  relative: "Math growth scores substantially higher for the treatment group, effect size of 0.37 (p < 0.001)"
+  absolute: "Not stated in the abstract"
+reach: "Approximately 1,000 students in grades 3-9 across 11 schools in Ghana"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2024-02-15
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Effective and Scalable Math Support: Evidence on the Impact of an AI-Tutor on Math Achievement in Ghana (arXiv:2402.09809)"
+    url: https://arxiv.org/abs/2402.09809
+    doi: 10.48550/arXiv.2402.09809
+    type: primary
+conflicts: >-
+  The authors include staff of Rising Academies, which develops Rori; the paper is a
+  preprint and was not peer-reviewed as read here.
+what_would_change: "The full text, with the study dates, how schools were assigned, and whether the primary outcome was registered in advance."
+notes: >-
+  verify: the abstract gives the duration (8 months) but no calendar dates, so dates and window are left empty.
+  verify: the abstract says each school was assigned to treatment or control but not whether assignment was random; evidence is graded B rather than A for that reason.
+  verify: the extra tutoring time is part of the comparison, so the effect belongs to Rori plus added practice time.
+related: [sierra-leone-gemini-math, nigeria-edo-copilot-english-tutoring-world-bank-rct]
+history:
+  - date: 2026-12-19
+    note: Added by the backfill run.
+rationale: Treatment schools received Rori sessions on top of regular instruction while control schools did not, so the comparison tests the tutoring package and not the AI alone.
+receipts:
+  - field: headline
+    quote: approximately 1,000 students in grades 3-9 across 11 schools in Ghana
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: the math growth scores were substantially higher for the treatment group with an effect size of 0.37
+    locator: Abstract
+    source: 0
+  - field: impact
+    quote: the math growth scores were substantially higher for the treatment group with an effect size of 0.37
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: the math growth scores were substantially higher for the treatment group with an effect size of 0.37
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: the math growth scores were substantially higher for the treatment group with an effect size of 0.37
+    locator: Abstract
+    source: 0
+  - field: effect.relative
+    quote: the results were statistically significant (p < 0.001)
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: approximately 1,000 students in grades 3-9 across 11 schools in Ghana
+    locator: Abstract
+    source: 0
