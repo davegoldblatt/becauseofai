@@ -817,3 +817,21 @@ Dropped: announcements already in the inbox (IISc Aarogya Aarohan, Maharashtra s
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - Source errors: 162 source fetches failed today (mostly the Crossref retraction checks), so those were not checked.
+
+## 2026-12-19
+
+Drafted as entries today: nurse AI scribe randomized crossover (Finland, medRxiv) and teacher-facing generative AI national K-12 difference-in-differences (NBER w36146).
+
+- Accelerated cardiac MRI with vendor-agnostic AI, prospective randomized multi-centre study (Radiology: Cardiothoracic Imaging). [link](https://pubmed.ncbi.nlm.nih.gov/43210698/). Reader returned only a stub; needs the abstract or full text, then check whether patients were scanned and what the comparison and scan-time numbers are.
+- Local language models for physician letters, lower drafting time (Die Ophthalmologie). [link](https://doi.org/10.1007/s00347-026-02585-8). German abstract only seen; needs the study design, comparison and numbers.
+- AI scribe errors in Norwegian outpatient care (NEJM AI). [link](https://ai.nejm.org/doi/full/10.1056/AIcs2600962?af=R&rss=currentIssue). Already in the inbox; a harm or null candidate if it reports error rates against a baseline.
+- Medicare AI-enabled prior authorization and service use (JAMA). [link](https://jamanetwork.com/journals/jama/fullarticle/2855989). Already in the inbox.
+- AI for cardiovascular risk assessment with incomplete data, prospective cohort (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.17.26370513v1). Check whether it changed care for patients or only reports accuracy.
+
+Dropped: reviews, opinion, protocols and registrations, prediction-model papers, news pieces on jobs and trends, market releases.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref lists a new version of the paper (10.12688/f1000research.183558.2, 2026-09-17); check whether the numbers changed.
+- Source errors: 83 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.

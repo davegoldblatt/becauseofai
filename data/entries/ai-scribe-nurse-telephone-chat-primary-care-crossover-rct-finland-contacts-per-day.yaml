@@ -1,0 +1,70 @@
+id: ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day
+section: because
+rank: 292
+headline: >-
+  Because of AI-assisted documentation, nurses in telephone and chat primary care handled about
+  0.8 more contacts per working day in a randomized crossover study in Finland, with the gain
+  confined to telephone consultations.
+impact: "More patient contacts per nurse per day"
+impact_number: "+0.77"
+impact_label: "contacts per nurse per working day with an AI scribe"
+summary: >-
+  Twenty-nine nurses alternated between AI-assisted documentation and usual practice over four
+  two-week periods; the AI periods had more contacts per day, driven by phone calls.
+caveat: >-
+  A preprint, open-label, with a confidence interval that barely excludes zero; chat consultations
+  showed no gain and nurses differed widely. The measure is nurse throughput, not patient outcomes.
+domain: work
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "The same nurses during two-week periods of usual documentation, in a randomized crossover order"
+effect:
+  relative: null
+  absolute: "AI assignment increased daily contact volume by 0.77 contacts (95% confidence interval [CI] 0.02 to 1.53; p=0.044)"
+reach: "29 nurses contributing 806 working days in telephone and chat primary care"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-18
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Effect of an AI Scribe on Nursing Productivity in Telephone and Chat-Based Primary Care: A Randomized Crossover Study (medRxiv preprint)"
+    url: https://www.medrxiv.org/content/10.64898/2026.12.17.26370621v1
+    type: primary
+conflicts: "One author is employed by Tandem Health AB, the scribe's maker, and holds stock options; the trial is open-label. The preprint is not peer reviewed."
+what_would_change: null
+notes: >-
+  verify: only the abstract was available; the source gives no calendar period for the eight weeks, so dates and the window grade are left empty.
+  verify: the benefit is nurse productivity, not a patient outcome; the interval is 0.02 to 1.53.
+related: []
+history:
+  - date: 2026-12-19
+    note: Added by the daily scout.
+rationale: Randomized crossover periods of AI-assisted documentation versus usual practice in the same nurses isolate the scribe's effect on contacts per day.
+receipts:
+  - field: impact_number
+    quote: AI assignment increased daily contact volume by 0.77 contacts
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: AI assignment increased daily contact volume by 0.77 contacts (95% confidence interval [CI] 0.02 to 1.53; p=0.044)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: The analytical population comprised 29 nurses contributing 806 working days.
+    locator: Abstract, Results
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 008c3b694ae91d34ae40fc9662077b2b1e612e9125aceb450de566182cc4287b
+held:
+  reason: ungrounded
+  since: 2026-12-19
+  detail: No receipt for headline.
+  record: ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day/2026-12-19.json
