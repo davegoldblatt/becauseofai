@@ -1532,3 +1532,19 @@ Rejected or not read (about 14 queries and 9 pages read; short of the floor):
 - Baidu Apollo Go: company safety claims, no accident rate. Netradyne, Nauto, Lytx: vendor claims, not read.
 - Preteckt and Stanislaus transit maintenance: breakdowns of buses, undated. FRA rail trespass AI: detection accuracy only.
 - British Airways, NATS, Norfolk Southern: 2025 or no dated figure for people.
+
+## 2026-12-19, slice 88: papers and trial results, 2026-01-19 to 2026-01-26
+
+Drafted (3), all from abstracts (reasonable at best):
+- cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients: not-because; advanced adenoma detection 21.3% vs 20.5% (ADR 67.6% vs 59.8%); no dates in the abstract, window empty.
+- ai-rectal-effluent-image-app-bowel-prep-colonoscopy-rct-774-patients: adequate cleansing 91% vs 84.2%; no dates, window empty.
+- ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients: clinic visits 5.5 vs 13.2, healing similar; bundled; abstract only.
+
+Looked at and rejected (64 candidates, 11 flagged randomized; 7 read, rest screened by title):
+- Lausanne sepsis learning health system (npj Digit Med): read in full; the AI classified stays after discharge and the pathway was deployed with it, so the AI did not do the work behind the mortality change.
+- Anaesthesia nursing SPOC with AI learning-style personalisation (BMC Med Educ): abstract truncated, and the effect is bundled with a course redesign.
+- Radiology education trial (Eur J Radiol Open): reader timed out twice, not read.
+- NCT05126082 youth hypertension decision support: not an AI system on its face, not read.
+- Protocols (stroke education system), reviews, daixie decoction, and the medRxiv model-development, prediction and validation papers: accuracy or retrospective only.
+- ClinPreAI, HERACLES-type, ECG and echo models, TB domain-shift study: no patients reached.
+- Postoperative mortality model (BJA), prospective validation: model performance only.

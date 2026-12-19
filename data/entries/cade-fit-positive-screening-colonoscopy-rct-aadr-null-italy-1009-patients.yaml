@@ -1,0 +1,106 @@
+id: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients
+section: not-because
+rank: 285
+headline: >-
+  AI-assisted colonoscopy did not raise the advanced adenoma detection rate in
+  an Italian screening programme (21.3% vs. 20.5%), though it found more
+  adenomas overall (67.6% vs. 59.8%).
+impact: "No gain in advanced adenomas found (RCT)"
+impact_number: "21.3% vs. 20.5%"
+impact_label: "advanced adenoma detection rate, AI-assisted vs standard colonoscopy, after a positive stool test"
+summary: >-
+  In a multicentre randomized trial in Italy's FIT-based colorectal screening
+  programme, patients with a positive stool test had colonoscopy with or without
+  a computer-aided detection system. The primary endpoint, advanced adenoma
+  detection, did not differ; overall adenoma detection and adenomas per
+  colonoscopy were higher with the AI.
+caveat: >-
+  Read from the abstract held in the University of Bologna repository, not the
+  full paper; the abstract gives no trial dates, centre names or funding, and
+  the secondary gains in overall adenoma detection were not the primary
+  endpoint.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Computer-aided detection (CADe) assisted colonoscopy vs standard colonoscopy, randomized, FIT-positive screening patients, multicentre, Italy"
+effect:
+  relative: "Advanced adenoma detection rate comparable between the groups; overall adenoma detection rate significantly higher with CADe"
+  absolute: "Advanced adenoma detection rate 21.3% with CADe vs 20.5% standard; adenoma detection rate 67.6% vs 59.8%"
+reach: "1009 patients analysed (506 CADe, 503 standard) from 1077 enrolled in an organized screening programme in Italy"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-01-01
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Spada et al., United European Gastroenterology Journal 2026: Impact of Artificial Intelligence for Detection of Precancerous Colonic Lesions in a Fecal Immunochemical Blood Test-Based Organized Screening Program in Italy: A Randomized Control Trial (abstract, University of Bologna repository)"
+    url: https://doi.org/10.1002/ueg2.70176
+    doi: 10.1002/ueg2.70176
+    type: primary
+conflicts: "The abstract states no funding or author ties to the CADe vendor; the full paper was not read, so any disclosures there are not reflected here."
+what_would_change: null
+notes: >-
+  Filed under not-because because the primary endpoint (advanced adenoma
+  detection rate) did not differ; the headline also reports the secondary gain
+  in overall adenoma detection so it is not hidden.
+  verify: the source gives no period for the trial, so achieved dates and the
+  window grade are left empty.
+  verify: registered as NCT04441580 but the registration date was not read, so
+  evidence is B not A.
+  verify: published date is the journal volume year (14(1), 2026), month not
+  stated in the text read.
+related: [genial-co-cade-surveillance-colonoscopy-italy-null, eagle-cadde-colonoscopy-rct]
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: Both arms had colonoscopy for a positive stool test and differed only in whether the computer-aided detection system was used, so the comparison isolates the AI (isolated).
+receipts:
+  - field: headline
+    quote: AADR was comparable between the groups (21.3% vs. 20.5%
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: CADe significantly improved ADR (67.6% vs. 59.8%
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: AADR was comparable between the groups (21.3% vs. 20.5%
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: AADR was comparable between the groups (21.3% vs. 20.5%
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: CADe significantly improved ADR (67.6% vs. 59.8%
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Of 1077 patients enrolled, 68 were excluded due to inadequate bowel preparation, leaving 1009 patients for analysis
+    locator: Abstract, Results
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: de08301a2bf6c9faf44b5c6bc622334fcff8363d395a182560e045655c1f23c0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: fail
+  record: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-19.json
+held:
+  reason: fails-test
+  since: 2026-12-19
+  detail: "The source shows a conflict of interest the entry does not state: Medtronic supplied devices free of charge, and Spada disclosed consultancy fees from Medtronic; the entry does not disclose these ties."
+  record: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-19.json

@@ -1,0 +1,101 @@
+id: ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients
+section: because
+rank: 298
+headline: >-
+  Because of an AI-assisted telemedicine platform for chronic wounds, patients
+  needed 5.5 clinic visits against 13.2 with conventional care in a randomized
+  trial of 40 patients, with similar healing.
+impact: "5.5 vs 13.2 clinic visits"
+impact_number: "5.5 vs 13.2"
+impact_label: "clinic visits over 12 weeks, AI-assisted telemedicine vs conventional wound care"
+summary: >-
+  In a small randomized trial, patients with chronic ulcers were cared for
+  either through the Ulcer Care telemedicine platform, which uses AI to measure
+  wounds, classify tissue and alert on deterioration, or by conventional care.
+  Healing was similar and the platform group used far fewer clinic visits.
+caveat: >-
+  Only 35 of 40 patients completed it; the platform bundles telemedicine with the
+  AI, so the saving cannot be assigned to the AI alone, and the abstract's
+  caregiver quality-of-life gain had P = 0.08. Read from the abstract only.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Ulcer Care AI-assisted telemedicine platform (automatic wound measurement, tissue classification, deterioration alerts with doctor feedback) vs conventional care, randomized, 12 weeks"
+effect:
+  relative: "Wound healing rates and percentage reduction in wound area similar between the groups (noninferior); clinic visits significantly fewer with the platform"
+  absolute: "Clinic visits 5.5 vs 13.2; healing 64.9% vs 73.4%"
+reach: "40 patients with chronic ulcers randomized; 35 completed (17 platform, 18 control)"
+dates:
+  achieved_start: 2023-07
+  achieved_end: 2024-02
+  published: 2026-02-01
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Chang et al., Annals of Plastic Surgery 2026: Artificial Intelligence-Assisted Clinical Decision Support System in Telemedical Wound Care: A Randomized Controlled Trial (abstract via Europe PMC)"
+    url: https://doi.org/10.1097/SAP.0000000000004554
+    doi: 10.1097/SAP.0000000000004554
+    type: primary
+conflicts: "The abstract states no funding or conflicts; the full text could not be read, so any disclosures there are not reflected here. The platform's developers may be among the authors."
+what_would_change: null
+notes: >-
+  verify: the full text could not be read; the dates come from the abstract's
+  methods sentence.
+  verify: the abstract says wound healing rates were similar (64.9% vs 73.4%,
+  P = 0.88) and calls the platform noninferior; the trial registration was not
+  seen, so evidence is B not A.
+  verify: published date is the February 2026 issue date, day not stated.
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: The platform combined telemedicine, AI wound measurement and doctor feedback and was compared with conventional care as a package, so the effect is bundled.
+receipts:
+  - field: headline
+    quote: 5.5 ± 2.6 vs 13.2 ± 10.6
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: involving 40 patients with chronic ulcers
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: 5.5 ± 2.6 vs 13.2 ± 10.6
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 64.9% vs 73.4%
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 5.5 ± 2.6 vs 13.2 ± 10.6
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: involving 40 patients with chronic ulcers
+    locator: Abstract, Methods
+    source: 0
+  - field: reach
+    quote: Thirty-five patients completed the study (17 in the UC group, 18 in the control group)
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: between July 2023 and February 2024
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: between July 2023 and February 2024
+    locator: Abstract, Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: 7a59922de07dd9472c6ac77c1d940f84c330bd118811b3ba3434e9ba6841b45b
+held:
+  reason: ungrounded
+  since: 2026-12-19
+  detail: No receipt for impact.
+  record: ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients/2026-12-19.json
