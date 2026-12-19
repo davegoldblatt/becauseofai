@@ -1,0 +1,87 @@
+id: ai-rectal-effluent-image-app-bowel-prep-colonoscopy-rct-774-patients
+section: because
+rank: 297
+headline: >-
+  Because of a neural-network web app that judged photos of their last bowel
+  movement, 91% of colonoscopy patients had adequate bowel cleansing against
+  84.2% with standard care, in a randomized trial of 774 outpatients.
+impact: "91% vs 84.2% adequate bowel cleansing"
+impact_number: "91%"
+impact_label: "adequate bowel cleansing with AI feedback vs 84.2% with standard care"
+summary: >-
+  In a multicentre randomized trial, outpatients preparing for colonoscopy were
+  either given standard care or trained to send a photo of their last rectal
+  effluent to a web app that told them whether their preparation was adequate.
+  Cleansing quality was better in the app group.
+caveat: >-
+  Read from the publisher's abstract page, not the full paper; the abstract gives
+  no trial dates, centres or funding, and measures cleansing quality rather than
+  adenomas found.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Web application with convolutional neural network feedback on rectal-effluent photos vs standard bowel-preparation care, randomized, multicentre"
+effect:
+  relative: "Odds of adequate bowel cleansing 1.88 times higher in the intervention group in the intention-to-treat analysis"
+  absolute: "Adequate cleansing 91% vs 84.2% overall; right colon 90.4% vs 84.8%; left colon 95.3% vs 91.5%"
+reach: "774 outpatients randomized in a multicentre trial"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-04-01
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "Gimeno-García et al., American Journal of Gastroenterology 2026: An Artificial Intelligence-Guided Strategy to Reduce Poor Bowel Preparation: A Multicenter Randomized Controlled Study (publisher abstract page)"
+    url: https://doi.org/10.14309/ajg.0000000000003921
+    doi: 10.14309/ajg.0000000000003921
+    type: primary
+conflicts: "The abstract page states no funding or author ties to the app's developers; the full paper was not read, so any disclosures there are not reflected here."
+what_would_change: null
+notes: >-
+  verify: the source gives no period for the trial, so achieved dates and the
+  window grade are left empty.
+  verify: registered as NCT05871814 but the registration date was not read, so
+  evidence is B not A.
+  verify: published date is the April 2026 issue date (121(4)), day not stated.
+related: [ai-bowel-prep-app-personalized-laxative-colonoscopy-rct-zhengzhou]
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: Patients were randomized to standard care or to the same care plus the neural-network feedback app, so the arms differ only by the AI feedback (isolated).
+receipts:
+  - field: headline
+    quote: 91% vs 84.2%
+    locator: In Brief
+    source: 0
+  - field: headline
+    quote: Overall, 774 patients were eligible and randomized
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: 91% vs 84.2%
+    locator: In Brief
+    source: 0
+  - field: impact_number
+    quote: 91% vs 84.2%
+    locator: In Brief
+    source: 0
+  - field: effect.relative
+    quote: OR 1.88
+    locator: In Brief
+    source: 0
+  - field: effect.absolute
+    quote: 90.4% vs 84.8%
+    locator: In Brief
+    source: 0
+  - field: effect.absolute
+    quote: 95.3% vs 91.5%
+    locator: In Brief
+    source: 0
+  - field: reach
+    quote: Overall, 774 patients were eligible and randomized
+    locator: Abstract, Results
+    source: 0
