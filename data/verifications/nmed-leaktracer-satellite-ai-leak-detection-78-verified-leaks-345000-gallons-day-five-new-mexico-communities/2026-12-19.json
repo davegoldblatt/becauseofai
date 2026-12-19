@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities",
+  "date": "2026-12-19",
+  "as_of": "2026-12-19",
+  "entry_sha256": "e8e96702cc25e25d613319a68b4188e708d4c5aad5d6c238312171dee244bf62",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-19"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.env.nm.gov/wp-content/uploads/2026/01/2026-01-23-COMMS-NMED-launches-satellite-based-leak-detection-program-Final.pdf",
+      "ok": true,
+      "method": "pdf",
+      "fetched_at": "2026-12-19T15:42:35.925Z",
+      "final_url": "https://www.env.nm.gov/wp-content/uploads/2026/01/2026-01-23-COMMS-NMED-launches-satellite-based-leak-detection-program-Final.pdf",
+      "sha256": "41a65f981e94e77fcbf30bbd002293e23e66dcf70a85cfc81cb84d00f4aa1517",
+      "chars": 4467,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "LeakTracer has already proven effective in five New Mexico communities.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-19",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "No comparison is reported; the claimed savings concern a package of satellite data, AI detection, and on-site repairs whose contributions are not separated.",
+      "achieved_dates": {
+        "from": "press-release",
+        "conflicting": false,
+        "note": "The first half of 2025 establishes the January–June 2025 reporting span."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry discloses agency self-reporting and contractor involvement, but the source establishes no vendor funding, vendor authorship, equity, patent, or licence."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "No control, prior-period measurement, or other benchmark is reported."
+      },
+      "summary": "The release reports more than 78 verified leaks and estimated savings of 345,000 gallons daily across five communities during the first half of 2025. It supplies no comparison or estimation method, so the study fails the measured-against test."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13238,
+      "output": 697,
+      "total": 13935,
+      "cached": 0,
+      "reasoning": 166
+    },
+    "duration_ms": 17152
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The release reports more than 78 verified leaks and estimated savings of 345,000 gallons daily across five communities during the first half of 2025. It supplies no comparison or estimation method, so the study fails the measured-against test.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a press release, not a study, a registry record, or an official report.",
+      "The achieved dates come from the press release.",
+      "Not measured against something yet (No control, prior-period measurement, or other benchmark is reported.)."
+    ]
+  }
+}

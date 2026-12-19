@@ -1500,3 +1500,19 @@ Rejected or not read:
 - nAMD fluid AI characterisation (10.1038/s41598-026-40138-w): secondary analysis of trial images, not AI used on patients.
 - Epic chart summarizer protocol (medRxiv 2026.02.20.26346503): protocol, no results; the UCLA entry exists.
 - Remaining candidates (model development, UK Biobank cohorts, reviews, surveys, protocols): judged from title and snippet, not read.
+
+## 2026-12-19, slice 87: announcements: water, power, and buildings, 2025-11-12 to 2026-02-11
+
+Drafted (3), all speculative-level (organisation's own announcement):
+- arlington-water-utilities-asterra-satellite-leak-detection-34-leaks-repaired-440800-dollars: city post, estimated $440,800 and 1,130,567 gallons saved; no dates given.
+- hailey-idaho-civilsense-ai-leak-detection-22-undetected-leaks-59-million-gallons-year: vendor case study, 22 leaks assessed at 59 million gallons a year; no dates.
+- nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities: state release, first half of 2025.
+
+Rejected or not read (about 14 queries and 13 pages read; fewer than the floor, stopped short):
+- Missoula acoustic sensors (WaterWorld): pilot was 2024; "3 million gallons less pumped a day" is a quote with no AI or comparison stated.
+- ASTERRA New Mexico (GeoWeek, WaterWorld): trade rewrites of the same result as the NMED entry; used the state's release instead.
+- BrainBox AI Loyola (2024 release): read; a randomized building trial, 10% HVAC cost cut, but outside the window and not drafted this run. Lead for a later pass.
+- NextEra Grid Composer (POWER, Sept 2026): news report of a roundtable, outside the window.
+- Greenville Water, Oldcastle Georgia page: 404. Bidgely (BusinessWire), Waseda Enudge paper: 403.
+- Already entries: Thames Water, VA SYD, ApaVital, FLUIX, NTT Bonn, MIT NW23, R-Zero, Veolia.
+- Overstory, ORNL arcing tools, Penn State cooling software, Schneider studies: launches, simulations or vendor claims with no measured result for people.

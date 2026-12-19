@@ -1,0 +1,105 @@
+id: nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities
+section: because
+rank: 291
+headline: >-
+  Because of satellite AI leak detection, New Mexico's environment department says
+  a pilot in five rural communities verified more than 78 leaks and saved an
+  estimated 345,000 gallons of water a day.
+impact: "345,000 gallons a day saved (estimate)"
+impact_number: "345,000"
+impact_label: "gallons of water a day saved, estimated, in five New Mexico communities"
+summary: >-
+  The New Mexico Environment Department's LeakTracer programme uses L-band radar
+  satellite data and AI, run by contractors ASTERRA and McKim & Creed, to find
+  leaks in rural drinking-water systems; its release reports pilot results from
+  the first half of 2025.
+caveat: >-
+  The state agency's own release launching its programme; the saving is an
+  estimate with no stated baseline or method, and the release does not describe
+  how leaks were verified.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "None shown"
+effect:
+  relative: null
+  absolute: "More than 78 verified leaks and an estimated 345,000 gallons of water saved per day"
+reach: "Five New Mexico communities in the pilot; the programme is open to rural systems serving fewer than 20,000 people"
+dates:
+  achieved_start: 2025-01
+  achieved_end: 2025-06
+  published: 2026-01-23
+  added: 2026-12-19
+  updated: 2026-12-19
+sources:
+  - title: "New Mexico Environment Department: NMED launches satellite-based leak detection program (news release, 23 January 2026)"
+    url: https://www.env.nm.gov/wp-content/uploads/2026/01/2026-01-23-COMMS-NMED-launches-satellite-based-leak-detection-program-Final.pdf
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the state agency's own news release about its own programme,
+  delivered through paid contractors ASTERRA and McKim & Creed; the service is
+  free to participating systems. No independent audit.
+what_would_change: "Metered water-loss figures for the pilot systems before and after repairs, with the method for the 345,000-gallon estimate, from someone other than the agency or its contractors."
+notes: >-
+  verify: the achieved dates come from "the first half of 2025" in a news
+  release, read as January to June 2025. verify: trade press repeating the
+  contractor's release gives 82 leaks and 240 gallons per minute; this entry uses
+  only the state's own figures.
+history:
+  - date: 2026-12-19
+    note: "Added by the backfill run."
+rationale: Bundled because the saving is a state estimate for a programme combining satellite AI leads with on-site crew repairs, with no comparison that isolates the AI.
+receipts:
+  - field: headline
+    quote: A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.
+    locator: Body, paragraph beginning "LeakTracer has already proven effective"
+    source: 0
+  - field: impact
+    quote: A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.
+    locator: Body, paragraph beginning "LeakTracer has already proven effective"
+    source: 0
+  - field: impact_number
+    quote: A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.
+    locator: Body, paragraph beginning "LeakTracer has already proven effective"
+    source: 0
+  - field: effect.absolute
+    quote: A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.
+    locator: Body, paragraph beginning "LeakTracer has already proven effective"
+    source: 0
+  - field: reach
+    quote: LeakTracer has already proven effective in five New Mexico communities.
+    locator: Body, paragraph beginning "LeakTracer has already proven effective"
+    source: 0
+  - field: dates.achieved_start
+    quote: A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.
+    locator: Body, paragraph beginning "LeakTracer has already proven effective"
+    source: 0
+  - field: dates.achieved_end
+    quote: A pilot program identified more than 78 verified leaks and saved an estimated 345,000 gallons of water per day during the first half of 2025.
+    locator: Body, paragraph beginning "LeakTracer has already proven effective"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-19
+  content: e8e96702cc25e25d613319a68b4188e708d4c5aad5d6c238312171dee244bf62
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-19
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-19
+    verdict: pass
+  record: nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities/2026-12-19.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - The achieved dates come from the press release.
+    - Not measured against something yet (No control, prior-period measurement, or other benchmark is reported.).
