@@ -99,3 +99,20 @@ receipts:
     quote: Between December 2023 and June 2024, 300 patients were enrolled
     locator: Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: a25f75d1b036315490b6dfbfd82d07bc8210618fe9a91c0266ae74429641359d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month/2026-12-20.json
+  confidence: strict
