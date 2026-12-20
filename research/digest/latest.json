@@ -1,82 +1,145 @@
 {
-  "generated_at": "2026-12-19T14:11:07.159Z",
-  "since": "2026-12-18T14:11:07Z",
+  "generated_at": "2026-12-20T14:17:53.233Z",
+  "since": "2026-12-19T14:17:53Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 145,
-    "held": 201,
+    "published": 150,
+    "held": 214,
     "counts": {
-      "because": 33,
+      "because": 34,
       "not-because": 15,
       "not-yet": 5
     },
     "lower_levels": {
       "reasonable": 15,
-      "speculative": 77
+      "speculative": 81
     },
     "changed": [
       {
-        "id": "georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent",
-        "headline": "In an online Georgia Tech artificial intelligence course, students with access to the Jill Watson ChatGPT-based teaching assistant earned A grades at 66% versus 62% for students without it, and C grades at 3% versus 7%.",
+        "id": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling",
+        "headline": "Because of an AI motion-capture assessment and correction system, 79 patients recovering from ACL reconstruction had higher knee-function and balance scores than those given conventional rehabilitation in a pilot randomized trial.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv",
-        "headline": "In a school-level controlled study of about 1,000 students across 11 schools in Ghana, students who used the Rori WhatsApp AI math tutor had math growth scores with an effect size of 0.37 higher than students in control schools.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points",
-        "headline": "In a 10-week pilot in Bhutan, UNICEF reports Grade 5 students using the AI-powered Eduten platform outperformed their control group peers by 11.2 percentage points in numeracy skills and 4.6 percentage points in arithmetic fluency.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points"
-      },
-      {
-        "id": "unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points",
-        "headline": "In a 12-week pilot in Lao PDR, UNICEF reports Grade 3 students who used the AI-driven Eduten platform for remedial maths improved 35.7 percentage points in maths proficiency compared with peers following the regular curriculum.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent",
-        "headline": "In a 12-week pilot across 17 public schools in Tashkent, UNICEF reports Grade 5 students who used the AI-powered Eduten platform in one weekly maths lesson showed a 16.9 per cent increase in maths skills, against a comparison group on regular instruction.",
+        "id": "cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients",
+        "headline": "Because of computer-aided polyp detection, adenoma detection in 17,604 colonoscopies at a Chinese hospital rose from 27.31% without AI to 29.49% with it, after adjustment.",
         "change": "added",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10",
-        "headline": "A machine-learning system that personalised text messages for young adults with depression or anxiety who were not seeking treatment did not lower distress more than non-personalised messages: 23.52 against 23.54 on the Kessler scale among 120 enrolled.",
+        "id": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023",
+        "headline": "Because of an AI cardiac-arrest alert acted on within 24 hours, ward cardiac arrest fell from 2.07% to 1.06% among alerted patients in a one-year non-randomized trial at a Korean hospital.",
         "change": "added",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10"
+        "state": "held (ungrounded)",
+        "url": null
       },
       {
-        "id": "path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults",
-        "headline": "In an exploratory randomised trial of 316 UK adults, an AI-powered CBT-informed chat app (PATH) gave significantly lower anxiety and depression scores than an NHS self-help website at two weeks, with effects maintained at twelve weeks.",
+        "id": "ai-enhanced-expressive-writing-cancer-survivors-depression-anxiety-rct-china",
+        "headline": "Because of AI-enhanced expressive writing, cancer survivors reported much less depression (effect size d = 0.92) than with usual care in a 120-person randomized trial, about as much as with clinician-guided writing.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20",
-        "headline": "At Stanford, hospitalists used an AI-drafted hospital course summary in 219 of 384 discharges (57%), and their work-exhaustion burnout score fell from 1.75 to 1.20 during an 11-physician prospective pilot.",
+        "id": "ai-pose-recognition-telerehabilitation-hypertension-6mwd-rct-guangzhou",
+        "headline": "Because of an AI pose-recognition telerehabilitation app, adults with hypertension walked 62.77 m further in six minutes after 8 weeks than those given conventional offline exercise guidance, in a randomized trial of 62.",
         "change": "added",
-        "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20"
+        "state": "held (grade-split)",
+        "url": null
       },
       {
-        "id": "uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai",
-        "headline": "In a randomised stepped-wedge trial of 66 outpatient practitioners in two US states, using an ambient AI scribe lowered work exhaustion and interpersonal disengagement by 0.44 points, with 27,092 of 71,487 notes generated using ambient AI.",
+        "id": "gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month",
+        "headline": "Because of a GPT-4 WeChat agent for postoperative care, orthopedic patients scored higher on physical health at one month (46.67 vs 43.22) than patients given routine doctor communication, in a randomized trial of 261; the gap was gone by six months.",
         "change": "added",
-        "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai"
+        "state": "published",
+        "url": "https://becauseofai.org/entry/gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month"
+      },
+      {
+        "id": "ai-rectal-effluent-image-app-bowel-prep-colonoscopy-rct-774-patients",
+        "headline": "Because of a neural-network web app that judged photos of their last bowel movement, 91% of colonoscopy patients had adequate bowel cleansing against 84.2% with standard care, in a randomized trial of 774 outpatients.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients",
+        "headline": "AI-assisted colonoscopy did not raise the advanced adenoma detection rate in an Italian screening programme (21.3% vs. 20.5%), though it found more adenomas overall (67.6% vs. 59.8%).",
+        "change": "added",
+        "state": "held (fails-test)",
+        "url": null
+      },
+      {
+        "id": "ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients",
+        "headline": "Because of an AI-assisted telemedicine platform for chronic wounds, patients needed 5.5 clinic visits against 13.2 with conventional care in a randomized trial of 40 patients, with similar healing.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "samsara-safety-report-ai-dash-cams-coaching-crash-rate-73-percent-lower-30-months-175-plus-vehicle-fleets",
+        "headline": "Because of dual-facing AI dash cams, in-cab alerts and AI coaching, Samsara reports fleets of 175 or more vehicles saw a 73% decrease in crash rate over 30 months.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/samsara-safety-report-ai-dash-cams-coaching-crash-rate-73-percent-lower-30-months-175-plus-vehicle-fleets"
+      },
+      {
+        "id": "swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims",
+        "headline": "Because of the Waymo Driver, Swiss Re found 95.2% fewer bodily injury liability claims and 93.7% fewer property damage claims than human drivers in the same zip codes across 220.7 million driverless miles.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims"
+      },
+      {
+        "id": "tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa",
+        "headline": "Tesla's Austin robotaxis, each with a safety monitor aboard, reported 9 crashes in about 500,000 miles, roughly one every 55,000 miles, against one police-reported crash per 500,000 miles for US drivers, by one news analysis.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "westchester-buspatrol-ai-stop-arm-cameras-illegal-passing-down-23-8-percent",
+        "headline": "Because of AI-powered stop-arm cameras on school buses, Westchester County reports illegal school bus passing violations fell 23.8% in the programme's first full year.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day",
+        "headline": "Because of AI-assisted documentation, nurses in telephone and chat primary care handled about 0.8 more contacts per working day in a randomized crossover study in Finland, with the gain confined to telephone consultations.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12",
+        "headline": "Because school districts adopted teacher-facing generative AI platforms, student achievement in maths and English rose by 0.066 standard deviations after two years, and by 0.136 in middle schools, in a nationwide difference-in-differences working paper.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "arlington-water-utilities-asterra-satellite-leak-detection-34-leaks-repaired-440800-dollars",
+        "headline": "Because of satellite leak-detection analytics, Arlington Water Utilities in Texas says it saved an estimated $440,800 in lost water costs and 1,130,567 gallons of water.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "hailey-idaho-civilsense-ai-leak-detection-22-undetected-leaks-59-million-gallons-year",
+        "headline": "Because of AI leak detection, Hailey, Idaho found 22 previously undetected leaks losing 59 million gallons of water a year, Oldcastle Infrastructure reports.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/hailey-idaho-civilsense-ai-leak-detection-22-undetected-leaks-59-million-gallons-year"
+      },
+      {
+        "id": "nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities",
+        "headline": "Because of satellite AI leak detection, New Mexico's environment department says a pilot in five rural communities verified more than 78 leaks and saved an estimated 345,000 gallons of water a day.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities"
       }
     ],
     "held_list": [
@@ -137,6 +200,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "ai-enhanced-expressive-writing-cancer-survivors-depression-anxiety-rct-china",
+        "headline": "Because of AI-enhanced expressive writing, cancer survivors reported much less depression (effect size d = 0.92) than with usual care in a 120-person randomized trial, about as much as with clinician-guided writing.",
+        "reason": "grade-split",
+        "since": "2026-12-20",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
         "id": "ai-feedback-icbt-social-anxiety-rct-null",
         "headline": "Psychologist-reviewed AI-generated feedback in internet-delivered CBT for social anxiety was not shown to match therapist feedback in a randomized trial of 263 adults: the difference was small and inconclusive.",
         "reason": "grade-split",
@@ -172,6 +242,13 @@
         "detail": "evidence: drafter A, verifier could not grade."
       },
       {
+        "id": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling",
+        "headline": "Because of an AI motion-capture assessment and correction system, 79 patients recovering from ACL reconstruction had higher knee-function and balance scores than those given conventional rehabilitation in a pilot randomized trial.",
+        "reason": "grade-split",
+        "since": "2026-12-20",
+        "detail": "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre."
+      },
+      {
         "id": "ai-navigation-surgery-landmark-learning-medical-students-lap-chole-randomized-oita",
         "headline": "Fifth-year medical students at Oita University who learned bile-duct landmarks with AI navigation videos matched those taught by a surgeon (overall Dice 0.432 vs 0.450) and beat students who learned alone (0.351).",
         "reason": "grade-split",
@@ -186,11 +263,32 @@
         "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier isolated."
       },
       {
+        "id": "ai-pose-recognition-telerehabilitation-hypertension-6mwd-rct-guangzhou",
+        "headline": "Because of an AI pose-recognition telerehabilitation app, adults with hypertension walked 62.77 m further in six minutes after 8 weeks than those given conventional offline exercise guidance, in a randomized trial of 62.",
+        "reason": "grade-split",
+        "since": "2026-12-20",
+        "detail": "evidence: drafter B, verifier A; window: drafter no grade, verifier pre."
+      },
+      {
         "id": "ai-reconstruction-ultra-low-dose-ctpa-rct",
         "headline": "Because of AI, a deep learning CT reconstruction algorithm let a pulmonary CT angiography protocol cut effective radiation dose by 84.93% in a randomized trial of low-BMI patients while keeping diagnostic image quality.",
         "reason": "grade-split",
         "since": "2026-11-16",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "ai-rectal-effluent-image-app-bowel-prep-colonoscopy-rct-774-patients",
+        "headline": "Because of a neural-network web app that judged photos of their last bowel movement, 91% of colonoscopy patients had adequate bowel cleansing against 84.2% with standard care, in a randomized trial of 774 outpatients.",
+        "reason": "grade-split",
+        "since": "2026-12-19",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day",
+        "headline": "Because of AI-assisted documentation, nurses in telephone and chat primary care handled about 0.8 more contacts per working day in a randomized crossover study in Finland, with the gain confined to telephone consultations.",
+        "reason": "ungrounded",
+        "since": "2026-12-19",
+        "detail": "No receipt for headline."
       },
       {
         "id": "ai-second-forward-view-right-colon-adr-rct-japan",
@@ -284,6 +382,13 @@
         "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
       },
       {
+        "id": "arlington-water-utilities-asterra-satellite-leak-detection-34-leaks-repaired-440800-dollars",
+        "headline": "Because of satellite leak-detection analytics, Arlington Water Utilities in Texas says it saved an estimated $440,800 in lost water costs and 1,130,567 gallons of water.",
+        "reason": "grade-split",
+        "since": "2026-12-19",
+        "detail": "window: drafter no grade, verifier pre."
+      },
+      {
         "id": "aurora-driverless-trucks-zero-collisions-250000-driverless-miles-january-2026",
         "headline": "Aurora says its Aurora Driver hauled freight for 250,000 driverless miles with zero collisions as of January 2026.",
         "reason": "grade-split",
@@ -340,11 +445,32 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients",
+        "headline": "Because of computer-aided polyp detection, adenoma detection in 17,604 colonoscopies at a Chinese hospital rose from 27.31% without AI to 29.49% with it, after adjustment.",
+        "reason": "ungrounded",
+        "since": "2026-12-20",
+        "detail": "effect.relative (receipt 4): contradicted, The cited paragraph and Table 3 give 1.038 as the lower confidence limit, but Table 1 and the baseline results give 1.039.."
+      },
+      {
+        "id": "cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients",
+        "headline": "AI-assisted colonoscopy did not raise the advanced adenoma detection rate in an Italian screening programme (21.3% vs. 20.5%), though it found more adenomas overall (67.6% vs. 59.8%).",
+        "reason": "fails-test",
+        "since": "2026-12-19",
+        "detail": "The source shows a conflict of interest the entry does not state: Medtronic supplied devices free of charge, and Spada disclosed consultancy fees from Medtronic; the entry does not disclose these ties."
+      },
+      {
         "id": "cadly2-cad-eye-lynch-syndrome-surveillance-adenoma-detection-rct-null",
         "headline": "AI-assisted colonoscopy (CAD EYE) did not significantly raise adenoma detection in Lynch syndrome surveillance: 33.8% of patients against 30.9% with white-light colonoscopy alone, in a 757-patient randomized trial.",
         "reason": "grade-split",
         "since": "2026-11-27",
         "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
+        "id": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12",
+        "headline": "Because school districts adopted teacher-facing generative AI platforms, student achievement in maths and English rose by 0.066 standard deviations after two years, and by 0.136 in middle schools, in a nationwide difference-in-differences working paper.",
+        "reason": "ungrounded",
+        "since": "2026-12-19",
+        "detail": "No receipt for headline."
       },
       {
         "id": "catalyze-ai-methinks-tele-stroke-transfer-decision-quasi-experimental-null",
@@ -1341,6 +1467,13 @@
         "detail": "window: drafter no grade, verifier pre."
       },
       {
+        "id": "tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa",
+        "headline": "Tesla's Austin robotaxis, each with a safety monitor aboard, reported 9 crashes in about 500,000 miles, roughly one every 55,000 miles, against one police-reported crash per 500,000 miles for US drivers, by one news analysis.",
+        "reason": "grade-split",
+        "since": "2026-12-19",
+        "detail": "evidence: drafter C, verifier could not grade."
+      },
+      {
         "id": "tongji-ai-nutrition-gi-surgery-rct",
         "headline": "Because of AI-drafted, dietitian-reviewed guidance, 66.7% of gastric and colorectal cancer surgery patients at one Wuhan hospital ate enough energy 30 days after discharge, against 40.0% given standard advice.",
         "reason": "grade-split",
@@ -1374,6 +1507,13 @@
         "reason": "grade-split",
         "since": "2026-11-29",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients",
+        "headline": "Because of an AI-assisted telemedicine platform for chronic wounds, patients needed 5.5 clinic visits against 13.2 with conventional care in a randomized trial of 40 patients, with similar healing.",
+        "reason": "ungrounded",
+        "since": "2026-12-19",
+        "detail": "No receipt for impact."
       },
       {
         "id": "unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points",
@@ -1439,11 +1579,25 @@
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier pre."
       },
       {
+        "id": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023",
+        "headline": "Because of an AI cardiac-arrest alert acted on within 24 hours, ward cardiac arrest fell from 2.07% to 1.06% among alerted patients in a one-year non-randomized trial at a Korean hospital.",
+        "reason": "ungrounded",
+        "since": "2026-12-20",
+        "detail": "reach (receipt 6): contradicted, Results 3.1 reports 36,797 admissions screened and 35,627 included, contradicting the field's 35,627 screened; 2,906 alerted admissions is supported.."
+      },
+      {
         "id": "weber-911-ai-agent-non-emergency-calls-10-percent",
         "headline": "Because of an AI agent, Weber 911 in Utah says it is handling about 10% of its non-emergency calls a month after launch.",
         "reason": "grade-split",
         "since": "2026-11-22",
         "detail": "attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
+      },
+      {
+        "id": "westchester-buspatrol-ai-stop-arm-cameras-illegal-passing-down-23-8-percent",
+        "headline": "Because of AI-powered stop-arm cameras on school buses, Westchester County reports illegal school bus passing violations fell 23.8% in the programme's first full year.",
+        "reason": "grade-split",
+        "since": "2026-12-19",
+        "detail": "window: drafter no grade, verifier ongoing."
       },
       {
         "id": "westminster-council-copilot-studio-chatbot-contact-centre",
@@ -1491,20 +1645,76 @@
   },
   "verifications": [
     {
-      "id": "amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne",
-      "date": "2026-12-18",
-      "result": "published",
-      "reason": null,
-      "detail": "The preregistered randomized trial supports improvement on 13 of 14 outcomes across both arms and no significant between-group differences for most outcomes during July–August 2024. It does not establish equivalence or an added benefit from Amanda, and its per-protocol analysis excluded participants",
-      "record": "amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne/2026-12-18.json"
+      "id": "ai-enhanced-expressive-writing-cancer-survivors-depression-anxiety-rct-china",
+      "date": "2026-12-20",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "ai-enhanced-expressive-writing-cancer-survivors-depression-anxiety-rct-china/2026-12-20.json"
     },
     {
-      "id": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
-      "date": "2026-12-18",
+      "id": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling",
+      "date": "2026-12-20",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre.",
+      "record": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20.json"
+    },
+    {
+      "id": "ai-pose-recognition-telerehabilitation-hypertension-6mwd-rct-guangzhou",
+      "date": "2026-12-20",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier A; window: drafter no grade, verifier pre.",
+      "record": "ai-pose-recognition-telerehabilitation-hypertension-6mwd-rct-guangzhou/2026-12-20.json"
+    },
+    {
+      "id": "ai-rectal-effluent-image-app-bowel-prep-colonoscopy-rct-774-patients",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "ai-rectal-effluent-image-app-bowel-prep-colonoscopy-rct-774-patients/2026-12-19.json"
+    },
+    {
+      "id": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day",
+      "date": "2026-12-19",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "No receipt for impact.",
-      "record": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-18.json"
+      "detail": "No receipt for headline.",
+      "record": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day/2026-12-19.json"
+    },
+    {
+      "id": "arlington-water-utilities-asterra-satellite-leak-detection-34-leaks-repaired-440800-dollars",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "arlington-water-utilities-asterra-satellite-leak-detection-34-leaks-repaired-440800-dollars/2026-12-19.json"
+    },
+    {
+      "id": "cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients",
+      "date": "2026-12-20",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "effect.relative (receipt 4): contradicted, The cited paragraph and Table 3 give 1.038 as the lower confidence limit, but Table 1 and the baseline results give 1.039..",
+      "record": "cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients/2026-12-20.json"
+    },
+    {
+      "id": "cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "fails-test",
+      "detail": "The source shows a conflict of interest the entry does not state: Medtronic supplied devices free of charge, and Spada disclosed consultancy fees from Medtronic; the entry does not disclose these ties.",
+      "record": "cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-19.json"
+    },
+    {
+      "id": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "No receipt for headline.",
+      "record": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12/2026-12-19.json"
     },
     {
       "id": "georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent",
@@ -1515,20 +1725,28 @@
       "record": "georgia-tech-jill-watson-chatgpt-teaching-assistant-omscs-ai-course-a-grades-66-vs-62-percent/2026-12-19.json"
     },
     {
-      "id": "northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10",
-      "date": "2026-12-18",
+      "id": "gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month",
+      "date": "2026-12-20",
       "result": "published",
       "reason": null,
-      "detail": "The registry supports 120 enrolled and 16-week distress means of 23.52 versus 23.54 among 29 and 24 participants with available data in the no-coaching arms. These descriptive means, without a statistical comparison in a trial powered for feasibility, do not establish equivalent efficacy or absence ",
-      "record": "northwestern-ml-adaptive-sms-mental-health-non-treatment-seeking-young-adults-rct-null-k10/2026-12-18.json"
+      "detail": "The paper supports the reported scores and short-term benefits among 261 analyzed patients, with no significant between-group differences at six months. Registration occurred after enrollment and follow-up, preventing evidence grade A; attrition and median imputation further limit confidence.",
+      "record": "gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month/2026-12-20.json"
     },
     {
-      "id": "path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults",
-      "date": "2026-12-18",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.",
-      "record": "path-ai-mental-health-app-vs-nhs-self-help-gad-exploratory-rct-316-uk-adults/2026-12-18.json"
+      "id": "hailey-idaho-civilsense-ai-leak-detection-22-undetected-leaks-59-million-gallons-year",
+      "date": "2026-12-19",
+      "result": "published",
+      "reason": null,
+      "detail": "The vendor reports 22 previously undetected leaks and estimated annual losses of about 59.2 million gallons from a municipal deployment. The source supplies no measured comparator, achieved dates, or verified water savings after repair.",
+      "record": "hailey-idaho-civilsense-ai-leak-detection-22-undetected-leaks-59-million-gallons-year/2026-12-19.json"
+    },
+    {
+      "id": "nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities",
+      "date": "2026-12-19",
+      "result": "published",
+      "reason": null,
+      "detail": "The release reports more than 78 verified leaks and estimated savings of 345,000 gallons daily across five communities during the first half of 2025. It supplies no comparison or estimation method, so the study fails the measured-against test.",
+      "record": "nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities/2026-12-19.json"
     },
     {
       "id": "rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv",
@@ -1539,12 +1757,36 @@
       "record": "rori-whatsapp-ai-math-tutor-ghana-11-schools-effect-size-0-37-arxiv/2026-12-19.json"
     },
     {
-      "id": "stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20",
-      "date": "2026-12-18",
+      "id": "samsara-safety-report-ai-dash-cams-coaching-crash-rate-73-percent-lower-30-months-175-plus-vehicle-fleets",
+      "date": "2026-12-19",
       "result": "published",
       "reason": null,
-      "detail": "The abstract supports all cited numbers and dates in a single-arm quality improvement pilot with baseline comparisons. It establishes an association with lower physician burnout, but cannot establish causality or an in-window benefit.",
-      "record": "stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20/2026-12-18.json"
+      "detail": "The release supports the reported 73% crash-rate decrease over 30 months for fleets with 175-plus vehicles using the complete AI safety package and an analysis covering more than 2,600 fleets. It provides no calendar dates for those outcomes or independent comparison establishing causality.",
+      "record": "samsara-safety-report-ai-dash-cams-coaching-crash-rate-73-percent-lower-30-months-175-plus-vehicle-fleets/2026-12-19.json"
+    },
+    {
+      "id": "swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims",
+      "date": "2026-12-19",
+      "result": "published",
+      "reason": null,
+      "detail": "The sources support the reported claim reductions across 220.7 million autonomous miles against a zip-code-matched human benchmark, with new exposure inside the window. They support bundled attribution and an ongoing window, while the full study's methods and results were not supplied.",
+      "record": "swiss-re-waymo-220-million-miles-95-percent-fewer-bodily-injury-liability-claims/2026-12-19.json"
+    },
+    {
+      "id": "tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter C, verifier could not grade.",
+      "record": "tesla-austin-robotaxi-nine-crashes-500000-miles-safety-monitor-electrek-nhtsa/2026-12-19.json"
+    },
+    {
+      "id": "ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "No receipt for impact.",
+      "record": "ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients/2026-12-19.json"
     },
     {
       "id": "unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points",
@@ -1571,24 +1813,33 @@
       "record": "unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent/2026-12-19.json"
     },
     {
-      "id": "uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai",
-      "date": "2026-12-18",
-      "result": "published",
-      "reason": null,
-      "detail": "The abstract and registry support a randomized trial involving 66 practitioners, a 0.44-point reduction in exhaustion/disengagement, and 27,092 AI-generated notes among 71,487 notes. The achieved dates precede the window; the full paper and vendor conflict disclosures were not supplied.",
-      "record": "uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai/2026-12-18.json"
+      "id": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023",
+      "date": "2026-12-20",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "reach (receipt 6): contradicted, Results 3.1 reports 36,797 admissions screened and 35,627 included, contradicting the field's 35,627 screened; 2,906 alerted admissions is supported..",
+      "record": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json"
+    },
+    {
+      "id": "westchester-buspatrol-ai-stop-arm-cameras-illegal-passing-down-23-8-percent",
+      "date": "2026-12-19",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier ongoing.",
+      "record": "westchester-buspatrol-ai-stop-arm-cameras-illegal-passing-down-23-8-percent/2026-12-19.json"
     }
   ],
   "announced": [],
   "leads_added": [
-    "Clinical Arena, AI guideline assistant vs manual search, randomised crossover, 156 doctors (arXiv). [link](https://arxiv.org/abs/2612.29127). Written vignettes with no patients, so \"reached people\" is unmet; time ratio 0.74, fully correct 58% v 46%. Missing: any patient-level deployment.",
-    "LLM assistance and physician decision-making, three-country RCT (npj Digital Medicine; preprint read). [link](https://doi.org/10.1038/s41746-026-03111-5). Standardized vignettes, no patients. Same gap.",
-    "Ambient AI scribe and patient experience across three health systems, pre-post (JMIR Medical Informatics). [link](https://doi.org/10.2196/105281). Only the abstract could be read; descriptive survey contrast with no control. Missing: full text and what the scribe changed for patients.",
-    "Computer-aided detection with nurse pre-reading for capsule endoscopy, diagnostic accuracy and reading time (Lancet Digital Health). [link](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext). Reading-time outcome, accuracy study; full text not read. Missing: patient outcome.",
-    "Automated retinal image analysis and 2-year recall for screening negatives, North-East London, shadow mode (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.16.26370617v1). Retrospective shadow-mode analysis, not in live use. Probably not an entry.",
+    "Accelerated cardiac MRI with vendor-agnostic AI, prospective randomized multi-centre study (Radiology: Cardiothoracic Imaging). [link](https://pubmed.ncbi.nlm.nih.gov/43210698/). Reader returned only a stub; needs the abstract or full text, then check whether patients were scanned and what the comparison and scan-time numbers are.",
+    "Local language models for physician letters, lower drafting time (Die Ophthalmologie). [link](https://doi.org/10.1007/s00347-026-02585-8). German abstract only seen; needs the study design, comparison and numbers.",
+    "AI scribe errors in Norwegian outpatient care (NEJM AI). [link](https://ai.nejm.org/doi/full/10.1056/AIcs2600962?af=R&rss=currentIssue). Already in the inbox; a harm or null candidate if it reports error rates against a baseline.",
+    "Medicare AI-enabled prior authorization and service use (JAMA). [link](https://jamanetwork.com/journals/jama/fullarticle/2855989). Already in the inbox.",
+    "AI for cardiovascular risk assessment with incomplete data, prospective cohort (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.17.26370513v1). Check whether it changed care for patients or only reports accuracy.",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
     "waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.",
-    "Source errors: 162 source fetches failed today (mostly the Crossref retraction checks), so those were not checked."
+    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref lists a new version of the paper (10.12688/f1000research.183558.2, 2026-09-17); check whether the numbers changed.",
+    "Source errors: 83 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run."
   ],
   "x": {
     "username": "",
@@ -1598,40 +1849,32 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-18",
-    "pageviews": 27,
-    "visits": 24,
+    "day": "2026-12-19",
+    "pageviews": 19,
+    "visits": 18,
     "top_paths": [
       {
         "path": "/",
-        "views": 9
+        "views": 14
       },
       {
-        "path": "/entry/bellevue-ai-safer-signals-near-misses",
-        "views": 3
+        "path": "/entry/tanzania-ai-dr-screening-rct",
+        "views": 1
       },
       {
-        "path": "/entry/ucd-als-speech-bci",
-        "views": 2
+        "path": "/entry/winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
+        "views": 1
       },
       {
         "path": "/changelog",
-        "views": 2
-      },
-      {
-        "path": "/entry/dwp-microsoft-365-copilot-trial-comparison-group-time-saved",
         "views": 1
       },
       {
-        "path": "/entry/gds-uk-government-ai-coding-assistants-trial-56-minutes-per-day",
+        "path": "/entry/aim-chd-ai-secondary-prevention-fuwai-rct",
         "views": 1
       },
       {
-        "path": "/entry/nhs-england-ai-chest-xray-lung-cancer-faster-reporting",
-        "views": 1
-      },
-      {
-        "path": "/entry/honolulu-civcheck-ai-permit-review-decision-time",
+        "path": "/about",
         "views": 1
       }
     ]
