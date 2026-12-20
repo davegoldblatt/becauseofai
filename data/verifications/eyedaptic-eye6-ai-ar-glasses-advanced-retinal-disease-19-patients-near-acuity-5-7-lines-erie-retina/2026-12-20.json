@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "6e24fd6d61a0c0557728db967d48edc008f7c7b1f17f7c4ce1bb722d689845ca",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://glance.eyesoneyecare.com/stories/2026-08-18/eyedaptic-ai-smart-glasses-deliver-5-7-line-acuity-gain-in-amd/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T22:53:53.369Z",
+      "final_url": "https://glance.eyesoneyecare.com/stories/2026-08-18/eyedaptic-ai-smart-glasses-deliver-5-7-line-acuity-gain-in-amd/",
+      "sha256": "402bcf604b05640965738b6b9553a2fce4ceeb4546a2f38174388c4584d6d932",
+      "chars": 5843,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "with 17 of 19 patients ( 89% ) achieving measurable gains",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Mean improvement of 5.7 lines (more than 28 Early Treatment of Diabetic Retinopathy Study [ETDRS] letters) of near VA across all patients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Mean improvement of 5.7 lines (more than 28 Early Treatment of Diabetic Retinopathy Study [ETDRS] letters) of near VA across all patients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Mean improvement of 5.7 lines (more than 28 Early Treatment of Diabetic Retinopathy Study [ETDRS] letters) of near VA across all patients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The study was conducted independently at Erie Retina Research (ERR) and included 19 patients",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The comparison measures vision before and after fitting the complete AI-enhanced glasses, including magnification and other enhancements, without isolating AI's contribution.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source gives presentation dates but does not date the patient evaluations."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The article relays Eyedaptic's announcement about its own product and describes proprietary, patented technology; the entry discloses the commercial provenance."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The source does not establish when the patient evaluations occurred."
+      },
+      "summary": "The complete news article supports immediate gains in 17 of 19 patients and a mean improvement of 5.7 near-acuity lines with the glasses. It does not establish evaluation dates, sustained benefit, or a separately measured AI contribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13474,
+      "output": 669,
+      "total": 14143,
+      "cached": 8576,
+      "reasoning": 198
+    },
+    "duration_ms": 17185
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The complete news article supports immediate gains in 17 of 19 patients and a mean improvement of 5.7 near-acuity lines with the glasses. It does not establish evaluation dates, sustained benefit, or a separately measured AI contribution.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a news, not a study, a registry record, or an official report.",
+      "Not dated yet (The source does not establish when the patient evaluations occurred.).",
+      "The two checkers disagreed on attribution: the drafter said only-path and the verifier said bundled. The entry shows the drafter's grade, only-path; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "only-path",
+        "verifier": "bundled"
+      }
+    ]
+  }
+}

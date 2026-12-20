@@ -70,3 +70,24 @@ receipts:
     quote: The study was conducted independently at Erie Retina Research (ERR) and included 19 patients
     locator: Study description
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 6e24fd6d61a0c0557728db967d48edc008f7c7b1f17f7c4ce1bb722d689845ca
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The source does not establish when the patient evaluations occurred.).
+    - "The two checkers disagreed on attribution: the drafter said only-path and the verifier said bundled. The entry shows the drafter's grade, only-path; treat that grade as unsettled."
