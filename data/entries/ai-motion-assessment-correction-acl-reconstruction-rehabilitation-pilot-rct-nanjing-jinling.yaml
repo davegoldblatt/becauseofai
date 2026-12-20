@@ -61,11 +61,11 @@ history:
 rationale: The AI system bundled movement assessment, exercise prescription and real-time correction and was compared with conventional therapist-led rehabilitation, so the trial tests the package and not the AI alone.
 receipts:
   - field: impact_number
-    quote: "Trial Group\t47.49 ± 4.52\t57.51 ± 4.73\t64.10 ± 4.85\t68.54 ± 4.54"
+    quote: Trial Group	47.49 ± 4.52	57.51 ± 4.73	64.10 ± 4.85	68.54 ± 4.54
     locator: Table 5, Lysholm scores, four months post-surgery
     source: 0
   - field: impact_number
-    quote: "Control Group\t47.83 ± 4.92\t54.95 ± 5.39\t60.65 ± 5.11\t66.08 ± 5.08"
+    quote: Control Group	47.83 ± 4.92	54.95 ± 5.39	60.65 ± 5.11	66.08 ± 5.08
     locator: Table 5, Lysholm scores, four months post-surgery
     source: 0
   - field: headline
@@ -78,22 +78,22 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
+  model: claude-opus-5-5
   date: 2026-12-20
-  content: 720fa02bb165fd0937da0a7b1e66172114a6703647bc1b90b830d48ce1663a41
+  content: ffe52826f42df9772cb2e345f8cf00beee04f975f000fe1ac3541ddc584523cc
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
+    model: claude-opus-5-5
     date: 2026-12-20
   verifier:
     vendor: openai
     model: gpt-6.1-sol
     date: 2026-12-20
     verdict: fail
-  record: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20.json
+  record: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20-2.json
 held:
   reason: grade-split
   since: 2026-12-20
   detail: "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre."
-  record: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20.json
+  record: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20-2.json

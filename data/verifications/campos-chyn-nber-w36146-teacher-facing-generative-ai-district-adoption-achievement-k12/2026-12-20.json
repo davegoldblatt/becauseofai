@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "6ff46ec8ee354a0152d02e3f84f3aed62575775e6154e3a8b963f474dec24d7e",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.nber.org/papers/w36146",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T18:45:38.642Z",
+      "final_url": "https://www.nber.org/papers/w36146",
+      "sha256": "b5edc47413c7f01ff5279428f3a3e6bd0dd055920232a925f0ea7b4bb88d78e3",
+      "chars": 4752,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "with gains reaching 0.066 standard deviations two years after adoption",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The gains are largest in middle schools, where the estimated effect is 0.136 standard deviations after two years.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "with gains reaching 0.066 standard deviations two years after adoption",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The staggered difference-in-differences comparison evaluates district AI adoption accompanied by greater training and professional development, so it measures the adoption package.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the abstract supplies elapsed time after adoption but no calendar dates for measured benefits."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The disclosed academic funding and use of platform records do not establish vendor funding, employment, equity, or another specified conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because no calendar period for adoption or achievement measurement is given."
+      },
+      "summary": "The abstract supports achievement gains of 0.066 SD overall and 0.136 SD in middle schools two years after district adoption. It provides no calendar dates for those benefits, and the supplied landing page lacks the full methods and results."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12886,
+      "output": 578,
+      "total": 13464,
+      "cached": 8576,
+      "reasoning": 126
+    },
+    "duration_ms": 15566
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The abstract supports achievement gains of 0.066 SD overall and 0.136 SD in middle schools two years after district adoption. It provides no calendar dates for those benefits, and the supplied landing page lacks the full methods and results.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document.",
+      "Not dated yet (The dated test fails because no calendar period for adoption or achievement measurement is given.).",
+      "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C."
+    ],
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "C",
+        "verifier": "B"
+      }
+    ]
+  }
+}

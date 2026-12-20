@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "1995868602d121595b617c0116d1b449a584d3979459419eea75eb4bdabc0c51",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1002/ueg2.70176",
+      "ok": true,
+      "method": "unpaywall:html",
+      "fetched_at": "2026-12-20T18:44:57.209Z",
+      "final_url": "https://cris.unibo.it/handle/11585/1039717",
+      "sha256": "266832fc7cd7e866a5070bf63599f72612d65391075c010c2efba6e618761535",
+      "chars": 8525,
+      "truncated": false
+    },
+    {
+      "index": 1,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12822568/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T18:45:18.731Z",
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12822568/",
+      "sha256": "b9bf34b87fa31ebaef8da3a9ddda30f44d476be41098301f7fab11a788491231",
+      "chars": 39992,
+      "truncated": false
+    },
+    {
+      "index": 2,
+      "url": "https://clinicaltrials.gov/study/NCT04441580",
+      "ok": true,
+      "method": "clinicaltrials",
+      "fetched_at": "2026-12-20T18:45:18.829Z",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT04441580?format=json",
+      "sha256": "a50534036b4ebe667bda4ee30b2af5d83afd0f1683f622705bd109b3e2b7fb21",
+      "chars": 12916,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "AADR was comparable between the groups (21.3% vs. 20.5%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "CADe significantly improved ADR (67.6% vs. 59.8%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "AADR was comparable between the groups (21.3% vs. 20.5%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "AADR was comparable between the groups (21.3% vs. 20.5%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "CADe significantly improved ADR (67.6% vs. 59.8%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Of 1077 patients enrolled, 68 were excluded due to inadequate bowel preparation, leaving 1009 patients for analysis",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 1,
+      "quote": "from March 2020 to December 2023",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 1,
+      "quote": "from March 2020 to December 2023",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        },
+        {
+          "source": 1,
+          "kind": "paper",
+          "full_text": true
+        },
+        {
+          "source": 2,
+          "kind": "registry-record",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "contradicted",
+          "note": "The paper supports all stated counts, but the registry reports actual enrollment of 900 rather than 1077."
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "contradicted",
+          "note": "The methods support March 2020, but the registry gives an actual start date of May 4, 2020."
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized arms compared standard colonoscopy with the same procedure plus CADe.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": true,
+        "note": "Methods give March 2020–December 2023; the registry gives May 4, 2020–December 31, 2023, with primary completion October 31, 2023."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Medtronic supplied devices free on loan, and Spada disclosed Medtronic consultancy fees despite the paper's declaration of no conflicts."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The randomized trial supports no statistically significant improvement in advanced adenoma detection and higher overall adenoma detection among actual screening patients before the window. Enrollment and start dates conflict across sources; prospective endpoint registration is not established, so evidence grade A is unsupported and the other evidence categories do not fit."
+    },
+    "error": null,
+    "tokens": {
+      "input": 28613,
+      "output": 833,
+      "total": 29446,
+      "cached": 0,
+      "reasoning": 234
+    },
+    "duration_ms": 19585
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "reach (receipt 6): contradicted, The paper supports all stated counts, but the registry reports actual enrollment of 900 rather than 1077.; dates.achieved_start (receipt 7): contradicted, The methods support March 2020, but the registry gives an actual start date of May 4, 2020.."
+  }
+}

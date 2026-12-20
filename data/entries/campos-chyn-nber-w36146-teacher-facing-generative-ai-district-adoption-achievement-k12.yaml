@@ -67,11 +67,22 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-19
-  content: 6013c1d83d900b2e56c2cbc2788a3caacbd5badd1ba514e440476aa4b50d775a
-held:
-  reason: ungrounded
-  since: 2026-12-19
-  detail: No receipt for headline.
-  record: campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12/2026-12-19.json
+  model: claude-opus-5-5
+  date: 2026-12-20
+  content: 6ff46ec8ee354a0152d02e3f84f3aed62575775e6154e3a8b963f474dec24d7e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - Not dated yet (The dated test fails because no calendar period for adoption or achievement measurement is given.).
+    - "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C."

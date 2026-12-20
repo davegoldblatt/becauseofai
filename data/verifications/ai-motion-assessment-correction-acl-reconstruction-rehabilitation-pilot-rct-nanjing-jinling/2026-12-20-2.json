@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "ffe52826f42df9772cb2e345f8cf00beee04f975f000fe1ac3541ddc584523cc",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3390/jcm15020575",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-20T18:43:47.707Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12842572/fullTextXML",
+      "sha256": "e4ea82b0e312213c018c42d592939449ff5f3649a64079fb93d84c2acd257b5d",
+      "chars": 54773,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Trial Group\t47.49 ± 4.52\t57.51 ± 4.73\t64.10 ± 4.85\t68.54 ± 4.54",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Control Group\t47.83 ± 4.92\t54.95 ± 5.39\t60.65 ± 5.11\t66.08 ± 5.08",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Ultimately, 79 patients completed all follow-up and were included in the statistical analysis",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Ultimately, 79 patients completed all follow-up and were included in the statistical analysis",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The trial compared a supervised AI assessment, prescription and feedback rehabilitation package against conventional rehabilitation, rather than changing only AI availability.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Recruitment and surgery occurred June–December 2024, with outcomes measured through four months after surgery, placing benefits before the window; exact calendar outcome dates are not stated."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Public funding, equipment purchases and consultation with system engineers are disclosed, but no vendor funding, employment, equity, patent or licence is established."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The paper supports the reported scores and 79 completers in a randomized comparison of rehabilitation packages conducted before the window. Evidence grading is null because no preregistered primary endpoint is established, and this small randomized trial does not fit the other supplied evidence categories."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22862,
+      "output": 576,
+      "total": 23438,
+      "cached": 8576,
+      "reasoning": 128
+    },
+    "duration_ms": 15894
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

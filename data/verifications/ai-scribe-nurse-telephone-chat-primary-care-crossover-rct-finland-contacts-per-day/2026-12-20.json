@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "b0d33b86902c42753393e5ebd8f494ffb9c3cf34907e3ff0b6106b53116d6c4a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370621v1",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T18:44:04.695Z",
+      "final_url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370621v1",
+      "sha256": "f604645e4ed8aba7899c830431d1a5ea1be079a4947b9e0ba5801931538d227b",
+      "chars": 9132,
+      "truncated": false
+    },
+    {
+      "index": 1,
+      "url": "https://clinicaltrials.gov/study/NCT07750600",
+      "ok": true,
+      "method": "clinicaltrials",
+      "fetched_at": "2026-12-20T18:44:04.853Z",
+      "final_url": "https://clinicaltrials.gov/api/v2/studies/NCT07750600?format=json",
+      "sha256": "c2195e113dc954179b785d26b2b69c5e383dcc99c075bc61a96345ac42ef9a9a",
+      "chars": 8518,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "AI assignment increased daily contact volume by 0.77 contacts",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "with adjusted increases of 1.60 (CI 0.61 to 2.59) and -0.45 (CI -1.63 to 0.73) contacts per working day, respectively",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "AI assignment increased daily contact volume by 0.77 contacts",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "AI assignment increased daily contact volume by 0.77 contacts (95% confidence interval [CI] 0.02 to 1.53; p=0.044)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The analytical population comprised 29 nurses contributing 806 working days.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        },
+        {
+          "source": 1,
+          "kind": "registry-record",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The randomized crossover compares AI-assisted documentation with manual documentation in the same nurses, with other care routines unchanged.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the abstract provides no calendar dates, and the registry gives only estimated study dates, so actual timing and window eligibility cannot be established."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The entry discloses the author's Tandem employment and stock options and the vendor's participation in study design and manuscript preparation."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because estimated registry dates and the publication date do not establish when the measured benefit occurred."
+      },
+      "summary": "The abstract supports the reported productivity effects and reach, and the registry documents a randomized crossover design with a registered primary endpoint. Actual study dates are absent, so the in-window grade is unsupported."
+    },
+    "error": null,
+    "tokens": {
+      "input": 16343,
+      "output": 789,
+      "total": 17132,
+      "cached": 0,
+      "reasoning": 289
+    },
+    "duration_ms": 18597
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier A; window: drafter in, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": "A"
+      },
+      {
+        "grade": "window",
+        "drafter": "in",
+        "verifier": null
+      }
+    ]
+  }
+}

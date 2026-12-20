@@ -94,11 +94,11 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-18
-  content: 2f2baf5a10870e3350fadf80d5c073ddd672f4a8d4ecc7ce3c093c3d203b9a75
+  model: claude-opus-5-5
+  date: 2026-12-20
+  content: 6619768af1c8ebc4863881825d2b9ac2949c3afb79bfd5f53d918f8bee23b39b
 held:
   reason: ungrounded
   since: 2026-12-18
-  detail: No receipt for impact.
-  record: fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-18.json
+  detail: "impact: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  record: fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-20.json

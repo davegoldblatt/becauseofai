@@ -79,16 +79,26 @@ receipts:
     locator: Highlights, paragraph 1
     source: 0
   - field: reach
-    quote: "Tashkent—527 of whom used Eduten during one weekly maths lesson, while 519 received regular instruction"
+    quote: Tashkent—527 of whom used Eduten during one weekly maths lesson, while 519 received regular instruction
     locator: Highlights, paragraph 1
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-19
-  content: aa2f0853e8750df722af7f8ccb2162b2a53a5420512a7b21ee5254b3dee3c448
-held:
-  reason: ungrounded
-  since: 2026-12-19
-  detail: "reach: the quote is not in source 0 (quote not found in the source text)."
-  record: unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent/2026-12-19.json
+  model: claude-opus-5-5
+  date: 2026-12-20
+  content: fc9476cd85c75c08f685b791a335a71e69034979c0156089737a0b49182b45b8
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: unicef-eduten-ai-maths-pilot-uzbekistan-grade-5-tashkent-maths-skills-16-9-percent/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the source does not establish when the pilot occurred.).

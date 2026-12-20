@@ -99,22 +99,22 @@ receipts:
     source: 1
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-19
-  content: de08301a2bf6c9faf44b5c6bc622334fcff8363d395a182560e045655c1f23c0
+  model: claude-opus-5-5
+  date: 2026-12-20
+  content: 1995868602d121595b617c0116d1b449a584d3979459419eea75eb4bdabc0c51
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-19
+    model: claude-opus-5-5
+    date: 2026-12-20
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-19
+    date: 2026-12-20
     verdict: fail
-  record: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-19.json
+  record: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-20.json
 held:
-  reason: fails-test
-  since: 2026-12-19
-  detail: "The source shows a conflict of interest the entry does not state: Medtronic supplied devices free of charge, and Spada disclosed consultancy fees from Medtronic; the entry does not disclose these ties."
-  record: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-19.json
+  reason: ungrounded
+  since: 2026-12-20
+  detail: "reach (receipt 6): contradicted, The paper supports all stated counts, but the registry reports actual enrollment of 900 rather than 1077.; dates.achieved_start (receipt 7): contradicted, The methods support March 2020, but the registry gives an actual start date of May 4, 2020.."
+  record: cade-fit-positive-screening-colonoscopy-rct-aadr-null-italy-1009-patients/2026-12-20.json

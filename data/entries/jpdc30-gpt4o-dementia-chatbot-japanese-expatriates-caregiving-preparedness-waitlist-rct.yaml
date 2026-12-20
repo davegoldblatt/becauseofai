@@ -75,22 +75,11 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-16
-  content: c88b5fd5533bab70600f93de90bf35efda6a843bdb9c898b92236b97a42ff74d
-verification:
-  drafter:
-    vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-16
-  verifier:
-    vendor: openai
-    model: gpt-6.1-sol
-    date: 2026-12-16
-    verdict: fail
-  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
+  model: claude-opus-5-5
+  date: 2026-12-20
+  content: 9af10b3697552b2aba871c3693ba63551ade7c43da1e12b4f157fb4829c7941b
 held:
   reason: ungrounded
   since: 2026-12-16
-  detail: "reach (receipt 4): unsupported, The quote counts 57 recruits, whereas the entry counts 56 randomized participants; the latter and the 37/19 allocation are confirmed in subsequent sentences.."
-  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
+  detail: "headline: the quote is no longer in source 0 (the source text changed since the receipt was written); impact_number: the quote is no longer in source 0 (the source text changed since the receipt was written); effect.absolute: the quote is no longer in source 0 (the source text changed since the receipt was written); reach: the quote is no longer in source 0 (the source text changed since the receipt was written); reach: the quote is no longer in source 0 (the source text changed since the receipt was written); dates.achieved_start: the quote is no longer in source 0 (the source text changed since the receipt was written)."
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-20.json

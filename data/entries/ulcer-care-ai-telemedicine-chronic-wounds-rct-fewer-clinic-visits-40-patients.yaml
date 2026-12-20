@@ -97,11 +97,22 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-19
-  content: 7a59922de07dd9472c6ac77c1d940f84c330bd118811b3ba3434e9ba6841b45b
+  model: claude-opus-5-5
+  date: 2026-12-20
+  content: d5b5e35f585156e977cd1da386c4aab71ed28fa9aad31a0960d195a67b80a32c
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: fail
+  record: ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients/2026-12-20.json
 held:
-  reason: ungrounded
-  since: 2026-12-19
-  detail: No receipt for impact.
-  record: ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients/2026-12-19.json
+  reason: grade-split
+  since: 2026-12-20
+  detail: "evidence: drafter B, verifier could not grade."
+  record: ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients/2026-12-20.json

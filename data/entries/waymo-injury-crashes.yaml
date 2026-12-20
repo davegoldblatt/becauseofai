@@ -92,7 +92,7 @@ receipts:
     locator: Overall crash reduction panel
     source: 0
   - field: effect.absolute
-    quote: "All Locations\t0.63\t4.00"
+    quote: All Locations	0.63	4.00
     locator: Any-Injury-Reported Crash Rates table, IPMM Waymo vs Benchmark
     source: 0
   - field: effect.absolute
@@ -110,5 +110,10 @@ receipts:
 drafted:
   vendor: anthropic
   model: claude-opus-5-5
-  date: 2026-10-23
-  via: claude-login
+  date: 2026-12-20
+  content: dc3b63153c2d6240dde297f718f2d5cc252fdb5404e468b2b27f9809e6e927dd
+held:
+  reason: ungrounded
+  since: 2026-12-20
+  detail: No receipt for dates.achieved_start.
+  record: waymo-injury-crashes/2026-12-20.json

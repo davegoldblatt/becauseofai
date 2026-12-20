@@ -98,22 +98,20 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
+  model: claude-opus-5-5
   date: 2026-12-20
-  content: c3dc70027e26674795666e821958218a97ba4236ecffc5dc8c09c549c0fd1f80
+  content: 9ca68ba0c81e0a385ccb0a98b89d2402f14b7e0efd01a3d617208175e2824244
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
+    model: claude-opus-5-5
     date: 2026-12-20
   verifier:
     vendor: openai
     model: gpt-6.1-sol
     date: 2026-12-20
-    verdict: fail
-  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json
-held:
-  reason: ungrounded
-  since: 2026-12-20
-  detail: "reach (receipt 6): contradicted, Results 3.1 reports 36,797 admissions screened and 35,627 included, contradicting the field's 35,627 screened; 2,906 alerted admissions is supported.."
-  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json
+    verdict: pass
+  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20-2.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said ai-vs-ai. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
