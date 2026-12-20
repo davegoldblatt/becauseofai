@@ -1601,3 +1601,22 @@ Rejected or not drafted:
 - Kansas DOL 80% (Fast Company 403), Colorado Substack (403), Arizona DCS 17 minutes (Route Fifty, read): tool unnamed, an estimate.
 - LA County AI plan check, North Carolina DMV, Bogotá/Pacifica secondary copies, Nevada appeals: no primary page, no AI attribution, or a plan.
 - Search reached about twelve queries and sixteen pages; many results were vendor marketing with no named agency.
+
+## 2026-12-20, slice 89: announcements: accessibility, 2025-11-12 to 2026-02-11
+
+Drafted 1 (speculative, trade-press report of the company's announcement):
+- eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina: 17 of 19 patients gained, mean 5.7 lines near acuity at fitting; no dates in the source, window left empty.
+
+Rejected or not drafted:
+- InnoCaption AI vs CART post (read): tens of thousands of users, no outcome.
+- Phonak Infinio fNIRS study (HHTM, read): lab brain imaging, no number about people.
+- UC Davis ALS speech BCI, June 2026 (read): already an entry (ucd-als-speech-bci).
+- Waymap-SG Singapore (Malay Mail, read): 12 testers said "many" found it easier, no count or measure.
+- Signapse UK rail BSL (Railway Gazette 403; vendor-side reach figures only, no outcome).
+- MBTA Aira pilot (Metro, read): 2019 launch notice, no results.
+- Wandercraft Personal Exoskeleton (read): simulated home tasks in a usability study, May 2025; FDA clearance release has no outcome numbers.
+- Be My Eyes business blog (read): "sessions have gone through the roof", no figure.
+- Fitzgerald/Starkey DNN hearing aids (Frontiers, read): 20 listeners, but outcome is test scores and KEMAR dB, authors employed by Starkey; no usable number about people.
+- FOX AI cochlear implant fitting (PubMed 36728126): NOT READ, stub only. Healio 25-person AI vision aids crossover: NOT READ, stub.
+- Meta glasses JAMA Ophthalmology: sighted investigators, not patients. AFB surveys: opinion. Sorenson, ChatSign, DeepMind sign-to-text: launches or proofs of concept.
+- About twenty-four queries and twelve pages read; most accessibility results were launches, surveys or lab studies.
