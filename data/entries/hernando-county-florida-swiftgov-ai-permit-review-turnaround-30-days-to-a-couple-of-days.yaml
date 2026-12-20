@@ -1,0 +1,70 @@
+id: hernando-county-florida-swiftgov-ai-permit-review-turnaround-30-days-to-a-couple-of-days
+section: because
+rank: 306
+headline: >-
+  Because of Swiftgov, an AI permit-review tool, Hernando County, Florida says its permit
+  turnaround fell from 30 days to a couple of days.
+impact: "Permit turnaround from 30 days to a couple of days"
+impact_number: "30 days"
+impact_label: "former permit turnaround in Hernando County, now a couple of days with an AI assist"
+summary: >-
+  Tampa Bay 28 reports that Hernando County, Florida partnered with Swiftbuild.ai to use its
+  Swiftgov software, which scans regulations to process permits, and quotes the county
+  administrator on the change in waiting time. County staff still review each output before a
+  permit is issued.
+caveat: >-
+  A local television report quoting the county administrator, with no dates, no permit type
+  breakdown and no independent figures. The county's own page was not found.
+domain: infrastructure
+ai_type: hybrid
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "County permit turnaround before Swiftgov (30 days) against after (a couple of days), as stated by the county administrator"
+effect:
+  relative: null
+  absolute: "Permit wait went from 30 days to a couple of days"
+reach: null
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Tampa Bay 28: New AI speeds Florida permits up from weeks to days clearing backlogs"
+    url: https://www.tampabay28.com/news/local-news/new-ai-speeds-florida-permits-up-from-weeks-to-days-clearing-backlogs
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a news report relaying the county administrator's statement and the claims of the
+  co-founder of Swiftbuild.ai, the vendor that makes Swiftgov, about the county's own programme.
+  No independent audit.
+what_would_change: "County permit-office data on turnaround by permit type before and after Swiftgov, with dates and staffing levels."
+notes: >-
+  verify: the article gives no date or period for the 30-day and couple-of-days figures, so
+  achieved dates and the window grade are left empty. Published year 2026 is taken from the
+  article's reference to 2025 as past; the page prints no exact date. The vendor co-founder also
+  says 87% of applicants now have error-free submissions; that vendor claim is not used here.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the before and after waits are a county official's own statement, with no dated data and no comparison for volume or staffing changes.
+receipts:
+  - field: headline
+    quote: We were at 30 days, and now it's just a couple of days
+    locator: Body, paragraph 4
+    source: 0
+  - field: impact
+    quote: We were at 30 days, and now it's just a couple of days
+    locator: Body, paragraph 4
+    source: 0
+  - field: impact_number
+    quote: We were at 30 days, and now it's just a couple of days
+    locator: Body, paragraph 4
+    source: 0
+  - field: effect.absolute
+    quote: We were at 30 days, and now it's just a couple of days
+    locator: Body, paragraph 4
+    source: 0

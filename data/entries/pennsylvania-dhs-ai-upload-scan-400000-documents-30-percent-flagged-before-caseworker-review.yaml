@@ -1,0 +1,79 @@
+id: pennsylvania-dhs-ai-upload-scan-400000-documents-30-percent-flagged-before-caseworker-review
+section: because
+rank: 310
+headline: >-
+  Because of an AI document scan, Pennsylvania's Department of Human Services has checked nearly
+  400,000 client uploads since October 2025 and flagged about 30 percent for issues that could delay
+  processing.
+impact: "Nearly 400,000 uploads scanned, about 30 percent flagged"
+impact_number: "~30%"
+impact_label: "of nearly 400,000 benefit-application uploads flagged by AI for issues that could delay processing"
+summary: >-
+  Pennsylvania's Office of Administration reports that the Department of Human Services uses AI to
+  scan documents clients upload, telling them of blurriness, image-quality and relevance problems.
+  It says this reduces the time caseworkers spend deciphering poor scans or asking clients to
+  resubmit.
+caveat: >-
+  The state's own press release. It reports how many documents were scanned and flagged, not how
+  much processing time or resubmission fell, and has no comparison group.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: ongoing
+comparison: "No comparison group; the release counts scanned and flagged documents and says the flags reduce caseworker time on poor scans"
+effect:
+  relative: "About 30 percent of scanned documents were flagged for issues that could delay processing"
+  absolute: "Nearly 400,000 documents scanned since launch in October 2025"
+reach: null
+dates:
+  achieved_start: "2025-10"
+  achieved_end: null
+  published: 2026-04-15
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Pennsylvania Office of Administration: Shapiro Administration Expands Safe and Responsible AI Across State Government"
+    url: https://www.pa.gov/agencies/oa/newsroom/shapiro-admin-expands-safe-responsible-ai-improve-services
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the Commonwealth of Pennsylvania's own press release about its own programmes. It
+  does not name the AI vendor. No independent audit.
+what_would_change: "DHS data on resubmission rates and application processing time before and after the upload check."
+notes: >-
+  verify: the release says the AI "reduces the time spent by caseworkers" but gives no measured
+  time, so the benefit shown is the count of flagged uploads, not time saved. The type of AI (a
+  document-quality model) is the drafter's reading of "scan documents ... blurriness, image
+  quality, and relevance"; the release does not name the system. The same release's unemployment
+  chatbot figure is a separate entry.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the release counts flagged uploads without a comparison, so the effect on processing time is not measured.
+receipts:
+  - field: headline
+    quote: Since its launch in October 2025, nearly 400,000 documents have been scanned, with approximately 30 percent flagged for issues that could delay processing.
+    locator: Document Processing paragraph
+    source: 0
+  - field: impact
+    quote: Since its launch in October 2025, nearly 400,000 documents have been scanned, with approximately 30 percent flagged for issues that could delay processing.
+    locator: Document Processing paragraph
+    source: 0
+  - field: impact_number
+    quote: Since its launch in October 2025, nearly 400,000 documents have been scanned, with approximately 30 percent flagged for issues that could delay processing.
+    locator: Document Processing paragraph
+    source: 0
+  - field: effect.relative
+    quote: Since its launch in October 2025, nearly 400,000 documents have been scanned, with approximately 30 percent flagged for issues that could delay processing.
+    locator: Document Processing paragraph
+    source: 0
+  - field: effect.absolute
+    quote: Since its launch in October 2025, nearly 400,000 documents have been scanned, with approximately 30 percent flagged for issues that could delay processing.
+    locator: Document Processing paragraph
+    source: 0
+  - field: dates.achieved_start
+    quote: Since its launch in October 2025, nearly 400,000 documents have been scanned, with approximately 30 percent flagged for issues that could delay processing.
+    locator: Document Processing paragraph
+    source: 0
