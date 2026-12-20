@@ -1,0 +1,114 @@
+id: cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients
+section: because
+rank: 304
+headline: >-
+  Because of computer-aided polyp detection, adenoma detection in 17,604
+  colonoscopies at a Chinese hospital rose from 27.31% without AI to 29.49%
+  with it, after adjustment.
+impact: "Adenoma detection rate 29.49% with AI vs 27.31% without"
+impact_number: "29.49% vs 27.31%"
+impact_label: "adenoma detection rate, colonoscopy with vs without AI"
+summary: >-
+  At Wenzhou Central Hospital the polyp-detection system was installed on all
+  endoscopy systems from 1 November 2021. Comparing procedures done with and
+  without it, adjusted for patient and endoscopist characteristics, AI
+  assistance went with a higher adenoma detection rate and polyp detection
+  rate, driven by diminutive lesions. It made no significant difference to
+  advanced adenomas or sessile serrated lesions, and helped male endoscopists
+  more than female ones.
+caveat: >-
+  A retrospective single-centre cohort in which AI and non-AI procedures are
+  separated by implementation date, so time trends could contribute; the paper
+  mainly studies endoscopist sex, and AI had no significant effect on advanced
+  adenomas.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Colonoscopies performed with computer-aided detection vs without it at the same hospital (January 2021 to August 2022, transition period excluded), adjusted for nine patient and endoscopist confounders"
+effect:
+  relative: "Adjusted odds ratio 1.121 for adenoma detection with AI (95% CI 1.038 to 1.210)"
+  absolute: "Adenoma detection rate 29.49% with AI vs 27.31% without"
+reach: "17,604 patients undergoing colonoscopy at one tertiary hospital in Zhejiang Province"
+dates:
+  achieved_start: 2021-11
+  achieved_end: 2022-08
+  published: 2026-01-12
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Exploring the influence of endoscopist characteristics and artificial intelligence on adenoma detection in colonoscopy (Front Med 2026;12:1720617)"
+    url: https://doi.org/10.3389/fmed.2025.1720617
+    doi: 10.3389/fmed.2025.1720617
+    type: primary
+conflicts: "Funded by Chinese national and provincial research grants; the authors declare no commercial or financial relationships. The paper does not name the CADe vendor."
+what_would_change: null
+notes: >-
+  verify: AI and non-AI procedures are separated by installation date, so the
+  comparison is before and after, not concurrent; the June to October 2021
+  transition was excluded.
+  verify: the paper says it uses the same dataset as a previously published
+  study of AI and adenoma detection (its reference 17), which may be a separate
+  source for the same result.
+  verify: window is pre because the data end in August 2022.
+related: []
+history:
+  - date: 2026-12-20
+    note: Added by the backfill run.
+rationale: The same hospital's colonoscopies were compared with and without the detection software after adjustment, but the split is by installation date, so the AI's contribution is isolated only as far as the adjustment holds.
+receipts:
+  - field: headline
+    quote: AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210
+    locator: Results, Impact of AI assistance on endoscopists' detection rates
+    source: 0
+  - field: impact
+    quote: AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210
+    locator: Results, Impact of AI assistance on endoscopists' detection rates
+    source: 0
+  - field: impact_number
+    quote: AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210
+    locator: Results, Impact of AI assistance on endoscopists' detection rates
+    source: 0
+  - field: effect.relative
+    quote: AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210
+    locator: Results, Impact of AI assistance on endoscopists' detection rates
+    source: 0
+  - field: effect.absolute
+    quote: AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210
+    locator: Results, Impact of AI assistance on endoscopists' detection rates
+    source: 0
+  - field: reach
+    quote: After excluding ineligible individuals, 17,604 eligible patients were included in the final analysis
+    locator: Results, Baseline characteristics of the study cohort
+    source: 0
+  - field: dates.achieved_start
+    quote: From November 1, 2021, all endoscopic systems were fully equipped with CADe
+    locator: Methods, Study design and data sources
+    source: 0
+  - field: dates.achieved_end
+    quote: patients who underwent colonoscopy between January 1, 2021, and August 10, 2022
+    locator: Methods, Study design and data sources
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: dfc0967ac7219f462461b963eaea615fb8eabe96419e16e17d83f6b0e34e5196
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: fail
+  record: cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients/2026-12-20.json
+held:
+  reason: ungrounded
+  since: 2026-12-20
+  detail: "effect.relative (receipt 4): contradicted, The cited paragraph and Table 3 give 1.038 as the lower confidence limit, but Table 1 and the baseline results give 1.039.."
+  record: cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients/2026-12-20.json

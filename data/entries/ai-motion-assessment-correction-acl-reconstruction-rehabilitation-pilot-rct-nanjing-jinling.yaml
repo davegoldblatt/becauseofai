@@ -1,0 +1,87 @@
+id: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling
+section: because
+rank: 303
+headline: >-
+  Because of an AI motion-capture assessment and correction system, 79 patients
+  recovering from ACL reconstruction had higher knee-function and balance scores
+  than those given conventional rehabilitation in a pilot randomized trial.
+impact: "Higher Lysholm, IKDC and balance scores over four months after ACL surgery"
+summary: >-
+  Patients who had arthroscopic ACL reconstruction at a hospital in Nanjing
+  were randomized to conventional therapist-led exercise or to rehabilitation
+  guided by a markerless 3D motion-capture system that assessed movement,
+  prescribed exercises and corrected them with real-time feedback. At months
+  two, three and four the AI-guided group scored higher on the Lysholm and IKDC
+  knee scores and the Berg Balance Scale, and had higher exercise-adherence
+  scores. No serious adverse events were reported in either group.
+caveat: >-
+  A single-centre pilot with 80 patients, no registration mentioned, four
+  months of follow-up and group differences of a few score points whose
+  clinical importance is not assessed.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "AI-based assessment and correction system-guided rehabilitation vs conventional therapist-led rehabilitation after ACL reconstruction, randomized by random number table"
+effect:
+  relative: null
+  absolute: null
+reach: "79 patients who completed follow-up at one hospital"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-01-10
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Evaluation of the Efficacy of an Artificial Intelligence-Based Assessment and Correction System in the Rehabilitation of Patients Following Anterior Cruciate Ligament Reconstruction Surgery (J Clin Med 2026;15(2):575)"
+    url: https://doi.org/10.3390/jcm15020575
+    doi: 10.3390/jcm15020575
+    type: primary
+conflicts: "Funded by the National Natural Science Foundation of China; the authors report no competing interests. The paper says engineers responsible for the AI-based assessment system were consulted in refining the protocol."
+what_would_change: null
+notes: >-
+  verify: the source gives recruitment between June and December 2024 but no
+  period for the benefit itself, so achieved dates and the window grade are
+  left empty.
+  verify: the paper calls itself a pilot randomized trial and mentions no trial
+  registration, so evidence is B and not A.
+  verify: both arms also did supervised training; the AI system bundles
+  assessment, prescription and feedback, so attribution is bundled.
+related: []
+history:
+  - date: 2026-12-20
+    note: Added by the backfill run.
+rationale: The AI system bundled movement assessment, exercise prescription and real-time correction and was compared with conventional therapist-led rehabilitation, so the trial tests the package and not the AI alone.
+receipts:
+  - field: headline
+    quote: Ultimately, 79 patients completed all follow-up and were included in the statistical analysis
+    locator: Methods 2.1 Study Design and Participants
+    source: 0
+  - field: reach
+    quote: Ultimately, 79 patients completed all follow-up and were included in the statistical analysis
+    locator: Methods 2.1 Study Design and Participants
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 720fa02bb165fd0937da0a7b1e66172114a6703647bc1b90b830d48ce1663a41
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: fail
+  record: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20.json
+held:
+  reason: grade-split
+  since: 2026-12-20
+  detail: "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre."
+  record: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20.json

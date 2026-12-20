@@ -1,0 +1,113 @@
+id: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023
+section: because
+rank: 302
+headline: >-
+  Because of an AI cardiac-arrest alert acted on within 24 hours, ward cardiac
+  arrest fell from 2.07% to 1.06% among alerted patients in a one-year
+  non-randomized trial at a Korean hospital.
+impact: "Ward cardiac arrest 1.06% vs 2.07% when the AI alert was acted on"
+impact_number: "2.07% → 1.06%"
+impact_label: "ward cardiac arrest, alerted patients without vs with a response"
+summary: >-
+  VUNO Med DeepCARS, a deep-learning score computed from four routine vital
+  signs, was shown in the electronic record at Inha University Hospital for
+  all general-ward admissions. Among patients who triggered an alert, those
+  reassessed or treated within 24 hours had fewer ward cardiac arrests and
+  fewer in-hospital deaths than those whose alert drew no action, after
+  adjustment for age, sex, department, admission early-warning score, season
+  and weekday.
+caveat: >-
+  Patients were grouped by whether staff responded to the alert, not randomized,
+  at a single hospital, and the authors could not adjust for comorbidity or
+  initial severity; the trial was registered retrospectively.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Alerted patients reassessed or treated within 24 h (AI-guided cohort) vs alerted patients with no action in 24 h (usual care cohort), same hospital, same year"
+effect:
+  relative: "Adjusted risk ratio 0.54 (95% CI 0.20–0.88) for ward cardiac arrest; adjusted RR 0.65 (95% CI 0.32–0.98) for in-hospital mortality"
+  absolute: "Cardiac arrest 2.07% vs 1.06%; in-hospital mortality 2.74% vs 1.70%"
+reach: "35,627 general ward admissions screened by the AI, 2906 of which triggered an alert"
+dates:
+  achieved_start: 2023-01
+  achieved_end: 2023-12
+  published: 2026-01-20
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Clinical Effectiveness of an Artificial Intelligence-Based Prediction Model for Cardiac Arrest in General Ward-Admitted Patients: A Non-Randomized Controlled Trial (Diagnostics 2026;16(2):335)"
+    url: https://doi.org/10.3390/diagnostics16020335
+    doi: 10.3390/diagnostics16020335
+    type: primary
+conflicts: "The trial received funding from VUNO Inc., the manufacturer, for implementing the devices and organisational costs; two authors are VUNO employees who implemented and managed the software. Inha University Hospital sponsored the trial. The trial was registered retrospectively (KCT00099266)."
+what_would_change: null
+notes: >-
+  verify: groups were defined by the clinical response to the first alert, so
+  the comparison is not randomized and the usual care cohort was often admitted
+  during rapid-response off-hours.
+  verify: window is pre because the trial ended in December 2023, more than
+  twelve months before the entry was added.
+  verify: a multicentre stepped-wedge cluster randomized trial (KCT0010243) is
+  under way per the paper.
+related: []
+history:
+  - date: 2026-12-20
+    note: Added by the backfill run.
+rationale: Both cohorts were alerted by the same AI score in the same hospital and year, and differed in whether staff acted on the alert, so the comparison isolates the effect of responding to the AI's alert, though without randomization.
+receipts:
+  - field: headline
+    quote: The incidence of cardiac arrest significantly decreased from 2.07% to 1.06% (adjusted risk ratio (RR), 0.54; 95% confidence interval (CI), 0.20–0.88; p < 0.01)
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: The incidence of cardiac arrest significantly decreased from 2.07% to 1.06% (adjusted risk ratio (RR), 0.54; 95% confidence interval (CI), 0.20–0.88; p < 0.01)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: The incidence of cardiac arrest significantly decreased from 2.07% to 1.06% (adjusted risk ratio (RR), 0.54; 95% confidence interval (CI), 0.20–0.88; p < 0.01)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: In-hospital mortality also significantly declined (adjusted RR, 0.65; 95% CI, 0.32–0.98; p < 0.05)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: All-cause in-hospital mortality was 2.74% in the usual care cohort and 1.70% in the AI-SaMD-guided cohort
+    locator: Results 3.2.1
+    source: 0
+  - field: reach
+    quote: Of 35,627 general ward admissions, 2906 triggered an AI-SaMD alert
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: conducted over 1 year (1 January to 31 December 2023) at Inha University Hospital
+    locator: Methods 2.1 Study Design and Population
+    source: 0
+  - field: dates.achieved_end
+    quote: conducted over 1 year (1 January to 31 December 2023) at Inha University Hospital
+    locator: Methods 2.1 Study Design and Population
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: c3dc70027e26674795666e821958218a97ba4236ecffc5dc8c09c549c0fd1f80
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: fail
+  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json
+held:
+  reason: ungrounded
+  since: 2026-12-20
+  detail: "reach (receipt 6): contradicted, Results 3.1 reports 36,797 admissions screened and 35,627 included, contradicting the field's 35,627 screened; 2,906 alerted admissions is supported.."
+  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json
