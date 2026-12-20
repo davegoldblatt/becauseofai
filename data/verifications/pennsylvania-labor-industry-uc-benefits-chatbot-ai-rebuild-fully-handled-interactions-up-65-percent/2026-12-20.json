@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "pennsylvania-labor-industry-uc-benefits-chatbot-ai-rebuild-fully-handled-interactions-up-65-percent",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "f0dcb87067d7908f287923c6f9671f97531fc5068d98db04df11aa7d3345d2cf",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.pa.gov/agencies/oa/newsroom/shapiro-admin-expands-safe-responsible-ai-improve-services",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T15:33:36.178Z",
+      "final_url": "https://www.pa.gov/agencies/oa/newsroom/shapiro-admin-expands-safe-responsible-ai-improve-services",
+      "sha256": "3038c23f82c1cafa191015e1ce397d8e87bcc6a88f8e2bace4a2283f64356eb4",
+      "chars": 21132,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Since its relaunch, the number of customers whose interactions were handled entirely by the UC benefits chatbot increased by approximately 65 percent.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Since its relaunch, the number of customers whose interactions were handled entirely by the UC benefits chatbot increased by approximately 65 percent.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Since its relaunch, the number of customers whose interactions were handled entirely by the UC benefits chatbot increased by approximately 65 percent.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Since its relaunch, the number of customers whose interactions were handled entirely by the UC benefits chatbot increased by approximately 65 percent.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "rebuilt its chatbots for unemployment compensation benefits for workers and unemployment compensation taxes for employers in June 2025",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "press-release",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "ongoing"
+      },
+      "attribution_rationale": "The comparison concerns the chatbot rebuild before and after relaunch, without separating AI from other changes in the rebuild.",
+      "achieved_dates": {
+        "from": "press-release",
+        "conflicting": false,
+        "note": "The release dates the relaunch to June 2025 and reports cumulative improvement in April 2026, without specifying a measurement end date."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The Commonwealth reports performance of its own chatbot, as the entry discloses."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The complete government press release supports an approximately 65 percent increase in customers whose interactions were handled entirely by the chatbot following its June 2025 rebuild. It provides no base counts, precise measurement end date, independent comparison, or evidence that customers' questions were resolved."
+    },
+    "error": null,
+    "tokens": {
+      "input": 16391,
+      "output": 534,
+      "total": 16925,
+      "cached": 8576,
+      "reasoning": 74
+    },
+    "duration_ms": 15375
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The complete government press release supports an approximately 65 percent increase in customers whose interactions were handled entirely by the chatbot following its June 2025 rebuild. It provides no base counts, precise measurement end date, independent comparison, or evidence that customers' questions were resolved.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a press release, not a study, a registry record, or an official report.",
+      "The achieved dates come from the press release.",
+      "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."
+    ],
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      }
+    ]
+  }
+}

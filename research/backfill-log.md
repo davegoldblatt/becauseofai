@@ -1580,3 +1580,24 @@ Looked at and rejected (67 candidates, 10 flagged randomized; 8 read, rest scree
 - E+DIEting_Lab nutrition chatbot (Nutrients): student perceptions, no comparison.
 - COPD AI agent qualitative study: interviews, no outcome.
 - Meta-analysis, surveys, reviews, protocols, model-development preprints (sepsis, VAP, TBI, ECG, PET, dementia, echo): no people reached or accuracy only.
+
+## 2026-12-20, slice 91: announcements: government and public services, 2025-11-12 to 2026-02-11
+
+Drafted 7 (all speculative, organisation's own announcement):
+- bogota-linea-195-soundhound-ai-voice-agent-wait-2-minutes-5-seconds-to-2-seconds: city line wait 2m5s to 2s (vendor press release).
+- hernando-county-florida-swiftgov-ai-permit-review-turnaround-30-days-to-a-couple-of-days: county administrator quote in local TV news.
+- alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025: department's award nomination, one-week call count.
+- cra-service-feedback-program-generative-ai-tool-file-time-5-hours-to-3-75-hours: OECD.AI catalogue of CRA's own account; bundled with process redesign.
+- ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent: trade-press report of agency talk.
+- pennsylvania-dhs-ai-upload-scan-400000-documents-30-percent-flagged-before-caseworker-review and pennsylvania-labor-industry-uc-benefits-chatbot-ai-rebuild-fully-handled-interactions-up-65-percent: both from the state's April 2026 release.
+
+Rejected or not drafted:
+- Colorado/Stanford UI adjudication trial (CSLAW paper, read): randomized, null, but on historical cases in a sandbox, so no people reached.
+- UK Consult (water consultation): gov.uk release and copies would not read (403); only a trade rewrite; also staff analysis, not people.
+- UK Extract and planning prototype (gov.uk release, read): "expected to save" and "aims to", forecasts only.
+- HMRC Ask HMRC (news rewrite, read): interaction counts only, no comparison.
+- Adalat AI Andhra Pradesh (vendor blog, read): hours saved are a multiplier estimate; Yourstory page 403.
+- San José Wordly (Smart Cities Dive, read): cost saving only, participation gain has no number.
+- Kansas DOL 80% (Fast Company 403), Colorado Substack (403), Arizona DCS 17 minutes (Route Fifty, read): tool unnamed, an estimate.
+- LA County AI plan check, North Carolina DMV, Bogotá/Pacifica secondary copies, Nevada appeals: no primary page, no AI attribution, or a plan.
+- Search reached about twelve queries and sixteen pages; many results were vendor marketing with no named agency.

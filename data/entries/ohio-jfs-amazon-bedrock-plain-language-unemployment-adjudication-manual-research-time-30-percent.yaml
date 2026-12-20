@@ -1,0 +1,89 @@
+id: ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent
+section: because
+rank: 309
+headline: >-
+  Because of a plain-language version of its policy manual made with Amazon Bedrock, Ohio's
+  unemployment adjudicators cut research time by roughly 30%.
+impact: "About 30% less research time"
+impact_number: "30%"
+impact_label: "less staff research time for Ohio unemployment adjudicators using an AI-simplified manual"
+summary: >-
+  Ohio's Department of Job & Family Services used generative AI on Amazon Bedrock to turn a
+  470-page unemployment adjudication manual, with the state's code and rules, into a plain-language
+  version. Its chief architect described the result at AWS Summit Washington, D.C., as reported by
+  StateTech Magazine.
+caveat: >-
+  A trade-press report of a conference talk by the agency's own architect, with no measurement
+  method, comparison group or dates given. Staff time, not claimants' wait, is what was measured.
+domain: work
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Staff research time on adjudication questions before and after the plain-language manual, as stated by the agency's chief architect"
+effect:
+  relative: "Reduced staff research time by roughly 30%"
+  absolute: null
+reach: null
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-07
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "StateTech Magazine: Ohio Uses Generative AI to Simplify Unemployment Policies, Improve Call Reviews"
+    url: https://statetechmagazine.com/article/2026/07/ohio-uses-generative-ai-simplify-unemployment-policies-improve-call-reviews
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a trade-press report of the Ohio agency's own description of its own project,
+  presented at an AWS event alongside an AWS solutions architect, with Amazon Bedrock as the
+  vendor service. The article carries CDW advertising. No independent audit.
+what_would_change: "An Ohio audit or timed comparison of adjudicators' research time and claim processing time before and after the manual, with dates."
+notes: >-
+  verify: the article gives no period for the 30% reduction, so achieved dates and the window grade
+  are left empty. The agency only projects, and has not measured, a 5% cut in claim processing
+  time and a 50% rise in call reviews; those are not used.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the 30% is the agency architect's own statement of staff research time, with no measurement method or comparison group.
+receipts:
+  - field: headline
+    quote: the project reduced staff research time by roughly 30%
+    locator: Body, "Focusing AI on High-Value Work"
+    source: 0
+  - field: impact
+    quote: the project reduced staff research time by roughly 30%
+    locator: Body, "Focusing AI on High-Value Work"
+    source: 0
+  - field: impact_number
+    quote: the project reduced staff research time by roughly 30%
+    locator: Body, "Focusing AI on High-Value Work"
+    source: 0
+  - field: effect.relative
+    quote: the project reduced staff research time by roughly 30%
+    locator: Body, "Focusing AI on High-Value Work"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 20945334dc2f350b126eb98fa20ad65f4dd034f06305c03a0bf3d1cb4451411a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The reported reduction implies a comparison with prior staff research time, but no measurement method or achieved dates are provided.).

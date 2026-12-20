@@ -1,0 +1,94 @@
+id: bogota-linea-195-soundhound-ai-voice-agent-wait-2-minutes-5-seconds-to-2-seconds
+section: because
+rank: 305
+headline: >-
+  Because of an AI voice agent, callers to Bogotá's Línea 195 city-services line now wait an
+  average of 2 seconds for an answer, down from 2 minutes and 5 seconds.
+impact: "Average wait from 2 minutes 5 seconds to 2 seconds"
+impact_number: "2 seconds"
+impact_label: "average wait to reach an answer on Bogotá's city-services line, down from 2 minutes 5 seconds"
+summary: >-
+  SoundHound AI announced that Línea 195, the Bogotá District's 24/7 line for city services,
+  complaints, petitions and guidance, now uses an AI voice agent called Alex to handle inbound
+  calls for nearly 8 million residents, and reported the average wait before and after.
+caveat: >-
+  The vendor's own press release about its own product, reporting averages with no dates, no
+  control group and no independent audit. The first phase covers information and guidance only.
+domain: infrastructure
+ai_type: hybrid
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Average wait for an answer on Línea 195 before the AI agent (2 minutes 5 seconds) against the wait with it (2 seconds), as stated by the vendor"
+effect:
+  relative: null
+  absolute: "Average wait for an answer fell from 2 minutes 5 seconds to 2 seconds"
+reach: "Nearly 8 million Bogotá residents served by the line"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-11-19
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "SoundHound AI press release (GlobeNewswire, via Yahoo Finance): Bogotá's Línea 195 Now Serves Nearly 8 Million Residents With an AI Voice Agent Powered by SoundHound AI"
+    url: https://finance.yahoo.com/technology/ai/articles/bogot-l-nea-195-now-140500278.html
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is SoundHound AI's own paid press release about its own platform (OASYS), built with
+  its partners Outsourcing S.A.S. BIC and DipDig. The city did not publish the figures in this
+  source. No independent audit.
+what_would_change: "A Bogotá District report of Línea 195 answer times and abandoned calls before and after launch, with dates and the share of calls handled by Alex."
+notes: >-
+  verify: the press release gives no period for the before and after waits, so achieved dates and
+  the window grade are left empty. The release also says Alex resolves 91% of trained-topic
+  inquiries without transfer and that satisfaction rose from 2.8 to 4.8 out of 5; neither is used
+  as a headline number here.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the before and after waits are the vendor's own averages with no dates or comparison group, so the AI agent cannot be separated from other changes to the line.
+receipts:
+  - field: headline
+    quote: residents now wait an average of just 2 seconds for an answer, down from an average of 2 minutes and 5 seconds before Alex
+    locator: Paragraph 2
+    source: 0
+  - field: impact
+    quote: residents now wait an average of just 2 seconds for an answer, down from an average of 2 minutes and 5 seconds before Alex
+    locator: Paragraph 2
+    source: 0
+  - field: impact_number
+    quote: residents now wait an average of just 2 seconds for an answer, down from an average of 2 minutes and 5 seconds before Alex
+    locator: Paragraph 2
+    source: 0
+  - field: effect.absolute
+    quote: residents now wait an average of just 2 seconds for an answer, down from an average of 2 minutes and 5 seconds before Alex
+    locator: Paragraph 2
+    source: 0
+  - field: reach
+    quote: serves nearly 8 million residents
+    locator: Paragraph 1
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 4ce6d192652742a09f4f9c76bef0ebf3bb6439944bfe1f68e2ebf7d8e4d57436
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: bogota-linea-195-soundhound-ai-voice-agent-wait-2-minutes-5-seconds-to-2-seconds/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - Not dated yet (The source reports actual callers and a before-and-after comparison involving the AI service, but gives no dates for the measured benefit.).
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."

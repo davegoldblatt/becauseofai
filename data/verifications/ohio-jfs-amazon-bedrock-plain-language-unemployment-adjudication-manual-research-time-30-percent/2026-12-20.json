@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "20945334dc2f350b126eb98fa20ad65f4dd034f06305c03a0bf3d1cb4451411a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://statetechmagazine.com/article/2026/07/ohio-uses-generative-ai-simplify-unemployment-policies-improve-call-reviews",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T15:33:06.693Z",
+      "final_url": "https://statetechmagazine.com/article/2026/07/ohio-uses-generative-ai-simplify-unemployment-policies-improve-call-reviews",
+      "sha256": "fd11598d6b9cfba19d2f6b71bdd03aac42ea22ab1d0e34130e8f1e5421b8a2d6",
+      "chars": 5869,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the project reduced staff research time by roughly 30%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "the project reduced staff research time by roughly 30%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the project reduced staff research time by roughly 30%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "the project reduced staff research time by roughly 30%",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "D",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The reported comparison is research using the original manual versus an AI-produced streamlined manual, combining AI with content simplification and reorganization.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the source supplies no dates for the reported benefit."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The result is reported by the agency itself alongside an AWS solutions architect who worked on the projects, at an AWS event; the entry discloses these relationships."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The reported reduction implies a comparison with prior staff research time, but no measurement method or achieved dates are provided."
+      },
+      "summary": "The article supports an agency-reported roughly 30% reduction in staff research time from an AI-produced simplified manual. It provides no measurement details, independent verification, or dates establishing when the benefit occurred."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13099,
+      "output": 558,
+      "total": 13657,
+      "cached": 0,
+      "reasoning": 109
+    },
+    "duration_ms": 14310
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The article supports an agency-reported roughly 30% reduction in staff research time from an AI-produced simplified manual. It provides no measurement details, independent verification, or dates establishing when the benefit occurred.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a news, not a study, a registry record, or an official report.",
+      "Not dated yet (The reported reduction implies a comparison with prior staff research time, but no measurement method or achieved dates are provided.)."
+    ]
+  }
+}

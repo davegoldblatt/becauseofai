@@ -1,0 +1,101 @@
+id: alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025
+section: because
+rank: 307
+headline: >-
+  Because of an Amazon Lex AI voice system, the Alabama Department of Revenue's Where's My Refund
+  line handled 101,913 calls in one week in February 2025 without an agent.
+impact: "101,913 refund-status calls handled in one week"
+impact_number: "101,913"
+impact_label: "refund-status calls handled by the AI phone line in the week of February 24-28, 2025"
+summary: >-
+  The Alabama Department of Revenue told the Federation of Tax Administrators that its Where's My
+  Refund phone line, down since October 2023 because the old system reached end of life, was
+  replaced within 7 days by a new line powered by Amazon Lex, an AI chatbot. It reports the calls
+  the new line handled, including in Spanish.
+caveat: >-
+  The department's own award nomination about its own project, with no comparison group and no
+  independent audit. It does not state how many of the calls would otherwise have needed an agent,
+  though it says the line took calls with no wait and no need to talk to an agent.
+domain: infrastructure
+ai_type: hybrid
+grades:
+  evidence: D
+  attribution: bundled
+  window: pre
+comparison: "Calls handled by the new AI phone line in one week against a period when the line was down and staff had to answer the calls instead (no figures for the earlier period)"
+effect:
+  relative: null
+  absolute: "The line handled 101,913 calls in the week of February 24-28, 2025, 1,522 of them in Spanish"
+reach: "Callers to the Where's My Refund line"
+dates:
+  achieved_start: "2025-02-24"
+  achieved_end: "2025-02-28"
+  published: 2025-02
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Alabama Department of Revenue: FTA Awards Nomination, Where's My Refund IVR Project"
+    url: https://taxadmin.org/wp-content/uploads/resources/award-submissions/wheres-my-refund-ivr-alabama-dor.pdf
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the Alabama Department of Revenue's own award nomination about its own project.
+  The system was built with AWS, the cloud provider the department chose, and runs on Amazon Lex
+  and AWS Connect. No independent audit.
+what_would_change: "Department call logs showing the share of Where's My Refund calls resolved without an agent, and agent call volume before and after launch."
+notes: >-
+  verify: the nomination form carries no date; the 2025 date of publication is inferred from the
+  week it names (February 24-28, 2025) and is recorded as month only. The achieved range is that
+  one week. The form also says the line handled approximately 4,000 calls per day in Tax Year
+  2023-24; an AWS blog (not typed as a source here) repeats a 20-minute to 3-minute call duration
+  that this document does not state.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the figure is a one-week call count from the department itself, with no measured before-period for the same calls and a replacement system built after the old one failed.
+receipts:
+  - field: headline
+    quote: This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.
+    locator: Section "What comes next"
+    source: 0
+  - field: impact
+    quote: This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.
+    locator: Section "What comes next"
+    source: 0
+  - field: impact_number
+    quote: This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.
+    locator: Section "What comes next"
+    source: 0
+  - field: effect.absolute
+    quote: This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.
+    locator: Section "What comes next"
+    source: 0
+  - field: dates.achieved_start
+    quote: This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.
+    locator: Section "What comes next"
+    source: 0
+  - field: dates.achieved_end
+    quote: This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.
+    locator: Section "What comes next"
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: e2a3e3f5054f9701ff0ea98a8ab530cf7f76a710df05bd84fdab40e2594c1fd8
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - "Not measured against something yet (The comparison test fails: the outage is described, but no comparable outcome is measured during it; historical call volume does not establish a benefit comparison.)."
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."

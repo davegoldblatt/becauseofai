@@ -1,0 +1,93 @@
+id: pennsylvania-labor-industry-uc-benefits-chatbot-ai-rebuild-fully-handled-interactions-up-65-percent
+section: because
+rank: 311
+headline: >-
+  Because of an AI rebuild of its unemployment benefits chatbot, Pennsylvania says the number of
+  customers whose interactions the chatbot handled entirely rose by approximately 65 percent.
+impact: "About 65 percent more interactions handled entirely by the chatbot"
+impact_number: "~65%"
+impact_label: "more customers handled entirely by Pennsylvania's unemployment benefits chatbot since its AI relaunch"
+summary: >-
+  Pennsylvania's Department of Labor & Industry rebuilt its unemployment compensation chatbots in
+  June 2025 with AI that matches a wider range of user phrasing to preapproved, curated answers and
+  escalates to a live representative when a question falls outside them. The state reports the
+  change in fully handled interactions.
+caveat: >-
+  The state's own press release. It reports a relative rise with no base count, no period end and
+  no comparison for demand changes, and does not say whether customers' questions were resolved.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: D
+  attribution: bundled
+  window: ongoing
+comparison: "Customers whose interactions were handled entirely by the UC benefits chatbot after the June 2025 relaunch against before it, as stated by the state"
+effect:
+  relative: "Interactions handled entirely by the chatbot increased by approximately 65 percent"
+  absolute: null
+reach: null
+dates:
+  achieved_start: "2025-06"
+  achieved_end: null
+  published: 2026-04-15
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Pennsylvania Office of Administration: Shapiro Administration Expands Safe and Responsible AI Across State Government"
+    url: https://www.pa.gov/agencies/oa/newsroom/shapiro-admin-expands-safe-responsible-ai-improve-services
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is the Commonwealth of Pennsylvania's own press release about its own chatbot. It does
+  not name a vendor. No independent audit.
+what_would_change: "Department of Labor & Industry counts of chatbot conversations, escalations to live agents and call-centre wait times before and after the relaunch."
+notes: >-
+  verify: the release gives June 2025 for the rebuild and no end of the period measured; the 65
+  percent is a relative figure with no base count. The chatbot matches phrasing to curated answers
+  and does not generate new ones, so the AI type is the drafter's reading as classic-ml.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the 65 percent is the state's own relative figure with no base count or control for changes in demand.
+receipts:
+  - field: headline
+    quote: Since its relaunch, the number of customers whose interactions were handled entirely by the UC benefits chatbot increased by approximately 65 percent.
+    locator: Customer Service paragraph
+    source: 0
+  - field: impact
+    quote: Since its relaunch, the number of customers whose interactions were handled entirely by the UC benefits chatbot increased by approximately 65 percent.
+    locator: Customer Service paragraph
+    source: 0
+  - field: impact_number
+    quote: Since its relaunch, the number of customers whose interactions were handled entirely by the UC benefits chatbot increased by approximately 65 percent.
+    locator: Customer Service paragraph
+    source: 0
+  - field: effect.relative
+    quote: Since its relaunch, the number of customers whose interactions were handled entirely by the UC benefits chatbot increased by approximately 65 percent.
+    locator: Customer Service paragraph
+    source: 0
+  - field: dates.achieved_start
+    quote: rebuilt its chatbots for unemployment compensation benefits for workers and unemployment compensation taxes for employers in June 2025
+    locator: Customer Service paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: f0dcb87067d7908f287923c6f9671f97531fc5068d98db04df11aa7d3345d2cf
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: pennsylvania-labor-industry-uc-benefits-chatbot-ai-rebuild-fully-handled-interactions-up-65-percent/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - The achieved dates come from the press release.
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."

@@ -1,0 +1,99 @@
+id: cra-service-feedback-program-generative-ai-tool-file-time-5-hours-to-3-75-hours
+section: because
+rank: 308
+headline: >-
+  Because of an internal generative AI tool and process redesign, the Canada Revenue Agency's
+  Service Feedback Program cut average time per file from 5 hours to 3.75 hours.
+impact: "5 hours to 3.75 hours per file"
+impact_number: "3.75 hrs"
+impact_label: "average time per client file, down from 5 hours, in the CRA Service Feedback Program"
+summary: >-
+  The CRA gave its Service Feedback Program officers a generative AI tool, loaded with the
+  program's procedure manuals, to review cases and prepare correspondence. The agency's entry in
+  the OECD.AI policy navigator reports the change in time per file and the added capacity.
+caveat: >-
+  The agency's own account as listed by OECD.AI, which says the time fell after AI and other
+  business process re-engineering, so the AI share cannot be separated. No comparison group,
+  dates or independent audit.
+domain: work
+ai_type: generative
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Average processing time per file before the tool and process changes (5 hours) against after (3.75 hours), as reported by the program"
+effect:
+  relative: "A 25% efficiency gain in time per file"
+  absolute: "Average processing time per file decreased from 5 hours to 3.75 hours"
+reach: "About 10,000 additional clients served annually with the same workforce"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-10-29
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "OECD.AI policy navigator: Modernising CRA's Service Feedback Program with the integration of generative AI into its national operations"
+    url: https://oecd.ai/en/dashboards/policy-initiatives/modernising-cras-service-feedback-program-with-the-integration-of-generative-ai-into-its-national-operations
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is a catalogue entry that restates the Canada Revenue Agency's own description of its
+  own programme, added by an OECD analyst; the figures are the program's own. The agency reports
+  the gain together with a separate business process review. No independent audit.
+what_would_change: "A CRA or Auditor General evaluation of time per file and quality scores with dates, separating the AI tool from the process redesign."
+notes: >-
+  verify: the page gives a start year of 2025 for the initiative but no dates for the before and
+  after file times, so achieved dates and the window grade are left empty. It also reports a 42%
+  rise in quality review scores and 82% weekly use by officers; those are not used as headline
+  numbers.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The grade is bundled because the agency itself says the time per file fell after the AI tool and other business process re-engineering, with no comparison that separates them.
+receipts:
+  - field: headline
+    quote: After implementation, average processing time per file decreased from 5 hours to 3.75 hours (a 25% efficiency gain).
+    locator: Other relevant details, Results, outcomes and impacts
+    source: 0
+  - field: impact
+    quote: After implementation, average processing time per file decreased from 5 hours to 3.75 hours (a 25% efficiency gain).
+    locator: Other relevant details, Results, outcomes and impacts
+    source: 0
+  - field: impact_number
+    quote: After implementation, average processing time per file decreased from 5 hours to 3.75 hours (a 25% efficiency gain).
+    locator: Other relevant details, Results, outcomes and impacts
+    source: 0
+  - field: effect.relative
+    quote: After implementation, average processing time per file decreased from 5 hours to 3.75 hours (a 25% efficiency gain).
+    locator: Other relevant details, Results, outcomes and impacts
+    source: 0
+  - field: effect.absolute
+    quote: After implementation, average processing time per file decreased from 5 hours to 3.75 hours (a 25% efficiency gain).
+    locator: Other relevant details, Results, outcomes and impacts
+    source: 0
+  - field: reach
+    quote: The program can now serve approximately 10,000 additional clients annually with the same workforce.
+    locator: Other relevant details, Results, outcomes and impacts
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 56fb37e5efd4da8e5f9c668b27540dddcdb8c90b6d0a7795dd7ebf7ae018e21d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: cra-service-feedback-program-generative-ai-tool-file-time-5-hours-to-3-75-hours/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the source gives no identifiable measurement period for the reported benefit.).
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."

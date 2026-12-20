@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "hernando-county-florida-swiftgov-ai-permit-review-turnaround-30-days-to-a-couple-of-days",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "592a782fdd9bc8767a610b27608e182ff9e92948d7eee1e0b3d6a30a64305b4d",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.tampabay28.com/news/local-news/new-ai-speeds-florida-permits-up-from-weeks-to-days-clearing-backlogs",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T15:32:50.895Z",
+      "final_url": "https://www.tampabay28.com/news/local-news/new-ai-speeds-florida-permits-up-from-weeks-to-days-clearing-backlogs",
+      "sha256": "b93ad7f90705cf68fd9aafcf81a84eabd9756f9547fcff47e5b9bad9fee08fec",
+      "chars": 5607,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "We were at 30 days, and now it's just a couple of days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "We were at 30 days, and now it's just a couple of days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "We were at 30 days, and now it's just a couple of days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "We were at 30 days, and now it's just a couple of days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "D",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The administrator compares turnaround before and after adoption of the AI-assisted county workflow, without a comparison separating AI from other implementation changes.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the source does not establish when the reported reduction occurred."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The report includes promotional claims from the vendor's co-founder, which the entry discloses."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The source does not date the reported turnaround improvement; references to hurricanes and earlier reporting do not establish its timing."
+      },
+      "summary": "The source supports the administrator's claim that permit turnaround fell from 30 days to a couple of days after Swiftgov adoption. It provides neither dated results nor independent comparative data."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13180,
+      "output": 613,
+      "total": 13793,
+      "cached": 0,
+      "reasoning": 182
+    },
+    "duration_ms": 15688
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The source supports the administrator's claim that permit turnaround fell from 30 days to a couple of days after Swiftgov adoption. It provides neither dated results nor independent comparative data.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is a news, not a study, a registry record, or an official report.",
+      "Not dated yet (The source does not date the reported turnaround improvement; references to hurricanes and earlier reporting do not establish its timing.)."
+    ]
+  }
+}
