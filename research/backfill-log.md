@@ -1564,3 +1564,19 @@ Looked at and rejected (55 candidates, 11 flagged randomized; 7 read, rest scree
 - TRANSFORM-HF heterogeneity, eDOSTHI and other protocols, reviews and meta-analyses, trial emulation, couples education ML subgroup analysis: no AI doing work for patients.
 - medRxiv models (TB domain shift, ECG, echo, EEG, sleep, ICU, PPD, OSCE grading, suicide-risk LLMs): accuracy or retrospective only.
 - NCT05655832 COPD sensor data: observational association, not read further.
+
+## 2026-12-20, slice 86: papers and trial results, 2026-01-26 to 2026-02-02
+
+Drafted (3), all from full text:
+- vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023: Diagnostics prospective non-randomized trial, 35,627 admissions; ward cardiac arrest 2.07% to 1.06% when the alert was acted on; B; vendor funded and employs two authors; retrospectively registered.
+- ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling: J Clin Med pilot RCT, 79 analysed; higher Lysholm, IKDC and Berg scores; no registration, so B; bundled; benefit period not stated, dates and window empty.
+- cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients: Front Med retrospective cohort; ADR 29.49% with CADe vs 27.31%; before/after by install date; may share its dataset with an earlier paper.
+
+Looked at and rejected (67 candidates, 10 flagged randomized; 8 read, rest screened by title):
+- TRICORDER Lancet trial, MASAI interval-cancer paper, urogynecology chatbot RCT: already entries.
+- Penn implantable epilepsy device (medRxiv): 13 inpatients, prototype, no comparison or outcome number.
+- Rib fracture detection JMIR: accuracy only (the page read returned an appendix).
+- Paediatric ICH tool (Pediatr Radiol): retrospective accuracy only.
+- E+DIEting_Lab nutrition chatbot (Nutrients): student perceptions, no comparison.
+- COPD AI agent qualitative study: interviews, no outcome.
+- Meta-analysis, surveys, reviews, protocols, model-development preprints (sepsis, VAP, TBI, ECG, PET, dementia, echo): no people reached or accuracy only.
