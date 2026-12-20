@@ -835,3 +835,19 @@ Dropped: reviews, opinion, protocols and registrations, prediction-model papers,
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref lists a new version of the paper (10.12688/f1000research.183558.2, 2026-09-17); check whether the numbers changed.
 - Source errors: 83 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.
+
+## 2026-12-20
+
+No entries drafted today (137 candidates, 14 flagged randomized).
+
+- AI- and VR-supported multicomponent learning for feedback literacy, 68 medical students, randomized (BMC Medical Education). [link](https://doi.org/10.1186/s12909-026-10500-7). Full text read: two arms vs usual clerkship, adjusted post-test SOC-FL difference about 21 and 23 points. Bundle of workshop, VR scenarios, AI reflection and peer dialogue, so the AI's own contribution is not separable; outcome is a study-specific checklist. Needs a decision on attribution before it could be an entry.
+- British Dental Journal, 24/7 chatbot to support medical emergencies pilot ("The TPD will see you now"). [link](https://doi.org/10.1038/s41415-026-0339-7). Feasibility pilot; check for any measured outcome among trainees.
+- IISc oral cancer screening (80,000 people) and Maharashtra sugarcane announcements are already in the inbox; the kidney-cancer "13 of 13" and Alzheimer's one-minute news items are accuracy claims and were dropped.
+
+Dropped: protocols and registrations (AEA 19824, 14588, 19323; ISRCTN16177142; T1D LLM protocol), reviews, prediction-model and validation papers, viewpoints, surveys, market releases, opinion.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref lists a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether the numbers changed.
+- Source errors: 99 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.
