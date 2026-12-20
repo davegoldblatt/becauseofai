@@ -1548,3 +1548,19 @@ Looked at and rejected (64 candidates, 11 flagged randomized; 7 read, rest scree
 - Protocols (stroke education system), reviews, daixie decoction, and the medRxiv model-development, prediction and validation papers: accuracy or retrospective only.
 - ClinPreAI, HERACLES-type, ECG and echo models, TB domain-shift study: no patients reached.
 - Postoperative mortality model (BJA), prospective validation: model performance only.
+
+## 2026-12-20, slice 90: papers and trial results, 2026-01-12 to 2026-01-19
+
+Drafted (3), two from full text, one from an abstract:
+- ai-pose-recognition-telerehabilitation-hypertension-6mwd-rct-guangzhou: JMIR RCT of 62; 6-minute walk +62.77 m, SBP 4.11 lower; full text; bundled; dates not given for the measurement period, window empty; vendor thanked for technical support.
+- gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month: npj Digit Med RCT of 261; physical health 46.67 vs 43.22 at 1 month, level by 6 months; full text; registered after enrolment, so B.
+- ai-enhanced-expressive-writing-cancer-survivors-depression-anxiety-rct-china: Psycho-Oncology RCT of 120; depression d = 0.92 vs usual care, clinician arm did better on fear of progression; abstract only.
+
+Looked at and rejected (55 candidates, 11 flagged randomized; 7 read, rest screened by title):
+- Peru white-light vs AI colonoscopy RCT (Rev Gastroenterol Peru): PubMed page and Europe PMC gave no text, not read.
+- NCT04857060 advance care planning videos: results record read; videos, not an AI system.
+- CT-PE yield LLM (medRxiv, Alberta): accuracy of report labelling only, no patients reached.
+- BJA postoperative mortality model: prediction accuracy only.
+- TRANSFORM-HF heterogeneity, eDOSTHI and other protocols, reviews and meta-analyses, trial emulation, couples education ML subgroup analysis: no AI doing work for patients.
+- medRxiv models (TB domain shift, ECG, echo, EEG, sleep, ICU, PPD, OSCE grading, suicide-risk LLMs): accuracy or retrospective only.
+- NCT05655832 COPD sensor data: observational association, not read further.

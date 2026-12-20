@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "a25f75d1b036315490b6dfbfd82d07bc8210618fe9a91c0266ae74429641359d",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1038/s41746-025-02269-8",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-20T01:36:00.947Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12864920/fullTextXML",
+      "sha256": "94bbe669842f8c8d1ff83afbcd7866583dd59b524fb76890e1cdc36807baed16",
+      "chars": 49178,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "46.67 ± 6.89 vs. 43.22 ± 5.39",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "261 patients, with 140 assigned to the AI group and 121 to the doctor-led group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "46.67 ± 6.89 vs. 43.22 ± 5.39",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "46.67 ± 6.89 vs. 43.22 ± 5.39",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "46.67 ± 6.89 vs. 43.22 ± 5.39",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "58.14 ± 8.06 vs. 54.0 ± 7.78",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "98 ± 7.5 vs. 93 ± 13",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "0.5 ± 0.6 min vs. 358 ± 47.5 min",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "261 patients, with 140 assigned to the AI group and 121 to the doctor-led group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Between December 2023 and June 2024, 300 patients were enrolled",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The comparison tested GPT-4 with a curated knowledge base and clinician auditing and correction against routine physician messaging, rather than isolating GPT-4 alone.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Enrollment ran December 2023–June 2024 with six-month postoperative follow-up, placing the measured outcomes before the window."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The source declares no competing interests and lists public funding; the entry discloses the investigators' tool-development role, but no vendor or financial conflict is established."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The paper supports the reported scores and short-term benefits among 261 analyzed patients, with no significant between-group differences at six months. Registration occurred after enrollment and follow-up, preventing evidence grade A; attrition and median imputation further limit confidence."
+    },
+    "error": null,
+    "tokens": {
+      "input": 23739,
+      "output": 787,
+      "total": 24526,
+      "cached": 0,
+      "reasoning": 285
+    },
+    "duration_ms": 18488
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The paper supports the reported scores and short-term benefits among 261 analyzed patients, with no significant between-group differences at six months. Registration occurred after enrollment and follow-up, preventing evidence grade A; attrition and median imputation further limit confidence.",
+    "confidence": "strict",
+    "relaxed": []
+  }
+}
