@@ -1,0 +1,96 @@
+id: ai-enhanced-expressive-writing-cancer-survivors-depression-anxiety-rct-china
+section: because
+rank: 300
+headline: >-
+  Because of AI-enhanced expressive writing, cancer survivors reported much less
+  depression (effect size d = 0.92) than with usual care in a 120-person
+  randomized trial, about as much as with clinician-guided writing.
+impact: "d = 0.92 less depression"
+impact_number: "d = 0.92"
+impact_label: "reduction in depression versus usual care, AI-enhanced expressive writing, cancer survivors"
+summary: >-
+  Cancer survivors were randomized to a 4-week expressive writing program with
+  AI enhancement, the same program guided by a clinician, or usual care. Both
+  writing arms cut depression and anxiety against usual care and did about
+  equally well; the clinician-guided arm did better on fear of progression.
+caveat: >-
+  Only the abstract could be read, so the AI's exact role, funding and any
+  disclosures are unconfirmed. Effects are standardized differences from a small
+  trial in one setting, and the AI arm did worse than the clinician arm on fear
+  of progression.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "AI-enhanced expressive writing vs clinician-guided expressive writing vs usual care, 4 weeks, randomized 1:1:1"
+effect:
+  relative: "Depression reduced versus usual care in the AI group (d = 0.92) and the clinician-guided group (d = 0.98), with comparable efficacy"
+  absolute: "Anxiety reduced versus usual care in the AI group (d = 0.59); fear of progression reduced more with clinician guidance than AI (d = 0.62)"
+reach: "120 cancer survivors randomized, 111 completers"
+dates:
+  achieved_start: 2024-09
+  achieved_end: 2025-04
+  published: 2026-01-01
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Yang et al., Psycho-Oncology 2026: AI-Enhanced Versus Clinician-Guided Expressive Writing for Improving Psychological Well-Being in Cancer Survivors: A Randomized Controlled Trial (abstract via Europe PMC)"
+    url: https://doi.org/10.1002/pon.70386
+    doi: 10.1002/pon.70386
+    type: primary
+conflicts: "The abstract states no funding or disclosures and the full text could not be read, so any ties between the authors and the AI tool are unknown."
+what_would_change: null
+notes: >-
+  Attribution is bundled: expressive writing is itself an intervention, and the
+  trial compares the AI-enhanced version of it against usual care, not AI against
+  no AI.
+  verify: the abstract does not name the AI system or what it did within the
+  writing program; read the full text.
+  verify: dates are the outcome assessment period given in the abstract.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The comparison against usual care tests the AI-enhanced writing program as a whole, and the clinician-guided arm shows the writing programme itself matters, so the effect is bundled.
+receipts:
+  - field: headline
+    quote: "AI: d = 0.92; Clinician: d = 0.98"
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: 120 cancer survivors (111 completers)
+    locator: Abstract, Methods
+    source: 0
+  - field: impact
+    quote: "AI: d = 0.92; Clinician: d = 0.98"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "AI: d = 0.92; Clinician: d = 0.98"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: "AI: d = 0.92; Clinician: d = 0.98"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "AI: d = 0.59; Clinician: d = 0.66"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "d = 0.62 vs. AI"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 120 cancer survivors (111 completers)
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: between September 2024 and April 2025
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: between September 2024 and April 2025
+    locator: Abstract, Methods
+    source: 0

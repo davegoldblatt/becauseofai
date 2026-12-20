@@ -1,0 +1,90 @@
+id: ai-pose-recognition-telerehabilitation-hypertension-6mwd-rct-guangzhou
+section: because
+rank: 299
+headline: >-
+  Because of an AI pose-recognition telerehabilitation app, adults with hypertension
+  walked 62.77 m further in six minutes after 8 weeks than those given conventional
+  offline exercise guidance, in a randomized trial of 62.
+impact: "62.77 m further in 6 minutes"
+impact_number: "62.77 m"
+impact_label: "greater 6-minute walk distance after 8 weeks, AI telerehabilitation vs conventional exercise guidance"
+summary: >-
+  Adults with hypertension at two Guangzhou hospitals were randomized to an
+  8-week smartphone program in which AI pose estimation tracked their movements
+  and gave real-time corrective feedback, or to health education plus
+  conventional offline exercise guidance. The AI group improved more on walking
+  distance, systolic blood pressure, physical activity and exercise self-efficacy.
+caveat: >-
+  Only 62 patients, open-label, recruited by convenience sampling; the AI group
+  also got weekly online or telephone follow-up and reminders, and depression,
+  anxiety and quality-of-life scores did not differ. Benefit is at 8 weeks only.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "AI-assisted remote rehabilitation app (OpenPose-based pose recognition with real-time feedback, plus weekly follow-up) plus health education vs health education plus conventional offline exercise guidance, 8 weeks"
+effect:
+  relative: "Adjusted mean difference in 6-minute walk distance 62.77 (95% CI 26.33-99.22; P=.002) in favour of the AI group"
+  absolute: "Systolic blood pressure fell more in the AI group: adjusted mean difference 4.11 (95% CI 0.11-8.28; P=.046)"
+reach: "62 patients with hypertension at two tertiary hospitals in Guangzhou, 31 per arm"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-01-13
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Yao et al., Journal of Medical Internet Research 2026: Effects of Artificial Intelligence Recognition-Based Telerehabilitation on Exercise Capacity in Patients With Hypertension: Randomized Controlled Trial"
+    url: https://doi.org/10.2196/81400
+    doi: 10.2196/81400
+    type: primary
+conflicts: >-
+  The authors declare no conflicts of interest, but thank RaphAI Health Technologies
+  Limited, whose app was the intervention, and Beijing Kangtang Medical Technology
+  Co Ltd for technical support. Funding came from the National Natural Science
+  Foundation of China and Guangdong provincial grants.
+what_would_change: null
+notes: >-
+  Attribution is bundled: the AI arm also received weekly online or telephone
+  consultations and automated reminders, so the arms differ by the whole program.
+  verify: the source gives recruitment dates (November 2023 to October 2024) but no
+  period in which the benefit was measured for all participants, so the achieved
+  dates and window are left empty.
+  verify: the paper's methods call the trial both multicenter and, in the abstract,
+  recruited via convenience sampling; the registry entry ChiCTR2300076451 was not
+  read.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: The AI arm received the whole app program (pose-recognition feedback, prescriptions, reminders and weekly follow-up) while controls got conventional offline guidance with the same movement library, so the trial tests the package, not the AI alone.
+receipts:
+  - field: headline
+    quote: adjusted mean difference 62.77, 95% CI 26.33-99.22; P=.002
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: enrolled 62 patients with hypertension
+    locator: Abstract, Methods
+    source: 0
+  - field: impact
+    quote: adjusted mean difference 62.77, 95% CI 26.33-99.22; P=.002
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: adjusted mean difference 62.77, 95% CI 26.33-99.22; P=.002
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: adjusted mean difference 62.77, 95% CI 26.33-99.22; P=.002
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: adjusted mean difference 4.11, 95% CI 0.11-8.28
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: enrolled 62 patients with hypertension
+    locator: Abstract, Methods
+    source: 0

@@ -1,0 +1,101 @@
+id: gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month
+section: because
+rank: 301
+headline: >-
+  Because of a GPT-4 WeChat agent for postoperative care, orthopedic patients
+  scored higher on physical health at one month (46.67 vs 43.22) than patients
+  given routine doctor communication, in a randomized trial of 261; the gap was
+  gone by six months.
+impact: "46.67 vs 43.22 physical health score at 1 month"
+impact_number: "46.67 vs 43.22"
+impact_label: "physical health (SF-36 PCS) at 1 month, GPT-4 agent vs doctor-led follow-up"
+summary: >-
+  After hip or knee surgery in Shenyang, patients were randomized to message a
+  GPT-4 agent on WeChat, grounded in a curated knowledge base, or to get routine
+  physician communication. The agent answered in half a minute instead of hours
+  and the AI group did better on function, physical health and satisfaction at one
+  and three months; by six months the two groups were level.
+caveat: >-
+  The benefit is short-term only and gone at six months. The trial was registered
+  in April 2025, after enrolment ended in June 2024; many patients were lost to
+  follow-up (10 AI, 29 doctor); missing data were filled with the median; and the
+  agent answered less accurately than doctors (93.9% vs 98.1%).
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "GPT-4 agent on WeChat with a locally curated knowledge base vs routine physician communication, randomized 1:1, follow-up at 1, 3 and 6 months"
+effect:
+  relative: "Physical health score higher with the AI agent at 1 month (46.67 ± 6.89 vs. 43.22 ± 5.39, d = 0.56) and 3 months (58.14 ± 8.06 vs. 54.0 ± 7.78, d = 0.52); no significant difference at 6 months"
+  absolute: "Satisfaction 98 ± 7.5 vs. 93 ± 13 (d = 0.48); responses in 0.5 ± 0.6 vs. 358 ± 47.5 min"
+reach: "261 orthopedic surgery patients analysed (140 AI group, 121 doctor group), mostly knee and hip procedures"
+dates:
+  achieved_start: 2023-12
+  achieved_end: null
+  published: 2026-01-17
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Li et al., npj Digital Medicine 2026: A randomized controlled trial of a WeChat-based artificial intelligence agent for postoperative care in orthopedic patients"
+    url: https://doi.org/10.1038/s41746-025-02269-8
+    doi: 10.1038/s41746-025-02269-8
+    type: primary
+conflicts: "The authors declare no competing interests; funding came from Liaoning provincial and National Natural Science Foundation of China grants. The agent code is the authors' own open-source project, so the team that built the tool also ran the trial."
+what_would_change: null
+notes: >-
+  Attribution is bundled: the agent also changed how often and how fast patients
+  could ask questions (2,025 inquiries vs 1,728), so the arms differ by the whole
+  service, not only the model.
+  verify: the trial registration (ChiCTR2500101273, April 23, 2025) is later than
+  the enrolment window (December 2023 to June 2024), so evidence is B, not A.
+  verify: the source gives the enrolment window but not when the last 6-month
+  follow-up ended, so achieved_end is left empty.
+  verify: the CONSORT text says 300 were randomized and 261 analysed; the abstract
+  and reach use 261.
+history:
+  - date: 2026-12-20
+    note: "Added by the backfill run."
+rationale: Patients in the AI arm got a GPT-4 agent in place of routine physician messaging, a service-level comparison in which the AI arm also differed in speed and volume of contact, so the effect is bundled.
+receipts:
+  - field: headline
+    quote: 46.67 ± 6.89 vs. 43.22 ± 5.39
+    locator: Results, Comparison between AI and doctor groups
+    source: 0
+  - field: headline
+    quote: 261 patients, with 140 assigned to the AI group and 121 to the doctor-led group
+    locator: Abstract
+    source: 0
+  - field: impact
+    quote: 46.67 ± 6.89 vs. 43.22 ± 5.39
+    locator: Results, Comparison between AI and doctor groups
+    source: 0
+  - field: impact_number
+    quote: 46.67 ± 6.89 vs. 43.22 ± 5.39
+    locator: Results, Comparison between AI and doctor groups
+    source: 0
+  - field: effect.relative
+    quote: 46.67 ± 6.89 vs. 43.22 ± 5.39
+    locator: Results, Comparison between AI and doctor groups
+    source: 0
+  - field: effect.relative
+    quote: 58.14 ± 8.06 vs. 54.0 ± 7.78
+    locator: Results, Comparison between AI and doctor groups
+    source: 0
+  - field: effect.absolute
+    quote: 98 ± 7.5 vs. 93 ± 13
+    locator: Results, Comparison between AI and doctor groups
+    source: 0
+  - field: effect.absolute
+    quote: 0.5 ± 0.6 min vs. 358 ± 47.5 min
+    locator: Results, Comparison between AI and doctor groups
+    source: 0
+  - field: reach
+    quote: 261 patients, with 140 assigned to the AI group and 121 to the doctor-led group
+    locator: Abstract
+    source: 0
+  - field: dates.achieved_start
+    quote: Between December 2023 and June 2024, 300 patients were enrolled
+    locator: Methods
+    source: 0
