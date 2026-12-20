@@ -91,3 +91,24 @@ receipts:
     quote: patients who underwent colonoscopy between January 1, 2021, and August 10, 2022
     locator: Methods, Study design and data sources
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: dfc0967ac7219f462461b963eaea615fb8eabe96419e16e17d83f6b0e34e5196
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: fail
+  record: cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients/2026-12-20.json
+held:
+  reason: ungrounded
+  since: 2026-12-20
+  detail: "effect.relative (receipt 4): contradicted, The cited paragraph and Table 3 give 1.038 as the lower confidence limit, but Table 1 and the baseline results give 1.039.."
+  record: cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients/2026-12-20.json

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "dfc0967ac7219f462461b963eaea615fb8eabe96419e16e17d83f6b0e34e5196",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3389/fmed.2025.1720617",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T07:52:16.929Z",
+      "final_url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1720617/full",
+      "sha256": "614f9b5b7416c19e7824ab2990d07398978d17223fa25c8e8137b09926ee65c6",
+      "chars": 38738,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "AI assistance was associated with a significantly higher ADR (29.49% vs. 27.31%; AOR 1.121, 95% CI 1.038 to 1.210",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "After excluding ineligible individuals, 17,604 eligible patients were included in the final analysis",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "From November 1, 2021, all endoscopic systems were fully equipped with CADe",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "patients who underwent colonoscopy between January 1, 2021, and August 10, 2022",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "contradicted",
+          "note": "The cited paragraph and Table 3 give 1.038 as the lower confidence limit, but Table 1 and the baseline results give 1.039."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The study compares colonoscopies with and without AI at the same hospital using covariate adjustment, although implementation date separates the groups and leaves temporal confounding.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Routine AI use began November 1, 2021, and study procedures ended August 10, 2022; the transition period was excluded."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The source lists public and institutional funding and declares no commercial or financial conflicts."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports higher observed adenoma detection with AI in a retrospective cohort of 17,604 patients, with an adjusted odds ratio of 1.121. The percentages are observed group rates rather than adjusted rates, causal attribution remains limited by temporal confounding, and the source inconsistently reports the confidence interval’s lower limit."
+    },
+    "error": null,
+    "tokens": {
+      "input": 24198,
+      "output": 749,
+      "total": 24947,
+      "cached": 8576,
+      "reasoning": 162
+    },
+    "duration_ms": 18139
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "effect.relative (receipt 4): contradicted, The cited paragraph and Table 3 give 1.038 as the lower confidence limit, but Table 1 and the baseline results give 1.039.."
+  }
+}

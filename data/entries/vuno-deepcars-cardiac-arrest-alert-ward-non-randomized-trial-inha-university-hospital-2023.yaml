@@ -90,3 +90,24 @@ receipts:
     quote: conducted over 1 year (1 January to 31 December 2023) at Inha University Hospital
     locator: Methods 2.1 Study Design and Population
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: c3dc70027e26674795666e821958218a97ba4236ecffc5dc8c09c549c0fd1f80
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: fail
+  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json
+held:
+  reason: ungrounded
+  since: 2026-12-20
+  detail: "reach (receipt 6): contradicted, Results 3.1 reports 36,797 admissions screened and 35,627 included, contradicting the field's 35,627 screened; 2,906 alerted admissions is supported.."
+  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json

@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "720fa02bb165fd0937da0a7b1e66172114a6703647bc1b90b830d48ce1663a41",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3390/jcm15020575",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-20T07:51:44.186Z",
+      "final_url": "https://www.mdpi.com/2077-0383/15/2/575",
+      "sha256": "23f39c3f205cc5ea29caa1b2f616cc35484c60838f4cd2f4fad85c93243f8132",
+      "chars": 50351,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Ultimately, 79 patients completed all follow-up and were included in the statistical analysis",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Ultimately, 79 patients completed all follow-up and were included in the statistical analysis",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The trial compared a supervised AI assessment, personalised prescription and feedback package with conventional rehabilitation, rather than varying AI alone.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; methods place surgery and recruitment in June–December 2024, with four-month postoperative follow-up implying completion by April 2025."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The source reports public funding, purchased equipment and consultation with system engineers, but establishes no vendor funding, employment, equity, patent or licence conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The paper supports improved knee-function and balance scores for the AI rehabilitation package versus conventional care, with 79 participants analysed across both groups and outcomes predating the window. No preregistered primary endpoint is reported, and this small randomized pilot does not fit any supplied evidence grade."
+    },
+    "error": null,
+    "tokens": {
+      "input": 21372,
+      "output": 583,
+      "total": 21955,
+      "cached": 0,
+      "reasoning": 178
+    },
+    "duration_ms": 14622
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

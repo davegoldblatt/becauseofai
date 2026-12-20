@@ -64,3 +64,24 @@ receipts:
     quote: Ultimately, 79 patients completed all follow-up and were included in the statistical analysis
     locator: Methods 2.1 Study Design and Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 720fa02bb165fd0937da0a7b1e66172114a6703647bc1b90b830d48ce1663a41
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: fail
+  record: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20.json
+held:
+  reason: grade-split
+  since: 2026-12-20
+  detail: "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre."
+  record: ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20.json
