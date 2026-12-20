@@ -32,7 +32,7 @@ dates:
   achieved_end: null
   published: 2026-02-14
   added: 2026-12-18
-  updated: 2026-12-18
+  updated: 2026-12-20
 sources:
   - title: "Journal of Translational Medicine: A fine-tuned large language model chatbot for multi-scenario radiology cancer care: randomized controlled trial on interaction optimization, emotional support, and provider burnout reduction (Liu et al.)"
     url: https://doi.org/10.1186/s12967-026-07738-6
@@ -52,8 +52,14 @@ notes: >-
 history:
   - date: 2026-12-18
     note: "Added by the backfill run."
+  - date: 2026-12-20
+    note: "Updated: impact receipted (4.12 vs 3.39 factuality in appointment triage); no value changed. The paper still gives no trial period, so the window stays ungraded."
 rationale: Both arms were radiology providers with the same patients and scenarios, differing in whether the chatbot handled routine communication, so the comparison isolates the chatbot's contribution.
 receipts:
+  - field: impact
+    quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
+    locator: Abstract, Results
+    source: 0
   - field: headline
     quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
     locator: Abstract, Results

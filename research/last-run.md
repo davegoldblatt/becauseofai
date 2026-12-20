@@ -1,50 +1,58 @@
-# Last research run — 2026-12-14
+# Last research run — 2026-12-20
 
-Window: 2025-12-14 to 2026-12-14. Inputs: `npm run validate` (182 held before this run), `.scout/candidates.json` (214 candidates over 2026-12-06 to 2026-12-14: 21 flagged randomized, 15 announcements, 3 alerts, 74 source errors), the inbox, and the existing entries. Every receipt I wrote or touched was checked against the reader's text with the gate's own `findQuote`.
+Window: 2025-12-20 to 2026-12-20. Inputs:
+- `npm run validate`: 215 held before this run.
+- `.scout/candidates.json`: 258 candidates over 2026-12-12 to 2026-12-20 (32 flagged randomized, 16 announcements, 3 alerts, 173 source errors).
+- The inbox and the existing entries.
 
-## Added (1)
-- **yueyang-rag-llm-qa-diabetes-inpatient-education-fasting-glucose-rct** (Nursing Open; deep-verified). The inbox had it as abstract-only on 12-10 and 12-11, but the full text is now in Europe PMC. It is an assessor-blinded RCT of 123 inpatients with type 2 diabetes, enrolled June to July 2026. The WHO ICTRP record shows it was prospectively registered (2026-06-15, first enrolment 2026-06-17). Adding an LLM question-answering agent to nurse education lowered fasting glucose at discharge by 1.0 mmol/L (5.50 vs 6.52). Grades: A / isolated / in.
-  - Argued in notes: it is single-centre, the arms sat on different sides of the ward, there was no attention control, and the ICTRP page the reader returned does not show the registered outcomes. If the verifier says B, the entry publishes at reasonable.
+I checked every receipt I wrote against the reader's text with the gate's own `findQuote`.
 
-## Changed (13 entry files; no rank changed, no grade changed)
-- **Missing receipts, no value changed**: ai-assisted-physiotherapy low back pain (impact), CADe colonoscopy before/after (impact), Mozambique prisons TB (impact), SGH ambient scribe (impact), LNER PANDAS (reach: the "225" is the InterCity 225 fleet name), and NTT Bonn (reach: "Rhine-Ruhr 1" is the site name).
-- **t2coach**: the impact had no number for its receipt to support. It now gives the trial's own figure, HbA1c 0.61 points lower at 12 months.
-- **chatgpt4 procrastination**: dropped the p-value receipt that the verifier called unsupported for impact.
-- **Source contradicts itself.** In each case the field now says so, the more cautious or table-backed value is kept, and both figures are receipted:
-  - **young-cade**: Table 3's adjusted IRR is 0.79 (0.57–1.11), while the text's "IRR = 1.0" matches the unadjusted means. The control ADR of 54.6% is 89/163 in Table 2; the abstract says 55.8%. It is still a null.
-  - **madlad**: the author summary says 62.8%; the abstract, results and discussion say 62.5%.
-  - **va-syd-siemens**: the body says 8%, the summary says "under 8%".
-  - **Turku trauma simulation**: the team ratings 3, 3, 4, 5 give a median of 3.5, so the Results' "3.8" is their mean.
-- **braingate QWERTY**: 22 wpm was one participant's peak (T18), and T17 peaked at 47 characters per minute. The headline had claimed it for both.
+## Added (0)
+Nothing new cleared the bar. The strongest new candidate, the Finnish nurse AI-scribe crossover, had already been drafted by the 12-19 scout, so I fixed that entry instead (below).
 
-## Placed below strict, and what would raise them
-- va-syd-siemens is a vendor case study with no dates, so it stays speculative. VA SYD's own annual figures would raise it.
-- The physiotherapy null has only the abstract (reasonable). The JMIR full text would raise it.
+## Changed (11 entry files; no rank changed)
+- **waymo-injury-crashes** (deep-verified). The hub now runs through September 2026: 84% fewer injury crashes (1,080 fewer), 95% fewer serious-or-worse (71 fewer), 0.63 vs 4.00 per million miles, over 339.1M rider-only miles. Before, it was 82% and 841 over 271M. The Q3 increment is about 239 avoided injury crashes over about 68M miles. All receipts were replaced. Grades are unchanged (C / isolated / ongoing).
+- **ai-scribe-nurse … finland** (deep-verified; held, no headline receipt). Changes:
+  - Headline receipted; it now gives 0.77 overall and 1.60 by phone vs none by chat.
+  - Registry NCT07750600 added as a source.
+  - Window graded `in`: the trial was registered on 2026-08-02 while not yet recruiting, and the preprint was posted on 2026-12-18. Dates are left empty because the registry's are estimates.
+  - The registry says the vendor took part in study design, and that is now stated in the conflicts.
+- **cade-fit-positive … italy** (held, conflict unstated). The full text is PMC12822568, and the registry is NCT04441580. Changes:
+  - Medtronic's loan of the devices and the first author's Medtronic fees are now stated.
+  - Dates set to March 2020 to December 2023, with window `pre`.
+  - Evidence stays B: the trial was registered on 2020-06-09, after enrolment began.
+- **ai-adaptive-cognitive-telerehabilitation korea**: Mindhub's role (funding-scheme partner, helped categorise the data) is now in the conflicts.
+- **Missing receipts, no value changed**: campos-chyn NBER (headline), deepseek radiology chatbot (impact), ulcer-care (impact).
+- **Reach**:
+  - **vuno-deepcars**: corrected to 36,797 screened and 35,627 included.
+  - **jpdc30**: receipt now quotes N=56 and the 37/19 split.
+  - **unicef-eduten uzbekistan**: re-quoted as printed ("Tashkent—527"); the em dash with no space hid the number from the matcher.
+- **ai-motion-assessment ACL** (the only `because` entry without one) now has a poster number: Lysholm 68.54 vs 66.08 at four months.
+
+## Below strict, and what would raise them
+- **Nurse scribe**: abstract only and no calendar dates, so speculative or reasonable. The full text with the study period would raise it.
+- **Campos-Chyn**: the NBER PDF is a 403 to the reader and to WebFetch, so there is no period and the window stays ungraded (held). A readable copy would fix it.
+- **DeepSeek radiology**: no trial period in the paper. It ran between registration (May 2025) and publication (March 2026), which straddles the window start, so the window stays ungraded.
 
 ## Rejected (reached humans · measured against something · AI made the difference · we know when)
-- **Gen-AI vs group intervention, young adults' distress** (Psychiatry Research): the abstract only, with no numbers to receipt, and the result is mixed. Stays in the inbox.
-- **PCAVISION** (Lancet Digital Health): HTTP 403, and it is a paired diagnostic study. Stays in the inbox.
-- **RaDaR rare-disease LLM** fails **reached humans** (case records). **Huashan preop workflow** fails **AI made the difference**: the questionnaire is rule-based.
-- The medRxiv model, simulation and target-trial papers fail **reached humans**. So do the AEA registrations (monsoon forecasts, democracy, investment), which are not yet run.
-- The announcements (Korean isolation wards, hospital-beds roundup, COMMA accuracy, funding and opinion pieces) fail **measured against something**.
+- **RADAR kidney-cancer CT (Nature Health)** fails *reached humans*: a retrospective read of Yorkshire screening scans.
+- **Surgery virtual-patient RCT** fails *we know when*: the abstract gives no dates.
+- **Clinical Arena and the npj three-country trial** fail *reached humans*: vignettes.
+- **CATALYST (NCT06184867)** fails *AI made the difference* (the record doesn't say it is AI) and is pre-window (ended 2025-06). **Coach McLungs** also fails *AI made the difference*: it is decision support with no AI stated.
+- **IISc Aarogya Aarohan** fails *measured against something*: counts only.
+- **Maharashtra sugarcane** fails *measured against something*: self-reported and bundled with drip irrigation.
+- AEA registrations and medRxiv model papers fail *reached humans*.
 
 ## Searched, empty
 - **Not-yet checks**:
-  - **FireSat**: its latest detection is Big Grass on 28 July, and no agency response is documented.
-  - **Every Cure**: no patient outcome from a MATRIX match.
-  - **Flood Hub**: the December WMO four-country pilot reports forecast skill, not alerts or evacuations.
-  - **GB-0895** (SOLAIRIA-1 still recruiting) and **rentosertib Phase 3** (dosing only): no readout.
-- **Waymo**: the hub is still at June 2026.
-- **Nature Medicine author correction (GPT-4 physician performance)**: no entry cites it.
-- **Nulls**: none new among this week's candidates beyond the scout's physiotherapy null.
+  - **FireSat**: no agency-response outcome found.
+  - **Rentosertib Phase 3**: dosing since July 2026, no readout.
+  - **Every Cure**: no MATRIX-origin patient outcome; the ARPA-H award is funding, not an outcome.
+  - **Flood Hub and GB-0895**: nothing new since 12-14.
+- **Nulls search**: LungIMPACT, the Kenya consult trial and the gastric CADe null are all existing entries.
 
 ## Needs a human
-- **Stale window, columbia-star-birth and fortell-ai-hearing-aids**: still unresolved, and both now fall a month before the window. Re-grading to `pre` ends their legacy grandfathering, and Columbia's only primary source (the Lancet letter) is a 403, so it would be held. Please decide.
-- About 150 held entries are `grade-split` with "verifier could not grade". The entry cannot fix that; it needs a gate re-run or a look at why the verifier abstains on evidence.
-- Carried over:
-  - catalyze-ai: quotes not found in source 0.
-  - ml-psa: reach quote not found.
-  - givedirectly-kogi: effect.absolute receipt 7.
-  - link-hf2: 16 vs 17.
-  - rosie: 403. oman: no primary source.
-  - The 15 published legacy entries without full receipts.
+- **columbia-star-birth and fortell-ai-hearing-aids**: the stale window is still unresolved (achieved 2025-11, now a month or more before the window). See the 12-14 note.
+- **Waymo**: now `verification-unavailable` until the gate re-runs. The hub has no update date, so `published` is set to the date I read it (2026-12-20). The 2019-01 achieved start still has no receipt.
+- About 150 held entries are still `grade-split` with "verifier could not grade" on evidence.
+- Carried over: catalyze-ai, ml-psa, givedirectly-kogi, link-hf2, rosie (403), oman (no primary source), and the vertebral-fracture date quotes.

@@ -32,7 +32,7 @@ dates:
   achieved_end: null
   published: 2025-06
   added: 2026-12-19
-  updated: 2026-12-19
+  updated: 2026-12-20
 sources:
   - title: "UNICEF: Transforming Maths Learning in Uzbekistan"
     url: https://www.unicef.org/innovation/reports/transforming-maths-learning-uzbekistan
@@ -50,6 +50,8 @@ related: [unicef-eduten-ai-maths-pilot-lao-pdr-grade-3-proficiency-35-7-points, 
 history:
   - date: 2026-12-19
     note: Added by the backfill run.
+  - date: 2026-12-20
+    note: "Updated: reach receipt re-quoted with the text around the 527 exactly as the page prints it (Tashkent—527, no space); no value changed."
 rationale: A comparison group on regular instruction was measured against Eduten users, but the platform came with teacher training and curriculum alignment, so the comparison is of the package.
 receipts:
   - field: headline
@@ -77,7 +79,7 @@ receipts:
     locator: Highlights, paragraph 1
     source: 0
   - field: reach
-    quote: 527 of whom used Eduten during one weekly maths lesson
+    quote: "Tashkent—527 of whom used Eduten during one weekly maths lesson, while 519 received regular instruction"
     locator: Highlights, paragraph 1
     source: 0
 drafted:

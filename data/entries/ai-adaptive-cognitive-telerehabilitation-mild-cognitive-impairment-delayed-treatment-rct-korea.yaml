@@ -37,7 +37,7 @@ dates:
   achieved_end: 2025-06-20
   published: 2026-05-13
   added: 2026-12-06
-  updated: 2026-12-06
+  updated: 2026-12-20
 sources:
   - title: "Frontiers in Neurology: AI-driven telerehabilitation for older adults with mild cognitive impairment: a randomized controlled trial (Kim et al.)"
     url: https://doi.org/10.3389/fneur.2026.1813694
@@ -45,8 +45,11 @@ sources:
     type: primary
 conflicts: >-
   Funded by the Korean Health Technology R&D Project (KHIDI, Ministry of Health and
-  Welfare, grant RS-2023-00263587); the authors declare no commercial or
-  financial conflicts.
+  Welfare, grant RS-2023-00263587). Mindhub Inc., which makes the Zenicog system
+  tested, was a partner organisation in that funding scheme, and a Mindhub employee
+  gave administrative help and helped with the initial categorisation of the research
+  data (acknowledgments). The authors say the design and execution were independent
+  and declare no commercial or financial conflicts.
 what_would_change: "A sham-controlled or independently replicated trial with longer follow-up and gains on the domain-specific tests would strengthen the result; a null there would weaken it."
 notes: >-
   Window pre: recruitment began 22 November 2023 and main-outcome data
@@ -58,6 +61,8 @@ notes: >-
 history:
   - date: 2026-12-06
     note: "Added by the backfill run."
+  - date: 2026-12-20
+    note: "Updated: conflicts now state the vendor Mindhub's role as a funding-scheme partner and its help with initial data categorisation, from the acknowledgments."
 rationale: The control group received no intervention in period one, so the comparison tests the whole AI-adjusted home programme and not the AI adjustment alone (bundled).
 receipts:
   - field: headline

@@ -30,7 +30,7 @@ dates:
   achieved_end: null
   published: 2026-12-01
   added: 2026-12-19
-  updated: 2026-12-19
+  updated: 2026-12-20
 sources:
   - title: "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER Working Paper 36146)"
     url: https://www.nber.org/papers/w36146
@@ -38,15 +38,25 @@ sources:
 conflicts: "A working paper, not peer reviewed. The abstract states no vendor ties; it notes funding from Chicago Booth's Center for Applied Artificial Intelligence and uses platform data from a leading teacher-facing vendor."
 what_would_change: null
 notes: >-
-  verify: only the abstract page was read; the number of districts and students and the period are not stated there, so reach and dates are left empty.
+  verify: only the abstract page was read (the NBER PDF returned HTTP 403 on 2026-12-20); the number of districts and students and the period are not stated there, so reach and dates are left empty.
   verify: the published date is given only as "December 2026"; 2026-12-01 is a placeholder for the month.
   verify: adoption came with training and differentiated instruction, so attribution is bundled.
 related: []
 history:
   - date: 2026-12-19
     note: Added by the daily scout.
+  - date: 2026-12-20
+    note: "Updated: headline receipted from the abstract (0.066 overall, 0.136 in middle schools); the period is still unread (NBER PDF 403), so the window stays ungraded."
 rationale: Districts are compared before and after adoption against not-yet-adopting districts, but adoption coincides with training and changed instruction, so the AI platform is bundled with those changes.
 receipts:
+  - field: headline
+    quote: with gains reaching 0.066 standard deviations two years after adoption
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: The gains are largest in middle schools, where the estimated effect is 0.136 standard deviations after two years.
+    locator: Abstract
+    source: 0
   - field: impact_number
     quote: with gains reaching 0.066 standard deviations two years after adoption
     locator: Abstract

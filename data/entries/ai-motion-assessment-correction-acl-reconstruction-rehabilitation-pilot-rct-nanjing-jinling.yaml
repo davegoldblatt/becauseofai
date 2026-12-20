@@ -6,6 +6,8 @@ headline: >-
   recovering from ACL reconstruction had higher knee-function and balance scores
   than those given conventional rehabilitation in a pilot randomized trial.
 impact: "Higher Lysholm, IKDC and balance scores over four months after ACL surgery"
+impact_number: "68.54 vs 66.08"
+impact_label: "Lysholm knee-function score (0 to 100) four months after ACL surgery, AI-guided vs conventional rehabilitation"
 summary: >-
   Patients who had arthroscopic ACL reconstruction at a hospital in Nanjing
   were randomized to conventional therapist-led exercise or to rehabilitation
@@ -54,8 +56,18 @@ related: []
 history:
   - date: 2026-12-20
     note: Added by the backfill run.
+  - date: 2026-12-20
+    note: "Poster number and label set from Table 5 (Lysholm 68.54 vs 66.08 at four months)."
 rationale: The AI system bundled movement assessment, exercise prescription and real-time correction and was compared with conventional therapist-led rehabilitation, so the trial tests the package and not the AI alone.
 receipts:
+  - field: impact_number
+    quote: "Trial Group\t47.49 ± 4.52\t57.51 ± 4.73\t64.10 ± 4.85\t68.54 ± 4.54"
+    locator: Table 5, Lysholm scores, four months post-surgery
+    source: 0
+  - field: impact_number
+    quote: "Control Group\t47.83 ± 4.92\t54.95 ± 5.39\t60.65 ± 5.11\t66.08 ± 5.08"
+    locator: Table 5, Lysholm scores, four months post-surgery
+    source: 0
   - field: headline
     quote: Ultimately, 79 patients completed all follow-up and were included in the statistical analysis
     locator: Methods 2.1 Study Design and Participants

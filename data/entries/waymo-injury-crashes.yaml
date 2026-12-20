@@ -2,16 +2,17 @@ id: waymo-injury-crashes
 section: because
 rank: 2
 headline: >-
-  Because of AI, there were an estimated 841 fewer injury-causing crashes across
-  270 million driverless miles.
-impact: "82% fewer injury crashes"
-impact_number: "82%"
-impact_label: "fewer injury crashes than human drivers, 270M miles"
+  Because of AI, there were an estimated 1,080 fewer injury-causing crashes
+  across 339 million driverless miles.
+impact: "84% fewer injury crashes"
+impact_number: "84%"
+impact_label: "fewer injury crashes than human drivers, 339M miles"
 summary: >-
-  Waymo's safety hub through June 2026 reports 82% fewer injury-causing crashes
-  and 95% fewer serious-or-worse crashes than a geographically matched human
-  benchmark, with roughly 134 of the 841 avoided injury crashes accruing in
-  Q2 2026 alone (841 minus the 707 reported through March 2026).
+  Waymo's safety hub through September 2026 reports 84% fewer injury-causing
+  crashes and 95% fewer serious-or-worse crashes than a geographically matched
+  human benchmark. Roughly 239 of the 1,080 avoided injury crashes accrued in
+  Q3 2026 alone (1,080 minus the 841 reported through June 2026), over about
+  68 million miles.
 caveat: >-
   Company-produced, modeled comparison against an estimated human benchmark
   with an adjustment for roughly 32% underreporting of human injury crashes;
@@ -24,20 +25,20 @@ grades:
   window: ongoing
 comparison: "Waymo rider-only miles vs human-driver crash rates in the same ZIP codes and period, adjusted for underreporting"
 effect:
-  relative: "82% fewer injury crashes; 95% fewer serious-or-worse"
-  absolute: "0.67 injury crashes per million miles vs ~3.77 benchmark; 841 fewer injury crashes lifetime"
-reach: "Phoenix, SF Bay Area, Los Angeles, Austin, Atlanta; ~4M miles/week by mid-2026"
+  relative: "84% fewer injury crashes; 95% fewer serious-or-worse"
+  absolute: "0.63 injury crashes per million miles vs 4.00 benchmark; 1,080 fewer injury crashes lifetime"
+reach: "339.1M rider-only miles through September 2026; benchmark comparisons for Phoenix, SF Bay Area, Los Angeles, Austin and Atlanta"
 dates:
   achieved_start: 2019-01
-  achieved_end: 2026-06-30
-  published: 2026-09-24
+  achieved_end: 2026-09-30
+  published: 2026-12-20
   added: 2026-10-22
-  updated: 2026-10-22
+  updated: 2026-12-20
 sources:
   - title: "Waymo Safety Impact hub"
     url: https://waymo.com/safety/impact/
     type: primary
-  - title: "Waymo: safety data update, Sept 2026"
+  - title: "Waymo: safety data update, Sept 2026 (through June 2026)"
     url: https://waymo.com/blog/shorts/safetydata-september26/
     type: primary
   - title: "Waymo: safety data update, June 2026 (through March 2026)"
@@ -49,59 +50,62 @@ sources:
 conflicts: "Waymo owns the data and the benchmark methodology; IIHS has commended the transparency but not independently audited the counts."
 what_would_change: "An independent (NHTSA, IIHS, academic) replication of the benchmark on the same miles would move evidence to B."
 notes: >-
-  The 841 figure is lifetime. For a strict 12-month view use the quarterly deltas:
-  ~134 avoided injury crashes in Q2 2026 across ~51M miles.
+  The 1,080 figure is lifetime. For a strict 12-month view use the quarterly deltas:
+  ~239 avoided injury crashes in Q3 2026 across ~68M miles (339.1M minus 271.3M).
+  The published date is when this run read the hub; the hub carries no update date
+  and no Waymo blog post for the September data was found. The hub now lists six
+  newer cities (Miami, Dallas, Orlando, Nashville, Houston, San Antonio) in its mileage
+  table but shows benchmark comparisons only for the five larger ones.
+  verify: the 2019-01 achieved start has no receipt on the hub.
 related: []
 history:
   - date: 2026-10-22
     note: "Added."
   - date: 2026-10-22
     note: "Poster number and label set from the entry's own figures."
+  - date: 2026-12-20
+    note: "Updated to the Safety Impact hub's data through September 2026: 84% fewer injury crashes (1,080 fewer) over 339.1M rider-only miles, from 82% (841 fewer) over 271M; receipts replaced."
 rationale: Waymo's rider-only crash rates are set against police-reported human-driver crash rates for the same areas, reweighted to match where Waymo drives and adjusted for underreporting; because the Waymo Driver takes the place of the human driver, the comparison isolates the AI's contribution.
 receipts:
   - field: headline
-    quote: Regardless of fault, it was involved in 841 fewer injury-causing crashes — an 82% reduction compared to human drivers.
-    locator: Blog post body, third paragraph
-    source: 1
-  - field: headline
-    quote: Our latest analysis of the Waymo Driver’s safety performance now covers over 270 million miles of fully autonomous operations through the end of June 2026
-    locator: Blog post body, second paragraph
-    source: 1
-  - field: impact
-    quote: 82% Fewer injury-causing crashes (841 fewer)
+    quote: 84% Fewer injury-causing crashes (1080 fewer)
     locator: Overall crash reduction panel, Waymo Driver compared to human benchmarks
     source: 0
+  - field: headline
+    quote: Through September 2026, Waymo has driven 339.1M rider-only miles without a human driver
+    locator: Rider-only (RO) miles driven section
+    source: 0
+  - field: impact
+    quote: 84% Fewer injury-causing crashes (1080 fewer)
+    locator: Overall crash reduction panel
+    source: 0
   - field: impact_number
-    quote: an 82% reduction compared to human drivers
-    locator: Blog post body, third paragraph
-    source: 1
-  - field: effect.relative
-    quote: 82% Fewer injury-causing crashes (841 fewer)
+    quote: 84% Fewer injury-causing crashes (1080 fewer)
     locator: Overall crash reduction panel
     source: 0
   - field: effect.relative
-    quote: 95% Fewer serious injury or worse crashes (55 fewer)
+    quote: 84% Fewer injury-causing crashes (1080 fewer)
+    locator: Overall crash reduction panel
+    source: 0
+  - field: effect.relative
+    quote: 95% Fewer serious injury or worse crashes (71 fewer)
     locator: Overall crash reduction panel
     source: 0
   - field: effect.absolute
-    quote: All Locations	0.67	3.77
+    quote: "All Locations\t0.63\t4.00"
     locator: Any-Injury-Reported Crash Rates table, IPMM Waymo vs Benchmark
     source: 0
   - field: effect.absolute
-    quote: 82% Fewer injury-causing crashes (841 fewer)
+    quote: 84% Fewer injury-causing crashes (1080 fewer)
     locator: Overall crash reduction panel
     source: 0
   - field: reach
-    quote: "This safety data includes analysis of five of our major metropolitan service areas: Atlanta, Austin, Los Angeles, Phoenix, and San Francisco."
-    locator: Blog post body, second paragraph
-    source: 1
-  - field: reach
-    quote: Waymo now drives more than 4 million miles every week.
-    locator: Blog post body, sixth paragraph
-    source: 2
+    quote: Through September 2026, Waymo has driven 339.1M rider-only miles without a human driver
+    locator: Rider-only (RO) miles driven section
+    source: 0
   - field: dates.achieved_end
-    quote: Through June 2026, Waymo has driven 271.3M rider-only miles without a human driver
-    locator: Safety Impact hub body, Rider-only (RO) miles driven section
+    quote: Through September 2026, Waymo has driven 339.1M rider-only miles without a human driver
+    locator: Rider-only (RO) miles driven section
     source: 0
 drafted:
   vendor: anthropic

@@ -835,3 +835,9 @@ Dropped: reviews, opinion, protocols and registrations, prediction-model papers,
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref lists a new version of the paper (10.12688/f1000research.183558.2, 2026-09-17); check whether the numbers changed.
 - Source errors: 83 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.
+
+## 2026-12-20 (weekly run)
+
+- RADAR kidney-cancer detection on non-contrast CT, retrospective read of 3,999 Yorkshire Kidney Screening Trial participants (Nature Health, 2026-12-04; via Fox News). [link](https://www.foxnews.com/tech/ai-detects-all-13-kidney-cancers-screening-trial). Fails reached people: retrospective, and the one extra mass it found was unconfirmed. Missing: a prospective deployment that changed what patients received.
+- AI virtual patient simulation in a core surgery course, assessor-blind RCT of 59 students, MCQ median 74 vs 68 (Surgery). [DOI](https://doi.org/10.1016/j.surg.2026.110807). Abstract only, with no enrolment dates. Missing: full text with the course dates.
+- Campos-Chyn NBER w36146 (entry exists): the PDF is 403 to the reader. [PDF](https://www.nber.org/system/files/working_papers/w36146/w36146.pdf). Missing: the study period, to grade the window.

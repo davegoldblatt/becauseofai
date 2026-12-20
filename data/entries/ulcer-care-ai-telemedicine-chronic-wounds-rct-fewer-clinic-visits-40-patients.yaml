@@ -33,7 +33,7 @@ dates:
   achieved_end: 2024-02
   published: 2026-02-01
   added: 2026-12-19
-  updated: 2026-12-19
+  updated: 2026-12-20
 sources:
   - title: "Chang et al., Annals of Plastic Surgery 2026: Artificial Intelligence-Assisted Clinical Decision Support System in Telemedical Wound Care: A Randomized Controlled Trial (abstract via Europe PMC)"
     url: https://doi.org/10.1097/SAP.0000000000004554
@@ -51,8 +51,14 @@ notes: >-
 history:
   - date: 2026-12-19
     note: "Added by the backfill run."
+  - date: 2026-12-20
+    note: "Updated: impact receipted (5.5 vs 13.2 clinic visits); no value changed."
 rationale: The platform combined telemedicine, AI wound measurement and doctor feedback and was compared with conventional care as a package, so the effect is bundled.
 receipts:
+  - field: impact
+    quote: 5.5 ± 2.6 vs 13.2 ± 10.6
+    locator: Abstract, Results
+    source: 0
   - field: headline
     quote: 5.5 ± 2.6 vs 13.2 ± 10.6
     locator: Abstract, Results

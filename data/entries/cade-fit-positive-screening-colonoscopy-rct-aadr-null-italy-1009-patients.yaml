@@ -15,48 +15,54 @@ summary: >-
   detection, did not differ; overall adenoma detection and adenomas per
   colonoscopy were higher with the AI.
 caveat: >-
-  Read from the abstract held in the University of Bologna repository, not the
-  full paper; the abstract gives no trial dates, centre names or funding, and
-  the secondary gains in overall adenoma detection were not the primary
-  endpoint.
+  Enrolment ran from March 2020 to December 2023, before the window. The
+  secondary gains in overall adenoma detection were not the primary endpoint,
+  and the trial was registered a month after the registry's own start date.
 domain: medicine
 ai_type: classic-ml
 grades:
   evidence: B
   attribution: isolated
-  window: null
+  window: pre
 comparison: "Computer-aided detection (CADe) assisted colonoscopy vs standard colonoscopy, randomized, FIT-positive screening patients, multicentre, Italy"
 effect:
   relative: "Advanced adenoma detection rate comparable between the groups; overall adenoma detection rate significantly higher with CADe"
   absolute: "Advanced adenoma detection rate 21.3% with CADe vs 20.5% standard; adenoma detection rate 67.6% vs 59.8%"
 reach: "1009 patients analysed (506 CADe, 503 standard) from 1077 enrolled in an organized screening programme in Italy"
 dates:
-  achieved_start: null
-  achieved_end: null
+  achieved_start: 2020-03
+  achieved_end: 2023-12
   published: 2026-01-01
   added: 2026-12-19
-  updated: 2026-12-19
+  updated: 2026-12-20
 sources:
   - title: "Spada et al., United European Gastroenterology Journal 2026: Impact of Artificial Intelligence for Detection of Precancerous Colonic Lesions in a Fecal Immunochemical Blood Test-Based Organized Screening Program in Italy: A Randomized Control Trial (abstract, University of Bologna repository)"
     url: https://doi.org/10.1002/ueg2.70176
     doi: 10.1002/ueg2.70176
     type: primary
-conflicts: "The abstract states no funding or author ties to the CADe vendor; the full paper was not read, so any disclosures there are not reflected here."
+  - title: "Spada et al., United European Gastroenterology Journal 2026 (full text, PMC12822568)"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12822568/
+    type: primary
+  - title: "ClinicalTrials.gov NCT04441580"
+    url: https://clinicaltrials.gov/study/NCT04441580
+    type: primary
+conflicts: "Medtronic, which makes the GI Genius CADe system used, supplied the devices free of charge on loan for the study, and the first author (Spada) reports consultancy fees from Medtronic. The paper's conflicts statement nonetheless says none."
 what_would_change: null
 notes: >-
   Filed under not-because because the primary endpoint (advanced adenoma
   detection rate) did not differ; the headline also reports the secondary gain
   in overall adenoma detection so it is not hidden.
-  verify: the source gives no period for the trial, so achieved dates and the
-  window grade are left empty.
-  verify: registered as NCT04441580 but the registration date was not read, so
-  evidence is B not A.
+  Dates from the full text's methods (March 2020 to December 2023); the
+  registry gives an actual start of 2020-05-04 and was first submitted on
+  2020-06-09, after enrolment began, so evidence is B not A.
   verify: published date is the journal volume year (14(1), 2026), month not
   stated in the text read.
 related: [genial-co-cade-surveillance-colonoscopy-italy-null, eagle-cadde-colonoscopy-rct]
 history:
   - date: 2026-12-19
     note: "Added by the backfill run."
+  - date: 2026-12-20
+    note: "Updated: full text (PMC) and registry added; Medtronic's device loan and the first author's Medtronic fees stated as a conflict; achieved dates set to March 2020 to December 2023 from the methods and the window graded pre."
 rationale: Both arms had colonoscopy for a positive stool test and differed only in whether the computer-aided detection system was used, so the comparison isolates the AI (isolated).
 receipts:
   - field: headline
@@ -83,6 +89,14 @@ receipts:
     quote: Of 1077 patients enrolled, 68 were excluded due to inadequate bowel preparation, leaving 1009 patients for analysis
     locator: Abstract, Results
     source: 0
+  - field: dates.achieved_start
+    quote: from March 2020 to December 2023
+    locator: Methods, study design
+    source: 1
+  - field: dates.achieved_end
+    quote: from March 2020 to December 2023
+    locator: Methods, study design
+    source: 1
 drafted:
   vendor: anthropic
   model: claude-sonnet-5-5

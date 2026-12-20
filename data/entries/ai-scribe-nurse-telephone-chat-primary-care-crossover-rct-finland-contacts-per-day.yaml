@@ -2,9 +2,9 @@ id: ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-p
 section: because
 rank: 292
 headline: >-
-  Because of AI-assisted documentation, nurses in telephone and chat primary care handled about
-  0.8 more contacts per working day in a randomized crossover study in Finland, with the gain
-  confined to telephone consultations.
+  Because of AI-assisted documentation, nurses in telephone and chat primary care handled 0.77
+  more contacts per working day in a randomized crossover study in Finland, with the gain
+  confined to telephone consultations (1.60 more by phone, none by chat).
 impact: "More patient contacts per nurse per day"
 impact_number: "+0.77"
 impact_label: "contacts per nurse per working day with an AI scribe"
@@ -19,7 +19,7 @@ ai_type: generative
 grades:
   evidence: B
   attribution: isolated
-  window: null
+  window: in
 comparison: "The same nurses during two-week periods of usual documentation, in a randomized crossover order"
 effect:
   relative: null
@@ -30,22 +30,40 @@ dates:
   achieved_end: null
   published: 2026-12-18
   added: 2026-12-19
-  updated: 2026-12-19
+  updated: 2026-12-20
 sources:
   - title: "Effect of an AI Scribe on Nursing Productivity in Telephone and Chat-Based Primary Care: A Randomized Crossover Study (medRxiv preprint)"
     url: https://www.medrxiv.org/content/10.64898/2026.12.17.26370621v1
     type: primary
-conflicts: "One author is employed by Tandem Health AB, the scribe's maker, and holds stock options; the trial is open-label. The preprint is not peer reviewed."
+  - title: "ClinicalTrials.gov NCT07750600: AI-Assisted Clinical Documentation in Nurse-Led Telehealth Contacts"
+    url: https://clinicaltrials.gov/study/NCT07750600
+    type: primary
+conflicts: "One author is employed by Tandem Health AB, the scribe's maker, and holds stock options; the registry says Tandem Health participates in study design and manuscript preparation. The trial is open-label and the preprint is not peer reviewed."
 what_would_change: null
 notes: >-
-  verify: only the abstract was available; the source gives no calendar period for the eight weeks, so dates and the window grade are left empty.
+  verify: only the abstract was available and it gives no calendar period for the eight weeks, so the achieved dates are left empty.
+  Window graded in (2026-12-20): the registry record was first submitted on 2026-08-02 with the trial not yet recruiting,
+  and the preprint was posted on 2026-12-18, so the eight weeks fell between those dates, inside the window ending
+  2026-12-20. The registry's start (2026-09) and primary completion (2026-10) are estimates, so they are not used as dates.
+  The registry planned about 64 nurses and an incidence rate ratio as the primary effect; the preprint analysed 29 nurses
+  and reports an absolute difference.
   verify: the benefit is nurse productivity, not a patient outcome; the interval is 0.02 to 1.53.
 related: []
 history:
   - date: 2026-12-19
     note: Added by the daily scout.
+  - date: 2026-12-20
+    note: "Updated: headline receipted and given the abstract's own 0.77 and its telephone and chat figures; window graded in from the registry record (registered 2026-08-02, not yet recruiting) and the preprint date; registry added as a source and the sponsor's role in design stated."
 rationale: Randomized crossover periods of AI-assisted documentation versus usual practice in the same nurses isolate the scribe's effect on contacts per day.
 receipts:
+  - field: headline
+    quote: AI assignment increased daily contact volume by 0.77 contacts
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: with adjusted increases of 1.60 (CI 0.61 to 2.59) and -0.45 (CI -1.63 to 0.73) contacts per working day, respectively
+    locator: Abstract, Results
+    source: 0
   - field: impact_number
     quote: AI assignment increased daily contact volume by 0.77 contacts
     locator: Abstract, Results

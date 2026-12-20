@@ -30,7 +30,7 @@ dates:
   achieved_end: null
   published: 2026-12-14
   added: 2026-12-16
-  updated: 2026-12-16
+  updated: 2026-12-20
 sources:
   - title: "Cheng and Du, When Parents Have Dementia and Are Far Away: A Web-Based Chatbot for Overseas Adult Children, Randomized Waitlist-Controlled Trial and Acceptability Study (JMIR Aging, full text via Europe PMC)"
     url: https://doi.org/10.2196/87336
@@ -45,6 +45,8 @@ related: []
 history:
   - date: 2026-12-16
     note: Added by the daily scout.
+  - date: 2026-12-20
+    note: "Updated: reach receipt replaced with the sentence giving the 56 consenting participants and the 37/19 randomization; no value changed."
 rationale: Participants were randomized to the chatbot or a waitlist, so the arms differ only by access to the AI chatbot.
 receipts:
   - field: headline
@@ -60,7 +62,11 @@ receipts:
     locator: Results
     source: 0
   - field: reach
-    quote: Between March and June 2025, a snowball sample of 57 individuals was recruited through Akira and her network.
+    quote: All except 1 provided written informed consent to participate (N=56).
+    locator: Results, Participants
+    source: 0
+  - field: reach
+    quote: were randomized into the intervention (n=37) and the waitlist control (n=19) groups
     locator: Results, Participants
     source: 0
   - field: dates.achieved_start

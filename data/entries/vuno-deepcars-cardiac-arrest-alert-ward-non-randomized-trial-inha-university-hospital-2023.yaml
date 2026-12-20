@@ -30,7 +30,7 @@ comparison: "Alerted patients reassessed or treated within 24 h (AI-guided cohor
 effect:
   relative: "Adjusted risk ratio 0.54 (95% CI 0.20–0.88) for ward cardiac arrest; adjusted RR 0.65 (95% CI 0.32–0.98) for in-hospital mortality"
   absolute: "Cardiac arrest 2.07% vs 1.06%; in-hospital mortality 2.74% vs 1.70%"
-reach: "35,627 general ward admissions screened by the AI, 2906 of which triggered an alert"
+reach: "36,797 general ward admissions screened over one year, 35,627 included, 2906 of which triggered an alert"
 dates:
   achieved_start: 2023-01
   achieved_end: 2023-12
@@ -56,6 +56,8 @@ related: []
 history:
   - date: 2026-12-20
     note: Added by the backfill run.
+  - date: 2026-12-20
+    note: "Corrected reach: 36,797 admissions were screened and 35,627 included (Results 3.1), not 35,627 screened; receipt added."
 rationale: Both cohorts were alerted by the same AI score in the same hospital and year, and differed in whether staff acted on the alert, so the comparison isolates the effect of responding to the AI's alert, though without randomization.
 receipts:
   - field: headline
@@ -77,6 +79,10 @@ receipts:
   - field: effect.absolute
     quote: All-cause in-hospital mortality was 2.74% in the usual care cohort and 1.70% in the AI-SaMD-guided cohort
     locator: Results 3.2.1
+    source: 0
+  - field: reach
+    quote: During the 1-year study period, 36,797 general ward admissions were screened, of which 35,627 were included
+    locator: Results 3.1
     source: 0
   - field: reach
     quote: Of 35,627 general ward admissions, 2906 triggered an AI-SaMD alert
