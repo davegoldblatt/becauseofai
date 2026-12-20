@@ -1,0 +1,93 @@
+id: eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina
+section: because
+rank: 312
+headline: >-
+  Because of AI-enhanced smart glasses, 17 of 19 patients with advanced retinal disease gained near vision at fitting,
+  by a mean of 5.7 lines, according to a clinic evaluation announced by the maker.
+impact: "5.7 lines better near vision at fitting"
+impact_number: "5.7"
+impact_label: "lines of near visual acuity gained on average with Eyedaptic EYE6 glasses, 19 patients, company-announced"
+summary: >-
+  Eyedaptic announced results from an evaluation at Erie Retina Research in which 19 patients with advanced retinal
+  disease, mostly macular degeneration, read better immediately after being fitted with its AI-and-augmented-reality
+  EYE6 glasses; two patients with the most severe disease did not respond.
+caveat: >-
+  The result is the company's announcement, relayed by a trade publication: it is an immediate within-visit measure in
+  19 patients with no control group, and says nothing about long-term use.
+domain: accessibility
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: only-path
+  window: null
+comparison: "Each patient's near visual acuity with the device against their own acuity without it, measured at fitting; no separate control group"
+effect:
+  relative: null
+  absolute: "Mean near visual acuity improved by 5.7 lines across all 19 patients; 17 of 19 (89%) gained"
+reach: "19 patients (ages 65 to 100) at Erie Retina Research, mostly with baseline acuity between 20/200 and 20/800"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-08-18
+  added: 2026-12-20
+  updated: 2026-12-20
+sources:
+  - title: "Eyes On Eyecare Glance: Eyedaptic AI smart glasses deliver 5.7-line acuity gain in AMD (18 August 2026), reporting Eyedaptic's announcement"
+    url: https://glance.eyesoneyecare.com/stories/2026-08-18/eyedaptic-ai-smart-glasses-deliver-5-7-line-acuity-gain-in-amd/
+    type: primary
+    announcement: true
+conflicts: >-
+  The results are Eyedaptic's own announcement about its own product (EYE6 glasses), relayed by a trade publication. The
+  study is described as independent, run at Erie Retina Research, but the page does not give funding or device supply, and
+  it notes it could not find FDA classification documentation for the glasses.
+what_would_change: "A peer-reviewed report with dates, a control or crossover comparison, and acuity and function measured after weeks of home use."
+notes: >-
+  verify: the page names the American Retina Forum meeting (5 to 8 August) where the results were presented but gives no period for when the 19 patients were tested, so achieved dates are empty and the window is not graded.
+  verify: whether the AI element (the company calls its software AI-enabled) is what produced the gain, rather than magnification and contrast alone, is not shown.
+related: []
+history:
+  - date: 2026-12-20
+    note: Added by the backfill run.
+rationale: No comparison with plain magnification or low-vision aids is given, but the device did the vision enhancement the numbers describe, so only-path is the nearest label.
+receipts:
+  - field: headline
+    quote: with 17 of 19 patients ( 89% ) achieving measurable gains
+    locator: Findings, first paragraph
+    source: 0
+  - field: impact
+    quote: Mean improvement of 5.7 lines (more than 28 Early Treatment of Diabetic Retinopathy Study [ETDRS] letters) of near VA across all patients
+    locator: Findings, bullet list
+    source: 0
+  - field: impact_number
+    quote: Mean improvement of 5.7 lines (more than 28 Early Treatment of Diabetic Retinopathy Study [ETDRS] letters) of near VA across all patients
+    locator: Findings, bullet list
+    source: 0
+  - field: effect.absolute
+    quote: Mean improvement of 5.7 lines (more than 28 Early Treatment of Diabetic Retinopathy Study [ETDRS] letters) of near VA across all patients
+    locator: Findings, bullet list
+    source: 0
+  - field: reach
+    quote: The study was conducted independently at Erie Retina Research (ERR) and included 19 patients
+    locator: Study description
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 6e24fd6d61a0c0557728db967d48edc008f7c7b1f17f7c4ce1bb722d689845ca
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The source does not establish when the patient evaluations occurred.).
+    - "The two checkers disagreed on attribution: the drafter said only-path and the verifier said bundled. The entry shows the drafter's grade, only-path; treat that grade as unsettled."
