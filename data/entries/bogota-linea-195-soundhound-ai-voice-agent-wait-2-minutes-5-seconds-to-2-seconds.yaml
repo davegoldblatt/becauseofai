@@ -71,3 +71,24 @@ receipts:
     quote: serves nearly 8 million residents
     locator: Paragraph 1
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 4ce6d192652742a09f4f9c76bef0ebf3bb6439944bfe1f68e2ebf7d8e4d57436
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: bogota-linea-195-soundhound-ai-voice-agent-wait-2-minutes-5-seconds-to-2-seconds/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a press release, not a study, a registry record, or an official report.
+    - Not dated yet (The source reports actual callers and a before-and-after comparison involving the AI service, but gives no dates for the measured benefit.).
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."

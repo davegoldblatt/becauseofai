@@ -77,3 +77,24 @@ receipts:
     quote: Since its launch in October 2025, nearly 400,000 documents have been scanned, with approximately 30 percent flagged for issues that could delay processing.
     locator: Document Processing paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: f49325369eb53d0a201ec2ec4d516ba9ba8a43a9fd37aeb264e08c63d2b2542e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: fail
+  record: pennsylvania-dhs-ai-upload-scan-400000-documents-30-percent-flagged-before-caseworker-review/2026-12-20.json
+held:
+  reason: grade-split
+  since: 2026-12-20
+  detail: "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+  record: pennsylvania-dhs-ai-upload-scan-400000-documents-30-percent-flagged-before-caseworker-review/2026-12-20.json

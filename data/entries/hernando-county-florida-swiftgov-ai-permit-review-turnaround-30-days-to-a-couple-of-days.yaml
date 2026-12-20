@@ -68,3 +68,23 @@ receipts:
     quote: We were at 30 days, and now it's just a couple of days
     locator: Body, paragraph 4
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 592a782fdd9bc8767a610b27608e182ff9e92948d7eee1e0b3d6a30a64305b4d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: hernando-county-florida-swiftgov-ai-permit-review-turnaround-30-days-to-a-couple-of-days/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The source does not date the reported turnaround improvement; references to hurricanes and earlier reporting do not establish its timing.).

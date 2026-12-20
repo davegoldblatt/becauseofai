@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025",
+  "date": "2026-12-20",
+  "as_of": "2026-12-20",
+  "entry_sha256": "e2a3e3f5054f9701ff0ea98a8ab530cf7f76a710df05bd84fdab40e2594c1fd8",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-20"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://taxadmin.org/wp-content/uploads/resources/award-submissions/wheres-my-refund-ivr-alabama-dor.pdf",
+      "ok": true,
+      "method": "pdf",
+      "fetched_at": "2026-12-20T15:32:02.619Z",
+      "final_url": "https://taxadmin.org/wp-content/uploads/resources/award-submissions/wheres-my-refund-ivr-alabama-dor.pdf",
+      "sha256": "e5f9104be23d737abfc1ddcb8485577bf70e95b255b1224d6540fbb9adc4c112",
+      "chars": 5659,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-20",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The report describes restoring the unavailable line with a package combining Amazon Lex, AWS Connect, existing refund lookup functionality, and Cisco integration, without isolating AI's contribution.",
+      "achieved_dates": {
+        "from": "report-body",
+        "conflicting": false,
+        "note": "The reported 101,913 calls are explicitly dated February 24–28, 2025; earlier operational dates concern separate periods."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The agency reports its own project's success in an award nomination and identifies AWS as its implementation partner; the entry discloses both."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The comparison test fails: the outage is described, but no comparable outcome is measured during it; historical call volume does not establish a benefit comparison."
+      },
+      "summary": "The report supports 101,913 calls handled during February 24–28, 2025, including 1,522 Spanish calls. It provides no measured comparison establishing the improvement attributable to the restored service."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13508,
+      "output": 605,
+      "total": 14113,
+      "cached": 0,
+      "reasoning": 115
+    },
+    "duration_ms": 15452
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The report supports 101,913 calls handled during February 24–28, 2025, including 1,522 Spanish calls. It provides no measured comparison establishing the improvement attributable to the restored service.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.",
+      "Not measured against something yet (The comparison test fails: the outage is described, but no comparable outcome is measured during it; historical call volume does not establish a benefit comparison.).",
+      "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."
+    ],
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "D",
+        "verifier": "C"
+      }
+    ]
+  }
+}

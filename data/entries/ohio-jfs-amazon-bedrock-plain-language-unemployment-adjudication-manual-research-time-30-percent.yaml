@@ -67,3 +67,23 @@ receipts:
     quote: the project reduced staff research time by roughly 30%
     locator: Body, "Focusing AI on High-Value Work"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 20945334dc2f350b126eb98fa20ad65f4dd034f06305c03a0bf3d1cb4451411a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is a news, not a study, a registry record, or an official report.
+    - Not dated yet (The reported reduction implies a comparison with prior staff research time, but no measurement method or achieved dates are provided.).

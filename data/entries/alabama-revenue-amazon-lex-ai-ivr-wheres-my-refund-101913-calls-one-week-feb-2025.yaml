@@ -78,3 +78,24 @@ receipts:
     quote: This week, February 24-28, 2025, our IVR has handled 101,913 calls with 1,522 of these calls being Spanish.
     locator: Section "What comes next"
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: e2a3e3f5054f9701ff0ea98a8ab530cf7f76a710df05bd84fdab40e2594c1fd8
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - "Not measured against something yet (The comparison test fails: the outage is described, but no comparable outcome is measured during it; historical call volume does not establish a benefit comparison.)."
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."

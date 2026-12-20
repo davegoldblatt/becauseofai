@@ -76,3 +76,24 @@ receipts:
     quote: The program can now serve approximately 10,000 additional clients annually with the same workforce.
     locator: Other relevant details, Results, outcomes and impacts
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-20
+  content: 56fb37e5efd4da8e5f9c668b27540dddcdb8c90b6d0a7795dd7ebf7ae018e21d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-20
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-20
+    verdict: pass
+  record: cra-service-feedback-program-generative-ai-tool-file-time-5-hours-to-3-75-hours/2026-12-20.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - Not dated yet (The dated test fails because the source gives no identifiable measurement period for the reported benefit.).
+    - "The two checkers disagreed on evidence: the drafter said D and the verifier said C. The entry shows the more cautious of the two, D."
