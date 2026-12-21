@@ -82,3 +82,23 @@ receipts:
     quote: We report results for a 26-month period from the 1st of January 2024 to the 28th of February 2026
     locator: Section on operational deployment, first paragraph
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-21
+  content: 4e7eeb095eb710237663dbbf4127360cf3b79a30177d9b275213dfaf4aea7226
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-21
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-21
+    verdict: pass
+  record: unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv/2026-12-21.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - "The two checkers disagreed on window: the drafter said in and the verifier said pre. The entry shows the drafter's grade, in; treat that grade as unsettled."
