@@ -851,3 +851,16 @@ Dropped: protocols and registrations (AEA 19824, 14588, 19323; ISRCTN16177142; T
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref lists a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether the numbers changed.
 - Source errors: 99 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.
+
+## 2026-12-21
+
+No entries drafted today (125 candidates, 7 flagged randomized).
+
+- AI-based tutoring behind raised test scores, Forbes column (Forbes). [link](https://www.forbes.com/sites/danfitzpatrick/2026/12/15/the-ai-that-raised-test-scores-is-the-one-students-never-see/). Reader returned HTTP 403, so not read; a commentary, needs the underlying study or the organisation's own report, with comparison and numbers.
+
+Dropped: AEA registrations in development (20536, 20532), the ECG-Flow-HF post-hoc trial analysis, an author correction, a T1D LLM protocol, reviews, prediction-model and accuracy papers, surveys, funding and jobs news, opinion.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- Source errors: 173 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.
