@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv",
+  "date": "2026-12-21",
+  "as_of": "2026-12-21",
+  "entry_sha256": "4e7eeb095eb710237663dbbf4127360cf3b79a30177d9b275213dfaf4aea7226",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-21"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://arxiv.org/html/2511.21777v3",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-21T19:48:02.112Z",
+      "final_url": "https://arxiv.org/html/2511.21777v3",
+      "sha256": "8aeab027c33109ce58e81d64c1095ef5bb339c9db98afe3be6c40ad65af725d1",
+      "chars": 91860,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "six successful mitigation cases of persistent methane emitters were recorded across Algeria, Libya, Kazakhstan, Yemen, Argentina, and Turkmenistan",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "six successful mitigation cases of persistent methane emitters were recorded across Algeria, Libya, Kazakhstan, Yemen, Argentina, and Turkmenistan",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "six successful mitigation cases of persistent methane emitters were recorded across Algeria, Libya, Kazakhstan, Yemen, Argentina, and Turkmenistan",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "The mitigation prevented an estimated 27,500 tonnes of methane per year",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "the model produced 2,776 detections from 458 unique oil and gas production sources in 25 different countries",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "We report results for a 26-month period from the 1st of January 2024 to the 28th of February 2026",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "We report results for a 26-month period from the 1st of January 2024 to the 28th of February 2026",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-21",
+    "output": {
+      "full_text": true,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "C",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "Before-and-after satellite observations establish mitigation following a package of model detection, analyst validation, notifications, government engagement, and operator action, without isolating AI.",
+      "achieved_dates": {
+        "from": "results",
+        "conflicting": false,
+        "note": "The quoted dates describe operational deployment; all six mitigations occurred within its first 20 months, before the window, while notifications continued through February 2026."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "IMEO authors report on the system and programme they developed and operate."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports six real-world mitigations, verified against prior emissions, and an estimated 27,500 tonnes of annual methane emissions avoided in Algeria. It does not isolate AI's contribution or establish new mitigations within the last twelve months; the 2026 data concern notifications."
+    },
+    "error": null,
+    "tokens": {
+      "input": 35104,
+      "output": 683,
+      "total": 35787,
+      "cached": 0,
+      "reasoning": 161
+    },
+    "duration_ms": 18252
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The source supports six real-world mitigations, verified against prior emissions, and an estimated 27,500 tonnes of annual methane emissions avoided in Algeria. It does not isolate AI's contribution or establish new mitigations within the last twelve months; the 2026 data concern notifications.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.",
+      "The two checkers disagreed on window: the drafter said in and the verifier said pre. The entry shows the drafter's grade, in; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": "in",
+        "verifier": "pre"
+      }
+    ]
+  }
+}

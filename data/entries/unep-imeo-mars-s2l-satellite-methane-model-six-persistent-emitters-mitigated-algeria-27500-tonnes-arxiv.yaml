@@ -1,0 +1,104 @@
+id: unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv
+section: because
+rank: 314
+headline: >-
+  Because of a machine-learning model that finds methane plumes in satellite images, UNEP's
+  methane observatory recorded six mitigated persistent emitters, including an Algerian gas
+  disposal site that had leaked since at least 1999.
+impact: "Six persistent methane emitters mitigated after satellite-model notifications"
+impact_number: "6"
+impact_label: "persistent methane emitters mitigated after notifications from the MARS-S2L satellite model"
+summary: >-
+  UNEP's International Methane Emissions Observatory reports in an arXiv preprint that its
+  MARS-S2L model, run on public satellite imagery with analyst validation, produced 2,776
+  detections in 25 countries over 26 months and led to six recorded mitigations; the Hassi
+  Messaoud case in Algeria is estimated to have prevented 27,500 tonnes of methane a year.
+caveat: >-
+  A preprint by the observatory's own staff about its own system. There is no comparison with
+  notification without the model, the 27,500-tonne figure is an estimate, and mitigation
+  depended on operators and governments acting after analyst-validated notifications.
+domain: infrastructure
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: in
+comparison: "None; operational deployment compared with no baseline workflow"
+effect:
+  relative: null
+  absolute: "The Algeria mitigation prevented an estimated 27,500 tonnes of methane per year"
+reach: "Governments and oil and gas operators in 25 countries received notifications"
+dates:
+  achieved_start: 2024-01-01
+  achieved_end: 2026-02-28
+  published: 2025-11-26
+  added: 2026-12-21
+  updated: 2026-12-21
+sources:
+  - title: "Mateo-Garcia et al., Artificial intelligence for methane detection: from continuous monitoring to verified mitigation (arXiv:2511.21777v3, preprint)"
+    url: https://arxiv.org/html/2511.21777v3
+    type: primary
+    announcement: true
+conflicts: >-
+  The authors work for the UN Environment Programme's International Methane Emissions
+  Observatory, which runs the system, so this is the organisation reporting on its own programme;
+  it is an unreviewed preprint with no independent audit.
+what_would_change: "Operator-confirmed repairs for all notified sources and an independent satellite check of the Algeria source."
+notes: >-
+  verify: the preprint says mitigation cases were recorded in the first 20 months of operation,
+  and the Algeria emissions ceased on 14 October (2024 per the figure caption); the dates given
+  are the stated 26-month reporting period, not the mitigation dates.
+  verify: the 27,500-tonne figure is an estimate by the authors.
+history:
+  - date: 2026-12-21
+    note: "Added by the backfill run."
+rationale: Bundled because the model's alerts were validated by analysts and acted on by governments and operators, and the paper shows no comparison without the model.
+receipts:
+  - field: headline
+    quote: six successful mitigation cases of persistent methane emitters were recorded across Algeria, Libya, Kazakhstan, Yemen, Argentina, and Turkmenistan
+    locator: Section Successful mitigation cases, first paragraph
+    source: 0
+  - field: impact
+    quote: six successful mitigation cases of persistent methane emitters were recorded across Algeria, Libya, Kazakhstan, Yemen, Argentina, and Turkmenistan
+    locator: Section Successful mitigation cases, first paragraph
+    source: 0
+  - field: impact_number
+    quote: six successful mitigation cases of persistent methane emitters were recorded across Algeria, Libya, Kazakhstan, Yemen, Argentina, and Turkmenistan
+    locator: Section Successful mitigation cases, first paragraph
+    source: 0
+  - field: effect.absolute
+    quote: The mitigation prevented an estimated 27,500 tonnes of methane per year
+    locator: Section Successful mitigation cases, Algeria paragraph
+    source: 0
+  - field: reach
+    quote: the model produced 2,776 detections from 458 unique oil and gas production sources in 25 different countries
+    locator: Section on operational deployment, first paragraph
+    source: 0
+  - field: dates.achieved_start
+    quote: We report results for a 26-month period from the 1st of January 2024 to the 28th of February 2026
+    locator: Section on operational deployment, first paragraph
+    source: 0
+  - field: dates.achieved_end
+    quote: We report results for a 26-month period from the 1st of January 2024 to the 28th of February 2026
+    locator: Section on operational deployment, first paragraph
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-21
+  content: 4e7eeb095eb710237663dbbf4127360cf3b79a30177d9b275213dfaf4aea7226
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-21
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-21
+    verdict: pass
+  record: unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv/2026-12-21.json
+  confidence: speculative
+  relaxed:
+    - Source 0 is the organisation's own announcement, not a study, a registry record, or an official report.
+    - "The two checkers disagreed on window: the drafter said in and the verifier said pre. The entry shows the drafter's grade, in; treat that grade as unsettled."
