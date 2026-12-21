@@ -1,0 +1,76 @@
+id: adt-baramati-agripilot-ai-sugarcane-test-plot-stalk-weight-30-40-percent-sucrose-20-percent-microsoft
+section: because
+rank: 313
+headline: >-
+  Because Baramati's Agripilot.ai daily alerts guided an AI-managed sugar cane test plot, stalks weighed 30 to 40
+  percent more at harvest with 20 percent more sucrose, Microsoft reports.
+impact: "Test-plot sugar cane weighed 30 to 40 percent more at harvest with 20 percent more sucrose"
+impact_number: "30 to 40%"
+impact_label: "heavier sugar cane stalks at harvest on an AI-guided test plot, per Microsoft"
+summary: >-
+  Microsoft's Source Asia newsroom describes how the Agricultural Development Trust of Baramati, Maharashtra, gives
+  small sugar cane farmers daily irrigation, fertiliser and pest alerts from the Agripilot.ai app, built on weather
+  stations, soil sensors, satellite imagery and Azure OpenAI. It reports that the trust's AI test plot yielded
+  heavier stalks with more sucrose and that about 200 farmers began planting test plots in mid-2024.
+caveat: >-
+  The figures come from a Microsoft feature, not a trial. The article does not name the plot the test plot was
+  compared with, gives no sample size for the result, and says agronomists review the AI alerts before they go out.
+domain: infrastructure
+ai_type: hybrid
+grades:
+  evidence: D
+  attribution: bundled
+  window: null
+comparison: "Not stated in the article; the plot is described as a test plot, implicitly against conventionally grown cane"
+effect:
+  relative: "The sugar cane test plot yielded stalks that were taller and thicker – weighing 30 to 40 percent more at harvest – with 20 percent more sucrose."
+  absolute: null
+reach: "About 200 farmers around Baramati planted test plots of about an acre each in mid-2024"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025
+  added: 2026-12-21
+  updated: 2026-12-21
+sources:
+  - title: "Chasing peak sugar: India's sugar cane farmers use AI to predict weather, fight pests and optimize harvests (Microsoft Source Asia)"
+    url: https://news.microsoft.com/source/asia/features/chasing-peak-sugar-indias-sugar-cane-farmers-use-ai-to-predict-weather-fight-pests-and-optimize-harvests/
+    type: primary
+    announcement: true
+conflicts: >-
+  The source is Microsoft's own newsroom feature about a project built on Microsoft technology (Azure Data Manager
+  for Agriculture, FarmVibes.ai, Azure OpenAI) with Microsoft partner Click2Cloud and the Agricultural Development
+  Trust. It is the organisation's own announcement about its own product, and the farmers pay a fee and the trust
+  funds the hardware.
+what_would_change: "A measured comparison of harvest weight and sucrose between AI-guided and conventional plots, with dates and a sample size."
+notes: >-
+  verify: the article gives no period for the test-plot result (the project was unveiled in January 2024; the
+  200-farmer cohort planted in mid-2024), so achieved dates and the window grade are left empty. verify: the
+  article carries no date in the text read; published is given as 2025 from its reference to a harvest in November
+  2025 as upcoming. verify: a later ChiniMandi report cites larger figures (doubled yield across 10,000 farms) that
+  disagree with this source and were not used.
+history:
+  - date: 2026-12-21
+    note: "Added by the backfill run."
+rationale: Bundled because the plot is described only as a test plot with no named comparison, and agronomists review the AI alerts alongside weather stations, soil sensors and satellite imagery.
+receipts:
+  - field: headline
+    quote: weighing 30 to 40 percent more at harvest – with 20 percent more sucrose
+    locator: Body, paragraph on the January 2024 festival and the test plot
+    source: 0
+  - field: impact
+    quote: weighing 30 to 40 percent more at harvest – with 20 percent more sucrose
+    locator: Body, paragraph on the January 2024 festival and the test plot
+    source: 0
+  - field: impact_number
+    quote: weighing 30 to 40 percent more at harvest – with 20 percent more sucrose
+    locator: Body, paragraph on the January 2024 festival and the test plot
+    source: 0
+  - field: effect.relative
+    quote: weighing 30 to 40 percent more at harvest – with 20 percent more sucrose
+    locator: Body, paragraph on the January 2024 festival and the test plot
+    source: 0
+  - field: reach
+    quote: about 200 farmers around Baramati planted test plots of about an acre each
+    locator: Attaining peak sucrose
+    source: 0
