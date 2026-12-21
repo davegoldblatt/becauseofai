@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "adt-baramati-agripilot-ai-sugarcane-test-plot-stalk-weight-30-40-percent-sucrose-20-percent-microsoft",
+  "date": "2026-12-21",
+  "as_of": "2026-12-21",
+  "entry_sha256": "d369815c5e7001fef7c4b877b08e3ae8384d44b015dd7d2127103edcef8e73a9",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-21"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://news.microsoft.com/source/asia/features/chasing-peak-sugar-indias-sugar-cane-farmers-use-ai-to-predict-weather-fight-pests-and-optimize-harvests/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-21T07:54:46.921Z",
+      "final_url": "https://news.microsoft.com/source/asia/features/chasing-peak-sugar-indias-sugar-cane-farmers-use-ai-to-predict-weather-fight-pests-and-optimize-harvests/",
+      "sha256": "2eba318ac868f47aee7c15a2692491c1426f25e60c6f9367ab8757c7ec1359c1",
+      "chars": 14942,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "weighing 30 to 40 percent more at harvest – with 20 percent more sucrose",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "weighing 30 to 40 percent more at harvest – with 20 percent more sucrose",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "weighing 30 to 40 percent more at harvest – with 20 percent more sucrose",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "weighing 30 to 40 percent more at harvest – with 20 percent more sucrose",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "about 200 farmers around Baramati planted test plots of about an acre each",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-21",
+    "output": {
+      "full_text": true,
+      "source_kind": "news",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "news",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "D",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The reported test-plot gains concern a package of AI guidance, sensors, agronomic inputs and human review, with no comparison isolating AI.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the body places the demonstration results at the January 2024 festival, without specifying harvest dates."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Microsoft's own newsroom promotes a project using Microsoft technology and its partner Click2Cloud; the entry discloses this."
+      },
+      "tests": {
+        "reached_people": false,
+        "measured_against": false,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The quantified harvest gains concern a demonstration plot, while participating farmers' harvests were still pending; no comparator for those gains is identified."
+      },
+      "summary": "The source reports the claimed percentages and approximately 200 participating farmers, with demonstration results presented in January 2024. It does not establish a defined comparison or that participating farmers achieved those harvest gains."
+    },
+    "error": null,
+    "tokens": {
+      "input": 15545,
+      "output": 707,
+      "total": 16252,
+      "cached": 0,
+      "reasoning": 227
+    },
+    "duration_ms": 20445
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "fails-test",
+    "detail": "Failed: reached people (The quantified harvest gains concern a demonstration plot, while participating farmers' harvests were still pending; no comparator for those gains is identified.)."
+  }
+}

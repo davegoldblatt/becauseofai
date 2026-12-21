@@ -1620,3 +1620,17 @@ Rejected or not drafted:
 - FOX AI cochlear implant fitting (PubMed 36728126): NOT READ, stub only. Healio 25-person AI vision aids crossover: NOT READ, stub.
 - Meta glasses JAMA Ophthalmology: sighted investigators, not patients. AFB surveys: opinion. Sorenson, ChatSign, DeepMind sign-to-text: launches or proofs of concept.
 - About twenty-four queries and twelve pages read; most accessibility results were launches, surveys or lab studies.
+
+## 2026-12-21, slice 93: announcements: agriculture and food, 2025-11-12 to 2026-02-11
+
+Drafted 1 (speculative, Microsoft's own feature):
+- adt-baramati-agripilot-ai-sugarcane-test-plot-stalk-weight-30-40-percent-sucrose-20-percent-microsoft: AI test plot cane 30 to 40 percent heavier, 20 percent more sucrose; no comparison named, no dates, window empty.
+
+Rejected or not drafted (about 12 queries and 10 pages read; short of the floor, stopped early):
+- Kilimo Chile (Microsoft LATAM, read), Nestlé Zest, Winnow, Kitro, Central Co-op, Deere See & Spray, IRRI PaddyMitra, SEARCA fish feeder: already entries.
+- Afresh and Shelf Engine grocery pilots (Afresh page, read): 14.8% less food waste per store, but the page carries no date or period; WWF copy 403. Lead for a later pass.
+- AIEP farmer advisory MVPs (arXiv 2601.11537, read): satisfaction score only, no benefit measured.
+- Nutreco/Eruvaka shrimp feeding (read): "up to" ranges and an undated release, no comparison.
+- ChiniMandi Baramati (read): "doubled yields on 10,000 farms" from a July summit, conflicts with Microsoft's figures; not used.
+- Advanced Agrilytics (home page, read): no result figures on the page. WSSA smart sprayer, Newswise Taiwan shrimp, Wadhwani CottonAce: 403, not read.
+- Fisheries monitoring, dairy cow monitoring, farmer chatbots: studies and launches with no measured result for people.
