@@ -1634,3 +1634,16 @@ Rejected or not drafted (about 12 queries and 10 pages read; short of the floor,
 - ChiniMandi Baramati (read): "doubled yields on 10,000 farms" from a July summit, conflicts with Microsoft's figures; not used.
 - Advanced Agrilytics (home page, read): no result figures on the page. WSSA smart sprayer, Newswise Taiwan shrimp, Wadhwani CottonAce: 403, not read.
 - Fisheries monitoring, dairy cow monitoring, farmer chatbots: studies and launches with no measured result for people.
+
+## 2026-12-21, slice 95: announcements: conservation and environment, 2025-11-12 to 2026-02-11
+
+Drafted (1, speculative or reasonable at best):
+- unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv: arXiv preprint (Nov 2025, v3 Apr 2026) by UNEP IMEO staff on their own MARS-S2L model, 2,776 notifications in 25 countries, six mitigated emitters, Algeria estimated 27,500 tonnes of methane a year prevented; dates are the stated 26-month reporting period.
+
+Looked at and rejected:
+- Similipal, Skylight, UNEP MARS press release, Conkouati, Warddeken, Taiwan open-burning, Pano and wildfire cameras: already entries.
+- Tasmania IdentiFlight eagle story (RenewEconomy, read): July 2025, no counts, later compliance report records a fatality.
+- Pingtung AI smoke detectors (FTV News): HTTP 403, not read. OECD.AI Taiwan factory fine: aggregator, one fine, no primary page.
+- Global Forest Watch driver alerts, Guatemala acoustic, Rainforest Connection, Kenya KWS drones, Daily Maverick drones: launches or no outcome numbers.
+- IUU fishing, oil-spill (Cerulean), reef robots, recycling sorting, air-pollution enforcement: no dated outcome number tied to an AI system in the search results.
+- About 12 searches and 3 pages read; short of the floor because results were launches, older items, or already covered.
