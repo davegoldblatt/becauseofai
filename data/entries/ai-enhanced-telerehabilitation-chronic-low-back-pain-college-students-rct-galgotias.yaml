@@ -60,7 +60,7 @@ receipts:
     locator: Results, Week 6 Baseline-adjusted Outcomes
     source: 0
   - field: headline
-    quote: "Of 120 randomised participants, 117 (97.5%) completed all assessments, with 39 per arm."
+    quote: Of 120 randomised participants, 117 (97.5%) completed all assessments, with 39 per arm.
     locator: Results, Participant Flow and Retention
     source: 0
   - field: impact
@@ -76,10 +76,20 @@ receipts:
     locator: Results, Week 6 Baseline-adjusted Outcomes
     source: 0
   - field: effect.absolute
-    quote: "2.05 (1.68–2.42), 2.88 (2.51–3.26), 4.07 (3.69–4.44) points for the AI-enhanced, exercise-only, and education-only groups"
+    quote: 2.05 (1.68–2.42), 2.88 (2.51–3.26), 4.07 (3.69–4.44) points for the AI-enhanced, exercise-only, and education-only groups
     locator: Results, Week 6 Baseline-adjusted Outcomes
     source: 0
   - field: reach
-    quote: "Of 120 randomised participants, 117 (97.5%) completed all assessments, with 39 per arm."
+    quote: Of 120 randomised participants, 117 (97.5%) completed all assessments, with 39 per arm.
     locator: Results, Participant Flow and Retention
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-22
+  content: ade71c2ee9531f6d0d88431082d6d12123d7b0d203e27bec92325a2b23767ce0
+held:
+  reason: ungrounded
+  since: 2026-12-22
+  detail: "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  record: ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias/2026-12-22.json

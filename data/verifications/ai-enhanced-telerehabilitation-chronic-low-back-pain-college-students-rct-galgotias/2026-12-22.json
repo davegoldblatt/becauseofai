@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias",
+  "date": "2026-12-22",
+  "as_of": "2026-12-22",
+  "entry_sha256": "ade71c2ee9531f6d0d88431082d6d12123d7b0d203e27bec92325a2b23767ce0",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-22"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.63144/ijt.2026.6790",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-22T19:13:08.094Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.63144%2Fijt.2026.6790%22&format=json&resultType=core",
+      "sha256": "5fb30b9b209bbf09be0a4d4a7250be60cca2e4406769323f736bb77cfeb04389",
+      "chars": 1531,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Of 120 randomised participants, 117 (97.5%) completed all assessments, with 39 per arm.",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "2.05 (1.68–2.42), 2.88 (2.51–3.26), 4.07 (3.69–4.44) points for the AI-enhanced, exercise-only, and education-only groups",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Of 120 randomised participants, 117 (97.5%) completed all assessments, with 39 per arm.",
+      "found": false,
+      "exact": false,
+      "status": "unsupported",
+      "note": "quote not found in the source text"
+    }
+  ],
+  "verifier": null,
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+  }
+}
