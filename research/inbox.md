@@ -864,3 +864,16 @@ Dropped: AEA registrations in development (20536, 20532), the ECG-Flow-HF post-h
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - Source errors: 173 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.
+
+## 2026-12-22
+
+1 entry drafted (145 candidates, 13 flagged randomized): AI-enhanced telerehabilitation for chronic low back pain in college students, Int J Telerehabil. [link](https://doi.org/10.63144/ijt.2026.6790). Full text read; drafted as an entry.
+
+- IISc oral cancer screening (80,000 people) and Maharashtra sugarcane announcements are already in the inbox; the Vietnam K Hospital item, dental survey, Zimbabwe silos and accuracy-only news were dropped.
+
+Dropped: AEA registrations in development (20536, 20532, 20510, 18826), ISRCTN aerobic gymnastics validation, EdArXiv Monte Carlo and review items, the ECG-Flow-HF post-hoc analysis, prediction-model and validation papers, reviews, surveys, opinion.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- Source errors: 177 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.

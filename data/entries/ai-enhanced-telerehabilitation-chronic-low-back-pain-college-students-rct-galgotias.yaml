@@ -1,0 +1,85 @@
+id: ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias
+section: because
+rank: 317
+headline: >-
+  Because of AI-enhanced telerehabilitation, college students with chronic low back pain
+  reported 0.83 points less pain after six weeks than those given the same exercise
+  programme without AI monitoring, in a randomized trial of 120.
+impact: "0.83 points less pain on a 0-10 scale"
+impact_number: "−0.83 points"
+impact_label: "lower pain score at week 6, AI-enhanced vs exercise-only telerehabilitation"
+summary: >-
+  College students in India with chronic non-specific low back pain were randomized to
+  six weeks of telerehabilitation with AI video analysis of exercise form plus therapist
+  feedback, the same exercises with pre-recorded instruction and therapist contact, or
+  education only. The AI arm had lower week-6 pain than both other arms.
+caveat: >-
+  Single university, 117 completers of 120 (three withdrawals excluded), the authors
+  say the clinical importance of the incremental effect and prespecification are
+  uncertain, and the AI arm is a package of AI monitoring plus therapist feedback.
+  Secondary outcomes were exploratory.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "AI-enhanced telerehabilitation (automated video analysis plus therapist feedback) vs the same exercise programme as exercise-only telerehabilitation with pre-recorded instruction and therapist contact, six weeks"
+effect:
+  relative: "Adjusted week-6 NRS pain difference, AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)"
+  absolute: "Adjusted mean week-6 NRS pain 2.05 in the AI group vs 2.88 exercise-only and 4.07 education-only"
+reach: "120 college students with chronic non-specific low back pain randomized, 117 analysed, at Galgotias University, India"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-01
+  added: 2026-12-22
+  updated: 2026-12-22
+sources:
+  - title: "Kashoo and Agarwal, International Journal of Telerehabilitation 2026: AI-Enhanced Telerehabilitation for Chronic Non-Specific Low Back Pain in College Students: A Randomized Controlled Trial"
+    url: https://doi.org/10.63144/ijt.2026.6790
+    doi: 10.63144/ijt.2026.6790
+    type: primary
+conflicts: >-
+  Funding and competing-interest statements were not found in the text read; the
+  study was registered as NCT07145996.
+what_would_change: null
+notes: >-
+  Attribution is bundled: the AI arm combined automated video analysis with therapist feedback.
+  verify: the source gives week-6 assessments January to April 2026 across participants who
+  started at different times, not one measurement period, so achieved dates and window are left empty.
+  verify: analysis is completers only, and the authors flag uncertainty about prespecification.
+  verify: funding and conflicts-of-interest statements were not seen in the text read.
+history:
+  - date: 2026-12-22
+    note: "Added by the daily scout."
+rationale: The AI arm and the exercise-only arm received the same exercise programme and therapist contact, so the difference isolates AI movement monitoring and feedback, though therapist feedback was delivered through the AI arm too.
+receipts:
+  - field: headline
+    quote: "AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)"
+    locator: Results, Week 6 Baseline-adjusted Outcomes
+    source: 0
+  - field: headline
+    quote: "Of 120 randomised participants, 117 (97.5%) completed all assessments, with 39 per arm."
+    locator: Results, Participant Flow and Retention
+    source: 0
+  - field: impact
+    quote: "AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)"
+    locator: Results, Week 6 Baseline-adjusted Outcomes
+    source: 0
+  - field: impact_number
+    quote: "AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)"
+    locator: Results, Week 6 Baseline-adjusted Outcomes
+    source: 0
+  - field: effect.relative
+    quote: "AI minus exercise-only: −0.831 points (simultaneous 95% CI −1.478 to −0.184; p = .007)"
+    locator: Results, Week 6 Baseline-adjusted Outcomes
+    source: 0
+  - field: effect.absolute
+    quote: "2.05 (1.68–2.42), 2.88 (2.51–3.26), 4.07 (3.69–4.44) points for the AI-enhanced, exercise-only, and education-only groups"
+    locator: Results, Week 6 Baseline-adjusted Outcomes
+    source: 0
+  - field: reach
+    quote: "Of 120 randomised participants, 117 (97.5%) completed all assessments, with 39 per arm."
+    locator: Results, Participant Flow and Retention
+    source: 0
