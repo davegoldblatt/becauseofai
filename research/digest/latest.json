@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T14:11:34.622Z",
-  "since": "2026-12-20T14:11:34Z",
+  "generated_at": "2026-12-22T14:11:26.573Z",
+  "since": "2026-12-21T14:11:26Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 157,
-    "held": 216,
+    "published": 158,
+    "held": 220,
     "counts": {
       "because": 34,
       "not-because": 15,
@@ -12,71 +12,43 @@
     },
     "lower_levels": {
       "reasonable": 15,
-      "speculative": 88
+      "speculative": 89
     },
     "changed": [
       {
-        "id": "adt-baramati-agripilot-ai-sugarcane-test-plot-stalk-weight-30-40-percent-sucrose-20-percent-microsoft",
-        "headline": "Because Baramati's Agripilot.ai daily alerts guided an AI-managed sugar cane test plot, stalks weighed 30 to 40 percent more at harvest with 20 percent more sucrose, Microsoft reports.",
+        "id": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth",
+        "headline": "Because of AI, students and residents rotating in anesthesiology at Shanghai Ninth People's Hospital who also had a DeepSeek-based teaching assistant scored 83.21 on the end-of-course theory test, against 73.08 for those taught conventionally, in a randomized trial of 48 trainees.",
         "change": "added",
         "state": "held (fails-test)",
         "url": null
       },
       {
-        "id": "eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina",
-        "headline": "Because of AI-enhanced smart glasses, 17 of 19 patients with advanced retinal disease gained near vision at fitting, by a mean of 5.7 lines, according to a clinic evaluation announced by the maker.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina"
-      },
-      {
-        "id": "alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025",
-        "headline": "Because of an Amazon Lex AI voice system, the Alabama Department of Revenue's Where's My Refund line handled 101,913 calls in one week in February 2025 without an agent.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025"
-      },
-      {
-        "id": "bogota-linea-195-soundhound-ai-voice-agent-wait-2-minutes-5-seconds-to-2-seconds",
-        "headline": "Because of an AI voice agent, callers to Bogotá's Línea 195 city-services line now wait an average of 2 seconds for an answer, down from 2 minutes and 5 seconds.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/bogota-linea-195-soundhound-ai-voice-agent-wait-2-minutes-5-seconds-to-2-seconds"
-      },
-      {
-        "id": "cra-service-feedback-program-generative-ai-tool-file-time-5-hours-to-3-75-hours",
-        "headline": "Because of an internal generative AI tool and process redesign, the Canada Revenue Agency's Service Feedback Program cut average time per file from 5 hours to 3.75 hours.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/cra-service-feedback-program-generative-ai-tool-file-time-5-hours-to-3-75-hours"
-      },
-      {
-        "id": "hernando-county-florida-swiftgov-ai-permit-review-turnaround-30-days-to-a-couple-of-days",
-        "headline": "Because of Swiftgov, an AI permit-review tool, Hernando County, Florida says its permit turnaround fell from 30 days to a couple of days.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/hernando-county-florida-swiftgov-ai-permit-review-turnaround-30-days-to-a-couple-of-days"
-      },
-      {
-        "id": "ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent",
-        "headline": "Because of a plain-language version of its policy manual made with Amazon Bedrock, Ohio's unemployment adjudicators cut research time by roughly 30%.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent"
-      },
-      {
-        "id": "pennsylvania-dhs-ai-upload-scan-400000-documents-30-percent-flagged-before-caseworker-review",
-        "headline": "Because of an AI document scan, Pennsylvania's Department of Human Services has checked nearly 400,000 client uploads since October 2025 and flagged about 30 percent for issues that could delay processing.",
+        "id": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen",
+        "headline": "Because of AI, patients having major head and neck surgery in Giessen whose anaesthetists used the Hypotension Prediction Index with goal-directed therapy spent a median 7.0 minutes in intraoperative hypotension, against 46.0 minutes with standard care, in a randomized pilot of 75 patients.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "pennsylvania-labor-industry-uc-benefits-chatbot-ai-rebuild-fully-handled-interactions-up-65-percent",
-        "headline": "Because of an AI rebuild of its unemployment benefits chatbot, Pennsylvania says the number of customers whose interactions the chatbot handled entirely rose by approximately 65 percent.",
+        "id": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher",
+        "headline": "Adding AI natural-language feedback to a self-guided online CBT program for depression did not significantly lower PHQ-9 depression scores against a waitlist in a randomized trial of 1187 Japanese adults, though participants given the AI feedback took part in weekly sessions more often.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester",
+        "headline": "A machine-learning list that flagged complex inpatients with non-English language preference, followed by outreach to nurses, did not shorten the time to a first in-person interpreter in a stepped-wedge trial at Mayo Clinic (749 control and 672 intervention admissions).",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv",
+        "headline": "Because of a machine-learning model that finds methane plumes in satellite images, UNEP's methane observatory recorded six mitigated persistent emitters, including an Algerian gas disposal site that had leaked since at least 1999.",
         "change": "added",
         "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/pennsylvania-labor-industry-uc-benefits-chatbot-ai-rebuild-fully-handled-interactions-up-65-percent"
+        "url": "https://becauseofai.org/entry/unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv"
       }
     ],
     "held_list": [
@@ -198,6 +170,13 @@
         "reason": "grade-split",
         "since": "2026-12-06",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher",
+        "headline": "Adding AI natural-language feedback to a self-guided online CBT program for depression did not significantly lower PHQ-9 depression scores against a waitlist in a randomized trial of 1187 Japanese adults, though participants given the AI feedback took part in weekly sessions more often.",
+        "reason": "grade-split",
+        "since": "2026-12-22",
+        "detail": "evidence: drafter A, verifier could not grade."
       },
       {
         "id": "ai-pet-ct-platform-undergraduate-imaging-students-interpretation-rct-dalian",
@@ -571,6 +550,13 @@
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
       },
       {
+        "id": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth",
+        "headline": "Because of AI, students and residents rotating in anesthesiology at Shanghai Ninth People's Hospital who also had a DeepSeek-based teaching assistant scored 83.21 on the end-of-course theory test, against 73.08 for those taught conventionally, in a randomized trial of 48 trainees.",
+        "reason": "fails-test",
+        "since": "2026-12-22",
+        "detail": "The source shows a conflict of interest the entry does not state: Chaoxing Fanya Group provided technical support to develop the assistant, an in-kind vendor contribution omitted from the entry's conflict disclosure."
+      },
+      {
         "id": "deere-see-and-spray-5-million-acres-2025-non-residual-herbicide-use-nearly-50-percent-lower",
         "headline": "Because of John Deere's camera-guided See & Spray, customers cut non-residual herbicide use by nearly 50% on average across more than five million acres in 2025, the company says.",
         "reason": "fails-test",
@@ -744,6 +730,13 @@
         "reason": "grade-split",
         "since": "2026-11-27",
         "detail": "attribution: drafter isolated, verifier could not grade."
+      },
+      {
+        "id": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen",
+        "headline": "Because of AI, patients having major head and neck surgery in Giessen whose anaesthetists used the Hypotension Prediction Index with goal-directed therapy spent a median 7.0 minutes in intraoperative hypotension, against 46.0 minutes with standard care, in a randomized pilot of 75 patients.",
+        "reason": "grade-split",
+        "since": "2026-12-22",
+        "detail": "evidence: drafter B, verifier could not grade."
       },
       {
         "id": "hpv-chatbot-japan-caregivers-literacy-rct",
@@ -961,6 +954,13 @@
         "reason": "grade-split",
         "since": "2026-11-24",
         "detail": "evidence: drafter D, verifier C; window: drafter no grade, verifier in."
+      },
+      {
+        "id": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester",
+        "headline": "A machine-learning list that flagged complex inpatients with non-English language preference, followed by outreach to nurses, did not shorten the time to a first in-person interpreter in a stepped-wedge trial at Mayo Clinic (749 control and 672 intervention admissions).",
+        "reason": "grade-split",
+        "since": "2026-12-22",
+        "detail": "evidence: drafter A, verifier could not grade."
       },
       {
         "id": "ml-psa-screening-recommendation-shared-decision-making-decisional-conflict-rct-taiwan",
@@ -1604,127 +1604,52 @@
       "record": "adt-baramati-agripilot-ai-sugarcane-test-plot-stalk-weight-30-40-percent-sucrose-20-percent-microsoft/2026-12-21.json"
     },
     {
-      "id": "ai-enhanced-expressive-writing-cancer-survivors-depression-anxiety-rct-china",
-      "date": "2026-12-20",
+      "id": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher",
+      "date": "2026-12-22",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter A, verifier could not grade.",
+      "record": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher/2026-12-22.json"
+    },
+    {
+      "id": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth",
+      "date": "2026-12-22",
+      "result": "held",
+      "reason": "fails-test",
+      "detail": "The source shows a conflict of interest the entry does not state: Chaoxing Fanya Group provided technical support to develop the assistant, an in-kind vendor contribution omitted from the entry's conflict disclosure.",
+      "record": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth/2026-12-22.json"
+    },
+    {
+      "id": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen",
+      "date": "2026-12-22",
       "result": "held",
       "reason": "grade-split",
       "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "ai-enhanced-expressive-writing-cancer-survivors-depression-anxiety-rct-china/2026-12-20.json"
+      "record": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen/2026-12-22.json"
     },
     {
-      "id": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling",
-      "date": "2026-12-20",
+      "id": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester",
+      "date": "2026-12-22",
       "result": "held",
       "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade; window: drafter no grade, verifier pre.",
-      "record": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-20.json"
+      "detail": "evidence: drafter A, verifier could not grade.",
+      "record": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester/2026-12-22.json"
     },
     {
-      "id": "ai-pose-recognition-telerehabilitation-hypertension-6mwd-rct-guangzhou",
-      "date": "2026-12-20",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier A; window: drafter no grade, verifier pre.",
-      "record": "ai-pose-recognition-telerehabilitation-hypertension-6mwd-rct-guangzhou/2026-12-20.json"
-    },
-    {
-      "id": "alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025",
-      "date": "2026-12-20",
+      "id": "unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv",
+      "date": "2026-12-21",
       "result": "published",
       "reason": null,
-      "detail": "The report supports 101,913 calls handled during February 24–28, 2025, including 1,522 Spanish calls. It provides no measured comparison establishing the improvement attributable to the restored service.",
-      "record": "alabama-revenue-amazon-lex-ai-ivr-wheres-my-refund-101913-calls-one-week-feb-2025/2026-12-20.json"
-    },
-    {
-      "id": "bogota-linea-195-soundhound-ai-voice-agent-wait-2-minutes-5-seconds-to-2-seconds",
-      "date": "2026-12-20",
-      "result": "published",
-      "reason": null,
-      "detail": "The vendor reports average waits falling from 2 minutes 5 seconds to 2 seconds on a line serving nearly 8 million residents. The source provides neither measurement dates nor an independent comparison, and the population served is not a measured count of AI users.",
-      "record": "bogota-linea-195-soundhound-ai-voice-agent-wait-2-minutes-5-seconds-to-2-seconds/2026-12-20.json"
-    },
-    {
-      "id": "cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients",
-      "date": "2026-12-20",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "effect.relative (receipt 4): contradicted, The cited paragraph and Table 3 give 1.038 as the lower confidence limit, but Table 1 and the baseline results give 1.039..",
-      "record": "cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients/2026-12-20.json"
-    },
-    {
-      "id": "cra-service-feedback-program-generative-ai-tool-file-time-5-hours-to-3-75-hours",
-      "date": "2026-12-20",
-      "result": "published",
-      "reason": null,
-      "detail": "The complete registry record supports the reported reduction from 5 to 3.75 hours per file and capacity for approximately 10,000 additional clients annually. It provides no independent evaluation, isolated AI effect, or dates for the measured benefit.",
-      "record": "cra-service-feedback-program-generative-ai-tool-file-time-5-hours-to-3-75-hours/2026-12-20.json"
-    },
-    {
-      "id": "eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina",
-      "date": "2026-12-20",
-      "result": "published",
-      "reason": null,
-      "detail": "The complete news article supports immediate gains in 17 of 19 patients and a mean improvement of 5.7 near-acuity lines with the glasses. It does not establish evaluation dates, sustained benefit, or a separately measured AI contribution.",
-      "record": "eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina/2026-12-20.json"
-    },
-    {
-      "id": "gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month",
-      "date": "2026-12-20",
-      "result": "published",
-      "reason": null,
-      "detail": "The paper supports the reported scores and short-term benefits among 261 analyzed patients, with no significant between-group differences at six months. Registration occurred after enrollment and follow-up, preventing evidence grade A; attrition and median imputation further limit confidence.",
-      "record": "gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month/2026-12-20.json"
-    },
-    {
-      "id": "hernando-county-florida-swiftgov-ai-permit-review-turnaround-30-days-to-a-couple-of-days",
-      "date": "2026-12-20",
-      "result": "published",
-      "reason": null,
-      "detail": "The source supports the administrator's claim that permit turnaround fell from 30 days to a couple of days after Swiftgov adoption. It provides neither dated results nor independent comparative data.",
-      "record": "hernando-county-florida-swiftgov-ai-permit-review-turnaround-30-days-to-a-couple-of-days/2026-12-20.json"
-    },
-    {
-      "id": "ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent",
-      "date": "2026-12-20",
-      "result": "published",
-      "reason": null,
-      "detail": "The article supports an agency-reported roughly 30% reduction in staff research time from an AI-produced simplified manual. It provides no measurement details, independent verification, or dates establishing when the benefit occurred.",
-      "record": "ohio-jfs-amazon-bedrock-plain-language-unemployment-adjudication-manual-research-time-30-percent/2026-12-20.json"
-    },
-    {
-      "id": "pennsylvania-dhs-ai-upload-scan-400000-documents-30-percent-flagged-before-caseworker-review",
-      "date": "2026-12-20",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade.",
-      "record": "pennsylvania-dhs-ai-upload-scan-400000-documents-30-percent-flagged-before-caseworker-review/2026-12-20.json"
-    },
-    {
-      "id": "pennsylvania-labor-industry-uc-benefits-chatbot-ai-rebuild-fully-handled-interactions-up-65-percent",
-      "date": "2026-12-20",
-      "result": "published",
-      "reason": null,
-      "detail": "The complete government press release supports an approximately 65 percent increase in customers whose interactions were handled entirely by the chatbot following its June 2025 rebuild. It provides no base counts, precise measurement end date, independent comparison, or evidence that customers' ques",
-      "record": "pennsylvania-labor-industry-uc-benefits-chatbot-ai-rebuild-fully-handled-interactions-up-65-percent/2026-12-20.json"
-    },
-    {
-      "id": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023",
-      "date": "2026-12-20",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "reach (receipt 6): contradicted, Results 3.1 reports 36,797 admissions screened and 35,627 included, contradicting the field's 35,627 screened; 2,906 alerted admissions is supported..",
-      "record": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json"
+      "detail": "The source supports six real-world mitigations, verified against prior emissions, and an estimated 27,500 tonnes of annual methane emissions avoided in Algeria. It does not isolate AI's contribution or establish new mitigations within the last twelve months; the 2026 data concern notifications.",
+      "record": "unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv/2026-12-21.json"
     }
   ],
   "announced": [],
   "leads_added": [
-    "AI- and VR-supported multicomponent learning for feedback literacy, 68 medical students, randomized (BMC Medical Education). [link](https://doi.org/10.1186/s12909-026-10500-7). Full text read: two arms vs usual clerkship, adjusted post-test SOC-FL difference about 21 and 23 points. Bundle of workshop, VR scenarios, AI reflection and peer dialogue, so the AI's own contribution is not separable; outcome is a study-specific checklist. Needs a decision on attribution before it could be an entry.",
-    "British Dental Journal, 24/7 chatbot to support medical emergencies pilot (\"The TPD will see you now\"). [link](https://doi.org/10.1038/s41415-026-0339-7). Feasibility pilot; check for any measured outcome among trainees.",
-    "IISc oral cancer screening (80,000 people) and Maharashtra sugarcane announcements are already in the inbox; the kidney-cancer \"13 of 13\" and Alzheimer's one-minute news items are accuracy claims and were dropped.",
+    "AI-based tutoring behind raised test scores, Forbes column (Forbes). [link](https://www.forbes.com/sites/danfitzpatrick/2026/12/15/the-ai-that-raised-test-scores-is-the-one-students-never-see/). Reader returned HTTP 403, so not read; a commentary, needs the underlying study or the organisation's own report, with comparison and numbers.",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
     "waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.",
-    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref lists a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether the numbers changed.",
-    "Source errors: 99 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run."
+    "Source errors: 173 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run."
   ],
   "x": {
     "username": "",
@@ -1734,40 +1659,40 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-20",
-    "pageviews": 25,
-    "visits": 21,
+    "day": "2026-12-21",
+    "pageviews": 48,
+    "visits": 35,
     "top_paths": [
       {
         "path": "/",
-        "views": 10
+        "views": 23
+      },
+      {
+        "path": "/not-because-of-ai",
+        "views": 3
+      },
+      {
+        "path": "/not-yet",
+        "views": 3
+      },
+      {
+        "path": "/entry/gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month",
+        "views": 2
       },
       {
         "path": "/entry/hurricane-melissa-2025",
         "views": 2
       },
       {
-        "path": "/entry/coach-usa-samsara-ai-multicam-pedestrian-incidents",
+        "path": "/about",
         "views": 1
       },
       {
-        "path": "/entry/stanford-medagentbrief-gemini-hospital-course-summaries-hospitalists-pilot-burnout-1-75-to-1-20",
+        "path": "/entry/nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities",
         "views": 1
       },
       {
-        "path": "/entry/tanzania-ai-dr-screening-rct",
-        "views": 1
-      },
-      {
-        "path": "/entry/uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai",
-        "views": 1
-      },
-      {
-        "path": "/changelog",
-        "views": 1
-      },
-      {
-        "path": "/entry/gb-0895-phase-3",
+        "path": "/entry/eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina",
         "views": 1
       }
     ]
