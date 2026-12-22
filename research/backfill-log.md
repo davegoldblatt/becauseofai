@@ -1647,3 +1647,19 @@ Looked at and rejected:
 - Global Forest Watch driver alerts, Guatemala acoustic, Rainforest Connection, Kenya KWS drones, Daily Maverick drones: launches or no outcome numbers.
 - IUU fishing, oil-spill (Cerulean), reef robots, recycling sorting, air-pollution enforcement: no dated outcome number tied to an AI system in the search results.
 - About 12 searches and 3 pages read; short of the floor because results were launches, older items, or already covered.
+
+## 2026-12-22, slice 92: papers and trial results, 2026-01-05 to 2026-01-12
+
+Drafted (2, both not-because):
+- ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher: JMIR RCT full text, 1187 adults, AI feedback in self-guided iCBT, PHQ-9 difference -0.47 vs waitlist not significant, weekly participation OR 1.23 (no dates in text, window empty).
+- ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester: J Gen Intern Med abstract only, stepped-wedge RCT, 749 vs 672 admissions, time to interpreter HR 1.02 (dates from abstract, 2023-05-01 to 2024-06-21).
+
+Read and rejected:
+- Aphasia ML interactive lab RCT (IEEE JTEHM, full text): the benefit comes from gamified therapy; ML only classifies severity, so the AI did not do the work.
+- HIV self-testing influencer ML (Sexual Health, abstract): secondary analysis of predictors, no AI-versus-comparison outcome here.
+- GoGuardian Beacon county-level study (medRxiv): HTTP 403, not read; ecological association only.
+- NCT04857060 advance care planning videos: video decision aids, no AI shown in the record; not read in full.
+- Arkangel AI medical-student validation (medRxiv): students answering questions, no patients.
+- AI-VR nursing empathy scoring, sarcopenia deep-learning marker, ambient scribes NEJM AI (already an entry), voice coach (already an entry), PHQ and MRI-style model papers: scoring, prediction or already covered.
+- Protocols, reviews, surveys, and the medRxiv model, benchmark and retrospective validation papers: no people reached or accuracy only; set aside from titles.
+- Short of the floor: 6 sources read with the reader out of 56 candidates.
