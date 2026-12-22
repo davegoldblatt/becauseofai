@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels",
+  "date": "2026-12-22",
+  "as_of": "2026-12-22",
+  "entry_sha256": "f22118fea60b6ff25380d4628062eeecaf93d21628b03ad6feabb48529d2cea0",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-22"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1097/j.jcrs.0000000000001856",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-22T21:09:01.746Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1097%2Fj.jcrs.0000000000001856%22&format=json&resultType=core",
+      "sha256": "b4041fa275eab55506115db77f63204de3b2836a1324219b01aba5d064d5ba00",
+      "chars": 1897,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "64 patients were randomized (chatbot group 33, control group 31)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "64 patients were randomized (chatbot group 33, control group 31)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "No significant differences were detected in knowledge gain, anxiety change, or satisfaction ( P > .05)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Postoperative questionnaires were completed by 35 patients (14/33 chatbot, 21/31 control)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "64 patients were randomized (chatbot group 33, control group 31)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-22",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "Randomized groups received brochures alone or the same brochures plus chatbot access, isolating the addition of the chatbot.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the abstract provides no study dates."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract contains no funding or disclosure statement and establishes no vendor-related conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Study dates are absent; the publication date does not establish when outcomes occurred."
+      },
+      "summary": "The abstract supports the reported enrollment, questionnaire completion and absence of statistically significant differences between randomized groups. It supplies neither study dates nor evidence of primary-endpoint preregistration, so the window and evidence grades cannot be established."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12492,
+      "output": 527,
+      "total": 13019,
+      "cached": 0,
+      "reasoning": 82
+    },
+    "duration_ms": 13560
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

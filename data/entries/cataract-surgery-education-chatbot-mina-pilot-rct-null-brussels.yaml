@@ -1,0 +1,100 @@
+id: cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels
+section: not-because
+rank: 288
+headline: >-
+  A clinician-validated AI chatbot added to standard brochures for 64
+  patients awaiting cataract surgery in Brussels did not improve knowledge,
+  anxiety or satisfaction compared with brochures alone.
+impact: "No gain from chatbot over brochures"
+impact_number: "64 patients"
+impact_label: "randomized, no significant difference in knowledge, anxiety or satisfaction"
+summary: >-
+  A pilot randomized trial at UZ Brussel gave adults scheduled for cataract
+  surgery either brochures alone or brochures plus a hospital-specific
+  conversational chatbot, and found no significant difference in knowledge gain,
+  change in anxiety or satisfaction.
+caveat: >-
+  A pilot with many patients lost to the postoperative questionnaire (more in
+  the chatbot arm), a chatbot restricted to clinician-validated answers, and
+  engagement barriers among older adults; only the abstract could be read.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Standard information brochures plus access to a hospital-specific conversational AI chatbot (Mina) vs brochures alone, randomized, single centre"
+effect:
+  relative: "No significant difference in knowledge gain, anxiety change or satisfaction (P > .05)"
+  absolute: "Postoperative questionnaires completed by 35 of 64 patients (14 of 33 chatbot, 21 of 31 control)"
+reach: "64 patients scheduled for cataract operation at University Hospital (UZ Brussel), Brussels, Belgium, randomized 33 to the chatbot and 31 to control"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-05-01
+  added: 2026-12-22
+  updated: 2026-12-22
+sources:
+  - title: "Journal of Cataract and Refractive Surgery: Enhancing patient education in cataract surgery using a conversational artificial intelligence chatbot: pilot randomized controlled trial (Cardon de Lichtbuer et al.), abstract via Europe PMC"
+    url: https://doi.org/10.1097/j.jcrs.0000000000001856
+    doi: 10.1097/j.jcrs.0000000000001856
+    type: primary
+conflicts: >-
+  The abstract read carries no funding or disclosure statement and does not say
+  who built the chatbot beyond calling it hospital-specific; the authors are at
+  the hospital that ran the trial.
+what_would_change: "A hybrid chatbot, with room beyond validated-only answers, tested in a larger trial that shows better knowledge, lower anxiety or higher satisfaction than brochures."
+notes: >-
+  Filed under not-because: the three primary outcomes did not differ.
+  verify: the source gives no period for the trial, so the dates and window are
+  left empty rather than guessed from the publication date.
+  Evidence B rather than A: the abstract does not say whether the trial was
+  registered before it began; a registration would raise it.
+  Placed as reasonable: the journal page could not be read, only the abstract.
+related: []
+history:
+  - date: 2026-12-22
+    note: "Added by the backfill run."
+rationale: Both groups received the same brochures and the only difference was access to the chatbot, so the comparison isolates what the chatbot added.
+receipts:
+  - field: headline
+    quote: 64 patients were randomized (chatbot group 33, control group 31)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: 64 patients were randomized (chatbot group 33, control group 31)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: No significant differences were detected in knowledge gain, anxiety change, or satisfaction ( P > .05)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Postoperative questionnaires were completed by 35 patients (14/33 chatbot, 21/31 control)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 64 patients were randomized (chatbot group 33, control group 31)
+    locator: Abstract, Results
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-22
+  content: f22118fea60b6ff25380d4628062eeecaf93d21628b03ad6feabb48529d2cea0
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-22
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-22
+    verdict: fail
+  record: cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels/2026-12-22.json
+held:
+  reason: grade-split
+  since: 2026-12-22
+  detail: "evidence: drafter B, verifier could not grade."
+  record: cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels/2026-12-22.json

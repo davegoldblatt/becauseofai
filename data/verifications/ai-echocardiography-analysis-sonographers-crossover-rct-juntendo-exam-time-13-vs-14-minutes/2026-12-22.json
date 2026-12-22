@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes",
+  "date": "2026-12-22",
+  "as_of": "2026-12-22",
+  "entry_sha256": "24e0ba0638b30c2a27ecb2a094c155f394a69dfd7cd532762c989f392688f24a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-22"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1161/JAHA.125.045637",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-22T21:07:48.202Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12909003/fullTextXML",
+      "sha256": "c33c582f4f730ab45ad839c8bdf0c14f70314b360af80ebb7cee1255faf17930",
+      "chars": 36993,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "AI assistance significantly reduced examination time (13.0±3.5 minutes versus 14.3±4.2 minutes, P <0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "increased the number of daily examinations (16.7±2.5 versus 14.1±2.5, P =0.003)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "A total of 585 patients were scanned over 38 study days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "AI assistance significantly reduced examination time (13.0±3.5 minutes versus 14.3±4.2 minutes, P <0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "increased the number of daily examinations (16.7±2.5 versus 14.1±2.5, P =0.003)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "The number of echocardiographic parameters per examination increased 3.4",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "AI assistance significantly reduced examination time (13.0±3.5 minutes versus 14.3±4.2 minutes, P <0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "increased the number of daily examinations (16.7±2.5 versus 14.1±2.5, P =0.003)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 585 patients were scanned over 38 study days",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "4 sonographers were randomly assigned to use AI assistance",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "between January 30 and March 26, 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "between January 30 and March 26, 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-22",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized crossover comparison used AI-assisted versus manual analysis in the same designated booth, with expert review in both arms.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract gives January 30–March 26, 2024; methods give the compatible broader span January–March 2024."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "M3AI supplied software capabilities free of charge and had two personnel as coauthors, as disclosed in the entry."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The paper supports the reported workflow improvements in 585 patients and four sonographers during a prospectively registered randomized crossover trial in 2024. Patient outcomes and persistence of benefits beyond the study period were not measured."
+    },
+    "error": null,
+    "tokens": {
+      "input": 21326,
+      "output": 604,
+      "total": 21930,
+      "cached": 0,
+      "reasoning": 55
+    },
+    "duration_ms": 15351
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The paper supports the reported workflow improvements in 585 patients and four sonographers during a prospectively registered randomized crossover trial in 2024. Patient outcomes and persistence of benefits beyond the study period were not measured.",
+    "confidence": "reasonable",
+    "relaxed": [
+      "The achieved dates come from the abstract; the methods were not available."
+    ]
+  }
+}
