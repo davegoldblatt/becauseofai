@@ -1,0 +1,71 @@
+id: ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher
+section: not-because
+rank: 286
+headline: >-
+  Adding AI natural-language feedback to a self-guided online CBT program for depression did not significantly lower
+  PHQ-9 depression scores against a waitlist in a randomized trial of 1187 Japanese adults, though participants given
+  the AI feedback took part in weekly sessions more often.
+impact: "No significant depression benefit; weekly participation higher with AI feedback"
+impact_number: "–0.47"
+impact_label: "PHQ-9 points vs waitlist at 3 months with AI feedback, not significant"
+summary: >-
+  Adults with depressive symptoms were randomized to a six-session self-guided online CBT program with AI-generated
+  empathic and advisory feedback, the same program with neutral canned replies, or a waitlist. Depression scores did
+  not differ significantly between groups, but participation was higher in the AI arm.
+caveat: >-
+  Fewer than half of the AI arm met the criteria for the efficacy analysis set, participants were mostly mildly
+  depressed and recruited from a research panel, and the lower share with PHQ-9 of 10 or more at follow-up appeared only in an
+  exploratory subset analysis.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: A
+  attribution: isolated
+  window: null
+comparison: "Self-guided internet CBT with AI natural-language empathic and advisory feedback vs the identical program with neutral non-contextual responses vs a waitlist control; three-arm randomized trial"
+effect:
+  relative: "Odds ratio 1.23 (95% CI 1.09-1.39) of weekly participation with AI feedback"
+  absolute: "AI-iCBT minus waitlist PHQ-9 least squares mean difference –0.47 (95% CI –1.13 to 0.18; P =.16) at month 3, not significant"
+reach: "1187 adults aged 20-60 years recruited online in Japan"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-01-05
+  added: 2026-12-22
+  updated: 2026-12-22
+sources:
+  - title: "Effect of AI-Based Natural Language Feedback on Engagement and Clinical Outcomes in Fully Self-Guided Internet-Based Cognitive Behavioral Therapy for Depression: 3-Arm Randomized Controlled Trial (JMIR, open access via Europe PMC)"
+    url: https://doi.org/10.2196/76902
+    doi: 10.2196/76902
+    type: primary
+conflicts: "Funded by the Research Institute of Economy, Trade and Industry (a think tank under Japan's trade ministry), which had no role in the study. The AI program was developed by NEC Solution Innovators, whose project team allowed the authors to use it without restriction; two authors are affiliated with United Health Communication Co. and Satista Co. The authors declare no conflicts of interest."
+what_would_change: "A replication with a clinically depressed sample and less attrition showing a significant between-group difference in PHQ-9 in the intention-to-treat analysis."
+notes: >-
+  verify: the source text gives no calendar period for the trial, so the achieved dates and the window grade are left empty.
+  verify: the registry is UMIN-CTR UMIN000019228; the exploratory efficacy-set result (lower share with PHQ-9 of 10 or more at follow-up, difference -0.15) is not used as the headline.
+related: []
+history:
+  - date: 2026-12-22
+    note: Added by the backfill run.
+rationale: Both active arms received the same six-session program and differed only in the AI feedback, so the comparison of the two isolates the AI function.
+receipts:
+  - field: headline
+    quote: We recruited 1187 adults aged 20-60 years online and randomly assigned them
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: "AI-iCBT vs control: least squares mean difference –0.47, 95% CI –1.13 to 0.18; P =.16"
+    locator: Results, Primary and Secondary Outcomes
+    source: 0
+  - field: effect.absolute
+    quote: "AI-iCBT vs control: least squares mean difference –0.47, 95% CI –1.13 to 0.18; P =.16"
+    locator: Results, Primary and Secondary Outcomes
+    source: 0
+  - field: effect.relative
+    quote: "consistently higher odds of weekly participation (odds ratio 1.23, 95% CI 1.09-1.39; P <.001)"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: We recruited 1187 adults aged 20-60 years online and randomly assigned them
+    locator: Abstract, Methods
+    source: 0
