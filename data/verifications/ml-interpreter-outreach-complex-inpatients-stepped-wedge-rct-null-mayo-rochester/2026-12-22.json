@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester",
+  "date": "2026-12-22",
+  "as_of": "2026-12-22",
+  "entry_sha256": "23cd92ef4ead99bb65a8bbbda5646b9a1b8bfdc645abe2afa62ccc5241464b8d",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-22"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1007/s11606-025-10104-9",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-22T02:01:02.626Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1007%2Fs11606-025-10104-9%22&format=json&resultType=core",
+      "sha256": "e89d26c7ddc88e2b7efa61425279d56a32cd906177abc0018818403aad1bb80a",
+      "chars": 2163,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "Time to receiving interpreter did not differ between groups (HR = 1.02, 95% C.I. (0.81, 1.29), p = 0.87)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Time to receiving interpreter did not differ between groups (HR = 1.02, 95% C.I. (0.81, 1.29), p = 0.87)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "We enrolled 749 control and 672 intervention unique admissions.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "We enrolled 749 control and 672 intervention unique admissions.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "from May 1, 2023, to June 21, 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "from May 1, 2023, to June 21, 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-22",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized comparison tested algorithm-generated patient lists plus language-services outreach against standard care.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract dates the trial from May 1, 2023, to June 21, 2024."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry discloses institutional involvement, but the abstract establishes only the Mayo Clinic study site, without employment, sponsorship, funding, or commercial interests."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the enrollment counts, trial dates, and null result for time to first interpreter visit. It does not quantify the primary outcome or establish primary-endpoint preregistration, so evidence grade A cannot be confirmed."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12745,
+      "output": 592,
+      "total": 13337,
+      "cached": 0,
+      "reasoning": 116
+    },
+    "duration_ms": 15028
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter A, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "A",
+        "verifier": null
+      }
+    ]
+  }
+}

@@ -62,10 +62,31 @@ receipts:
     locator: Results, Primary and Secondary Outcomes
     source: 0
   - field: effect.relative
-    quote: "consistently higher odds of weekly participation (odds ratio 1.23, 95% CI 1.09-1.39; P <.001)"
+    quote: consistently higher odds of weekly participation (odds ratio 1.23, 95% CI 1.09-1.39; P <.001)
     locator: Abstract, Results
     source: 0
   - field: reach
     quote: We recruited 1187 adults aged 20-60 years online and randomly assigned them
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-22
+  content: 45764493e37d55455e168b5e80260774a91e48946e7886c50761e0a7ccd6a1c9
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-22
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-22
+    verdict: fail
+  record: ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher/2026-12-22.json
+held:
+  reason: grade-split
+  since: 2026-12-22
+  detail: "evidence: drafter A, verifier could not grade."
+  record: ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher/2026-12-22.json

@@ -49,11 +49,11 @@ history:
 rationale: The algorithm-plus-outreach package was compared with standard care across randomized unit-level phases, but the algorithm and the human outreach are delivered together so they cannot be separated.
 receipts:
   - field: effect.relative
-    quote: "Time to receiving interpreter did not differ between groups (HR = 1.02, 95% C.I. (0.81, 1.29), p = 0.87)"
+    quote: Time to receiving interpreter did not differ between groups (HR = 1.02, 95% C.I. (0.81, 1.29), p = 0.87)
     locator: Abstract, Key results
     source: 0
   - field: impact_number
-    quote: "Time to receiving interpreter did not differ between groups (HR = 1.02, 95% C.I. (0.81, 1.29), p = 0.87)"
+    quote: Time to receiving interpreter did not differ between groups (HR = 1.02, 95% C.I. (0.81, 1.29), p = 0.87)
     locator: Abstract, Key results
     source: 0
   - field: reach
@@ -72,3 +72,24 @@ receipts:
     quote: from May 1, 2023, to June 21, 2024
     locator: Abstract, Design
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-22
+  content: 23cd92ef4ead99bb65a8bbbda5646b9a1b8bfdc645abe2afa62ccc5241464b8d
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-22
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-22
+    verdict: fail
+  record: ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester/2026-12-22.json
+held:
+  reason: grade-split
+  since: 2026-12-22
+  detail: "evidence: drafter A, verifier could not grade."
+  record: ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester/2026-12-22.json
