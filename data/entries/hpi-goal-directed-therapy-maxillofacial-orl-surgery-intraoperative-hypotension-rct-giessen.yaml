@@ -1,0 +1,88 @@
+id: hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen
+section: because
+rank: 315
+headline: >-
+  Because of AI, patients having major head and neck surgery in Giessen whose anaesthetists used the Hypotension Prediction
+  Index with goal-directed therapy spent a median 7.0 minutes in intraoperative hypotension, against 46.0 minutes with
+  standard care, in a randomized pilot of 75 patients.
+impact: "7 vs 46 minutes of hypotension"
+impact_number: "7.0 min"
+impact_label: "median intraoperative hypotension with AI hypotension prediction, against 46.0 min with standard care"
+summary: >-
+  A university hospital randomized 75 patients having major maxillofacial and ENT surgery to standard care, classical
+  goal-directed therapy, or goal-directed therapy guided by the machine-learning Hypotension Prediction Index, and counted
+  hypotension episodes and their duration.
+caveat: >-
+  A 75-patient single-centre pilot; complications, ICU stay, hospital stay and mortality did not differ between the groups,
+  and the trial was registered after enrolment began.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "HPI-guided goal-directed haemodynamic management vs standard care with the monitor blinded, randomized 1:1:1 with a classical goal-directed therapy arm, patients having major maxillofacial and otolaryngologic surgery at one university hospital"
+effect:
+  relative: null
+  absolute: "Median 3.0 vs 7.0 hypotension episodes and median 7.0 vs 46.0 minutes of hypotension (MAP < 65 mmHg), HPI group vs control"
+reach: "75 patients randomized at University Hospital Giessen, Germany (74 analysed)"
+dates:
+  achieved_start: 2019-09
+  achieved_end: 2022-07
+  published: 2025-12-22
+  added: 2026-12-22
+  updated: 2026-12-22
+sources:
+  - title: "Artificial intelligence-based predictive hemodynamic monitoring in conjunction with goal-directed therapy reduces duration, frequency, and severity of intraoperative hypotension in major maxillofacial and otolaryngological surgery: a prospective randomized controlled pilot trial (J Anesth Analg Crit Care, open access via Europe PMC)"
+    url: https://doi.org/10.1186/s44158-025-00331-1
+    doi: 10.1186/s44158-025-00331-1
+    type: primary
+conflicts: >-
+  The study was supported by Edwards Lifesciences, which makes the Hypotension Prediction Index; the paper says the company was not involved in the conduct of the study. Two authors report honoraria for lectures from Edwards Lifesciences and one is a consultant for Edwards Lifesciences with institutional research funding from it.
+what_would_change: "A larger multicentre trial showing that preventing hypotension with HPI changes complications, length of stay or mortality in head and neck surgery."
+notes: >-
+  verify: the trial was registered on 14 October 2019, after enrolment began in September 2019, so evidence is graded B rather than A.
+  verify: the control arm had the monitor covered and its alarms silenced, and the HPI arm also followed a goal-directed therapy protocol, so the arms differ by more than the prediction index alone; the classical goal-directed therapy arm showed no significant difference from control.
+  verify: the study benefit predates the last twelve months; only the publication is new.
+related: []
+history:
+  - date: 2026-12-22
+    note: Added by the backfill run.
+rationale: Patients were randomized to HPI-guided goal-directed therapy or to standard care with the monitor blinded, but the HPI arm also received a treatment protocol, so the comparison tests the bundle rather than the prediction alone.
+receipts:
+  - field: headline
+    quote: shorter IOH duration (7.0 min vs. 46.0 min
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: 75 patients were allocated to one of three groups
+    locator: Abstract, Methods
+    source: 0
+  - field: impact
+    quote: shorter IOH duration (7.0 min vs. 46.0 min
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: shorter IOH duration (7.0 min vs. 46.0 min
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: fewer IOH episodes (median 3.0 vs. 7.0
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: shorter IOH duration (7.0 min vs. 46.0 min
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 75 patients were allocated to one of three groups
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: included in the study between September 2019 and July 2022
+    locator: Results, patients
+    source: 0
+  - field: dates.achieved_end
+    quote: included in the study between September 2019 and July 2022
+    locator: Results, patients
+    source: 0

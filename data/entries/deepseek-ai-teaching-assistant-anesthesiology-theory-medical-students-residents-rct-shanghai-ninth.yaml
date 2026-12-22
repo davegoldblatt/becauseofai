@@ -1,0 +1,100 @@
+id: deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth
+section: because
+rank: 316
+headline: >-
+  Because of AI, students and residents rotating in anesthesiology at Shanghai Ninth People's Hospital who also had a
+  DeepSeek-based teaching assistant scored 83.21 on the end-of-course theory test, against 73.08 for those taught
+  conventionally, in a randomized trial of 48 trainees.
+impact: "83.21 vs 73.08 test score"
+impact_number: "83.21"
+impact_label: "mean theory test score with a DeepSeek AI teaching assistant, against 73.08 with traditional teaching; no difference at one month"
+summary: >-
+  A single-centre trial randomized 24 fourth-year medical students and 24 non-anesthesiology residents to traditional
+  teaching alone or with a DeepSeek-based assistant on the school's online platform, and compared test scores straight
+  after the course and 30 days later.
+caveat: >-
+  A 48-person single-centre trial with no registration reported; the score gain was gone at 30 days (64.00 vs 60.58, not
+  significant) and satisfaction did not differ.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Traditional teaching (lectures, Q&A, clinical rotations) plus a DeepSeek-based AI teaching assistant with 24/7 support, personalized plans and performance analysis vs traditional teaching alone, stratified randomization of 24 medical students and 24 residents"
+effect:
+  relative: null
+  absolute: "Mean theory test score immediately after the course 83.21 ± 12.88 with the AI assistant vs 73.08 ± 11.77 with traditional teaching; 64.00 ± 10.48 vs 60.58 ± 11.03 after 30 days"
+reach: "48 trainees (24 fourth-year medical students and 24 non-anesthesiology resident physicians) in one anesthesiology department in Shanghai"
+dates:
+  achieved_start: 2025-03
+  achieved_end: 2025-05
+  published: 2025-12-23
+  added: 2026-12-22
+  updated: 2026-12-22
+sources:
+  - title: "Application of DeepSeek-based AI teaching assistant in teaching anesthesiology theories (BMC Medical Education, open access via Europe PMC)"
+    url: https://doi.org/10.1186/s12909-025-08494-9
+    doi: 10.1186/s12909-025-08494-9
+    type: primary
+conflicts: "none found in the text read; the authors declare no competing interests and the work was funded by teaching-reform grants of Shanghai Jiao Tong University School of Medicine."
+what_would_change: "A larger, registered multi-site trial showing the score gain persists beyond one month."
+notes: >-
+  verify: no trial registration was found in the text read, so evidence is graded B rather than A.
+  verify: the trial recruited students (April 2025) and residents (March to May 2025); the entry uses March to May 2025 as the span.
+  verify: the benefit predates the last twelve months; only the publication is new.
+  verify: the immediate gain was not sustained: knowledge retention at 30 days did not differ (p = 0.277).
+related: []
+history:
+  - date: 2026-12-22
+    note: Added by the backfill run.
+rationale: Randomization put the AI assistant on top of identical traditional teaching in one arm, but the assistant came with study plans and performance reports, so the comparison tests a package of support and not the model alone.
+receipts:
+  - field: headline
+    quote: 83.21 ± 12.88
+    locator: Table 2
+    source: 0
+  - field: headline
+    quote: 73.08 ± 11.77
+    locator: Table 2
+    source: 0
+  - field: headline
+    quote: A single-center, randomized controlled trial was conducted with 48 participants
+    locator: Abstract, Methods
+    source: 0
+  - field: impact
+    quote: 83.21 ± 12.88
+    locator: Table 2
+    source: 0
+  - field: impact_number
+    quote: 83.21 ± 12.88
+    locator: Table 2
+    source: 0
+  - field: effect.absolute
+    quote: 83.21 ± 12.88
+    locator: Table 2
+    source: 0
+  - field: effect.absolute
+    quote: 73.08 ± 11.77
+    locator: Table 2
+    source: 0
+  - field: effect.absolute
+    quote: 64.00 ± 10.48
+    locator: Table 2
+    source: 0
+  - field: effect.absolute
+    quote: 60.58 ± 11.03
+    locator: Table 2
+    source: 0
+  - field: reach
+    quote: A single-center, randomized controlled trial was conducted with 48 participants
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: from March to May 2025
+    locator: Methods, Participants
+    source: 0
+  - field: dates.achieved_end
+    quote: from March to May 2025
+    locator: Methods, Participants
+    source: 0

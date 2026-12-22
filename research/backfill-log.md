@@ -1663,3 +1663,21 @@ Read and rejected:
 - AI-VR nursing empathy scoring, sarcopenia deep-learning marker, ambient scribes NEJM AI (already an entry), voice coach (already an entry), PHQ and MRI-style model papers: scoring, prediction or already covered.
 - Protocols, reviews, surveys, and the medRxiv model, benchmark and retrospective validation papers: no people reached or accuracy only; set aside from titles.
 - Short of the floor: 6 sources read with the reader out of 56 candidates.
+
+## 2026-12-22, slice 96: papers and trial results, 2025-12-22 to 2025-12-29
+
+Drafted (2):
+- hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen: HPI-guided therapy, 7.0 vs 46.0 min of hypotension, 75 patients, full text; Edwards Lifesciences support stated.
+- deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth: 83.21 vs 73.08 test score, 48 trainees, gain gone at 30 days.
+
+Looked at and rejected:
+- Voice-based coach Lumen phase 2 (medRxiv): same trial as an existing entry (NCT05603923).
+- ADHD AI-assisted fidelity supports RCT (Prevention Science): abstract only, no outcome number about people beyond sample size.
+- NCT06394323 PrEP decision making Malawi: no AI found in the registry record.
+- HERMES tele-ophthalmology cluster trial (HTA): AI-ready pathway and accuracy study, AI not shown doing the work.
+- Nalbuphine and morphine adjuvant RCT: drug trial, machine learning only in analysis.
+- SMART-AI cholangioscopy (medRxiv): 41 patients but accuracy as the only outcome.
+- AI-CARE protocol, robotic and imaging protocol, STELLA safety tests, FDA data extraction LLM: protocols or benchmarks.
+- Target trial emulation breast cancer, ECG, MAGGIC, pulmonary embolus, mortality prediction and other model papers: retrospective model scores.
+- Reviews and surveys from titles.
+- Read with the reader: 7 sources out of the candidates; short of the floor of fifteen.
