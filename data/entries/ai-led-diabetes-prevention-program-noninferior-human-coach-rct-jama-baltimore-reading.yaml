@@ -1,0 +1,103 @@
+id: ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading
+section: because
+rank: 318
+headline: >-
+  Because of AI, adults with prediabetes referred to a fully automated AI-led
+  lifestyle programme met a diabetes-risk-reduction benchmark as often as those
+  referred to human coaches: 31.7% (58 of 183) against 31.9% (59 of 185).
+impact: "AI coach matched human coaches"
+impact_number: "31.7% vs 31.9%"
+impact_label: "met the diabetes-risk benchmark, AI-led vs human-led programme"
+summary: >-
+  A randomized noninferiority trial in JAMA (December 2025) compared a referral
+  to an AI-powered Diabetes Prevention Program delivered by app and connected
+  scale with a referral to a human-coach-led programme, and the AI-led arm met
+  the noninferiority criterion on a composite of weight loss, physical activity
+  and HbA1c.
+caveat: >-
+  The comparison is between two referrals, not between two matched amounts of
+  coaching, and noninferiority only shows the AI arm was not worse by more than
+  the preset margin; only the abstract and the registry record could be read.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Referral to a fully automated AI-led Diabetes Prevention Program (mobile app and Bluetooth scale) vs referral to a human-coach-led programme delivered remotely, 1:1 randomization, two US clinical sites"
+effect:
+  relative: "Risk difference -0.2% (1-sided 95% CI lower bound -8.2%), meeting the preset noninferiority margin of -15%"
+  absolute: "Primary composite achieved by 58 of 183 (31.7%) in the AI-led arm and 59 of 185 (31.9%) in the human-led arm; programme initiated by 93.4% vs 82.7%"
+reach: "368 adults with prediabetes and overweight or obesity, referred at two US clinical sites (Baltimore, Maryland and Reading, Pennsylvania)"
+dates:
+  achieved_start: 2021-10-11
+  achieved_end: 2024-12-16
+  published: 2025-12-16
+  added: 2026-12-22
+  updated: 2026-12-22
+sources:
+  - title: "JAMA: An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (Mathioudakis et al.), abstract via Europe PMC"
+    url: https://doi.org/10.1001/jama.2025.19563
+    doi: 10.1001/jama.2025.19563
+    type: primary
+  - title: "ClinicalTrials.gov NCT05056376: AI-DPP, Johns Hopkins University (results posted 2025-12-17)"
+    url: https://clinicaltrials.gov/study/NCT05056376
+    type: primary
+conflicts: >-
+  Investigator-led at Johns Hopkins University; the registry lists an NIH grant
+  (1R01DK125780-01). The AI-led intervention used the Sweetch Digital Health
+  Kit from Sweetch Health Ltd, a vendor. The abstract read carries no
+  disclosure statement, so any author ties to Sweetch are not known from it.
+what_would_change: "Longer follow-up showing the AI-led programme keeps weight off and lowers diabetes incidence as well as human coaching does."
+notes: >-
+  Evidence A: randomized, with a prespecified primary composite outcome, and
+  registered in 2021 before the trial ended.
+  Window pre: the dates in the abstract run from 11 October 2021 to 16 December
+  2024, before the window; only the publication is new.
+  Placed as reasonable: JAMA full text could not be read, only the abstract
+  (Europe PMC) and the registry record.
+  verify: that the Sweetch app's AI is classic machine learning rather than
+  generative; the abstract only says "AI-powered" and "fully automated".
+  verify: author disclosures regarding Sweetch Health, from the full text.
+related: []
+history:
+  - date: 2026-12-22
+    note: "Added by the backfill run."
+rationale: Participants in both arms were referred to a lifestyle programme and the only difference was whether the coaching was fully automated by AI or led by a human, so the comparison isolates the AI-led delivery.
+receipts:
+  - field: headline
+    quote: achieved by 58 of 183 participants (31.7%) in the AI-led DPP group and 59 of 185 (31.9%) in the human-led DPP group
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: achieved by 58 of 183 participants (31.7%) in the AI-led DPP group and 59 of 185 (31.9%) in the human-led DPP group
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: (risk difference, -0.2% [1-sided 95% CI, -8.2%])
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: if the 1-sided 95% CI lower boundary of the risk difference did not cross -15%
+    locator: Abstract, Main outcomes and measures
+    source: 0
+  - field: effect.absolute
+    quote: achieved by 58 of 183 participants (31.7%) in the AI-led DPP group and 59 of 185 (31.9%) in the human-led DPP group
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 171 of 183 participants (93.4%) initiated the AI-led DPP and 153 of 185 (82.7%) initiated the human-led DPP
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A total of 368 participants were included
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: October 11, 2021, to December 16, 2024
+    locator: Abstract, Design, setting, and participants
+    source: 0
+  - field: dates.achieved_end
+    quote: October 11, 2021, to December 16, 2024
+    locator: Abstract, Design, setting, and participants
+    source: 0

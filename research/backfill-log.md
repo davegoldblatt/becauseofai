@@ -1681,3 +1681,21 @@ Looked at and rejected:
 - Target trial emulation breast cancer, ECG, MAGGIC, pulmonary embolus, mortality prediction and other model papers: retrospective model scores.
 - Reviews and surveys from titles.
 - Read with the reader: 7 sources out of the candidates; short of the floor of fifteen.
+
+## 2026-12-22, slice 98: papers and trial results, 2025-12-15 to 2025-12-22
+
+Drafted (3):
+- ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading: JAMA abstract plus NCT05056376, 368 adults, composite met by 31.7% AI-led vs 31.9% human-led (noninferior); Sweetch app vendor stated.
+- ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes: JAHA full text, 585 patients, exam 13.0 vs 14.3 min, 16.7 vs 14.1 exams a day; M3AI free software stated.
+- cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels: JCRS abstract, 64 patients, no difference vs brochures; no dates in the abstract, window empty.
+
+Looked at and rejected:
+- AI-enabled ECG liver cirrhosis cluster trial (Nature Medicine): already an entry (advance-ai-ecg-liver).
+- Endocuff vs AI back-to-back colonoscopy (BMC Gastroenterology, full text): compares two devices with no standard-colonoscopy arm, so AI's own contribution is not isolated.
+- HERMES tele-ophthalmology cluster trial (HTA, full text): AI-ready pathway, AI not shown doing the work.
+- LLM clinical reasoning RCT (medRxiv): physicians on vignettes, no patients.
+- PBL-KAP-AI breast cancer education (Frontiers, full text): bundled with problem-based learning, no registration, implausibly large score gains.
+- AI-CARE protocol, STELLA safety tests: protocols or benchmarks.
+- Perinatal depression screening, surface EEG, postpartum readmission, and other medRxiv or PubMed model papers: retrospective scores, set aside from titles.
+- Reviews and meta-analyses from titles.
+- Read with the reader: 8 sources out of 56 candidates; short of the floor of fifteen because the rest were plainly retrospective models, protocols or reviews.

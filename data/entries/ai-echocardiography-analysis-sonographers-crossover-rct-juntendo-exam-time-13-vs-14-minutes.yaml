@@ -1,0 +1,110 @@
+id: ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes
+section: because
+rank: 319
+headline: >-
+  Because of AI, sonographers at a Tokyo university hospital scanned patients in
+  13.0 minutes instead of 14.3 and completed 16.7 echocardiograms a day instead
+  of 14.1, in a randomized crossover trial of 585 patients.
+impact: "Faster echo exams, more per day"
+impact_number: "13.0 vs 14.3 min"
+impact_label: "per echocardiogram, AI-assisted vs manual days"
+summary: >-
+  A randomized crossover trial (Journal of the American Heart Association,
+  January 2026) assigned four sonographers to AI-assisted or manual
+  echocardiographic analysis each day, and AI days had shorter examinations and
+  more examinations per day, with image quality and reported mental fatigue
+  also better.
+caveat: >-
+  Four sonographers at one hospital over 38 study days, so the result is about
+  workflow in one laboratory; patient outcomes were not measured, and part of
+  the software was supplied free by its distributor, whose staff co-authored.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "AI-assisted automatic echocardiographic analysis vs manual workflow, randomized by day for each sonographer (crossover), single centre"
+effect:
+  relative: "Daily examinations rose from 14.1 to 16.7 (P=0.003); parameters per examination 3.4-fold on AI days"
+  absolute: "Examination time 13.0±3.5 minutes vs 14.3±4.2 minutes (P<0.001); 16.7±2.5 vs 14.1±2.5 examinations per day"
+reach: "585 patients scanned over 38 study days by 4 sonographers at Juntendo University Hospital, Tokyo"
+dates:
+  achieved_start: 2024-01-30
+  achieved_end: 2024-03-26
+  published: 2025-12-03
+  added: 2026-12-22
+  updated: 2026-12-22
+sources:
+  - title: "Journal of the American Heart Association: Artificial Intelligence-Based Automated Echocardiographic Analysis and the Workflow of Sonographers: A Randomized Crossover Trial (AI-Echo RCT) (Sakamoto et al.)"
+    url: https://doi.org/10.1161/JAHA.125.045637
+    doi: 10.1161/JAHA.125.045637
+    type: primary
+conflicts: >-
+  M3AI, the distributor of the Us2.ai platform in Japan, provided part of the
+  software free of charge and two M3AI personnel are co-authors; the paper says
+  the study was audited by a researcher not involved and that M3AI had no role
+  in data collection, analysis or interpretation. One author reports research
+  grants and speaker honoraria from other companies, and the study was
+  partially supported by a JSPS KAKENHI grant.
+what_would_change: "A multi-centre trial with more sonographers showing the same time savings, or any measured effect on patient outcomes or waiting times."
+notes: >-
+  Evidence A: randomized, and registered (UMIN000053259) before enrolment per
+  the paper. Window pre: the study days were 30 January to 26 March 2024,
+  before the window; only the publication is new.
+  The benefit shown is to workflow and sonographer fatigue; no patient health
+  outcome is claimed.
+related: []
+history:
+  - date: 2026-12-22
+    note: "Added by the backfill run."
+rationale: The same four sonographers worked on randomly assigned AI days and manual days, so the only difference between the arms was the AI-based analysis (isolated).
+receipts:
+  - field: headline
+    quote: AI assistance significantly reduced examination time (13.0±3.5 minutes versus 14.3±4.2 minutes, P <0.001)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: increased the number of daily examinations (16.7±2.5 versus 14.1±2.5, P =0.003)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: A total of 585 patients were scanned over 38 study days
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: AI assistance significantly reduced examination time (13.0±3.5 minutes versus 14.3±4.2 minutes, P <0.001)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: increased the number of daily examinations (16.7±2.5 versus 14.1±2.5, P =0.003)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: The number of echocardiographic parameters per examination increased 3.4
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: AI assistance significantly reduced examination time (13.0±3.5 minutes versus 14.3±4.2 minutes, P <0.001)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: increased the number of daily examinations (16.7±2.5 versus 14.1±2.5, P =0.003)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A total of 585 patients were scanned over 38 study days
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 4 sonographers were randomly assigned to use AI assistance
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: between January 30 and March 26, 2024
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_end
+    quote: between January 30 and March 26, 2024
+    locator: Abstract, Results
+    source: 0
