@@ -101,3 +101,24 @@ receipts:
     quote: October 11, 2021, to December 16, 2024
     locator: Abstract, Design, setting, and participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-22
+  content: 5018d121aeb475757b79e4ceb7ba0031ac4ad1d419f1a3e6060066ce7e7e2975
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-22
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-22
+    verdict: fail
+  record: ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading/2026-12-22.json
+held:
+  reason: ungrounded
+  since: 2026-12-22
+  detail: "dates.achieved_start (receipt 8): contradicted, The abstract supports 2021-10-11, but the registry lists the actual study start as 2021-10-01.."
+  record: ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading/2026-12-22.json

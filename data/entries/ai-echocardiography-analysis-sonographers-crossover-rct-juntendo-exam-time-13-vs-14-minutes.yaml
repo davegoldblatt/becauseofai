@@ -108,3 +108,22 @@ receipts:
     quote: between January 30 and March 26, 2024
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-22
+  content: 24e0ba0638b30c2a27ecb2a094c155f394a69dfd7cd532762c989f392688f24a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-22
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-22
+    verdict: pass
+  record: ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes/2026-12-22.json
+  confidence: reasonable
+  relaxed:
+    - The achieved dates come from the abstract; the methods were not available.
