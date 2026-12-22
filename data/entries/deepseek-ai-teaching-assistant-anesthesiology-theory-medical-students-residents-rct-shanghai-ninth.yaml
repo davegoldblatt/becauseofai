@@ -98,3 +98,24 @@ receipts:
     quote: from March to May 2025
     locator: Methods, Participants
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-22
+  content: 666a4a100741811f4020806c00655b2d73603f3285a0cc5715094d77ee1c4501
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-22
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-22
+    verdict: fail
+  record: deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth/2026-12-22.json
+held:
+  reason: fails-test
+  since: 2026-12-22
+  detail: "The source shows a conflict of interest the entry does not state: Chaoxing Fanya Group provided technical support to develop the assistant, an in-kind vendor contribution omitted from the entry's conflict disclosure."
+  record: deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth/2026-12-22.json

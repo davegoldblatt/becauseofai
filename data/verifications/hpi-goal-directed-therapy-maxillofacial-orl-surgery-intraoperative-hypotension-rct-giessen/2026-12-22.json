@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen",
+  "date": "2026-12-22",
+  "as_of": "2026-12-22",
+  "entry_sha256": "f6a05fddbceef03623ccac57ec1ba480251a4b0b2e034f38c07d737829a0e9b7",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-22"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s44158-025-00331-1",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-22T13:02:02.346Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12752006/fullTextXML",
+      "sha256": "7e6fb91a229557a272588101cf0cbbcefcf5c63cacf8f851a5c970bb53f9732d",
+      "chars": 33898,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "shorter IOH duration (7.0 min vs. 46.0 min",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "75 patients were allocated to one of three groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "shorter IOH duration (7.0 min vs. 46.0 min",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "shorter IOH duration (7.0 min vs. 46.0 min",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "fewer IOH episodes (median 3.0 vs. 7.0",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "shorter IOH duration (7.0 min vs. 46.0 min",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "75 patients were allocated to one of three groups",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "included in the study between September 2019 and July 2022",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "included in the study between September 2019 and July 2022",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-22",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The reported comparison tests HPI-guided monitoring plus a treatment algorithm against standard care without that protocol.",
+      "achieved_dates": {
+        "from": "results",
+        "conflicting": false,
+        "note": "Results give patient inclusion from September 2019 through July 2022."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The entry discloses Edwards Lifesciences support and author financial relationships."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports the reported reductions in hypotension among actual surgical patients, but shows no significant postoperative outcome improvement. Evidence is null under the supplied vocabulary: this randomized pilot was registered after enrollment began, does not establish a preregistered primary endpoint, and does not fit categories B–D."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20810,
+      "output": 603,
+      "total": 21413,
+      "cached": 0,
+      "reasoning": 115
+    },
+    "duration_ms": 15566
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}
