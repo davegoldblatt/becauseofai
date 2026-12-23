@@ -1,0 +1,79 @@
+id: mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients
+section: not-because
+rank: 289
+headline: >-
+  A machine-learning mortality risk score shown to emergency physicians changed
+  the treatment plan of 1 of 644 patients in a randomized trial in Maastricht,
+  and did not change clinical outcomes.
+impact: "Null on treatment plans and clinical outcomes (randomized trial)"
+impact_number: "1 of 644"
+impact_label: "patients had their care reassessed because of the risk score"
+summary: >-
+  The MARS-ED trial at Maastricht University Medical Center+ randomized adult
+  emergency patients to standard care or standard care plus access to the RISK
+  INDEX, a machine-learning score of 31-day mortality built from routine
+  laboratory values, age and sex. The score predicted death better than
+  clinical intuition and the NEWS, APACHE II and SOFA scores, but physicians
+  rarely acted on it and hospital admission, length of stay and ICU admission
+  did not differ.
+caveat: >-
+  Single centre; the trial was not powered for most clinical endpoints, and the
+  physician-reported "reassessed" count is a self-report on one question.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "Standard care plus access to the RISK INDEX versus standard care alone, patients randomized 1:1 in the emergency department"
+effect:
+  relative: null
+  absolute: "Physician reassessed the patient because of the score in 1 of 644 intervention patients (0.16%); no change in admission, length of stay or ICU admission"
+reach: "1303 emergency patients analysed (659 standard care, 644 with the risk score) at one Dutch university hospital"
+dates:
+  achieved_start: 2022-09-16
+  achieved_end: 2024-07-17
+  published: 2025-12-01
+  added: 2026-12-23
+  updated: 2026-12-23
+sources:
+  - title: "Machine learning for risk stratification in the emergency department (MARS-ED): a randomized controlled trial. Nature Communications"
+    url: https://doi.org/10.1038/s41467-025-66947-7
+    type: primary
+conflicts: >-
+  Investigator-initiated trial run by the team that developed the RISK INDEX at
+  the same hospital; no commercial vendor is named in the text read.
+what_would_change: "A trial of a score retargeted to an actionable ED decision (admission or early escalation) showing changed decisions or better outcomes."
+notes: >-
+  verify: the paper says hospital admission, length of stay and ICU admission were unchanged (Table 1); no effect size is quoted in the text, so none is stated here.
+  verify: the trial was labelled non-inferiority and open-label; the authors say it was not powered for most clinical endpoints.
+related: []
+history:
+  - date: 2026-12-23
+    note: Added by the backfill run.
+rationale: Patients were randomized 1:1 to standard care with or without the score, so the only difference between arms was physician access to the machine-learning score.
+receipts:
+  - field: headline
+    quote: In only 1 patient (out of 644 in the intervention group; 0.16%)
+    locator: Results, primary analysis
+    source: 0
+  - field: impact_number
+    quote: did not alter treatment plans (1/644 changes; 0.16%)
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: did not alter treatment plans (1/644 changes; 0.16%)
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: In total, 1303 participants were analyzed.
+    locator: Abstract
+    source: 0
+  - field: dates.achieved_start
+    quote: The first participant was enrolled on 16 th of September 2022
+    locator: Methods, Study design and setting
+    source: 0
+  - field: dates.achieved_end
+    quote: the last enrolled patient was on 17 th of July 2024
+    locator: Methods, Study design and setting
+    source: 0

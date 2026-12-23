@@ -1,0 +1,73 @@
+id: linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients
+section: because
+rank: 322
+headline: >-
+  In a randomized phase II trial in China, metastatic breast cancer patients
+  sorted into AI-assisted subtypes and given matched therapy had objective
+  response rates of 65% versus 30% (subtype SNF2) and 70% versus 20% (subtype
+  SNF4) against physician's-choice treatment.
+impact: "Higher tumour response in two of four AI-defined subtypes (randomized phase II)"
+impact_number: "70% vs 20%"
+impact_label: "objective response, subtype SNF4 versus physician's choice"
+summary: >-
+  The LINUX platform trial enrolled 105 women with hormone-receptor-positive,
+  HER2-negative metastatic breast cancer that had resisted CDK4/6 inhibitors.
+  An AI-assisted classification put them into four similarity-network-fusion
+  subtypes; they were randomly assigned to subtype-matched therapy (70) or
+  physician's-choice treatment (35). Response rates were higher with matched
+  therapy in all four subtypes, by 10 points to 50 points, and severe adverse
+  events were the same in both groups.
+caveat: >-
+  Only the abstract could be read. The subtype groups are small, the trial is
+  open-label phase II, and the benefit comes from the matched drugs; the AI's
+  part is deciding which subtype, and hence which therapy, a patient gets.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: bundled
+  window: null
+comparison: "Subtyping-based precision therapy versus treatment of physician's choice, patients randomized within AI-assigned subtype"
+effect:
+  relative: null
+  absolute: "Objective response rate, matched therapy versus physician's choice: 10% versus 0% (SNF1), 65% versus 30% (SNF2), 40% versus 30% (SNF3), 70% versus 20% (SNF4)"
+reach: "105 patients with HR+/HER2- metastatic breast cancer after CDK4/6 inhibitor resistance, multicentre in China"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-12-04
+  added: 2026-12-23
+  updated: 2026-12-23
+sources:
+  - title: "Precision treatment with artificial intelligence assisted subtyping enhances therapeutic efficacy in HR+/HER2- breast cancer: The LINUX trial. Cancer Cell (abstract)"
+    url: https://doi.org/10.1016/j.ccell.2025.11.003
+    type: primary
+conflicts: >-
+  Run by the Fudan University team that developed the subtyping; the registry
+  lists Chinese drug-company compounds (SHR-coded) among the study drugs.
+what_would_change: "A phase III trial showing longer progression-free or overall survival with subtype-matched therapy."
+notes: >-
+  verify: the abstract gives no study period; the registry record (NCT05594095) says start 2022-12-30 but is a registration, so no dates or window are stated.
+  verify: only the abstract was read, so subtype sizes and confidence intervals are not stated.
+related: []
+history:
+  - date: 2026-12-23
+    note: Added by the backfill run.
+rationale: Patients were randomized within each AI-assigned subtype to matched therapy or physician's choice, but the arms differ in the drugs as well as the AI-based subtype assignment, so the attribution is bundled.
+receipts:
+  - field: headline
+    quote: 10% versus 0% for SNF1, 65% versus 30% for SNF2, 40% versus 30% for SNF3, and 70% versus 20% for SNF4
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: 70% versus 20% for SNF4
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: 10% versus 0% for SNF1, 65% versus 30% for SNF2, 40% versus 30% for SNF3, and 70% versus 20% for SNF4
+    locator: Abstract
+    source: 0
+  - field: reach
+    quote: A total of 105 patients were categorized into four similarity network fusion (SNF) subtypes
+    locator: Abstract
+    source: 0
