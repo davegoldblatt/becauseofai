@@ -1,54 +1,61 @@
 {
-  "generated_at": "2026-12-22T14:11:26.573Z",
-  "since": "2026-12-21T14:11:26Z",
+  "generated_at": "2026-12-23T14:11:11.313Z",
+  "since": "2026-12-22T14:11:11Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 158,
-    "held": 220,
+    "published": 159,
+    "held": 225,
     "counts": {
       "because": 34,
       "not-because": 15,
       "not-yet": 5
     },
     "lower_levels": {
-      "reasonable": 15,
+      "reasonable": 16,
       "speculative": 89
     },
     "changed": [
       {
-        "id": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth",
-        "headline": "Because of AI, students and residents rotating in anesthesiology at Shanghai Ninth People's Hospital who also had a DeepSeek-based teaching assistant scored 83.21 on the end-of-course theory test, against 73.08 for those taught conventionally, in a randomized trial of 48 trainees.",
-        "change": "added",
-        "state": "held (fails-test)",
-        "url": null
-      },
-      {
-        "id": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen",
-        "headline": "Because of AI, patients having major head and neck surgery in Giessen whose anaesthetists used the Hypotension Prediction Index with goal-directed therapy spent a median 7.0 minutes in intraoperative hypotension, against 46.0 minutes with standard care, in a randomized pilot of 75 patients.",
+        "id": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje",
+        "headline": "Because of a generative AI chat assistant, customer support agents at a Fortune 500 software firm resolved 15% more issues per hour once they were given access.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher",
-        "headline": "Adding AI natural-language feedback to a self-guided online CBT program for depression did not significantly lower PHQ-9 depression scores against a waitlist in a randomized trial of 1187 Japanese adults, though participants given the AI feedback took part in weekly sessions more often.",
+        "id": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower",
+        "headline": "Because of AI, a generative low-dose angiography system (GenDSA-V2) cut patient radiation to an air kerma of 151.3 mGy against 457.4 mGy with standard protocols in a randomized trial of 1,068 patients undergoing DSA-guided procedures.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester",
-        "headline": "A machine-learning list that flagged complex inpatients with non-English language preference, followed by outreach to nurses, did not shorten the time to a first in-person interpreter in a stepped-wedge trial at Mayo Clinic (749 control and 672 intervention admissions).",
+        "id": "ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes",
+        "headline": "Because of AI, sonographers at a Tokyo university hospital scanned patients in 13.0 minutes instead of 14.3 and completed 16.7 echocardiograms a day instead of 14.1, in a randomized crossover trial of 585 patients.",
+        "change": "added",
+        "state": "published as reasonable",
+        "url": "https://becauseofai.org/entry/ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes"
+      },
+      {
+        "id": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading",
+        "headline": "Because of AI, adults with prediabetes referred to a fully automated AI-led lifestyle programme met a diabetes-risk-reduction benchmark as often as those referred to human coaches: 31.7% (58 of 183) against 31.9% (59 of 185).",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels",
+        "headline": "A clinician-validated AI chatbot added to standard brochures for 64 patients awaiting cataract surgery in Brussels did not improve knowledge, anxiety or satisfaction compared with brochures alone.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv",
-        "headline": "Because of a machine-learning model that finds methane plumes in satellite images, UNEP's methane observatory recorded six mitigated persistent emitters, including an Algerian gas disposal site that had leaked since at least 1999.",
+        "id": "ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias",
+        "headline": "Because of AI-enhanced telerehabilitation, college students with chronic low back pain reported 0.83 points less pain after six weeks than those given the same exercise programme without AI monitoring, in a randomized trial of 120.",
         "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv"
+        "state": "held (ungrounded)",
+        "url": null
       }
     ],
     "held_list": [
@@ -123,6 +130,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias",
+        "headline": "Because of AI-enhanced telerehabilitation, college students with chronic low back pain reported 0.83 points less pain after six weeks than those given the same exercise programme without AI monitoring, in a randomized trial of 120.",
+        "reason": "ungrounded",
+        "since": "2026-12-22",
+        "detail": "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text)."
+      },
+      {
         "id": "ai-feedback-icbt-social-anxiety-rct-null",
         "headline": "Psychologist-reviewed AI-generated feedback in internet-delivered CBT for social anxiety was not shown to match therapist feedback in a randomized trial of 263 adults: the difference was small and inconclusive.",
         "reason": "grade-split",
@@ -149,6 +163,13 @@
         "reason": "grade-split",
         "since": "2026-12-08",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading",
+        "headline": "Because of AI, adults with prediabetes referred to a fully automated AI-led lifestyle programme met a diabetes-risk-reduction benchmark as often as those referred to human coaches: 31.7% (58 of 183) against 31.9% (59 of 185).",
+        "reason": "ungrounded",
+        "since": "2026-12-22",
+        "detail": "dates.achieved_start (receipt 8): contradicted, The abstract supports 2021-10-11, but the registry lists the actual study start as 2021-10-01.."
       },
       {
         "id": "ai-lung-nodule-ldct-pacs-tool-randomized-health-checkup-lung-rads-positive-detection",
@@ -368,6 +389,13 @@
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
+        "id": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje",
+        "headline": "Because of a generative AI chat assistant, customer support agents at a Fortune 500 software firm resolved 15% more issues per hour once they were given access.",
+        "reason": "grade-split",
+        "since": "2026-12-23",
+        "detail": "window: drafter no grade, verifier pre."
+      },
+      {
         "id": "cade-colonoscopy-adr-endoscopist-sex-retrospective-cohort-wenzhou-central-hospital-17604-patients",
         "headline": "Because of computer-aided polyp detection, adenoma detection in 17,604 colonoscopies at a Chinese hospital rose from 27.31% without AI to 29.49% with it, after adjustment.",
         "reason": "ungrounded",
@@ -401,6 +429,13 @@
         "reason": "ungrounded",
         "since": "2026-11-23",
         "detail": "impact_number: the quote is not in source 0 (quote not found in the source text); effect.relative: the quote is not in source 0 (quote not found in the source text); effect.absolute: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); reach: the quote is not in source 0 (quote not found in the source text); dates.achieved_start: the quote is not in source 0 (quote not found in the source text); dates.achieved_end: the quote is not in source 0 (quote not found in the source text)."
+      },
+      {
+        "id": "cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels",
+        "headline": "A clinician-validated AI chatbot added to standard brochures for 64 patients awaiting cataract surgery in Brussels did not improve knowledge, anxiety or satisfaction compared with brochures alone.",
+        "reason": "grade-split",
+        "since": "2026-12-22",
+        "detail": "evidence: drafter B, verifier could not grade."
       },
       {
         "id": "central-co-op-wasteinsight-ai-food-waste-avoided",
@@ -660,6 +695,13 @@
         "reason": "grade-split",
         "since": "2026-12-08",
         "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai."
+      },
+      {
+        "id": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower",
+        "headline": "Because of AI, a generative low-dose angiography system (GenDSA-V2) cut patient radiation to an air kerma of 151.3 mGy against 457.4 mGy with standard protocols in a randomized trial of 1,068 patients undergoing DSA-guided procedures.",
+        "reason": "grade-split",
+        "since": "2026-12-23",
+        "detail": "evidence: drafter B, verifier could not grade."
       },
       {
         "id": "genial-co-cade-surveillance-colonoscopy-italy-null",
@@ -1596,12 +1638,28 @@
   },
   "verifications": [
     {
-      "id": "adt-baramati-agripilot-ai-sugarcane-test-plot-stalk-weight-30-40-percent-sucrose-20-percent-microsoft",
-      "date": "2026-12-21",
+      "id": "ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes",
+      "date": "2026-12-22",
+      "result": "published",
+      "reason": null,
+      "detail": "The paper supports the reported workflow improvements in 585 patients and four sonographers during a prospectively registered randomized crossover trial in 2024. Patient outcomes and persistence of benefits beyond the study period were not measured.",
+      "record": "ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes/2026-12-22.json"
+    },
+    {
+      "id": "ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias",
+      "date": "2026-12-22",
       "result": "held",
-      "reason": "fails-test",
-      "detail": "Failed: reached people (The quantified harvest gains concern a demonstration plot, while participating farmers' harvests were still pending; no comparator for those gains is identified.).",
-      "record": "adt-baramati-agripilot-ai-sugarcane-test-plot-stalk-weight-30-40-percent-sucrose-20-percent-microsoft/2026-12-21.json"
+      "reason": "ungrounded",
+      "detail": "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the sou",
+      "record": "ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias/2026-12-22.json"
+    },
+    {
+      "id": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading",
+      "date": "2026-12-22",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "dates.achieved_start (receipt 8): contradicted, The abstract supports 2021-10-11, but the registry lists the actual study start as 2021-10-01..",
+      "record": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading/2026-12-22.json"
     },
     {
       "id": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher",
@@ -1612,12 +1670,36 @@
       "record": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher/2026-12-22.json"
     },
     {
+      "id": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje",
+      "date": "2026-12-23",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "window: drafter no grade, verifier pre.",
+      "record": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje/2026-12-23.json"
+    },
+    {
+      "id": "cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels",
+      "date": "2026-12-22",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels/2026-12-22.json"
+    },
+    {
       "id": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth",
       "date": "2026-12-22",
       "result": "held",
       "reason": "fails-test",
       "detail": "The source shows a conflict of interest the entry does not state: Chaoxing Fanya Group provided technical support to develop the assistant, an in-kind vendor contribution omitted from the entry's conflict disclosure.",
       "record": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth/2026-12-22.json"
+    },
+    {
+      "id": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower",
+      "date": "2026-12-23",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower/2026-12-23.json"
     },
     {
       "id": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen",
@@ -1634,22 +1716,14 @@
       "reason": "grade-split",
       "detail": "evidence: drafter A, verifier could not grade.",
       "record": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester/2026-12-22.json"
-    },
-    {
-      "id": "unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv",
-      "date": "2026-12-21",
-      "result": "published",
-      "reason": null,
-      "detail": "The source supports six real-world mitigations, verified against prior emissions, and an estimated 27,500 tonnes of annual methane emissions avoided in Algeria. It does not isolate AI's contribution or establish new mitigations within the last twelve months; the 2026 data concern notifications.",
-      "record": "unep-imeo-mars-s2l-satellite-methane-model-six-persistent-emitters-mitigated-algeria-27500-tonnes-arxiv/2026-12-21.json"
     }
   ],
   "announced": [],
   "leads_added": [
-    "AI-based tutoring behind raised test scores, Forbes column (Forbes). [link](https://www.forbes.com/sites/danfitzpatrick/2026/12/15/the-ai-that-raised-test-scores-is-the-one-students-never-see/). Reader returned HTTP 403, so not read; a commentary, needs the underlying study or the organisation's own report, with comparison and numbers.",
+    "IISc oral cancer screening (80,000 people) and Maharashtra sugarcane announcements are already in the inbox; the Vietnam K Hospital item, dental survey, Zimbabwe silos and accuracy-only news were dropped.",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
     "waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.",
-    "Source errors: 173 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run."
+    "Source errors: 177 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run."
   ],
   "x": {
     "username": "",
@@ -1659,41 +1733,13 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-21",
-    "pageviews": 48,
-    "visits": 35,
+    "day": "2026-12-22",
+    "pageviews": 36,
+    "visits": 21,
     "top_paths": [
       {
         "path": "/",
-        "views": 23
-      },
-      {
-        "path": "/not-because-of-ai",
-        "views": 3
-      },
-      {
-        "path": "/not-yet",
-        "views": 3
-      },
-      {
-        "path": "/entry/gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month",
-        "views": 2
-      },
-      {
-        "path": "/entry/hurricane-melissa-2025",
-        "views": 2
-      },
-      {
-        "path": "/about",
-        "views": 1
-      },
-      {
-        "path": "/entry/nmed-leaktracer-satellite-ai-leak-detection-78-verified-leaks-345000-gallons-day-five-new-mexico-communities",
-        "views": 1
-      },
-      {
-        "path": "/entry/eyedaptic-eye6-ai-ar-glasses-advanced-retinal-disease-19-patients-near-acuity-5-7-lines-erie-retina",
-        "views": 1
+        "views": 40
       }
     ]
   },
