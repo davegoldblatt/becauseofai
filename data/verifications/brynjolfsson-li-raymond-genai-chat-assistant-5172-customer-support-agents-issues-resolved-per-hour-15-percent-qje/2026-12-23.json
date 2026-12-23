@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje",
+  "date": "2026-12-23",
+  "as_of": "2026-12-23",
+  "entry_sha256": "8969812d7841ffc172d756014c6ff2f2577dd3f06718e0f993fbdf01e4627fb3",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-23"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1093/qje/qjae044",
+      "ok": true,
+      "method": "unpaywall:pdf",
+      "fetched_at": "2026-12-23T12:43:06.264Z",
+      "final_url": "https://arxiv.org/pdf/2304.11771",
+      "sha256": "737787580de1df03567f6751344fb5871e34ed78b2a625b3540253365c03f35b",
+      "chars": 306611,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "data from 5,172 customer support agents.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-23",
+    "output": {
+      "full_text": true,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The difference-in-differences comparison estimates AI access effects against agents' own pre-access performance and contemporaneous agents without access.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "Entry achieved dates are null; methods establish observations from September 2019 through June 2021, with AI access beginning in August 2020."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The disclosed vendor collaboration is established in Section 2.2; the supplied text does not establish the entry's Luohan Academy disclosure."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The complete preprint supports an approximately 15% productivity increase in an observational staggered rollout predating the window. The 5,172 agents are the total sample; only 1,636 are observed with AI access."
+    },
+    "error": null,
+    "tokens": {
+      "input": 63148,
+      "output": 638,
+      "total": 63786,
+      "cached": 0,
+      "reasoning": 204
+    },
+    "duration_ms": 17784
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

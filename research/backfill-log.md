@@ -1711,3 +1711,16 @@ Looked at and rejected:
 - Root resorption aligner RCT (Orthod Craniofac Res): AI only measures the outcome from CBCT; Mendelian randomization ECG-aging, letters and comments: not interventions.
 - The remaining medRxiv and PubMed items (76 candidates): retrospective models, benchmarks, reviews, or opinion surveys, set aside from titles and snippets.
 - Read with the reader: 4 sources; short of the floor of fifteen because almost all candidates were model-development papers.
+
+## 2026-12-23, slice 99: announcements: workplaces and customer service, 2025-11-12 to 2026-02-11
+
+Drafted (1):
+- brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje: QJE staggered rollout, 5,172 agents, 15% more issues resolved per hour (full text read via arXiv; rollout dates not stated cleanly, window empty).
+
+Looked at and rejected:
+- Wescom credit union Copilot (vendor podcast summary): 34% first-contact-resolution lift with no baseline, no dates, a vendor's retelling.
+- JetBlue, ReserveBar, Papaya Pay, Ridge, Mastermind case-study figures: secondary roundup pages, undated, not read at source.
+- Voxel AI warehouse-safety statistics: vendor marketing blogs, no named result with dates and a source.
+- Westminster Copilot chatbot: already an entry. Kingsport AI call agent: process share only, April 2026, no outcome for people.
+- NBER w34851 (online experiment, not at work) and w33641 (P&G, 2025): not read, outside this run's effort.
+- Short of the floor: about six searches and four pages read, far under twenty and fifteen.

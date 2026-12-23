@@ -1,0 +1,98 @@
+id: brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje
+section: because
+rank: 321
+headline: >-
+  Because of a generative AI chat assistant, customer support agents at a Fortune 500 software
+  firm resolved 15% more issues per hour once they were given access.
+impact: "15% more customer issues resolved per hour (staggered rollout, 5,172 agents)"
+impact_number: "15%"
+impact_label: "more customer issues resolved per hour by support agents given an AI chat assistant"
+summary: >-
+  A generative AI assistant that suggests responses and guidance during live chats was rolled
+  out to customer support agents at different times. Comparing agents before and after they got
+  access, and against agents not yet given it, the authors find that issues resolved per hour
+  rose on average, most for less experienced agents, with small quality declines among the most
+  experienced.
+caveat: >-
+  Not a randomized trial: the rollout was staggered by the firm and effects are estimated by
+  comparing agents over time. One firm and one tool, mostly agents based in the Philippines
+  serving US small businesses. Gains were concentrated in novices; the most experienced agents
+  saw small gains in speed and small declines in quality.
+domain: work
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Agents after they were given the AI assistant vs the same agents before, and vs agents not yet given access (staggered introduction)"
+effect:
+  relative: "15% increase in issues resolved per hour on average"
+  absolute: null
+reach: "5,172 customer support agents"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025
+  added: 2026-12-23
+  updated: 2026-12-23
+sources:
+  - title: "Brynjolfsson, Li and Raymond: Generative AI at Work, Quarterly Journal of Economics 140(2) (arXiv v2, November 2024)"
+    url: https://doi.org/10.1093/qje/qjae044
+    type: primary
+conflicts: >-
+  The study was done with an AI firm that provides the tool, studying its deployment at one of
+  its client firms. The NBER record notes that Erik Brynjolfsson is a compensated committee
+  member at Luohan Academy, and the work was funded by the Stanford Digital Economy Lab.
+what_would_change: "Independent replications at other firms, with randomized access and customer outcomes beyond speed."
+notes: >-
+  verify: the paper reports the AI tool's rollout period across 2020 but the reader's text was
+  not checked for a single start and end date for the benefit, so achieved dates and window are
+  left empty.
+  verify: NBER working paper 31161 abstract says 14% and 5,179 agents; the published and arXiv v2
+  version read here says 15% and 5,172 agents.
+history:
+  - date: 2026-12-23
+    note: "Added by the backfill run."
+rationale: Isolated because agents were compared before and after receiving the assistant and against agents not yet given access, so the difference between groups is the AI tool.
+receipts:
+  - field: headline
+    quote: of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.
+    locator: Introduction
+    source: 0
+  - field: impact
+    quote: of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.
+    locator: Introduction
+    source: 0
+  - field: impact_number
+    quote: of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.
+    locator: Introduction
+    source: 0
+  - field: effect.relative
+    quote: of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.
+    locator: Introduction
+    source: 0
+  - field: reach
+    quote: data from 5,172 customer support agents.
+    locator: Abstract
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-23
+  content: 8969812d7841ffc172d756014c6ff2f2577dd3f06718e0f993fbdf01e4627fb3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-23
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-23
+    verdict: fail
+  record: brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje/2026-12-23.json
+held:
+  reason: grade-split
+  since: 2026-12-23
+  detail: "window: drafter no grade, verifier pre."
+  record: brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje/2026-12-23.json
