@@ -877,3 +877,17 @@ Dropped: AEA registrations in development (20536, 20532, 20510, 18826), ISRCTN a
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - Source errors: 177 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.
+
+## 2026-12-23
+
+No entries drafted today (142 candidates, 13 flagged randomized).
+
+- Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study (NEJM AI). [link](https://doi.org/10.1056/AIoa2600421). Randomized controlled trial; reader returned HTTP 403 and PubMed gave only a stub, so not read. Missing: full text or abstract, whether learners were real trainees, comparison, absolute numbers, dates.
+- Pilot Patients Report Better Understanding After AI-Written Discharge Summaries, 50-patient Berlin pilot (bioengineer.org). [link](https://bioengineer.org/pilot-patients-report-better-understanding-after-ai-written-discharge-summaries/). A news rewrite of an uncontrolled pilot. Missing: the underlying paper, a comparison, absolute numbers, dates.
+
+Dropped: AEA registrations in development or ongoing (20510, 18826), ISRCTN aerobic gymnastics validation, EdArXiv review and Monte Carlo items, the ECG-Flow-HF post-hoc analysis, prediction-model, foundation-model and validation papers, reviews, surveys, Alpha School and IISc and Maharashtra items already in the inbox, opinion and accuracy-only news.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- Source errors: 117 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run.
