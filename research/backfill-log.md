@@ -1724,3 +1724,20 @@ Looked at and rejected:
 - Westminster Copilot chatbot: already an entry. Kingsport AI call agent: process share only, April 2026, no outcome for people.
 - NBER w34851 (online experiment, not at work) and w33641 (P&G, 2025): not read, outside this run's effort.
 - Short of the floor: about six searches and four pages read, far under twenty and fifteen.
+
+## 2026-12-23, slice 101: papers and trial results, 2025-12-01 to 2025-12-08
+
+Drafted (4):
+- mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients: Nature Communications RCT, full text read; score changed care for 1 of 644 patients, no outcome change (not-because).
+- linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients: Cancer Cell abstract only; response rates higher in all four AI-assigned subtypes; no dates in the abstract, window empty.
+- london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes: medRxiv pre-post pilot; no period stated, window empty; Tortus supplied free.
+- tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note: medRxiv, vendor-commissioned, self-rated time per note.
+
+Looked at and rejected (read 8 of the 65 candidates; the rest were titles that plainly were not outcomes in people):
+- Lung cancer CXR AI (GP-referred, medRxiv): retrospective re-analysis of missed cancers, AI not in use.
+- ADAPT OUD phenotype (Yale): accuracy only (PPV/NPV), no outcome for patients.
+- Google Translate urogynecology leaflets: raters scored leaflets, no patients.
+- LLM adjudication of trial follow-up calls (Nature Comms): model accuracy against human adjudicators.
+- Dry eye chatbot vs website, nursing students: abstract gives no between-group number.
+- FiberMore and pediatric chatbot protocols: protocols with no results.
+- Remaining medRxiv items: model development or validation, meta-analyses, surveys, retrospective cohorts.

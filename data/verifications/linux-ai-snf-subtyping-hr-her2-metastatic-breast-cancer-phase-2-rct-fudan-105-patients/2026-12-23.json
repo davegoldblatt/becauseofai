@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients",
+  "date": "2026-12-23",
+  "as_of": "2026-12-23",
+  "entry_sha256": "360bea8e8f765954d2b5cc59f0c31cd20492341473aca76edc64c09db16702a0",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-23"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.ccell.2025.11.003",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-23T21:41:55.980Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.ccell.2025.11.003%22&format=json&resultType=core",
+      "sha256": "1412f151544f81f7f7a93132ce95c2bef0e94a66201ebb249b256c749cde2c53",
+      "chars": 1683,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "10% versus 0% for SNF1, 65% versus 30% for SNF2, 40% versus 30% for SNF3, and 70% versus 20% for SNF4",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "70% versus 20% for SNF4",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "10% versus 0% for SNF1, 65% versus 30% for SNF2, 40% versus 30% for SNF3, and 70% versus 20% for SNF4",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 105 patients were categorized into four similarity network fusion (SNF) subtypes",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-23",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "Randomization compared AI-subtyping-based matched therapy with physician's-choice treatment, testing the subtyping and treatment package together.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates, and the abstract supplies no trial dates; publication does not establish when benefits occurred."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": true,
+        "note": "The entry states developer involvement and drug-company compounds, but neither is established by the supplied abstract."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "No dates of treatment or outcome measurement are supplied; evidence grade A also cannot be established because preregistration of the primary endpoint is not shown."
+      },
+      "summary": "The abstract supports the reported response rates and 105-patient randomized comparison of AI-assisted subtype-matched therapy against physician's choice. It does not establish achieved dates, endpoint preregistration, or the stated conflicts."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12663,
+      "output": 554,
+      "total": 13217,
+      "cached": 0,
+      "reasoning": 106
+    },
+    "duration_ms": 14361
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter A, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "A",
+        "verifier": null
+      }
+    ]
+  }
+}

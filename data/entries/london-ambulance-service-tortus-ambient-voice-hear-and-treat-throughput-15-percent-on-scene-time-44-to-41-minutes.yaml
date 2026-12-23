@@ -1,0 +1,110 @@
+id: london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes
+section: because
+rank: 323
+headline: >-
+  London Ambulance Service clinicians using an ambient voice note-taker handled
+  15% more telephone-triage patients per hour, and paramedics' mean on-scene time
+  fell from 44 to 41 minutes.
+impact: "More patients handled per hour and shorter on-scene time (pre-post pilot)"
+impact_number: "+15%"
+impact_label: "patients per hour in telephone triage (2.3 vs 2.0)"
+summary: >-
+  A within-subject pre-post evaluation in a large NHS ambulance trust tested
+  generative-AI ambient voice technology (Tortus AI) that transcribes
+  consultations and drafts notes. In remote telephone triage, 656 cases were
+  managed with it and assessments shortened from 17 to 15 minutes. For
+  paramedics on scene, 344 contacts with it had a mean on-scene time of 41
+  minutes against 44 at baseline.
+caveat: >-
+  A before-after comparison with no concurrent control, in a pilot with
+  voluntary clinicians; the evaluation was supported by NHS England and the AI
+  platform was supplied free of charge. The preprint abstract gives no dates.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: isolated
+  window: null
+comparison: "Same clinicians and pathways compared with their own baseline before ambient voice technology (within-subject pre-post)"
+effect:
+  relative: "Telephone triage throughput up 15%; mean on-scene time down 6.8%"
+  absolute: "2.3 versus 2.0 patients per hour; assessments 15 versus 17 minutes; on-scene time 41 versus 44 minutes"
+reach: "656 telephone-triage cases and 344 on-scene contacts managed with the technology at London Ambulance Service"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-12-02
+  added: 2026-12-23
+  updated: 2026-12-23
+sources:
+  - title: "Paramedics report gains in productivity, well-being, and patient flow from piloting ambient voice technology in an NHS Ambulance Service. medRxiv preprint"
+    url: https://www.medrxiv.org/content/10.64898/2025.11.27.25340564v1
+    type: primary
+conflicts: >-
+  The authors include staff of the London Ambulance Service, which ran the pilot;
+  the AI platform (Tortus AI) was supplied free of charge and Great Ormond Street
+  Hospital has a collaborative partnership with Tortus AI, with two Tortus
+  employees as authors. Data collection and analysis were carried out
+  independently of the technology partner, the authors state.
+what_would_change: "A controlled comparison, or a peer-reviewed version, showing the same throughput and on-scene gains."
+notes: >-
+  verify: the preprint abstract gives no study period, so achieved dates and window are left empty.
+  verify: the abstract says documentation quality was not compromised and cognitive load fell; those are not stated as numbers here.
+related: [st-georges-ed-tortus-ai-scribe-paperwork-time-nhs-pilot]
+history:
+  - date: 2026-12-23
+    note: Added by the backfill run.
+rationale: The same clinicians and pathways were compared with their own baseline before the tool, but there was no concurrent control group, so the attribution rests on a before-after contrast.
+receipts:
+  - field: headline
+    quote: increased throughput by 15% (2.3 vs 2.0 patients/hour)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: mean on-scene time decreased from 44 to 41 minutes (-6.8%)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: increased throughput by 15% (2.3 vs 2.0 patients/hour)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: increased throughput by 15% (2.3 vs 2.0 patients/hour)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: mean on-scene time decreased from 44 to 41 minutes (-6.8%)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: AVT shortened assessments by two minutes (15 vs 17 minutes)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 656 Hear and Treat cases were managed with AVT
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: In Face-to-Face care (n=344 AVT contacts)
+    locator: Abstract, Results
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-23
+  content: 2e176cd3c463a20ae5ee440c74ced667a089cdb0fa1b9f59b542853cd060afcc
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-23
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-23
+    verdict: pass
+  record: london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes/2026-12-23.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - Not dated yet (The dated test fails because the text gives no dates for the evaluation.).

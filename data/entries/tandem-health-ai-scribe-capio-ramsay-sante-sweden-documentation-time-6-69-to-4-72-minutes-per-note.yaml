@@ -1,0 +1,99 @@
+id: tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note
+section: because
+rank: 324
+headline: >-
+  Swedish clinicians using the Tandem Health AI medical scribe estimated that
+  documentation took 4.72 minutes per note instead of 6.69, a 29% drop.
+impact: "Less time per clinical note (self-rated, observational)"
+impact_number: "−29%"
+impact_label: "documentation time per note, 6.69 to 4.72 minutes"
+summary: >-
+  An observational real-world evaluation across primary, secondary and hospital
+  care at Capio Ramsay Santé in Sweden asked fully onboarded clinicians to
+  rate documentation time before and with an AI medical scribe. Estimated time
+  per note fell from 6.69 to 4.72 minutes, and stress-free working and
+  perceived presence with patients both rose on five-point scales.
+caveat: >-
+  Time per note is a retrospective paired self-rating by clinicians who had used
+  the scribe for three months or more, not a timed measurement; only fully
+  onboarded users were eligible, and the study was commissioned by the vendor.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: isolated
+  window: pre
+comparison: "Clinicians' retrospective paired ratings of documentation time before and after adopting the AI medical scribe"
+effect:
+  relative: "Estimated documentation time per note down 29%"
+  absolute: "6.69 minutes before, 4.72 minutes with the scribe; median editing time 93 seconds"
+reach: "Licensed clinicians in primary, secondary and hospital care at Capio Ramsay Santé, Sweden, who were fully onboarded users of the scribe"
+dates:
+  achieved_start: 2024-04-26
+  achieved_end: 2025-10-27
+  published: 2025-12-08
+  added: 2026-12-23
+  updated: 2026-12-23
+sources:
+  - title: "Impact of an AI medical scribe after 375 000 notes generated across care levels in a European health system. medRxiv preprint"
+    url: https://www.medrxiv.org/content/10.64898/2025.12.06.25341757v1
+    type: primary
+conflicts: >-
+  The study was commissioned by Tandem Health, the scribe's maker, with support
+  from Capio Ramsay Santé. Three authors are Tandem Health employees or
+  co-founders and hold stock or options, and one author is the spouse of an
+  employee.
+what_would_change: "A study using timed documentation measurements or an independent control group showing the same saving."
+notes: >-
+  verify: the abstract's dates are the evaluation period (26 April 2024 to 27 October 2025), not each clinician's own before and with periods.
+  verify: the title's 375,000 notes is the volume generated, not the number of clinicians rating; the abstract does not state the number of respondents.
+related: [ambient-scribes-nejm-ai]
+history:
+  - date: 2026-12-23
+    note: Added by the backfill run.
+rationale: Clinicians rated their own documentation time before and with the scribe, with no concurrent control group, so the contrast is a before-after self-report.
+receipts:
+  - field: headline
+    quote: the estimated time spent on documentation per note decreased from 6.69 minutes to 4.72 minutes (-29%
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: the estimated time spent on documentation per note decreased from 6.69 minutes to 4.72 minutes (-29%
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: the estimated time spent on documentation per note decreased from 6.69 minutes to 4.72 minutes (-29%
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: The median editing time was 93 seconds
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: conducted between April 26th 2024 and October 27th 2025
+    locator: Abstract, Design
+    source: 0
+  - field: dates.achieved_end
+    quote: conducted between April 26th 2024 and October 27th 2025
+    locator: Abstract, Design
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-23
+  content: 9d8cda819fffb80a0443980a33c1ac02d084b8462ab178d70fcc3b48046f7eea
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-23
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-23
+    verdict: pass
+  record: tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note/2026-12-23.json
+  confidence: reasonable
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.
