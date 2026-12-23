@@ -56,22 +56,43 @@ history:
 rationale: Isolated because agents were compared before and after receiving the assistant and against agents not yet given access, so the difference between groups is the AI tool.
 receipts:
   - field: headline
-    quote: "of agents by 15%, as measured by the number of customer issues they are able to resolve per hour."
+    quote: of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.
     locator: Introduction
     source: 0
   - field: impact
-    quote: "of agents by 15%, as measured by the number of customer issues they are able to resolve per hour."
+    quote: of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.
     locator: Introduction
     source: 0
   - field: impact_number
-    quote: "of agents by 15%, as measured by the number of customer issues they are able to resolve per hour."
+    quote: of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.
     locator: Introduction
     source: 0
   - field: effect.relative
-    quote: "of agents by 15%, as measured by the number of customer issues they are able to resolve per hour."
+    quote: of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.
     locator: Introduction
     source: 0
   - field: reach
-    quote: "data from 5,172 customer support agents."
+    quote: data from 5,172 customer support agents.
     locator: Abstract
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-23
+  content: 8969812d7841ffc172d756014c6ff2f2577dd3f06718e0f993fbdf01e4627fb3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-23
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-23
+    verdict: fail
+  record: brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje/2026-12-23.json
+held:
+  reason: grade-split
+  since: 2026-12-23
+  detail: "window: drafter no grade, verifier pre."
+  record: brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje/2026-12-23.json
