@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients",
+  "date": "2026-12-23",
+  "as_of": "2026-12-23",
+  "entry_sha256": "cac4b3aaece258ff393490746eac5118ff104e91efc82b328cd7bd2d176dac77",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-23"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1038/s41467-025-66947-7",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-23T21:42:31.709Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12783782/fullTextXML",
+      "sha256": "50ea15ae5c283838bade55764e39d6696a28c52f920ca0d0fccec0750c8a380c",
+      "chars": 38139,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "In only 1 patient (out of 644 in the intervention group; 0.16%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "did not alter treatment plans (1/644 changes; 0.16%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "did not alter treatment plans (1/644 changes; 0.16%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "In total, 1303 participants were analyzed.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "The first participant was enrolled on 16 th of September 2022",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "the last enrolled patient was on 17 th of July 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-23",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Patients were randomized to standard care or standard care plus presentation of the RISK INDEX.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods give enrollment from September 16, 2022, through July 17, 2024."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The authors declare no competing interests; the entry discloses academic developer involvement, but the source identifies no vendor, commercial funding, equity, patent or licence."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports 1 reassessment among 644 intervention patients, 1303 participants overall, and no detected improvement in clinical outcomes, for which the trial was not powered. Randomization is established, but the supplied text does not establish prospective registration of the primary endpoints, so evidence grade A cannot be confirmed."
+    },
+    "error": null,
+    "tokens": {
+      "input": 20546,
+      "output": 630,
+      "total": 21176,
+      "cached": 0,
+      "reasoning": 135
+    },
+    "duration_ms": 15242
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter A, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "A",
+        "verifier": null
+      }
+    ]
+  }
+}

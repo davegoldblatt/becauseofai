@@ -88,3 +88,23 @@ receipts:
     quote: In Face-to-Face care (n=344 AVT contacts)
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-23
+  content: 2e176cd3c463a20ae5ee440c74ced667a089cdb0fa1b9f59b542853cd060afcc
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-23
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-23
+    verdict: pass
+  record: london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes/2026-12-23.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - Not dated yet (The dated test fails because the text gives no dates for the evaluation.).

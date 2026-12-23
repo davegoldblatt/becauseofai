@@ -77,3 +77,24 @@ receipts:
     quote: the last enrolled patient was on 17 th of July 2024
     locator: Methods, Study design and setting
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-23
+  content: cac4b3aaece258ff393490746eac5118ff104e91efc82b328cd7bd2d176dac77
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-23
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-23
+    verdict: fail
+  record: mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients/2026-12-23.json
+held:
+  reason: grade-split
+  since: 2026-12-23
+  detail: "evidence: drafter A, verifier could not grade."
+  record: mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients/2026-12-23.json

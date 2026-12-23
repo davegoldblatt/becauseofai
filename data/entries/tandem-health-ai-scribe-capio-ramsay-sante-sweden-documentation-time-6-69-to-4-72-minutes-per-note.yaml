@@ -77,3 +77,23 @@ receipts:
     quote: conducted between April 26th 2024 and October 27th 2025
     locator: Abstract, Design
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-23
+  content: 9d8cda819fffb80a0443980a33c1ac02d084b8462ab178d70fcc3b48046f7eea
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-23
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-23
+    verdict: pass
+  record: tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note/2026-12-23.json
+  confidence: reasonable
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.
