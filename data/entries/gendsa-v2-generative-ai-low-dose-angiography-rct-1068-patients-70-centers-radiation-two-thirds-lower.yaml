@@ -1,0 +1,73 @@
+id: gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower
+section: because
+rank: 320
+headline: >-
+  Because of AI, a generative low-dose angiography system (GenDSA-V2) cut patient radiation to an air kerma of 151.3 mGy against 457.4 mGy
+  with standard protocols in a randomized trial of 1,068 patients undergoing DSA-guided procedures.
+impact: "Radiation dose in angiography about two-thirds lower"
+impact_number: "151 vs 457 mGy"
+impact_label: "air kerma with generative AI low-dose angiography vs standard protocols"
+summary: >-
+  Patients with suspected cerebral aneurysm, lung cancer or advanced liver cancer who were having a digital subtraction angiography
+  procedure were randomized to the GenDSA-V2 generative AI low-dose imaging system or to standard clinical protocols, and radiation
+  dose, operation time and complications were compared.
+caveat: >-
+  Only the abstract was readable, so the study period and registration timing could not be checked; operation time was slightly
+  longer with the AI system (34.8 vs 33.1 minutes) and technicians were not blinded.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "GenDSA-V2 generative AI low-dose digital subtraction angiography vs standard clinical protocols, randomized, 533 vs 535 patients"
+effect:
+  relative: "Radiation exposure to physicians and patients reduced by approximately two-thirds"
+  absolute: "Air kerma 151.3 ± 125.1 mGy vs 457.4 ± 407.4 mGy (mean difference -306.1 mGy)"
+reach: "1,068 patients (533 in the intervention arm and 535 in the control arm) with suspected cerebral aneurysms, lung cancer or advanced liver cancer"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-01-02
+  added: 2026-12-23
+  updated: 2026-12-23
+sources:
+  - title: "Generative AI-based low-dose digital subtraction angiography for intra-operative radiation dose reduction: a randomized controlled trial (Nature Medicine, abstract via Europe PMC)"
+    url: https://doi.org/10.1038/s41591-025-04042-6
+    doi: 10.1038/s41591-025-04042-6
+    type: primary
+conflicts: "none found in the abstract; funding, author ties to the system developers, and device vendors were not visible in the text read. The authors developed GenDSA-V2 themselves."
+what_would_change: "Full-text confirmation of the study period and registration date, independent replication, and long-term outcomes beyond complications."
+notes: >-
+  verify: the abstract gives no study period, so the achieved dates and window grade are left empty.
+  verify: the abstract names a Chinese Clinical Trial Registry number (ChiCTR2400084789) but not the registration date relative to enrolment; evidence is graded B until that is checked.
+related: []
+history:
+  - date: 2026-12-23
+    note: Added by the backfill run.
+rationale: Patients were randomized to the same angiography procedure with the generative AI low-dose system or with standard protocols, so the radiation difference isolates the AI system.
+receipts:
+  - field: headline
+    quote: an air kerma (AK) of 151.3 ± 125.1 mGy compared to 457.4 ± 407.4 mGy in the standard clinical protocols (SCP) group
+    locator: Abstract, Results
+    source: 0
+  - field: impact
+    quote: reduces radiation exposure to both physicians and patients by approximately two-thirds during DSA-guided procedures
+    locator: Abstract, Conclusion
+    source: 0
+  - field: impact_number
+    quote: an air kerma (AK) of 151.3 ± 125.1 mGy compared to 457.4 ± 407.4 mGy in the standard clinical protocols (SCP) group
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: reduces radiation exposure to both physicians and patients by approximately two-thirds during DSA-guided procedures
+    locator: Abstract, Conclusion
+    source: 0
+  - field: effect.absolute
+    quote: an air kerma (AK) of 151.3 ± 125.1 mGy compared to 457.4 ± 407.4 mGy in the standard clinical protocols (SCP) group
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A total of 1,068 patients (533 in intervention arm and 535 in control arm)
+    locator: Abstract, Methods
+    source: 0

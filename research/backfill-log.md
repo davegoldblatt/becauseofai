@@ -1699,3 +1699,15 @@ Looked at and rejected:
 - Perinatal depression screening, surface EEG, postpartum readmission, and other medRxiv or PubMed model papers: retrospective scores, set aside from titles.
 - Reviews and meta-analyses from titles.
 - Read with the reader: 8 sources out of 56 candidates; short of the floor of fifteen because the rest were plainly retrospective models, protocols or reviews.
+
+## 2026-12-23, slice 94: papers and trial results, 2025-12-29 to 2026-01-05
+
+Drafted (1):
+- gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower: Nature Medicine RCT, 1,068 patients, air kerma 151.3 vs 457.4 mGy (abstract only, no study dates, window empty).
+
+Looked at and rejected:
+- Lumen voice coach RCT (medRxiv preprint, full text read): same result as existing entry speac-lumen-voice-ai-coach-depression-anxiety-rct, one entry per result.
+- GoGuardian Beacon county suicide-rate study (medRxiv): reader returned HTTP 403 on both pages; county-level association, not read.
+- Root resorption aligner RCT (Orthod Craniofac Res): AI only measures the outcome from CBCT; Mendelian randomization ECG-aging, letters and comments: not interventions.
+- The remaining medRxiv and PubMed items (76 candidates): retrospective models, benchmarks, reviews, or opinion surveys, set aside from titles and snippets.
+- Read with the reader: 4 sources; short of the floor of fifteen because almost all candidates were model-development papers.
