@@ -65,3 +65,24 @@ receipts:
     quote: First-year pathology residents (N=121) learned to classify breast and prostate biopsies
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-24
+  content: 6b632fcee303125c6984c3c5800db3572f188bf67b347f624a3f7eea6e805044
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-24
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-24
+    verdict: pass
+  record: ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai/2026-12-24.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - Not dated yet (Study dates cannot be established; the publication date does not date the educational benefit.).
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."

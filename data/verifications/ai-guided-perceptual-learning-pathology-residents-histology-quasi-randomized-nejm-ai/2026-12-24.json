@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai",
+  "date": "2026-12-24",
+  "as_of": "2026-12-24",
+  "entry_sha256": "6b632fcee303125c6984c3c5800db3572f188bf67b347f624a3f7eea6e805044",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-24"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1056/AIoa2600421",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-24T18:40:38.720Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1056%2FAIoa2600421%22&format=json&resultType=core",
+      "sha256": "89ad55fc5767ddcc791f0122a0d088f23ad82f8ca2e31b376b0031b27305a1ba",
+      "chars": 2645,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "(74.3% vs. 69.7% control; adjusted difference, 5.4%; 98.75% CI, 0.8% to 10.0%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "(58.6% vs. 53.2%; adjusted difference, 5.6%; 98.75% CI, 0.5% to 10.6%)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "First-year pathology residents (N=121) learned to classify breast and prostate biopsies",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "First-year pathology residents (N=121) learned to classify breast and prostate biopsies",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-24",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The comparison tests AI-guided curricula and feature enhancement against unassisted practice, with no additional non-AI intervention described.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the abstract gives follow-up intervals but no calendar dates for the study."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Academic funding is disclosed, but the abstract identifies no vendor funding, employment, equity, patent, or licence conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "Study dates cannot be established; the publication date does not date the educational benefit."
+      },
+      "summary": "The abstract supports the reported accuracy gains and participant counts in a quasi-randomized comparison involving actual trainees. It does not establish when the benefits occurred or demonstrate improved patient care."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12728,
+      "output": 565,
+      "total": 13293,
+      "cached": 0,
+      "reasoning": 134
+    },
+    "duration_ms": 14410
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The abstract supports the reported accuracy gains and participant counts in a quasi-randomized comparison involving actual trainees. It does not establish when the benefits occurred or demonstrate improved patient care.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document.",
+      "Not dated yet (Study dates cannot be established; the publication date does not date the educational benefit.).",
+      "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "isolated"
+      }
+    ]
+  }
+}
