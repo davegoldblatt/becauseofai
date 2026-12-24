@@ -1,61 +1,75 @@
 {
-  "generated_at": "2026-12-23T14:11:11.313Z",
-  "since": "2026-12-22T14:11:11Z",
+  "generated_at": "2026-12-24T14:11:25.028Z",
+  "since": "2026-12-23T14:11:25Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 159,
-    "held": 225,
+    "published": 161,
+    "held": 231,
     "counts": {
       "because": 34,
       "not-because": 15,
       "not-yet": 5
     },
     "lower_levels": {
-      "reasonable": 16,
-      "speculative": 89
+      "reasonable": 17,
+      "speculative": 90
     },
     "changed": [
       {
-        "id": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje",
-        "headline": "Because of a generative AI chat assistant, customer support agents at a Fortune 500 software firm resolved 15% more issues per hour once they were given access.",
+        "id": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students",
+        "headline": "An AI chatbot did not beat peer role-play for exam practice: OSCE score differences were not significant among 19 Korean medicine students.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent",
+        "headline": "Real-time AI polyp detection raised the adenoma detection rate from 36.1% to 52.3% in a randomized trial of 998 colonoscopy patients at two Korean hospitals.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand",
+        "headline": "AI polyp detection gave only a non-significant rise in the adenoma detection rate (63.4% vs 57.3%, p = 0.08) in a randomized colonoscopy trial at a New Zealand hospital.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower",
-        "headline": "Because of AI, a generative low-dose angiography system (GenDSA-V2) cut patient radiation to an air kerma of 151.3 mGy against 457.4 mGy with standard protocols in a randomized trial of 1,068 patients undergoing DSA-guided procedures.",
+        "id": "generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc",
+        "headline": "With generative AI help, 72.8% of pharmacy students gave peers feedback on how to improve, against 22.8% writing it unaided, in a randomized study of 129 students.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes",
-        "headline": "Because of AI, sonographers at a Tokyo university hospital scanned patients in 13.0 minutes instead of 14.3 and completed 16.7 echocardiograms a day instead of 14.1, in a randomized crossover trial of 585 patients.",
+        "id": "linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients",
+        "headline": "In a randomized phase II trial in China, metastatic breast cancer patients sorted into AI-assisted subtypes and given matched therapy had objective response rates of 65% versus 30% (subtype SNF2) and 70% versus 20% (subtype SNF4) against physician's-choice treatment.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes",
+        "headline": "London Ambulance Service clinicians using an ambient voice note-taker handled 15% more telephone-triage patients per hour, and paramedics' mean on-scene time fell from 44 to 41 minutes.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes"
+      },
+      {
+        "id": "mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients",
+        "headline": "A machine-learning mortality risk score shown to emergency physicians changed the treatment plan of 1 of 644 patients in a randomized trial in Maastricht, and did not change clinical outcomes.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note",
+        "headline": "Swedish clinicians using the Tandem Health AI medical scribe estimated that documentation took 4.72 minutes per note instead of 6.69, a 29% drop.",
         "change": "added",
         "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes"
-      },
-      {
-        "id": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading",
-        "headline": "Because of AI, adults with prediabetes referred to a fully automated AI-led lifestyle programme met a diabetes-risk-reduction benchmark as often as those referred to human coaches: 31.7% (58 of 183) against 31.9% (59 of 185).",
-        "change": "added",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels",
-        "headline": "A clinician-validated AI chatbot added to standard brochures for 64 patients awaiting cataract surgery in Brussels did not improve knowledge, anxiety or satisfaction compared with brochures alone.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias",
-        "headline": "Because of AI-enhanced telerehabilitation, college students with chronic low back pain reported 0.83 points less pain after six weeks than those given the same exercise programme without AI monitoring, in a randomized trial of 120.",
-        "change": "added",
-        "state": "held (ungrounded)",
-        "url": null
+        "url": "https://becauseofai.org/entry/tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note"
       }
     ],
     "held_list": [
@@ -114,6 +128,13 @@
         "reason": "grade-split",
         "since": "2026-12-16",
         "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
+        "id": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students",
+        "headline": "An AI chatbot did not beat peer role-play for exam practice: OSCE score differences were not significant among 19 Korean medicine students.",
+        "reason": "ungrounded",
+        "since": "2026-12-24",
+        "detail": "effect.absolute (receipt 3): contradicted, The Results section gives the peer-role-play patient-education score as 22.0, whereas the entry and abstract give 22.2.."
       },
       {
         "id": "ai-computer-vision-home-exercise-app-rotator-cuff-pain-rct-spain",
@@ -303,6 +324,13 @@
         "reason": "grade-split",
         "since": "2026-12-11",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent",
+        "headline": "Real-time AI polyp detection raised the adenoma detection rate from 36.1% to 52.3% in a randomized trial of 998 colonoscopy patients at two Korean hospitals.",
+        "reason": "ungrounded",
+        "since": "2026-12-24",
+        "detail": "dates.achieved_start (receipt 7): unsupported, The source establishes May 2023, but not the specific day 2023-05-01.; dates.achieved_end (receipt 8): unsupported, The source establishes April 2025, but not the specific day 2025-04-30.."
       },
       {
         "id": "aitriage-hrv-chest-pain-ed-singapore-pilot-rct",
@@ -627,6 +655,13 @@
         "detail": "attribution: drafter only-path, verifier could not grade."
       },
       {
+        "id": "endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand",
+        "headline": "AI polyp detection gave only a non-significant rise in the adenoma detection rate (63.4% vs 57.3%, p = 0.08) in a randomized colonoscopy trial at a New Zealand hospital.",
+        "reason": "grade-split",
+        "since": "2026-12-24",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
         "id": "entergy-ai-smart-meter-transformer-failure-prediction-536-outages-prevented",
         "headline": "Because of AI on smart-meter data, Entergy says it prevented 536 unplanned outages and avoided over 48,000 outage minutes in one year.",
         "reason": "grade-split",
@@ -701,6 +736,13 @@
         "headline": "Because of AI, a generative low-dose angiography system (GenDSA-V2) cut patient radiation to an air kerma of 151.3 mGy against 457.4 mGy with standard protocols in a randomized trial of 1,068 patients undergoing DSA-guided procedures.",
         "reason": "grade-split",
         "since": "2026-12-23",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc",
+        "headline": "With generative AI help, 72.8% of pharmacy students gave peers feedback on how to improve, against 22.8% writing it unaided, in a randomized study of 129 students.",
+        "reason": "grade-split",
+        "since": "2026-12-24",
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
@@ -907,6 +949,13 @@
         "detail": "effect.absolute (receipt 5): contradicted, The abstract reports 17 control patients, but the registry reports 16 control heart-failure hospitalizations.."
       },
       {
+        "id": "linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients",
+        "headline": "In a randomized phase II trial in China, metastatic breast cancer patients sorted into AI-assisted subtypes and given matched therapy had objective response rates of 65% versus 30% (subtype SNF2) and 70% versus 20% (subtype SNF4) against physician's-choice treatment.",
+        "reason": "grade-split",
+        "since": "2026-12-23",
+        "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
         "id": "llm-patient-oriented-discharge-summaries-patient-activation-rct-wuppertal",
         "headline": "Because of AI, the 64 internal-medicine inpatients at a German university hospital who got a GPT-4o-written patient-oriented discharge summary scored 9.6 points higher on patient activation at discharge than the 64 who got the standard summary, in a randomized trial of 128.",
         "reason": "grade-split",
@@ -947,6 +996,13 @@
         "reason": "grade-split",
         "since": "2026-12-04",
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade."
+      },
+      {
+        "id": "mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients",
+        "headline": "A machine-learning mortality risk score shown to emergency physicians changed the treatment plan of 1 of 644 patients in a randomized trial in Maastricht, and did not change clinical outcomes.",
+        "reason": "grade-split",
+        "since": "2026-12-23",
+        "detail": "evidence: drafter A, verifier could not grade."
       },
       {
         "id": "massive-bio-oncoagents-multi-agent-ai-oncology-trial-matching-3804-patients-screening-time",
@@ -1638,36 +1694,20 @@
   },
   "verifications": [
     {
-      "id": "ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes",
-      "date": "2026-12-22",
-      "result": "published",
-      "reason": null,
-      "detail": "The paper supports the reported workflow improvements in 585 patients and four sonographers during a prospectively registered randomized crossover trial in 2024. Patient outcomes and persistence of benefits beyond the study period were not measured.",
-      "record": "ai-echocardiography-analysis-sonographers-crossover-rct-juntendo-exam-time-13-vs-14-minutes/2026-12-22.json"
-    },
-    {
-      "id": "ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias",
-      "date": "2026-12-22",
+      "id": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students",
+      "date": "2026-12-24",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "headline: the quote is not in source 0 (quote not found in the source text); headline: the quote is not in source 0 (quote not found in the source text); impact: the quote is not in source 0 (quote not found in the source text); impact_number: the quote is not in source 0 (quote not found in the sou",
-      "record": "ai-enhanced-telerehabilitation-chronic-low-back-pain-college-students-rct-galgotias/2026-12-22.json"
+      "detail": "effect.absolute (receipt 3): contradicted, The Results section gives the peer-role-play patient-education score as 22.0, whereas the entry and abstract give 22.2..",
+      "record": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students/2026-12-24.json"
     },
     {
-      "id": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading",
-      "date": "2026-12-22",
+      "id": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent",
+      "date": "2026-12-24",
       "result": "held",
       "reason": "ungrounded",
-      "detail": "dates.achieved_start (receipt 8): contradicted, The abstract supports 2021-10-11, but the registry lists the actual study start as 2021-10-01..",
-      "record": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading/2026-12-22.json"
-    },
-    {
-      "id": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher",
-      "date": "2026-12-22",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "ai-nlp-feedback-icbt-depression-rct-japan-phq9-null-engagement-higher/2026-12-22.json"
+      "detail": "dates.achieved_start (receipt 7): unsupported, The source establishes May 2023, but not the specific day 2023-05-01.; dates.achieved_end (receipt 8): unsupported, The source establishes April 2025, but not the specific day 2025-04-30..",
+      "record": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-24.json"
     },
     {
       "id": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje",
@@ -1678,20 +1718,12 @@
       "record": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje/2026-12-23.json"
     },
     {
-      "id": "cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels",
-      "date": "2026-12-22",
+      "id": "endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand",
+      "date": "2026-12-24",
       "result": "held",
       "reason": "grade-split",
       "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "cataract-surgery-education-chatbot-mina-pilot-rct-null-brussels/2026-12-22.json"
-    },
-    {
-      "id": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth",
-      "date": "2026-12-22",
-      "result": "held",
-      "reason": "fails-test",
-      "detail": "The source shows a conflict of interest the entry does not state: Chaoxing Fanya Group provided technical support to develop the assistant, an in-kind vendor contribution omitted from the entry's conflict disclosure.",
-      "record": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth/2026-12-22.json"
+      "record": "endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand/2026-12-24.json"
     },
     {
       "id": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower",
@@ -1702,28 +1734,53 @@
       "record": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower/2026-12-23.json"
     },
     {
-      "id": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen",
-      "date": "2026-12-22",
+      "id": "generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc",
+      "date": "2026-12-24",
       "result": "held",
       "reason": "grade-split",
       "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "hpi-goal-directed-therapy-maxillofacial-orl-surgery-intraoperative-hypotension-rct-giessen/2026-12-22.json"
+      "record": "generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc/2026-12-24.json"
     },
     {
-      "id": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester",
-      "date": "2026-12-22",
+      "id": "linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients",
+      "date": "2026-12-23",
       "result": "held",
       "reason": "grade-split",
       "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "ml-interpreter-outreach-complex-inpatients-stepped-wedge-rct-null-mayo-rochester/2026-12-22.json"
+      "record": "linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients/2026-12-23.json"
+    },
+    {
+      "id": "london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes",
+      "date": "2026-12-23",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports all receipted numbers from a within-subject pre-post evaluation involving actual patients. Only the abstract and declarations are supplied, and they establish neither achieved dates nor an eligible time window.",
+      "record": "london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes/2026-12-23.json"
+    },
+    {
+      "id": "mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients",
+      "date": "2026-12-23",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter A, verifier could not grade.",
+      "record": "mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients/2026-12-23.json"
+    },
+    {
+      "id": "tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note",
+      "date": "2026-12-23",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports a self-rated reduction from 6.69 to 4.72 minutes per note, reported as 29%, during the stated evaluation period. The supplied text lacks the full methods and results and does not establish objectively timed savings or an independently controlled effect.",
+      "record": "tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note/2026-12-23.json"
     }
   ],
   "announced": [],
   "leads_added": [
-    "IISc oral cancer screening (80,000 people) and Maharashtra sugarcane announcements are already in the inbox; the Vietnam K Hospital item, dental survey, Zimbabwe silos and accuracy-only news were dropped.",
+    "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study (NEJM AI). [link](https://doi.org/10.1056/AIoa2600421). Randomized controlled trial; reader returned HTTP 403 and PubMed gave only a stub, so not read. Missing: full text or abstract, whether learners were real trainees, comparison, absolute numbers, dates.",
+    "Pilot Patients Report Better Understanding After AI-Written Discharge Summaries, 50-patient Berlin pilot (bioengineer.org). [link](https://bioengineer.org/pilot-patients-report-better-understanding-after-ai-written-discharge-summaries/). A news rewrite of an uncontrolled pilot. Missing: the underlying paper, a comparison, absolute numbers, dates.",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
     "waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.",
-    "Source errors: 177 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run."
+    "Source errors: 117 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run."
   ],
   "x": {
     "username": "",
@@ -1733,13 +1790,41 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-22",
-    "pageviews": 36,
-    "visits": 21,
+    "day": "2026-12-23",
+    "pageviews": 25,
+    "visits": 24,
     "top_paths": [
       {
         "path": "/",
-        "views": 40
+        "views": 12
+      },
+      {
+        "path": "/about",
+        "views": 1
+      },
+      {
+        "path": "/changelog",
+        "views": 1
+      },
+      {
+        "path": "/entry/winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
+        "views": 1
+      },
+      {
+        "path": "/entry/gb-0895-phase-3",
+        "views": 1
+      },
+      {
+        "path": "/entry/amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne",
+        "views": 1
+      },
+      {
+        "path": "/entry/alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv",
+        "views": 1
+      },
+      {
+        "path": "/entry/irri-paddymitra-whatsapp-fertiliser-advisory-odisha-rice-yield",
+        "views": 1
       }
     ]
   },
