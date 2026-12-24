@@ -1,0 +1,67 @@
+id: ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai
+section: because
+rank: 328
+headline: >-
+  Because of AI-guided training that built progressively harder case curricula and highlighted diagnostic features,
+  first-year pathology residents classified prostate biopsy images more accurately straight after training,
+  and breast images more accurately two to three weeks later, than residents who practised unassisted, in a
+  quasi-randomized study of 121 residents.
+impact: "Higher histology test accuracy for trainee pathologists"
+impact_number: "+5.4%"
+impact_label: "adjusted accuracy gain on prostate biopsy images, AI-guided vs unassisted practice"
+summary: >-
+  First-year pathology residents learned to classify breast and prostate biopsies with a tool built on neural-network
+  models of human visual recognition, or with unassisted practice. The gain differed by organ and by test timing.
+caveat: >-
+  The outcome is a test score on training images, not patient care; allocation was quasi-randomized, only one of two
+  organs improved at each time point, and only the abstract could be read.
+domain: education
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "AI-guided perceptual learning (AI-predicted case difficulty curricula plus visual feature enhancement) vs unassisted practice, first-year pathology residents"
+effect:
+  relative: null
+  absolute: "Prostate immediate post-test 74.3% vs 69.7% control (adjusted difference 5.4%; 98.75% CI 0.8% to 10.0%); breast delayed post-test 58.6% vs 53.2% (adjusted difference 5.6%; 98.75% CI 0.5% to 10.6%)"
+reach: "121 first-year pathology residents; a separate ablation study had 446 lay participants"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-23
+  added: 2026-12-24
+  updated: 2026-12-24
+sources:
+  - title: "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study (NEJM AI), abstract via Europe PMC"
+    url: https://doi.org/10.1056/AIoa2600421
+    type: primary
+conflicts: "Not stated in the abstract; funded by the Harvard Medical School Dean's Innovation Award for the Use of Artificial Intelligence and others."
+what_would_change: null
+notes: >-
+  verify: only the abstract could be read, so the entry can be at most reasonable.
+  verify: the abstract gives no study period, so dates and window are left empty.
+  verify: breast images showed no significant immediate gain and prostate images no significant delayed gain.
+  verify: allocation is described as quasi-randomized; evidence B rather than A.
+related: []
+history:
+  - date: 2026-12-24
+    note: Added by the daily scout.
+rationale: Residents using the AI-guided curriculum and feature enhancement were compared with residents practising unassisted, so the comparison tests the whole training tool against usual practice and attribution is bundled.
+receipts:
+  - field: impact_number
+    quote: (74.3% vs. 69.7% control; adjusted difference, 5.4%; 98.75% CI, 0.8% to 10.0%)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: (58.6% vs. 53.2%; adjusted difference, 5.6%; 98.75% CI, 0.5% to 10.6%)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: First-year pathology residents (N=121) learned to classify breast and prostate biopsies
+    locator: Abstract, Methods
+    source: 0
+  - field: headline
+    quote: First-year pathology residents (N=121) learned to classify breast and prostate biopsies
+    locator: Abstract, Methods
+    source: 0
