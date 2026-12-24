@@ -1776,3 +1776,18 @@ Looked at (36 candidates; the medRxiv feed returned a 500 error) and rejected:
 - GPT-5 vs clinician discharge texts, Split: patients rated texts as readers (129 adults), not in real use; AI rated less empathic.
 - VITAL-AF AI-ECG analysis: model prediction score only.
 - Protocols, reviews, meta-analyses, model-accuracy and agriculture or industry detection papers: no outcome in people.
+
+## 2026-12-24, slice 104: papers and trial results, 2025-11-10 to 2025-11-17
+
+Drafted (2):
+- ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing: JMIR trial, full text; staff time per session with AI chatbot vs two-way texting (because, evidence C; patients not randomized to the chatbot).
+- ai-3d-printed-transvaginal-template-interstitial-brachytherapy-cervical-cancer-17-patients-bladder-rectum-dose-lower: 17 patients, paired fractions, abstract only, no dates so window empty (because).
+
+Looked at (82 candidates; 7 read) and rejected:
+- TAILORED-AF post hoc (Heart Rhythm): analysis of ablation completeness, no AI-versus-no-AI comparison; abstract only.
+- Crisaborole vs halometasone vitiligo (JAAD): reader returned a stub, nothing to quote.
+- AI colonoscopy ADR propensity study (medRxiv): HTTP 403, not read.
+- RACE alcohol-care trial (NCT05492942): EHR alerts and care managers, no AI.
+- UniverSel sodium-intake tool (Nutrients): estimation-tool validation, no outcome in people.
+- Dutch parents' attitudes to paediatric AI: survey of opinion.
+- Remaining medRxiv and PubMed items: model development, reviews, meta-analyses, protocols or retrospective scores only.

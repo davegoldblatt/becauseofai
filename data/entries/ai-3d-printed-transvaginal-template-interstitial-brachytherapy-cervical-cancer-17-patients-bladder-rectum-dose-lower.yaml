@@ -1,0 +1,67 @@
+id: ai-3d-printed-transvaginal-template-interstitial-brachytherapy-cervical-cancer-17-patients-bladder-rectum-dose-lower
+section: because
+rank: 330
+headline: >-
+  Because of an AI-configured 3D-printed template guiding needle insertion, 17 women with cervical
+  cancer got a lower bladder dose (4.92 Gy versus 5.10 Gy) than with free-hand brachytherapy.
+impact: "Lower bladder and rectum dose"
+impact_number: "4.92 Gy"
+impact_label: "mean bladder dose with the AI-guided template, versus 5.10 Gy free-hand"
+summary: >-
+  In a retrospective paired comparison, each of 17 patients had one brachytherapy fraction with an
+  AI-configured template and one free-hand; the template fractions gave lower doses to bladder and rectum.
+caveat: >-
+  Retrospective, 17 patients, abstract only; the outcome is dosimetry, not survival or complications,
+  and the dose differences are small.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: isolated
+  window: null
+comparison: "The same 17 patients' fractions guided by the AI/3D-printed template versus free-hand needle insertion"
+effect:
+  relative: null
+  absolute: "Bladder dose 4.92 ± 0.06 Gy with the AI/3D-printed approach versus 5.10 ± 0.06 Gy free-hand (p = 0.004); rectum 3.95 ± 0.10 Gy versus 4.24 ± 0.05 Gy (p = 0.01)"
+reach: "17 patients with cervical cancer with parametrial invasion"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11-16
+  added: 2026-12-24
+  updated: 2026-12-24
+sources:
+  - title: "AI-assisted 3D-printed transvaginal template guidance for interstitial brachytherapy in patients with cervical cancer with parametrial invasion (Brachytherapy)"
+    url: https://doi.org/10.1016/j.brachy.2025.10.011
+    type: primary
+conflicts: "No funding or conflict statement was available from the abstract."
+what_would_change: null
+notes: >-
+  verify: only the abstract was read; the source gives no treatment period, so dates and the window grade are left empty.
+  verify: the study is retrospective and paired within patients; the outcome is dose to organs, not clinical outcome.
+related: []
+history:
+  - date: 2026-12-24
+    note: Added by the backfill run.
+rationale: Each patient had one fraction with the AI-configured template and one free-hand, so the dose comparison within the same patients isolates the template guidance.
+receipts:
+  - field: headline
+    quote: the AI/3D-printed approach resulted in lower doses to the bladder (4.92 ± 0.06 Gy vs. 5.10 ± 0.06 Gy, p = 0.004)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: the AI/3D-printed approach resulted in lower doses to the bladder (4.92 ± 0.06 Gy vs. 5.10 ± 0.06 Gy, p = 0.004)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: bladder (4.92 ± 0.06 Gy vs. 5.10 ± 0.06 Gy, p = 0.004)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: rectum (3.95 ± 0.10 Gy vs. 4.24 ± 0.05 Gy, p = 0.01)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Localization data from computed tomography scans of 17 patients were gathered
+    locator: Abstract, Methods
+    source: 0
