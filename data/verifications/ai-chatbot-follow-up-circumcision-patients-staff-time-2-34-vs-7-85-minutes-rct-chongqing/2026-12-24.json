@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing",
+  "date": "2026-12-24",
+  "as_of": "2026-12-24",
+  "entry_sha256": "3c5272fe3c470bfb5b7618381652917cc47c021c9f0aeae510fc71130428a552",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-24"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/68573",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-24T21:46:29.888Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12622909/fullTextXML",
+      "sha256": "e6bc385fced0a5ec88a7b17fa3873e7b66d19c5d18d905f93f72b364872f66d1",
+      "chars": 47728,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "averaging 2.34 (SD 1.95) minutes, while the TTC group averaged 7.85 (SD 2.65) minutes",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "averaging 2.34 (SD 1.95) minutes, while the TTC group averaged 7.85 (SD 2.65) minutes",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Implementation of the AAC substantially reduced health care worker follow-up time (2.34, SD 1.95 min vs 7.85, SD 2.65 min; P <.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "671 eligible participants were enrolled, with 388 completing the 30-day follow-up",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Although the trial started using AI-assisted follow-up on October 10, 2023",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "The trial was conducted from October 1, 2023, to April 29, 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-24",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "contradicted",
+          "note": "Although the abstract says 671 enrolled, the detailed results identify 671 eligible, 196 excluded, and 475 randomized; 388 completed follow-up."
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The nonrandomized comparison contrasts AI-assisted follow-up with earlier staff-written follow-up using unchanged staff, although calendar-time confounding remains.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": true,
+        "note": "Methods explicitly date AI introduction to October 10, 2023 and trial completion to April 29, 2024, but also describe AI introduction as occurring at the trial midpoint."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Hospital research funding is disclosed and the authors declare no conflicts; no vendor funding, employment, equity, patent, or licence is identified."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports a nonrandomized, multicenter comparison reporting staff follow-up times of 2.34 versus 7.85 minutes during 2023–2024. It does not establish a randomized AI effect, and its detailed enrollment counts contradict the abstract's description of 671 enrolled participants."
+    },
+    "error": null,
+    "tokens": {
+      "input": 23168,
+      "output": 769,
+      "total": 23937,
+      "cached": 0,
+      "reasoning": 221
+    },
+    "duration_ms": 18576
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "reach (receipt 4): contradicted, Although the abstract says 671 enrolled, the detailed results identify 671 eligible, 196 excluded, and 475 randomized; 388 completed follow-up.."
+  }
+}

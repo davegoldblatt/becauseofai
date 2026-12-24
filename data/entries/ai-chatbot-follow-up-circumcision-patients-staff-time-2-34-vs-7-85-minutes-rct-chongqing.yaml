@@ -72,3 +72,24 @@ receipts:
     quote: The trial was conducted from October 1, 2023, to April 29, 2024
     locator: Methods, Study Design
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-24
+  content: 3c5272fe3c470bfb5b7618381652917cc47c021c9f0aeae510fc71130428a552
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-24
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-24
+    verdict: fail
+  record: ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-24.json
+held:
+  reason: ungrounded
+  since: 2026-12-24
+  detail: "reach (receipt 4): contradicted, Although the abstract says 671 enrolled, the detailed results identify 671 eligible, 196 excluded, and 475 randomized; 388 completed follow-up.."
+  record: ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-24.json
