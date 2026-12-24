@@ -1,0 +1,92 @@
+id: ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students
+section: not-because
+rank: 326
+headline: >-
+  An AI chatbot did not beat peer role-play for exam practice: OSCE score
+  differences were not significant among 19 Korean medicine students.
+impact: "No significant gain in OSCE scores (pilot RCT)"
+impact_number: "74.4 vs 66.2"
+impact_label: "history-taking score, peer role-play vs AI chatbot (dizziness station), not significant"
+summary: >-
+  Nineteen final-year Korean medicine students were randomized to practise
+  clinical interviews with a GPT-4o/Claude 3.5 chatbot or with a peer, then sat
+  two OSCE stations; scores did not differ significantly.
+caveat: >-
+  A 19-student pilot with no significant differences; the chatbot group's
+  higher patient-education scores and the peer group's higher history-taking
+  scores are trends, not findings.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: bundled
+  window: null
+comparison: "One hour of GPT-4o/Claude 3.5 chatbot interview practice vs one hour of tutor-supervised peer role-play, randomized after a baseline knowledge test, same OSCE stations afterwards"
+effect:
+  relative: "Differences between groups did not reach statistical significance"
+  absolute: "Dizziness-station history taking: 74.4 with peer role-play vs 66.2 with the AI chatbot; patient education: 32.5 with the chatbot vs 22.2 with peer role-play; differences not significant"
+reach: "19 final-year Korean medicine students (of 26 volunteers) randomized to chatbot or peer role-play"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11-24
+  added: 2026-12-24
+  updated: 2026-12-24
+sources:
+  - title: "BMC Medical Education: Comparing AI chatbot simulation and peer role-play for OSCE preparation: a pilot randomized controlled trial (Lee, Kim et al.)"
+    url: https://doi.org/10.1186/s12909-025-08308-y
+    doi: 10.1186/s12909-025-08308-y
+    type: primary
+conflicts: "Funded by the National Research Foundation of Korea (grants RS-2024-00339889 and 2022R1I1A2066653); the authors declare no competing interests."
+notes: >-
+  Filed under not-because: the OSCE score differences between groups did not
+  reach significance. verify: the source gives recruitment dates (24 January to
+  14 February 2025) but no date for the practice and OSCE session, so no
+  achieved period is set and the window is left empty. verify: registration of
+  the trial was not confirmed, so evidence is graded B rather than A.
+history:
+  - date: 2026-12-24
+    note: "Added by the backfill run."
+rationale: The chatbot arm was compared with peer role-play rather than with no practice, and the chatbot came with its own session format, so the comparison tests a bundled alternative method (bundled).
+receipts:
+  - field: headline
+    quote: Of the 26 initial volunteers, 19 attended the study session on the designated day.
+    locator: Methods, Participants, recruitment and randomization
+    source: 0
+  - field: impact_number
+    quote: the PRP group tended to score higher in history taking (mean 74.4 vs. 66.2 in dizziness scenario
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: the PRP group tended to score higher in history taking (mean 74.4 vs. 66.2 in dizziness scenario
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 32.5 vs. 22.2 in dizziness scenario
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Of the 26 initial volunteers, 19 attended the study session on the designated day.
+    locator: Methods, Participants, recruitment and randomization
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-24
+  content: ee41d9e85c5952f4c4de728ee54f0b5085d49b1998ec1f65583913fd8a2455b3
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-24
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-24
+    verdict: fail
+  record: ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students/2026-12-24.json
+held:
+  reason: ungrounded
+  since: 2026-12-24
+  detail: "effect.absolute (receipt 3): contradicted, The Results section gives the peer-role-play patient-education score as 22.0, whereas the entry and abstract give 22.2.."
+  record: ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students/2026-12-24.json

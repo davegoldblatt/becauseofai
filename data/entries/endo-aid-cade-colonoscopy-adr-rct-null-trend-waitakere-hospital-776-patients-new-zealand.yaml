@@ -1,0 +1,102 @@
+id: endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand
+section: not-because
+rank: 328
+headline: >-
+  AI polyp detection gave only a non-significant rise in the adenoma detection
+  rate (63.4% vs 57.3%, p = 0.08) in a randomized colonoscopy trial at a New
+  Zealand hospital.
+impact: "No significant gain overall in adenoma detection (RCT)"
+impact_number: "63.4% vs 57.3%"
+impact_label: "adenoma detection rate, AI vs conventional colonoscopy, not significant"
+summary: >-
+  Patients at Waitakere Hospital were randomized to colonoscopy with the
+  ENDO-AID detection module or conventional colonoscopy, with other
+  detection techniques left to the 26 endoscopists; overall the difference was
+  not significant.
+caveat: >-
+  Only the abstract could be read. The abstract reports a higher rate in the
+  screening cohort (79% vs 68%) as a subgroup finding, and a baseline detection
+  rate that was high in both arms.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "ENDO-AID computer-aided polyp detection vs conventional colonoscopy, randomized, single centre (Waitakere Hospital, New Zealand)"
+effect:
+  relative: "Nonsignificant trend towards a higher adenoma detection rate with AI (p = 0.08)"
+  absolute: "Adenoma detection rate 63.4% with AI vs 57.3% with conventional colonoscopy (p = 0.08)"
+reach: "383 patients allocated to AI and 393 to control at one hospital"
+dates:
+  achieved_start: 2023-10-11
+  achieved_end: 2024-03-16
+  published: 2025-11-24
+  added: 2026-12-24
+  updated: 2026-12-24
+sources:
+  - title: "Journal of Gastroenterology and Hepatology: Man Plus Machine: A Randomized Control Trial of Artificial Intelligence Including the Impact of Adjunctive Polyp Detection Techniques (Schauer et al.), abstract"
+    url: https://doi.org/10.1111/jgh.70145
+    doi: 10.1111/jgh.70145
+    type: primary
+conflicts: "none found in the abstract; the full text could not be read, so funding and author disclosures are not checked. The ENDO-AID system is made by Olympus."
+what_would_change: "A trial in which the AI aid significantly raises the overall adenoma detection rate against conventional colonoscopy."
+notes: >-
+  Filed under not-because: the overall adenoma detection rate difference was
+  not significant. verify: trial registration could not be checked from the
+  abstract, so evidence is graded B rather than A.
+related: [endo-aid-cade-plus-endocuff-vs-endocuff-adr-rct-null-tenerife]
+history:
+  - date: 2026-12-24
+    note: "Added by the backfill run."
+rationale: Both arms had the same colonoscopy and endoscopists and differed in whether the ENDO-AID module was on, so the comparison isolates the AI aid (isolated).
+receipts:
+  - field: headline
+    quote: a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 383 patients allocated to AI and 393 to control
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: conducted between October 11, 2023 and March 16, 2024 at Waitakere Hospital
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: conducted between October 11, 2023 and March 16, 2024 at Waitakere Hospital
+    locator: Abstract, Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-24
+  content: 647ac824ca2e88c1ad6c703d7103969147c3fa04c89a4256833fc2f66489e004
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-24
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-24
+    verdict: fail
+  record: endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand/2026-12-24.json
+held:
+  reason: grade-split
+  since: 2026-12-24
+  detail: "evidence: drafter B, verifier could not grade."
+  record: endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand/2026-12-24.json

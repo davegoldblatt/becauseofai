@@ -1,0 +1,102 @@
+id: ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent
+section: because
+rank: 325
+headline: >-
+  Real-time AI polyp detection raised the adenoma detection rate from 36.1% to
+  52.3% in a randomized trial of 998 colonoscopy patients at two Korean
+  hospitals.
+impact: "More adenomas found at colonoscopy (RCT)"
+impact_number: "52.3% vs 36.1%"
+impact_label: "adenoma detection rate, AI-assisted vs conventional colonoscopy"
+summary: >-
+  Patients at two tertiary hospitals in Seoul were randomized to colonoscopy
+  with or without the ENAD-DET-01 real-time polyp detection system; the
+  adenoma detection rate and polyps per colonoscopy were higher with the AI.
+caveat: >-
+  Detection of adenomas is a quality marker, not a measured cancer or survival
+  outcome; endoscopists were not blinded and nine endoscopists took part.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: pre
+comparison: "ENAD-DET-01 CADe-assisted colonoscopy vs conventional colonoscopy, 1:1 randomized, two tertiary hospitals in Seoul, Korea"
+effect:
+  relative: "Adenoma detection rate RR 1.940 (95% CI 1.505 to 2.499)"
+  absolute: "Adenoma detection rate 52.3% with CADe vs 36.1% with conventional colonoscopy"
+reach: "998 patients randomized (497 CADe, 501 conventional) at two tertiary hospitals in Seoul"
+dates:
+  achieved_start: 2023-05-01
+  achieved_end: 2025-04-30
+  published: 2025-11-27
+  added: 2026-12-24
+  updated: 2026-12-24
+sources:
+  - title: "Gut and Liver: Clinical Efficacy of Real-Time Artificial Intelligence-Assisted Colonoscopy in Colorectal Polyp Detection: A Prospective Multicenter Randomized Controlled Trial (Jeon et al.)"
+    url: https://doi.org/10.5009/gnl250369
+    doi: 10.5009/gnl250369
+    type: primary
+conflicts: "The study was supported by a Korea Medical Device Development Fund grant (RS-2023-00228946); the CADe system (ENAD-DET-01) is made by Ainex Corporation, Seoul. The authors report no conflict of interest."
+notes: >-
+  Trial registered with CRIS (KCT0009664) before enrollment. verify: the
+  enrollment months are the only dates given, so the start and end are set to
+  the first and last day of those months.
+history:
+  - date: 2026-12-24
+    note: "Added by the backfill run."
+rationale: Both arms had the same colonoscopy, endoscopists and randomization, and differed only in whether the CADe overlay was switched on, so the comparison isolates the AI (isolated).
+receipts:
+  - field: headline
+    quote: ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: Of 1,004 enrolled patients, 998 were randomly allocated into CADe and conventional colonoscopy groups (497 CADe system and 501 conventional colonoscopy).
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Of 1,004 enrolled patients, 998 were randomly allocated into CADe and conventional colonoscopy groups (497 CADe system and 501 conventional colonoscopy).
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Patients were enrolled from May 2023 to April 2025
+    locator: Materials and Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: Patients were enrolled from May 2023 to April 2025
+    locator: Materials and Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-24
+  content: 9de99739211915a8d17ba9fd25fe93885a0a7133012c5873104ceb8f15f47901
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-24
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-24
+    verdict: fail
+  record: ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-24.json
+held:
+  reason: ungrounded
+  since: 2026-12-24
+  detail: "dates.achieved_start (receipt 7): unsupported, The source establishes May 2023, but not the specific day 2023-05-01.; dates.achieved_end (receipt 8): unsupported, The source establishes April 2025, but not the specific day 2025-04-30.."
+  record: ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-24.json

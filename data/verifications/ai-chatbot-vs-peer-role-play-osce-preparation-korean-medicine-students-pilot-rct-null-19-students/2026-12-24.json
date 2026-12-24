@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students",
+  "date": "2026-12-24",
+  "as_of": "2026-12-24",
+  "entry_sha256": "ee41d9e85c5952f4c4de728ee54f0b5085d49b1998ec1f65583913fd8a2455b3",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-24"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s12909-025-08308-y",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-24T12:52:08.605Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12750692/fullTextXML",
+      "sha256": "823217614f6d0b0b5a6796f14aef6a54a898f0ea7b00360e824781c989d931d2",
+      "chars": 52776,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Of the 26 initial volunteers, 19 attended the study session on the designated day.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the PRP group tended to score higher in history taking (mean 74.4 vs. 66.2 in dizziness scenario",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "the PRP group tended to score higher in history taking (mean 74.4 vs. 66.2 in dizziness scenario",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "32.5 vs. 22.2 in dizziness scenario",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Of the 26 initial volunteers, 19 attended the study session on the designated day.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-24",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "contradicted",
+          "note": "The Results section gives the peer-role-play patient-education score as 22.0, whereas the entry and abstract give 22.2."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized comparison tested autonomous chatbot practice with automated feedback against peer role-play with structured timing and peer feedback, so several training features differed.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; methods give recruitment dates, January 24–February 14, 2025, but no date for training or outcome assessment."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "Authors developed the chatbot, but no commercial affiliation, vendor funding, equity, patent or licence is disclosed; the entry reports government funding and the declaration of no competing interests."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The outcome-assessment date is not stated; recruitment dates do not establish it."
+      },
+      "summary": "The paper supports a randomized comparison involving 19 students with no statistically significant OSCE differences, but contains conflicting patient-education scores. No preregistered primary endpoint is documented, so none of the supplied evidence grades fits; the results necessarily predate the twelve-month window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22932,
+      "output": 779,
+      "total": 23711,
+      "cached": 0,
+      "reasoning": 248
+    },
+    "duration_ms": 19080
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "effect.absolute (receipt 3): contradicted, The Results section gives the peer-role-play patient-education score as 22.0, whereas the entry and abstract give 22.2.."
+  }
+}
