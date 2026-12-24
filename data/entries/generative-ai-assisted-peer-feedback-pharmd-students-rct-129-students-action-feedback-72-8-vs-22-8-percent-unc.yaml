@@ -1,0 +1,72 @@
+id: generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc
+section: because
+rank: 327
+headline: >-
+  With generative AI help, 72.8% of pharmacy students gave peers feedback on how
+  to improve, against 22.8% writing it unaided, in a randomized study of 129
+  students.
+impact: "More useful peer feedback written (randomized)"
+impact_number: "72.8% vs 22.8%"
+impact_label: "of students gave peers feedback on how to improve, AI-assisted vs self-generated"
+summary: >-
+  Third-year Doctor of Pharmacy students at the University of North Carolina
+  were randomized to write peer feedback on their own or with a partly
+  completed generative-AI prompt; coders scored the comments on task, gap and
+  action.
+caveat: >-
+  The outcome is the quality of the feedback comments as coded by the study
+  team, not learning or behaviour change; student perception of the feedback
+  did not differ significantly between the groups.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: null
+comparison: "Peer feedback written with a generative AI prompt aligned with the task, gap, action (TGAP) framework vs feedback written by students on their own with the same framework, randomized"
+effect:
+  relative: "The AI-assisted group had significantly higher median scores on all three task, gap and action criteria"
+  absolute: "Feedback on how peers could improve moving forward: 72.8% of students in the AI group vs 22.8% in the self-generated group"
+reach: "129 third-year Doctor of Pharmacy students at the University of North Carolina"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11-25
+  added: 2026-12-24
+  updated: 2026-12-24
+sources:
+  - title: "BMC Medical Education: AI-ding peer feedback: a randomized study of self-generated vs. ai-assisted peer feedback (Noel et al.)"
+    url: https://doi.org/10.1186/s12909-025-08225-0
+    doi: 10.1186/s12909-025-08225-0
+    type: primary
+conflicts: "Funded in part by the UNC Center for Faculty Excellence/Lenovo Teaching Innovations grant; the authors declare no competing interests."
+notes: >-
+  verify: the source places the activity in a fall didactic semester but gives
+  no year or dates for the period, so no achieved dates are set and the window
+  is left empty. verify: registration of the trial was not confirmed, so
+  evidence is graded B rather than A.
+history:
+  - date: 2026-12-24
+    note: "Added by the backfill run."
+rationale: Both groups wrote peer feedback with the same TGAP framework and differed only in whether a generative AI prompt produced the text, so the comparison isolates the AI (isolated).
+receipts:
+  - field: headline
+    quote: "Only 22.8% of students in the SG provided feedback on how their peers could improve moving forward, compared to 72.8% in AI group."
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: "An experimental design was employed involving 129 third-year Doctor of Pharmacy (PharmD) students."
+    locator: Abstract, Methods
+    source: 0
+  - field: impact_number
+    quote: "Only 22.8% of students in the SG provided feedback on how their peers could improve moving forward, compared to 72.8% in AI group."
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "Only 22.8% of students in the SG provided feedback on how their peers could improve moving forward, compared to 72.8% in AI group."
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: "An experimental design was employed involving 129 third-year Doctor of Pharmacy (PharmD) students."
+    locator: Abstract, Methods
+    source: 0

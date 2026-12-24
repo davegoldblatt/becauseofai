@@ -1757,3 +1757,22 @@ Looked at and rejected:
 - Every Cure 2025 annual report (read): no in-window patient outcome tied to the AI; already covered by every-cure-repurposing.
 - Insilico rentosertib, Cleveland Clinic Synapsis, UTSW and Massive Bio trial matching: already entries.
 - Generate GB-0895, Absci ABS-101, Lantern, BPGbio, Healx, BenevolentAI: no participant numbers or no results found.
+
+## 2026-12-24, slice 102: papers and trial results, 2025-11-24 to 2025-12-01
+
+Drafted (4):
+- ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent: randomized, 998 patients, ADR 52.3% vs 36.1% (because; full text read).
+- endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand: randomized, ADR 63.4% vs 57.3%, p = 0.08 (not-because; abstract only).
+- generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc: randomized, 129 students, no dates in source so window empty (because).
+- ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students: pilot RCT, 19 students, no significant difference, no dates so window empty (not-because).
+
+Looked at (36 candidates; the medRxiv feed returned a 500 error) and rejected:
+- Indonesian GP cardiovascular risk CDS (JMIR): doctors worked written vignettes with a prototype, no patients.
+- Michigan pharmacy dispensing MI trial (NCT06245044): mock verification task by pharmacists, no patients.
+- Nursing GenAI + project teaching (BMC Med Educ): pre-post self-rated questionnaires, no comparison group.
+- Pre-hospital AI-guided echo, Amsterdam (JCM): 75 patients, feasibility only, no comparison or benefit measured.
+- VAP prediction framework (Clin Respir J): retrospective model development.
+- Google Translate urogynecology leaflets: raters scored leaflets, no patients.
+- GPT-5 vs clinician discharge texts, Split: patients rated texts as readers (129 adults), not in real use; AI rated less empathic.
+- VITAL-AF AI-ECG analysis: model prediction score only.
+- Protocols, reviews, meta-analyses, model-accuracy and agriculture or industry detection papers: no outcome in people.
