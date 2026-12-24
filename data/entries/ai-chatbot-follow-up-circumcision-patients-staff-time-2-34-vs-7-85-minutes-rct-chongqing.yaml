@@ -1,0 +1,95 @@
+id: ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing
+section: because
+rank: 329
+headline: >-
+  Because of an AI chatbot handling postoperative follow-up, staff in five Chongqing urology
+  departments spent 2.34 minutes per patient session instead of 7.85 minutes on two-way text
+  follow-up after voluntary medical male circumcision.
+impact: "Staff follow-up time cut to under a third"
+impact_number: "2.34 min"
+impact_label: "of staff time per follow-up session with the AI chatbot, versus 7.85 by text"
+summary: >-
+  In a randomized trial of a narrative video after circumcision, patients were followed up either
+  by an AI-assisted consulting chatbot or by staff on two-way texting, and the chatbot sessions took
+  less than a third of the staff time.
+caveat: >-
+  The chatbot-versus-text comparison was a secondary outcome and patients were not randomized to it;
+  follow-up moved to the chatbot from the trial's midpoint, so the groups may differ, and the
+  measure is staff time, not patient outcomes.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: C
+  attribution: isolated
+  window: pre
+comparison: "Staff time per patient per session with AI-assisted consulting versus staff-run two-way texting consulting, same staff, same trial"
+effect:
+  relative: null
+  absolute: "Staff time per patient per session averaged 2.34 (SD 1.95) minutes with AI-assisted consulting versus 7.85 (SD 2.65) minutes with two-way texting (P <.001)"
+reach: "671 eligible participants enrolled at five urology departments in Chongqing, China; 388 completed 30-day follow-up"
+dates:
+  achieved_start: 2023-10-10
+  achieved_end: 2024-04-29
+  published: 2025-11-17
+  added: 2026-12-24
+  updated: 2026-12-24
+sources:
+  - title: "Application of Narrative and AI-Assisted Follow-Up After Voluntary Medical Male Circumcision: Multicenter, Double-Blind, Prospective, Randomized Controlled Trial (J Med Internet Res)"
+    url: https://doi.org/10.2196/68573
+    type: primary
+conflicts: "Funded by a hospital research fund of the lead institution; the authors declare no conflicts of interest. The chatbot's maker is not named in the text."
+what_would_change: null
+notes: >-
+  verify: patients were not randomized to chatbot versus text follow-up; the text says follow-up moved to the AI from 2023-10-10 and 71.96% and 73.87% of the two groups used it.
+  verify: achieved_end is the trial's stated end date; the staff-time data cover the AI and text follow-up periods within it.
+related: []
+history:
+  - date: 2026-12-24
+    note: Added by the backfill run.
+rationale: The same trial staff followed patients up by the AI chatbot and by two-way texting, so the staff-time difference isolates the chatbot, though patients were not randomized to either.
+receipts:
+  - field: headline
+    quote: averaging 2.34 (SD 1.95) minutes, while the TTC group averaged 7.85 (SD 2.65) minutes
+    locator: Results, AAC Use
+    source: 0
+  - field: impact_number
+    quote: averaging 2.34 (SD 1.95) minutes, while the TTC group averaged 7.85 (SD 2.65) minutes
+    locator: Results, AAC Use
+    source: 0
+  - field: effect.absolute
+    quote: Implementation of the AAC substantially reduced health care worker follow-up time (2.34, SD 1.95 min vs 7.85, SD 2.65 min; P <.001)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 671 eligible participants were enrolled, with 388 completing the 30-day follow-up
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: Although the trial started using AI-assisted follow-up on October 10, 2023
+    locator: Methods, Procedure
+    source: 0
+  - field: dates.achieved_end
+    quote: The trial was conducted from October 1, 2023, to April 29, 2024
+    locator: Methods, Study Design
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-24
+  content: 3c5272fe3c470bfb5b7618381652917cc47c021c9f0aeae510fc71130428a552
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-24
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-24
+    verdict: fail
+  record: ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-24.json
+held:
+  reason: ungrounded
+  since: 2026-12-24
+  detail: "reach (receipt 4): contradicted, Although the abstract says 671 enrolled, the detailed results identify 671 eligible, 196 excluded, and 475 randomized; 388 completed follow-up.."
+  record: ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-24.json

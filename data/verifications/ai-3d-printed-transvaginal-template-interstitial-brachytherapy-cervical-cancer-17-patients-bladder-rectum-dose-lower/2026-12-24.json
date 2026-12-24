@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-3d-printed-transvaginal-template-interstitial-brachytherapy-cervical-cancer-17-patients-bladder-rectum-dose-lower",
+  "date": "2026-12-24",
+  "as_of": "2026-12-24",
+  "entry_sha256": "ff3cac7a06ff1d08b7347fcb75f85f4c5a3f4558524bee7a3e650ef8c904c70c",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-24"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.brachy.2025.10.011",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-24T21:45:29.536Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.brachy.2025.10.011%22&format=json&resultType=core",
+      "sha256": "5a9e3499cf39193141416b2658d0982e6427d9d744adcaf6cce0d750c00942c2",
+      "chars": 3303,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "the AI/3D-printed approach resulted in lower doses to the bladder (4.92 ± 0.06 Gy vs. 5.10 ± 0.06 Gy, p = 0.004)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "the AI/3D-printed approach resulted in lower doses to the bladder (4.92 ± 0.06 Gy vs. 5.10 ± 0.06 Gy, p = 0.004)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "bladder (4.92 ± 0.06 Gy vs. 5.10 ± 0.06 Gy, p = 0.004)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "rectum (3.95 ± 0.10 Gy vs. 4.24 ± 0.05 Gy, p = 0.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Localization data from computed tomography scans of 17 patients were gathered",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-24",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The paired comparison tests AI-configured 3D-printed template guidance against free-hand insertion, combining AI configuration with the physical template.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the abstract gives no treatment dates, and publication does not establish them."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract contains no funding or conflict disclosure; the entry acknowledges this absence."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because no treatment or study-period dates are provided."
+      },
+      "summary": "The abstract supports the reported dosimetric improvements in 17 patients against paired free-hand fractions, but provides no achieved dates. This small retrospective study does not fit any supplied evidence-grade definition, and the comparison does not isolate AI from the template package."
+    },
+    "error": null,
+    "tokens": {
+      "input": 13017,
+      "output": 614,
+      "total": 13631,
+      "cached": 0,
+      "reasoning": 153
+    },
+    "duration_ms": 15913
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter C, verifier could not grade; attribution: drafter isolated, verifier bundled.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "C",
+        "verifier": null
+      },
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "bundled"
+      }
+    ]
+  }
+}
