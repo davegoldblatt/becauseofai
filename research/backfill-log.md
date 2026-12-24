@@ -1741,3 +1741,19 @@ Looked at and rejected (read 8 of the 65 candidates; the rest were titles that p
 - Dry eye chatbot vs website, nursing students: abstract gives no between-group number.
 - FiberMore and pediatric chatbot protocols: protocols with no results.
 - Remaining medRxiv items: model development or validation, meta-analyses, surveys, retrospective cohorts.
+
+## 2026-12-24, slice 97: announcements: medicines and trials, 2025-11-12 to 2026-02-11
+
+Drafted: none (0 drafted). Ran 14 searches and read 9 pages; several sources (ASCO abstract, Recursion IR, GlobeNewswire, BusinessWire) returned HTTP 403, so they could not be checked.
+
+Looked at and rejected:
+- Iambic IAM1363 (HER2 inhibitor, press release read via BioSpace copy, 28% partial responses, N=18, ESMO Oct 2025): uncontrolled phase 1, AI only designed the molecule; the same shape (Insilico ISM6331) was held as failing the AI-did-something test. Left unwritten rather than draft a likely hold. Later ESMO 2026 release (19 of 53) not readable.
+- Emory/Winship AI trial prescreening (Nature Communications, Feb 2026): tested on hundreds of records, not live enrolment; the only people number is an estimate of extra patients.
+- Mount Sinai PRISM launch (Jan 2026): a launch, enrolment benefit stated as expected; no result.
+- ASCO 2026 abstract on PRISM prescreening: page not readable (403); snippets show screening volume, not enrolment.
+- Medable/Tufts CSDD analysis (Aug 2026): modelled savings, not measured in people.
+- Cambridge/DIOSynVax AI-designed vaccine (PYMNTS): safety in 39 people, no benefit measured; secondary news.
+- Recursion REC-1245 and Q4 2025 release: IR page 403; REC-4881 already an entry.
+- Every Cure 2025 annual report (read): no in-window patient outcome tied to the AI; already covered by every-cure-repurposing.
+- Insilico rentosertib, Cleveland Clinic Synapsis, UTSW and Massive Bio trial matching: already entries.
+- Generate GB-0895, Absci ABS-101, Lantern, BPGbio, Healx, BenevolentAI: no participant numbers or no results found.
