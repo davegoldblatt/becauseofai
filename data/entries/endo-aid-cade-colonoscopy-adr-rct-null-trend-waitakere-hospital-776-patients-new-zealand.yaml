@@ -52,30 +52,51 @@ history:
 rationale: Both arms had the same colonoscopy and endoscopists and differed in whether the ENDO-AID module was on, so the comparison isolates the AI aid (isolated).
 receipts:
   - field: headline
-    quote: "a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)"
+    quote: a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)"
+    quote: a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: "a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)"
+    quote: a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)"
+    quote: a nonsignificant trend towards higher adenoma detection rate (ADR) in the CADe than control group (63.4% vs. 57.3%, p = 0.08)
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "383 patients allocated to AI and 393 to control"
+    quote: 383 patients allocated to AI and 393 to control
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "conducted between October 11, 2023 and March 16, 2024 at Waitakere Hospital"
+    quote: conducted between October 11, 2023 and March 16, 2024 at Waitakere Hospital
     locator: Abstract, Methods
     source: 0
   - field: dates.achieved_end
-    quote: "conducted between October 11, 2023 and March 16, 2024 at Waitakere Hospital"
+    quote: conducted between October 11, 2023 and March 16, 2024 at Waitakere Hospital
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-24
+  content: 647ac824ca2e88c1ad6c703d7103969147c3fa04c89a4256833fc2f66489e004
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-24
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-24
+    verdict: fail
+  record: endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand/2026-12-24.json
+held:
+  reason: grade-split
+  since: 2026-12-24
+  detail: "evidence: drafter B, verifier could not grade."
+  record: endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand/2026-12-24.json

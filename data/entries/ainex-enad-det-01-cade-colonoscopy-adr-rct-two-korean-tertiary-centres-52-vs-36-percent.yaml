@@ -48,34 +48,55 @@ history:
 rationale: Both arms had the same colonoscopy, endoscopists and randomization, and differed only in whether the CADe overlay was switched on, so the comparison isolates the AI (isolated).
 receipts:
   - field: headline
-    quote: "ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)"
+    quote: ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "Of 1,004 enrolled patients, 998 were randomly allocated into CADe and conventional colonoscopy groups (497 CADe system and 501 conventional colonoscopy)."
+    quote: Of 1,004 enrolled patients, 998 were randomly allocated into CADe and conventional colonoscopy groups (497 CADe system and 501 conventional colonoscopy).
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)"
+    quote: ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: "ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)"
+    quote: ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)"
+    quote: ADRs (52.3% vs 36.1%; p<0.001; RR, 1.940; 95% CI, 1.505 to 2.499)
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "Of 1,004 enrolled patients, 998 were randomly allocated into CADe and conventional colonoscopy groups (497 CADe system and 501 conventional colonoscopy)."
+    quote: Of 1,004 enrolled patients, 998 were randomly allocated into CADe and conventional colonoscopy groups (497 CADe system and 501 conventional colonoscopy).
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "Patients were enrolled from May 2023 to April 2025"
+    quote: Patients were enrolled from May 2023 to April 2025
     locator: Materials and Methods
     source: 0
   - field: dates.achieved_end
-    quote: "Patients were enrolled from May 2023 to April 2025"
+    quote: Patients were enrolled from May 2023 to April 2025
     locator: Materials and Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-24
+  content: 9de99739211915a8d17ba9fd25fe93885a0a7133012c5873104ceb8f15f47901
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-24
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-24
+    verdict: fail
+  record: ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-24.json
+held:
+  reason: ungrounded
+  since: 2026-12-24
+  detail: "dates.achieved_start (receipt 7): unsupported, The source establishes May 2023, but not the specific day 2023-05-01.; dates.achieved_end (receipt 8): unsupported, The source establishes April 2025, but not the specific day 2025-04-30.."
+  record: ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-24.json
