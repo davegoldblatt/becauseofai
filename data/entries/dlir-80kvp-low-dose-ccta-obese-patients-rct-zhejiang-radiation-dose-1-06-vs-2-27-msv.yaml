@@ -1,0 +1,104 @@
+id: dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv
+section: because
+rank: 334
+headline: >-
+  Because of AI, a low-dose coronary CT protocol that paired deep-learning image reconstruction with 80 kVp scanning and
+  stronger contrast cut obese patients' effective radiation dose to 1.06 mSv, against 2.27 mSv on the standard protocol,
+  in a randomised trial of 100 patients in Hangzhou.
+impact: "Half the CT radiation for obese patients"
+impact_number: "1.06 vs 2.27 mSv"
+impact_label: "effective radiation dose of coronary CT angiography in obese patients, low-dose deep-learning protocol vs standard"
+summary: >-
+  Obese patients with suspected coronary disease were randomised to a coronary CT angiogram using 80 kVp, a 400 mgI/mL
+  contrast and deep-learning image reconstruction, or to the standard 120 kVp protocol, and radiation, iodine load and
+  image quality were compared.
+caveat: >-
+  The deep-learning reconstruction was tested inside a package with lower tube voltage and stronger contrast, so the
+  dose saving is not attributable to the AI alone; single centre, and diagnostic accuracy was checked against invasive
+  angiography in only 20 patients.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: bundled
+  window: pre
+comparison: "Low-dose package (80 kVp, 400 mgI/mL contrast, deep learning image reconstruction) vs standard package (120 kVp, 350 mgI/mL contrast, ASiR-V 50% reconstruction), 50 patients each"
+effect:
+  relative: "Effective radiation dose 48.6% lower with the low-dose protocol"
+  absolute: "1.06 mSv vs 2.27 mSv effective radiation dose per scan"
+reach: "100 obese patients with suspected coronary artery disease at one hospital in Hangzhou, China"
+dates:
+  achieved_start: 2024-03
+  achieved_end: 2025-04
+  published: 2025-10-31
+  added: 2026-12-25
+  updated: 2026-12-25
+sources:
+  - title: "Medicine: Tripartite strategy for dual reduction of radiation and iodine dose in obese CCTA: High-iodine contrast, 80 kVp, and deep learning reconstruction (Zhang et al.), full text"
+    url: https://doi.org/10.1097/MD.0000000000045725
+    doi: 10.1097/MD.0000000000045725
+    type: primary
+conflicts: "The authors report no conflicts of interest. The study was supported by a National Institute of Hospital Administration medical engineering programme and a Zhejiang provincial research foundation. The deep-learning reconstruction is the commercial TrueFidelity algorithm."
+what_would_change: "A multicentre trial that separates the deep-learning reconstruction from the voltage and contrast changes, with clinical outcomes such as contrast-induced kidney injury."
+notes: >-
+  Evidence B, not A: no trial registry number appears in the text read.
+  Attribution bundled: the low-dose arm changed tube voltage, contrast and reconstruction together; the paper also compares deep-learning and ASiR-V reconstruction of the same low-dose scans, but the headline dose comparison is the whole package.
+  Window argued as pre: enrolment ended April 2025, before the window that opened in December 2025.
+history:
+  - date: 2026-12-25
+    note: Added by the backfill run.
+rationale: The low-dose arm bundled deep-learning reconstruction with a lower tube voltage and stronger contrast against a standard package, so the AI's share of the dose saving is not isolated.
+receipts:
+  - field: headline
+    quote: significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: 100 obese patients were randomized to either a low-dose group
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 100 obese patients were randomized to either a low-dose group
+    locator: Abstract
+    source: 0
+  - field: dates.achieved_start
+    quote: took place between March 2024 and April 2025
+    locator: Methods, Study design
+    source: 0
+  - field: dates.achieved_end
+    quote: took place between March 2024 and April 2025
+    locator: Methods, Study design
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 0b9dcb849700f854341221b3cf1c64ecfc1828725236cd7605be4e8f47e2cd2b
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: fail
+  record: dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv/2026-12-25.json
+held:
+  reason: grade-split
+  since: 2026-12-25
+  detail: "evidence: drafter B, verifier could not grade."
+  record: dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv/2026-12-25.json

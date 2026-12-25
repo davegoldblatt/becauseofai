@@ -1,0 +1,106 @@
+id: ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50
+section: not-because
+rank: 335
+headline: >-
+  An AI virtual patient simulator raised medical students' self-rated communication skills by 1.14 points, less than the
+  1.50 points from actor-based training, though it cost £33.48 per student against £61.75, in a crossover study at two UK
+  medical schools.
+impact: "AI simulator gained less than actors, cost half"
+impact_number: "1.14 vs 1.50"
+impact_label: "points gained in self-rated communication skills, AI virtual patient vs actor-based session"
+summary: >-
+  Undergraduate students at two UK medical schools each took one web-based AI virtual patient session and one
+  face-to-face actor session in random order and rated their communication skills before and after each.
+caveat: >-
+  Skills are self-rated on a 10-point scale after a single session, with no assessor-rated skill measure, and the cost
+  figure leaves out setup costs.
+domain: education
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "One web-based AI-driven virtual patient communication session (SimConverse) vs one face-to-face actor-based session, same students in both, order randomised"
+effect:
+  relative: "AI session gain in self-rated communication skills was 0.36 points lower than the actor session gain"
+  absolute: "Mean gain 1.14 points with the AI session and 1.50 points with the actor session; cost £33.48 vs £61.75 per student"
+reach: "378 of 396 undergraduate medical students at two UK medical schools completed at least one survey"
+dates:
+  achieved_start: 2024-01-22
+  achieved_end: 2024-02-18
+  published: 2025-11-20
+  added: 2026-12-25
+  updated: 2026-12-25
+sources:
+  - title: "JMIR Formative Research: Web-Based AI-Driven Virtual Patient Simulator Versus Actor-Based Simulation for Teaching Consultation Skills: Multicenter Randomized Crossover Study (Tyrrell et al.), full text"
+    url: https://doi.org/10.2196/71667
+    doi: 10.2196/71667
+    type: primary
+conflicts: "Partly funded by NHS England, which the paper says had no role in design, conduct or reporting; conflicts of interest none declared. The AI platform is the commercial SimConverse product, bought by the university under a purchase plan, and the cost comparison reflects that plan."
+what_would_change: "An assessor-rated skills outcome, or follow-up showing the AI session's gain holds or closes the gap with repeated sessions."
+notes: >-
+  Filed under not-because: the AI session produced a smaller gain and lower satisfaction than the actor session, although it cost less.
+  Evidence B, not A: no trial registry number was seen in the text read.
+  Window argued as pre: data were collected in January and February 2024, before the window that opened in December 2025.
+history:
+  - date: 2026-12-25
+    note: Added by the backfill run.
+rationale: Every student took both sessions, which differed in delivering the practice through an AI virtual patient or a human actor, so the comparison isolates the AI simulator.
+receipts:
+  - field: headline
+    quote: "AI-CST: mean difference 1.14, 95% CI 0.97‐1.32 points; AB-CST: mean difference 1.50, 95% CI 1.35‐1.66 points"
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: £33.48 (US $42.22) and £61.75 (US $77.87) per student, respectively
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "AI-CST: mean difference 1.14, 95% CI 0.97‐1.32 points; AB-CST: mean difference 1.50, 95% CI 1.35‐1.66 points"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: Attainment increase was lower for AI-CST than AB-CST (by mean difference 0.36
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "AI-CST: mean difference 1.14, 95% CI 0.97‐1.32 points; AB-CST: mean difference 1.50, 95% CI 1.35‐1.66 points"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: £33.48 (US $42.22) and £61.75 (US $77.87) per student, respectively
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Of 396 students, 378 (95%) completed at least 1 survey
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: All data were collected between January 22 and February 18, 2024
+    locator: Methods, Ethical considerations
+    source: 0
+  - field: dates.achieved_end
+    quote: All data were collected between January 22 and February 18, 2024
+    locator: Methods, Ethical considerations
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 2f29dc185bca5f79ce0cc1d7b38f02aed2779bbc10fb48a154d0ae57e8baf078
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: fail
+  record: ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50/2026-12-25.json
+held:
+  reason: grade-split
+  since: 2026-12-25
+  detail: "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
+  record: ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50/2026-12-25.json

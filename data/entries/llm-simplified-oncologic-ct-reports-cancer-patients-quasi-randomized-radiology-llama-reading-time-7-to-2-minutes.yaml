@@ -1,0 +1,104 @@
+id: llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes
+section: because
+rank: 333
+headline: >-
+  Because of AI, patients with cancer who were given a radiologist-reviewed, LLM-simplified version of their CT restaging
+  report read it in a median of 2 minutes, against 7 minutes for those given the standard report, in a controlled trial
+  of 200 adults.
+impact: "Patients read CT reports faster"
+impact_number: "2 min vs 7 min"
+impact_label: "median reading time of a CT restaging report, LLM-simplified vs standard"
+summary: >-
+  Adults with cancer having routine CT restaging were alternately assigned to receive the standard radiology report or a
+  Llama 3.3 70B simplified version checked by a radiologist, and rated their workload, comprehension and perception.
+caveat: >-
+  Assignment was alternating rather than random, open-label, outcomes were self-reported, and only the abstract could be
+  read, which was cut off before the comprehension results.
+domain: medicine
+ai_type: generative
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "LLM-simplified CT report (Llama 3.3 70B with mandatory radiologist review) vs the standard CT report, alternating assignment of 100 participants each"
+effect:
+  relative: "Median reading time fell from 7 minutes to 2 minutes with simplified reports"
+  absolute: "5 minutes less median reading time per report"
+reach: "200 adults with cancer who underwent routine CT restaging"
+dates:
+  achieved_start: 2025-04
+  achieved_end: 2025-05
+  published: 2025-11-01
+  added: 2026-12-25
+  updated: 2026-12-25
+sources:
+  - title: "Radiology: A Prospective Controlled Trial of Large Language Model-based Simplification of Oncologic CT Reports for Patients with Cancer (Prucker et al.), abstract via Europe PMC"
+    url: https://doi.org/10.1148/radiol.251844
+    doi: 10.1148/radiol.251844
+    type: primary
+conflicts: "Only the abstract was read, so the authors' disclosures and funding were not seen. The simplification model is Meta's open Llama 3.3 70B, run by the study team."
+what_would_change: "The full text with disclosures, a registered randomised design, and comprehension results on patients' own reports across more than one centre."
+notes: >-
+  Placed as reasonable at best: only the Europe PMC abstract was read, and it is cut off after the reading-time result.
+  Evidence B, not A: the abstract calls the trial quasi-randomized with alternating assignment.
+  verify: the 5-minute difference is computed from the two stated medians.
+  verify: the abstract does not name the country or site, so none is written.
+  Window argued as pre: participants were enrolled April to May 2025, before the window that opened in December 2025.
+history:
+  - date: 2026-12-25
+    note: Added by the backfill run.
+rationale: Participants differed only in whether they received the radiologist-reviewed LLM-simplified version or the standard report of the same CT, so the comparison isolates the AI output.
+receipts:
+  - field: headline
+    quote: simplified reports reduced the median reading time from 7 minutes to 2 minutes
+    locator: Abstract, Results
+    source: 0
+  - field: headline
+    quote: enrolled 200 adults with cancer who underwent routine CT restaging
+    locator: Abstract, Materials and Methods
+    source: 0
+  - field: impact_number
+    quote: simplified reports reduced the median reading time from 7 minutes to 2 minutes
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: simplified reports reduced the median reading time from 7 minutes to 2 minutes
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: simplified reports reduced the median reading time from 7 minutes to 2 minutes
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: enrolled 200 adults with cancer who underwent routine CT restaging
+    locator: Abstract, Materials and Methods
+    source: 0
+  - field: dates.achieved_start
+    quote: Between April and May 2025, participants were alternately assigned
+    locator: Abstract, Materials and Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: Between April and May 2025, participants were alternately assigned
+    locator: Abstract, Materials and Methods
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 24d3df014c53063fe36d50db45a4491a3b8fc1b5772093285ea56ddd38c089a5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: pass
+  record: llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes/2026-12-25.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
