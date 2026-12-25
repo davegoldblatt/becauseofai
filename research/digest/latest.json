@@ -1,75 +1,89 @@
 {
-  "generated_at": "2026-12-24T14:11:25.028Z",
-  "since": "2026-12-23T14:11:25Z",
+  "generated_at": "2026-12-25T14:11:49.923Z",
+  "since": "2026-12-24T14:11:49Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 161,
-    "held": 231,
+    "published": 164,
+    "held": 238,
     "counts": {
-      "because": 34,
+      "because": 35,
       "not-because": 15,
       "not-yet": 5
     },
     "lower_levels": {
       "reasonable": 17,
-      "speculative": 90
+      "speculative": 92
     },
     "changed": [
       {
-        "id": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students",
-        "headline": "An AI chatbot did not beat peer role-play for exam practice: OSCE score differences were not significant among 19 Korean medicine students.",
+        "id": "ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50",
+        "headline": "An AI virtual patient simulator raised medical students' self-rated communication skills by 1.14 points, less than the 1.50 points from actor-based training, though it cost £33.48 per student against £61.75, in a crossover study at two UK medical schools.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds",
+        "headline": "Because of AI, internal medicine residents with no sonography training who used a deep-learning-guided handheld ultrasound for two weeks acquired a five-view echocardiogram in a median of 151 seconds, against 267 seconds for residents using the same device without the guidance, in a randomised trial at Stanford.",
         "change": "added",
         "state": "held (ungrounded)",
         "url": null
       },
       {
-        "id": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent",
-        "headline": "Real-time AI polyp detection raised the adenoma detection rate from 36.1% to 52.3% in a randomized trial of 998 colonoscopy patients at two Korean hospitals.",
-        "change": "added",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand",
-        "headline": "AI polyp detection gave only a non-significant rise in the adenoma detection rate (63.4% vs 57.3%, p = 0.08) in a randomized colonoscopy trial at a New Zealand hospital.",
+        "id": "dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv",
+        "headline": "Because of AI, a low-dose coronary CT protocol that paired deep-learning image reconstruction with 80 kVp scanning and stronger contrast cut obese patients' effective radiation dose to 1.06 mSv, against 2.27 mSv on the standard protocol, in a randomised trial of 100 patients in Hangzhou.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc",
-        "headline": "With generative AI help, 72.8% of pharmacy students gave peers feedback on how to improve, against 22.8% writing it unaided, in a randomized study of 129 students.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients",
-        "headline": "In a randomized phase II trial in China, metastatic breast cancer patients sorted into AI-assisted subtypes and given matched therapy had objective response rates of 65% versus 30% (subtype SNF2) and 70% versus 20% (subtype SNF4) against physician's-choice treatment.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes",
-        "headline": "London Ambulance Service clinicians using an ambient voice note-taker handled 15% more telephone-triage patients per hour, and paramedics' mean on-scene time fell from 44 to 41 minutes.",
+        "id": "llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes",
+        "headline": "Because of AI, patients with cancer who were given a radiologist-reviewed, LLM-simplified version of their CT restaging report read it in a median of 2 minutes, against 7 minutes for those given the standard report, in a controlled trial of 200 adults.",
         "change": "added",
         "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes"
+        "url": "https://becauseofai.org/entry/llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes"
       },
       {
-        "id": "mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients",
-        "headline": "A machine-learning mortality risk score shown to emergency physicians changed the treatment plan of 1 of 644 patients in a randomized trial in Maastricht, and did not change clinical outcomes.",
+        "id": "optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232",
+        "headline": "Because of AI lung nodule software, three US lung nodule clinics saw 232 new patients in matched months a year after go-live, up from 138 before, in a before-and-after study written with the software's maker.",
+        "change": "added",
+        "state": "published",
+        "url": "https://becauseofai.org/entry/optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232"
+      },
+      {
+        "id": "skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent",
+        "headline": "Offering free access to an AI skin cancer app (SkinVision) to Dutch health-insurance members did not significantly raise skin cancer detection (2·7% vs 2·3%) but did raise claims for benign skin lesions (3·9% vs 2·6%), in a randomised trial of 19,009 participants.",
         "change": "added",
         "state": "held (grade-split)",
         "url": null
       },
       {
-        "id": "tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note",
-        "headline": "Swedish clinicians using the Tandem Health AI medical scribe estimated that documentation took 4.72 minutes per note instead of 6.69, a 29% drop.",
+        "id": "sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct",
+        "headline": "Because of a deep-learning-improved bronchoscopic navigation system, biopsies of peripheral lung lesions gave a positive diagnosis in 91.49% of patients versus 62.50% with the original navigation system, in a randomized trial of 95 patients.",
         "change": "added",
-        "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note"
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "ai-3d-printed-transvaginal-template-interstitial-brachytherapy-cervical-cancer-17-patients-bladder-rectum-dose-lower",
+        "headline": "Because of an AI-configured 3D-printed template guiding needle insertion, 17 women with cervical cancer got a lower bladder dose (4.92 Gy versus 5.10 Gy) than with free-hand brachytherapy.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing",
+        "headline": "Because of an AI chatbot handling postoperative follow-up, staff in five Chongqing urology departments spent 2.34 minutes per patient session instead of 7.85 minutes on two-way text follow-up after voluntary medical male circumcision.",
+        "change": "added",
+        "state": "held (ungrounded)",
+        "url": null
+      },
+      {
+        "id": "ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai",
+        "headline": "Because of AI-guided training that built progressively harder case curricula and highlighted diagnostic features, first-year pathology residents classified prostate biopsy images more accurately straight after training, and breast images more accurately two to three weeks later, than residents who practised unassisted, in a quasi-randomized study of 121 residents.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai"
       }
     ],
     "held_list": [
@@ -93,6 +107,13 @@
         "reason": "grade-split",
         "since": "2026-12-04",
         "detail": "evidence: drafter D, verifier C; window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "ai-3d-printed-transvaginal-template-interstitial-brachytherapy-cervical-cancer-17-patients-bladder-rectum-dose-lower",
+        "headline": "Because of an AI-configured 3D-printed template guiding needle insertion, 17 women with cervical cancer got a lower bladder dose (4.92 Gy versus 5.10 Gy) than with free-hand brachytherapy.",
+        "reason": "grade-split",
+        "since": "2026-12-24",
+        "detail": "evidence: drafter C, verifier could not grade; attribution: drafter isolated, verifier bundled."
       },
       {
         "id": "ai-adaptive-cognitive-telerehabilitation-mild-cognitive-impairment-delayed-treatment-rct-korea",
@@ -128,6 +149,13 @@
         "reason": "grade-split",
         "since": "2026-12-16",
         "detail": "evidence: drafter A, verifier could not grade."
+      },
+      {
+        "id": "ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing",
+        "headline": "Because of an AI chatbot handling postoperative follow-up, staff in five Chongqing urology departments spent 2.34 minutes per patient session instead of 7.85 minutes on two-way text follow-up after voluntary medical male circumcision.",
+        "reason": "ungrounded",
+        "since": "2026-12-24",
+        "detail": "reach (receipt 4): contradicted, Although the abstract says 671 enrolled, the detailed results identify 671 eligible, 196 excluded, and 475 randomized; 388 completed follow-up.."
       },
       {
         "id": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students",
@@ -296,6 +324,13 @@
         "reason": "grade-split",
         "since": "2026-11-29",
         "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50",
+        "headline": "An AI virtual patient simulator raised medical students' self-rated communication skills by 1.14 points, less than the 1.50 points from actor-based training, though it cost £33.48 per student against £61.75, in a crossover study at two UK medical schools.",
+        "reason": "grade-split",
+        "since": "2026-12-25",
+        "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
       },
       {
         "id": "ai-virtual-standardized-patients-history-taking-medical-students-rct-null-duy-tan",
@@ -613,6 +648,13 @@
         "detail": "evidence: drafter D, verifier C; attribution: drafter bundled, verifier could not grade; window: drafter no grade, verifier in."
       },
       {
+        "id": "deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds",
+        "headline": "Because of AI, internal medicine residents with no sonography training who used a deep-learning-guided handheld ultrasound for two weeks acquired a five-view echocardiogram in a median of 151 seconds, against 267 seconds for residents using the same device without the guidance, in a randomised trial at Stanford.",
+        "reason": "ungrounded",
+        "since": "2026-12-25",
+        "detail": "headline (receipt 1): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; impact_number (receipt 2): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.relative (receipt 3): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.absolute (receipt 4): contradicted, The results imply a 116-second difference, but the abstract's medians imply 114 seconds.."
+      },
+      {
         "id": "deepseek-ai-teaching-assistant-anesthesiology-theory-medical-students-residents-rct-shanghai-ninth",
         "headline": "Because of AI, students and residents rotating in anesthesiology at Shanghai Ninth People's Hospital who also had a DeepSeek-based teaching assistant scored 83.21 on the end-of-course theory test, against 73.08 for those taught conventionally, in a randomized trial of 48 trainees.",
         "reason": "fails-test",
@@ -631,6 +673,13 @@
         "headline": "Because of an AI-driven oral healthcare platform, Hanoi primary school children who used it had lower dental plaque scores than before, in a randomized study that compared them with children given pamphlets.",
         "reason": "grade-split",
         "since": "2026-11-28",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
+        "id": "dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv",
+        "headline": "Because of AI, a low-dose coronary CT protocol that paired deep-learning image reconstruction with 80 kVp scanning and stronger contrast cut obese patients' effective radiation dose to 1.06 mSv, against 2.27 mSv on the standard protocol, in a randomised trial of 100 patients in Hangzhou.",
+        "reason": "grade-split",
+        "since": "2026-12-25",
         "detail": "evidence: drafter B, verifier could not grade."
       },
       {
@@ -1404,6 +1453,13 @@
         "detail": "attribution: drafter bundled, verifier could not grade."
       },
       {
+        "id": "sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct",
+        "headline": "Because of a deep-learning-improved bronchoscopic navigation system, biopsies of peripheral lung lesions gave a positive diagnosis in 91.49% of patients versus 62.50% with the original navigation system, in a randomized trial of 95 patients.",
+        "reason": "grade-split",
+        "since": "2026-12-25",
+        "detail": "evidence: drafter B, verifier could not grade."
+      },
+      {
         "id": "screentrustmri-ai-risk-selected-supplemental-mri-rct-karolinska",
         "headline": "Because AI picked out women at high risk after a negative mammogram, a supplemental MRI could be offered to them, and early detection failure fell from 26.1 to 4.8 per 1,000 women in a Swedish randomised trial.",
         "reason": "grade-split",
@@ -1451,6 +1507,13 @@
         "reason": "grade-split",
         "since": "2026-11-30",
         "detail": "attribution: drafter bundled, verifier could not grade."
+      },
+      {
+        "id": "skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent",
+        "headline": "Offering free access to an AI skin cancer app (SkinVision) to Dutch health-insurance members did not significantly raise skin cancer detection (2·7% vs 2·3%) but did raise claims for benign skin lesions (3·9% vs 2·6%), in a randomised trial of 19,009 participants.",
+        "reason": "grade-split",
+        "since": "2026-12-25",
+        "detail": "attribution: drafter isolated, verifier bundled; window: drafter no grade, verifier pre."
       },
       {
         "id": "skylight-2025-26-impact-report-partners-vessels-interdicted-fines",
@@ -1694,12 +1757,44 @@
   },
   "verifications": [
     {
+      "id": "ai-3d-printed-transvaginal-template-interstitial-brachytherapy-cervical-cancer-17-patients-bladder-rectum-dose-lower",
+      "date": "2026-12-24",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter C, verifier could not grade; attribution: drafter isolated, verifier bundled.",
+      "record": "ai-3d-printed-transvaginal-template-interstitial-brachytherapy-cervical-cancer-17-patients-bladder-rectum-dose-lower/2026-12-24.json"
+    },
+    {
+      "id": "ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing",
+      "date": "2026-12-24",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "reach (receipt 4): contradicted, Although the abstract says 671 enrolled, the detailed results identify 671 eligible, 196 excluded, and 475 randomized; 388 completed follow-up..",
+      "record": "ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-24.json"
+    },
+    {
       "id": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students",
       "date": "2026-12-24",
       "result": "held",
       "reason": "ungrounded",
       "detail": "effect.absolute (receipt 3): contradicted, The Results section gives the peer-role-play patient-education score as 22.0, whereas the entry and abstract give 22.2..",
       "record": "ai-chatbot-vs-peer-role-play-osce-preparation-korean-medicine-students-pilot-rct-null-19-students/2026-12-24.json"
+    },
+    {
+      "id": "ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai",
+      "date": "2026-12-24",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports the reported accuracy gains and participant counts in a quasi-randomized comparison involving actual trainees. It does not establish when the benefits occurred or demonstrate improved patient care.",
+      "record": "ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai/2026-12-24.json"
+    },
+    {
+      "id": "ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50",
+      "date": "2026-12-25",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.",
+      "record": "ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50/2026-12-25.json"
     },
     {
       "id": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent",
@@ -1710,12 +1805,20 @@
       "record": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-24.json"
     },
     {
-      "id": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje",
-      "date": "2026-12-23",
+      "id": "deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds",
+      "date": "2026-12-25",
+      "result": "held",
+      "reason": "ungrounded",
+      "detail": "headline (receipt 1): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; impact_number (receipt 2): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.relative (receipt 3): contra",
+      "record": "deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds/2026-12-25.json"
+    },
+    {
+      "id": "dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv",
+      "date": "2026-12-25",
       "result": "held",
       "reason": "grade-split",
-      "detail": "window: drafter no grade, verifier pre.",
-      "record": "brynjolfsson-li-raymond-genai-chat-assistant-5172-customer-support-agents-issues-resolved-per-hour-15-percent-qje/2026-12-23.json"
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv/2026-12-25.json"
     },
     {
       "id": "endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand",
@@ -1726,14 +1829,6 @@
       "record": "endo-aid-cade-colonoscopy-adr-rct-null-trend-waitakere-hospital-776-patients-new-zealand/2026-12-24.json"
     },
     {
-      "id": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower",
-      "date": "2026-12-23",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "gendsa-v2-generative-ai-low-dose-angiography-rct-1068-patients-70-centers-radiation-two-thirds-lower/2026-12-23.json"
-    },
-    {
       "id": "generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc",
       "date": "2026-12-24",
       "result": "held",
@@ -1742,45 +1837,43 @@
       "record": "generative-ai-assisted-peer-feedback-pharmd-students-rct-129-students-action-feedback-72-8-vs-22-8-percent-unc/2026-12-24.json"
     },
     {
-      "id": "linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients",
-      "date": "2026-12-23",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "linux-ai-snf-subtyping-hr-her2-metastatic-breast-cancer-phase-2-rct-fudan-105-patients/2026-12-23.json"
-    },
-    {
-      "id": "london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes",
-      "date": "2026-12-23",
+      "id": "llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes",
+      "date": "2026-12-25",
       "result": "published",
       "reason": null,
-      "detail": "The abstract supports all receipted numbers from a within-subject pre-post evaluation involving actual patients. Only the abstract and declarations are supplied, and they establish neither achieved dates nor an eligible time window.",
-      "record": "london-ambulance-service-tortus-ambient-voice-hear-and-treat-throughput-15-percent-on-scene-time-44-to-41-minutes/2026-12-23.json"
+      "detail": "The truncated abstract supports 200 participants and median reading times of 2 versus 7 minutes during April–May 2025. Alternating assignment supports a controlled comparison, but mandatory radiologist review prevents isolating the AI contribution, and preregistration and disclosures cannot be asses",
+      "record": "llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes/2026-12-25.json"
     },
     {
-      "id": "mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients",
-      "date": "2026-12-23",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter A, verifier could not grade.",
-      "record": "mars-ed-ml-risk-index-emergency-department-rct-null-maastricht-1303-patients/2026-12-23.json"
-    },
-    {
-      "id": "tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note",
-      "date": "2026-12-23",
+      "id": "optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232",
+      "date": "2026-12-25",
       "result": "published",
       "reason": null,
-      "detail": "The abstract supports a self-rated reduction from 6.69 to 4.72 minutes per note, reported as 29%, during the stated evaluation period. The supplied text lacks the full methods and results and does not establish objectively timed savings or an independently controlled effect.",
-      "record": "tandem-health-ai-scribe-capio-ramsay-sante-sweden-documentation-time-6-69-to-4-72-minutes-per-note/2026-12-23.json"
+      "detail": "The vendor-involved before-and-after study supports increased clinic attendance from 138 to 232 patients, but cannot establish causality or improved cancer outcomes. The supplied document is an October 14, 2026 PLOS One paper, rather than the November 2025 preprint identified in the entry.",
+      "record": "optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232/2026-12-25.json"
+    },
+    {
+      "id": "sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct",
+      "date": "2026-12-25",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter B, verifier could not grade.",
+      "record": "sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct/2026-12-25.json"
+    },
+    {
+      "id": "skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent",
+      "date": "2026-12-25",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "attribution: drafter isolated, verifier bundled; window: drafter no grade, verifier pre.",
+      "record": "skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent/2026-12-25.json"
     }
   ],
   "announced": [],
   "leads_added": [
-    "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study (NEJM AI). [link](https://doi.org/10.1056/AIoa2600421). Randomized controlled trial; reader returned HTTP 403 and PubMed gave only a stub, so not read. Missing: full text or abstract, whether learners were real trainees, comparison, absolute numbers, dates.",
-    "Pilot Patients Report Better Understanding After AI-Written Discharge Summaries, 50-patient Berlin pilot (bioengineer.org). [link](https://bioengineer.org/pilot-patients-report-better-understanding-after-ai-written-discharge-summaries/). A news rewrite of an uncontrolled pilot. Missing: the underlying paper, a comparison, absolute numbers, dates.",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
     "waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.",
-    "Source errors: 117 source fetches failed today (mostly Crossref rate limits), so those retraction checks did not run."
+    "Source errors: 194 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run."
   ],
   "x": {
     "username": "",
@@ -1790,41 +1883,41 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-23",
-    "pageviews": 25,
-    "visits": 24,
+    "day": "2026-12-24",
+    "pageviews": 60,
+    "visits": 59,
     "top_paths": [
       {
         "path": "/",
-        "views": 12
+        "views": 23
       },
       {
-        "path": "/about",
-        "views": 1
+        "path": "/entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time",
+        "views": 3
       },
       {
-        "path": "/changelog",
-        "views": 1
+        "path": "/entry/columbia-epic-ai-draft-replies-null",
+        "views": 3
       },
       {
-        "path": "/entry/winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
-        "views": 1
+        "path": "/entry/alertcalifornia-ai-cameras-before-911",
+        "views": 2
       },
       {
-        "path": "/entry/gb-0895-phase-3",
-        "views": 1
+        "path": "/entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower",
+        "views": 2
       },
       {
-        "path": "/entry/amanda-gpt-4o-relationship-chatbot-vs-writing-task-rct-null-lausanne",
-        "views": 1
+        "path": "/entry/waymo-injury-crashes",
+        "views": 2
       },
       {
-        "path": "/entry/alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv",
-        "views": 1
+        "path": "/entry/computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists",
+        "views": 2
       },
       {
-        "path": "/entry/irri-paddymitra-whatsapp-fertiliser-advisory-odisha-rice-yield",
-        "views": 1
+        "path": "/entry/gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month",
+        "views": 2
       }
     ]
   },
