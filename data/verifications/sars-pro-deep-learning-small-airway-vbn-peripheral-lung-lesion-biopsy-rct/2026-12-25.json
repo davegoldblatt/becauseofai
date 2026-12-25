@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct",
+  "date": "2026-12-25",
+  "as_of": "2026-12-25",
+  "entry_sha256": "cb903f98e807e2038687d130e1304eb501aec10f19d6883fba3215f25978299a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-25"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1097/JS9.0000000000004391",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-25T02:54:25.587Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1097%2FJS9.0000000000004391%22&format=json&resultType=core",
+      "sha256": "79f3499ed3cd1cdb4cc14990c06d253fb20b78fd7857598f599674de0bced318",
+      "chars": 1934,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "43 (91.49%) vs. 30 (62.50%), P = 0.002",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "43 (91.49%) vs. 30 (62.50%), P = 0.002",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "43 (91.49%) vs. 30 (62.50%), P = 0.002",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Ninety-five eligible subjects were recruited",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "between August 2023 and December 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "between August 2023 and December 2024",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-25",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized comparison tests the navigation system improved by deep learning against the original VBN system.",
+      "achieved_dates": {
+        "from": "abstract",
+        "conflicting": false,
+        "note": "The abstract's Methods gives enrollment between August 2023 and December 2024."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract provides no funding or conflict disclosures and does not establish the entry's claim that the authors developed the system."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The abstract supports the diagnostic rates, 95 participants, and August 2023–December 2024 study period. Evidence grade A cannot be established without a preregistered primary endpoint, and the randomized trial does not fit grades B–D."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12587,
+      "output": 596,
+      "total": 13183,
+      "cached": 0,
+      "reasoning": 124
+    },
+    "duration_ms": 15333
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}

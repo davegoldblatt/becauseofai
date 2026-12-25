@@ -48,15 +48,15 @@ history:
 rationale: Patients were randomized 1:1 to biopsy with the deep-learning SARS-pro system or the original VBN system, so the arms differ only by the AI improvement.
 receipts:
   - field: headline
-    quote: "43 (91.49%) vs. 30 (62.50%), P = 0.002"
+    quote: 43 (91.49%) vs. 30 (62.50%), P = 0.002
     locator: Abstract, Results
     source: 0
   - field: impact_number
-    quote: "43 (91.49%) vs. 30 (62.50%), P = 0.002"
+    quote: 43 (91.49%) vs. 30 (62.50%), P = 0.002
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "43 (91.49%) vs. 30 (62.50%), P = 0.002"
+    quote: 43 (91.49%) vs. 30 (62.50%), P = 0.002
     locator: Abstract, Results
     source: 0
   - field: reach
@@ -71,3 +71,24 @@ receipts:
     quote: between August 2023 and December 2024
     locator: Abstract, Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: cb903f98e807e2038687d130e1304eb501aec10f19d6883fba3215f25978299a
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: fail
+  record: sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct/2026-12-25.json
+held:
+  reason: grade-split
+  since: 2026-12-25
+  detail: "evidence: drafter B, verifier could not grade."
+  record: sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct/2026-12-25.json
