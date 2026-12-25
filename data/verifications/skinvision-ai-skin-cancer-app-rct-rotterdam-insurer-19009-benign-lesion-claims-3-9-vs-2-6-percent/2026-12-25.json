@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent",
+  "date": "2026-12-25",
+  "as_of": "2026-12-25",
+  "entry_sha256": "04bda2aec03df9d7e6ba5554bc82cda5afb562f24f8068b2ba0e50dabf7dc9b5",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-25"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1101/2025.11.18.25340297",
+      "ok": true,
+      "method": "unpaywall:pdf",
+      "fetched_at": "2026-12-25T12:45:18.132Z",
+      "final_url": "https://www.medrxiv.org/content/medrxiv/early/2025/11/19/2025.11.18.25340297.full.pdf",
+      "sha256": "fbe5a4ce587b8a954b189971f059c8f26886f22f816ad44e29e93401657648ec",
+      "chars": 43273,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "(2·7% (n=305) vs. 2·3% (n=171)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "(3·9% (n=443) vs. 2·6% (n=198)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Among the 19,009 participants",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "(3·9% (n=443) vs. 2·6% (n=198)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "(2·7% (n=305) vs. 2·3% (n=171)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "(3·9% (n=443) vs. 2·6% (n=198)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "(€63 (95% CI 58 to -67), vs. €47 (41 to -52); p<0·001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Among the 19,009 participants",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-25",
+    "output": {
+      "full_text": true,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The randomized comparison tested free access to AI assessment plus routine teledermatologist review against care as usual, so it isolates the package rather than AI alone.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; methods report recruitment in August–December 2021 and 12-month primary follow-up, placing the reported outcomes in 2021–2022."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The source discloses funding from DSW and an unrestricted SkinVision research grant, both disclosed in the entry."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The preregistered randomized trial supports increased benign-lesion care and costs without a statistically significant cancer-detection increase. The intervention included teledermatologist review, and the results predate the assessment window."
+    },
+    "error": null,
+    "tokens": {
+      "input": 21915,
+      "output": 672,
+      "total": 22587,
+      "cached": 0,
+      "reasoning": 179
+    },
+    "duration_ms": 16771
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "attribution: drafter isolated, verifier bundled; window: drafter no grade, verifier pre.",
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "bundled"
+      },
+      {
+        "grade": "window",
+        "drafter": null,
+        "verifier": "pre"
+      }
+    ]
+  }
+}

@@ -50,7 +50,7 @@ history:
 rationale: The low-dose arm bundled deep-learning reconstruction with a lower tube voltage and stronger contrast against a standard package, so the AI's share of the dose saving is not isolated.
 receipts:
   - field: headline
-    quote: "significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv"
+    quote: significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv
     locator: Abstract, Results
     source: 0
   - field: headline
@@ -58,15 +58,15 @@ receipts:
     locator: Abstract
     source: 0
   - field: impact_number
-    quote: "significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv"
+    quote: significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: "significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv"
+    quote: significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv"
+    quote: significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv
     locator: Abstract, Results
     source: 0
   - field: reach
@@ -81,3 +81,24 @@ receipts:
     quote: took place between March 2024 and April 2025
     locator: Methods, Study design
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 0b9dcb849700f854341221b3cf1c64ecfc1828725236cd7605be4e8f47e2cd2b
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: fail
+  record: dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv/2026-12-25.json
+held:
+  reason: grade-split
+  since: 2026-12-25
+  detail: "evidence: drafter B, verifier could not grade."
+  record: dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv/2026-12-25.json

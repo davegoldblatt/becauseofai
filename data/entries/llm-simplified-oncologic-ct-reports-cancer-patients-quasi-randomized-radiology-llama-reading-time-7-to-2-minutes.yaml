@@ -81,3 +81,24 @@ receipts:
     quote: Between April and May 2025, participants were alternately assigned
     locator: Abstract, Materials and Methods
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 24d3df014c53063fe36d50db45a4491a3b8fc1b5772093285ea56ddd38c089a5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: pass
+  record: llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes/2026-12-25.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - The achieved dates come from the abstract; the methods were not available.
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."

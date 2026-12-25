@@ -73,3 +73,24 @@ receipts:
     quote: conducted at a single academic medical center from September 2023 through September 2024
     locator: Methods, Study population and setting
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 621f65a9bb1928fe59d6fc93ffdb3e92a19d7828c1a243d660e599b24417c926
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: fail
+  record: deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds/2026-12-25.json
+held:
+  reason: ungrounded
+  since: 2026-12-25
+  detail: "headline (receipt 1): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; impact_number (receipt 2): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.relative (receipt 3): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.absolute (receipt 4): contradicted, The results imply a 116-second difference, but the abstract's medians imply 114 seconds.."
+  record: deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds/2026-12-25.json

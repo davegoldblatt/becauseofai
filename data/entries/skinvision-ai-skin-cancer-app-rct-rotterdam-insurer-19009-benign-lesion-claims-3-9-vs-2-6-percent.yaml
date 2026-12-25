@@ -48,11 +48,11 @@ history:
 rationale: Participants were randomised to access to the app or to care as usual, so the arms differ in the AI app and the teledermatologist check that is part of its standard service.
 receipts:
   - field: headline
-    quote: "(2·7% (n=305) vs. 2·3% (n=171)"
+    quote: (2·7% (n=305) vs. 2·3% (n=171)
     locator: Abstract, Findings
     source: 0
   - field: headline
-    quote: "(3·9% (n=443) vs. 2·6% (n=198)"
+    quote: (3·9% (n=443) vs. 2·6% (n=198)
     locator: Abstract, Findings
     source: 0
   - field: headline
@@ -60,22 +60,43 @@ receipts:
     locator: Abstract, Findings
     source: 0
   - field: impact_number
-    quote: "(3·9% (n=443) vs. 2·6% (n=198)"
+    quote: (3·9% (n=443) vs. 2·6% (n=198)
     locator: Abstract, Findings
     source: 0
   - field: effect.relative
-    quote: "(2·7% (n=305) vs. 2·3% (n=171)"
+    quote: (2·7% (n=305) vs. 2·3% (n=171)
     locator: Abstract, Findings
     source: 0
   - field: effect.absolute
-    quote: "(3·9% (n=443) vs. 2·6% (n=198)"
+    quote: (3·9% (n=443) vs. 2·6% (n=198)
     locator: Abstract, Findings
     source: 0
   - field: effect.absolute
-    quote: "(€63 (95% CI 58 to -67), vs. €47 (41 to -52); p<0·001)"
+    quote: (€63 (95% CI 58 to -67), vs. €47 (41 to -52); p<0·001)
     locator: Abstract, Findings
     source: 0
   - field: reach
     quote: Among the 19,009 participants
     locator: Abstract, Findings
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 04bda2aec03df9d7e6ba5554bc82cda5afb562f24f8068b2ba0e50dabf7dc9b5
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: fail
+  record: skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent/2026-12-25.json
+held:
+  reason: grade-split
+  since: 2026-12-25
+  detail: "attribution: drafter isolated, verifier bundled; window: drafter no grade, verifier pre."
+  record: skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent/2026-12-25.json

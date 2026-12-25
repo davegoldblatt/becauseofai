@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds",
+  "date": "2026-12-25",
+  "as_of": "2026-12-25",
+  "entry_sha256": "621f65a9bb1928fe59d6fc93ffdb3e92a19d7828c1a243d660e599b24417c926",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-25"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1093/biomethods/bpaf083",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-25T12:43:42.433Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12627401/fullTextXML",
+      "sha256": "e4e88668beda0c3a80c09a35faef69b48095635a6a8b58bed6699efbde3e5df5",
+      "chars": 33964,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "(median 151 s [IQR: 115–195]) compared to the non-DL group (median 267 s [IQR: 206–325]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "(median 151 s [IQR: 115–195]) compared to the non-DL group (median 267 s [IQR: 206–325]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "(median 151 s [IQR: 115–195]) compared to the non-DL group (median 267 s [IQR: 206–325]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "(median 151 s [IQR: 115–195]) compared to the non-DL group (median 267 s [IQR: 206–325]",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "conducted at a single academic medical center from September 2023 through September 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "conducted at a single academic medical center from September 2023 through September 2024",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-25",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "contradicted",
+          "note": "The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds."
+        },
+        {
+          "field": "impact_number",
+          "status": "contradicted",
+          "note": "The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds."
+        },
+        {
+          "field": "effect.relative",
+          "status": "contradicted",
+          "note": "The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds."
+        },
+        {
+          "field": "effect.absolute",
+          "status": "contradicted",
+          "note": "The results imply a 116-second difference, but the abstract's medians imply 114 seconds."
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Residents were randomized to identical Lumify hardware and educational resources with or without DL guidance.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods give September 2023 through September 2024."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Kumar discloses consultant fees from Caption Health, described as unrelated; the entry discloses this."
+      },
+      "tests": {
+        "reached_people": false,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": "The measured benefit was performance on a standardized-patient assessment; benefits during actual patient care were not measured."
+      },
+      "summary": "The randomized trial supports improved novice assessment performance after DL-guided practice, with conflicting scan-time medians between abstract and results. It does not establish a measured benefit during actual care or that the primary endpoint was preregistered, so evidence grade A cannot be confirmed."
+    },
+    "error": null,
+    "tokens": {
+      "input": 19347,
+      "output": 707,
+      "total": 20054,
+      "cached": 0,
+      "reasoning": 126
+    },
+    "duration_ms": 17532
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "headline (receipt 1): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; impact_number (receipt 2): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.relative (receipt 3): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.absolute (receipt 4): contradicted, The results imply a 116-second difference, but the abstract's medians imply 114 seconds.."
+  }
+}

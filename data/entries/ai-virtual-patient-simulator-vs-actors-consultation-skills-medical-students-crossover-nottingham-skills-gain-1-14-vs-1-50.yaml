@@ -52,7 +52,7 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: headline
-    quote: "£33.48 (US $42.22) and £61.75 (US $77.87) per student, respectively"
+    quote: £33.48 (US $42.22) and £61.75 (US $77.87) per student, respectively
     locator: Abstract, Results
     source: 0
   - field: impact_number
@@ -60,7 +60,7 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: effect.relative
-    quote: "Attainment increase was lower for AI-CST than AB-CST (by mean difference 0.36"
+    quote: Attainment increase was lower for AI-CST than AB-CST (by mean difference 0.36
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
@@ -68,18 +68,39 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: "£33.48 (US $42.22) and £61.75 (US $77.87) per student, respectively"
+    quote: £33.48 (US $42.22) and £61.75 (US $77.87) per student, respectively
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: "Of 396 students, 378 (95%) completed at least 1 survey"
+    quote: Of 396 students, 378 (95%) completed at least 1 survey
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start
-    quote: "All data were collected between January 22 and February 18, 2024"
+    quote: All data were collected between January 22 and February 18, 2024
     locator: Methods, Ethical considerations
     source: 0
   - field: dates.achieved_end
-    quote: "All data were collected between January 22 and February 18, 2024"
+    quote: All data were collected between January 22 and February 18, 2024
     locator: Methods, Ethical considerations
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 2f29dc185bca5f79ce0cc1d7b38f02aed2779bbc10fb48a154d0ae57e8baf078
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: fail
+  record: ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50/2026-12-25.json
+held:
+  reason: grade-split
+  since: 2026-12-25
+  detail: "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled."
+  record: ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50/2026-12-25.json

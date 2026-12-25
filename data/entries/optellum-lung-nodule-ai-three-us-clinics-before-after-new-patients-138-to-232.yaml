@@ -71,3 +71,20 @@ receipts:
     quote: "After: 01/09/2024–30/11/2024"
     locator: Table 1, site C
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-25
+  content: 2279e4cca68b0f4178e90f072d4e8751ec1b105a4794e469dc73e40c5cd31a53
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-25
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-25
+    verdict: pass
+  record: optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232/2026-12-25.json
+  confidence: strict

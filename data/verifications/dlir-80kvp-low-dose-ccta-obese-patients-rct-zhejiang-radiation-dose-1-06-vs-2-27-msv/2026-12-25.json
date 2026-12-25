@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv",
+  "date": "2026-12-25",
+  "as_of": "2026-12-25",
+  "entry_sha256": "0b9dcb849700f854341221b3cf1c64ecfc1828725236cd7605be4e8f47e2cd2b",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-25"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1097/MD.0000000000045725",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-25T12:44:01.261Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12582828/fullTextXML",
+      "sha256": "c09828a26a60e2984ffe4f23b28ffd67e8f12760a4a465e00a4d73df394d825b",
+      "chars": 31925,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "100 obese patients were randomized to either a low-dose group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "significantly reduced effective radiation dose by 48.6% (1.06 ± 0.26 mSv vs 2.27 ± 0.42 mSv",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "100 obese patients were randomized to either a low-dose group",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "took place between March 2024 and April 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "took place between March 2024 and April 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-25",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": "pre"
+      },
+      "attribution_rationale": "The radiation-dose comparison tested 80 kVp, higher-concentration contrast and DLIR together against 120 kVp, standard contrast and ASiR-V.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods section 2.1 gives enrollment from March 2024 through April 2025."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The authors declare no conflicts; public funding and use of a commercial algorithm do not establish a vendor conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports a randomized comparison involving 100 patients and the reported dose values, although its stated 48.6% reduction is inconsistent with those means. No preregistered primary endpoint is documented, preventing grade A, and the study does not fit the other defined evidence categories."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22021,
+      "output": 763,
+      "total": 22784,
+      "cached": 0,
+      "reasoning": 224
+    },
+    "duration_ms": 17916
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter B, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "B",
+        "verifier": null
+      }
+    ]
+  }
+}
