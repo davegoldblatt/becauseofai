@@ -1,0 +1,73 @@
+id: optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232
+section: because
+rank: 336
+headline: >-
+  Because of AI lung nodule software, three US lung nodule clinics saw 232 new patients in matched months a year after
+  go-live, up from 138 before, in a before-and-after study written with the software's maker.
+impact: "More lung nodule patients reached specialists"
+impact_number: "138 → 232"
+impact_label: "new patients at three US lung nodule clinics, matched months before vs after AI software go-live"
+summary: >-
+  Three US health systems each switched on FDA-cleared software that finds nodule patients in radiology reports and scores
+  nodules on CT, and clinic activity was compared with the same calendar months a year earlier.
+caveat: >-
+  An uncontrolled before-and-after comparison with the software's maker as a co-author: monthly cancers (3.0 to 3.8) and
+  early-stage cancers (1.4 to 2.4) rose without reaching significance, and median time to diagnosis did not change.
+domain: medicine
+ai_type: hybrid
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "Clinic activity in the matched months after AI software go-live vs the same calendar months the year before, at three US lung nodule clinics"
+effect:
+  relative: "New patients rose from 11.0 to 18.6 per month"
+  absolute: "138 new patients before and 232 after implementation across the three sites"
+reach: "Three US lung nodule clinics: a regional health system hospital, a community hospital and an academic medical center"
+dates:
+  achieved_start: 2023-01
+  achieved_end: 2024-11
+  published: 2025-11-20
+  added: 2026-12-25
+  updated: 2026-12-25
+sources:
+  - title: "PLOS One (preprint on medRxiv): Real-world before-and-after evaluation of AI support for lung cancer diagnosis at three US lung nodule clinics (Lee et al.), full text"
+    url: https://doi.org/10.1101/2025.11.20.25340677
+    doi: 10.1101/2025.11.20.25340677
+    type: primary
+conflicts: "Three authors are employed by Optellum Ltd, which developed the software and was involved in study design, data collection planning, analysis, interpretation and the decision to publish; funded through commercial research agreements with Johnson & Johnson Interventional Oncology and Intuitive Surgical, who approved the study design."
+what_would_change: "A controlled or multi-year comparison with independent analysis showing more early-stage cancers diagnosed or shorter time to diagnosis."
+notes: >-
+  Evidence C, not B: an uncontrolled before-and-after study with the vendor involved in the analysis.
+  Attribution bundled: the software is a workflow (report-based tracking plus CT risk scoring) and was implemented in each clinic's pathway.
+  Window argued as pre: the after periods ran from January 2023 (site A) to November 2024 (site C), before the window that opened in December 2025.
+  verify: the 11.0 to 18.6 per month figure is the study's own conversion of the 138 and 232 counts.
+history:
+  - date: 2026-12-25
+    note: Added by the backfill run.
+rationale: The clinics were compared with themselves in the same months a year earlier, but the software arrived as part of a workflow change and the comparison has no concurrent control, so the AI's share is not isolated.
+receipts:
+  - field: headline
+    quote: new patients increased from 138 before to 232 after implementation
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: new patients increased from 138 before to 232 after implementation
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: equivalent to 11.0 to 18.6 patients per month
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: new patients increased from 138 before to 232 after implementation
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: "After: 01/01/2023–31/05/2023"
+    locator: Table 1, site A
+    source: 0
+  - field: dates.achieved_end
+    quote: "After: 01/09/2024–30/11/2024"
+    locator: Table 1, site C
+    source: 0

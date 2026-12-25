@@ -1804,3 +1804,22 @@ Looked at (about 45 candidates; 4 read) and rejected:
 - Adapt2Quit correction: erratum to a protocol, already an entry.
 - CGM after discharge (NCT05360056): no AI intervention.
 - Remaining PubMed and medRxiv items: model development, reviews, surveys, meta-analyses, Mendelian randomization or retrospective scores only.
+
+## 2026-12-25, slice 103: papers and trial results, 2025-11-17 to 2025-11-24
+
+Drafted (6):
+- deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds: Biol Methods Protoc RCT full text, 38 residents, five-view echo time 151 s vs 267 s (timed on a standardised patient; evidence B, window pre).
+- llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes: Radiology abstract only, 200 patients, alternating assignment, reading time 7 to 2 minutes (reasonable at best).
+- dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv: Medicine RCT full text, 100 patients, radiation 1.06 vs 2.27 mSv (bundled with lower kVp and contrast).
+- optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232: PLOS One text via the medRxiv DOI, before-after at three clinics, new patients 138 to 232; vendor authors, evidence C.
+- ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50: JMIR Form Res crossover full text, 378 students, AI gain smaller than actors, cheaper (not-because).
+- skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent: medRxiv preprint RCT full text, 19,009 insurance members, benign-lesion claims 3.9% vs 2.6%, cancer difference not significant (not-because; no dates, window empty).
+
+Looked at and rejected (13 read of 80 candidates):
+- Virtual coach for hernia patients (NCT05797974): no AI described, 28 vs 4 participants, 3 completers.
+- COVER-ALL ablation imaging (NCT04083378): image-registration software, AI not described in the record.
+- Nursing students generative AI plus project teaching (BMC Med Educ): single-group pre-post, self-rated scales, no number.
+- TAILORED-AF post hoc analysis (Heart Rhythm): mechanism of atrial tachycardias, not an effect of the AI.
+- Cardiac ultrasound training RCT (Ultrasound J, full text): AI arm was non-inferior only and no gain over traditional teaching; students scanning a model, not drafted this run.
+- Several medRxiv items (LLM assistance on-site physicians, substance misuse screening, ED heart-failure aid): HTTP 403 on the preprint page, not read.
+- Protocols, reviews, retrospective models, benchmarks, datasets and surveys: not entries.

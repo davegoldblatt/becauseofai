@@ -1,0 +1,81 @@
+id: skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent
+section: not-because
+rank: 337
+headline: >-
+  Offering free access to an AI skin cancer app (SkinVision) to Dutch health-insurance members did not significantly
+  raise skin cancer detection (2·7% vs 2·3%) but did raise claims for benign skin lesions (3·9% vs 2·6%), in a
+  randomised trial of 19,009 participants.
+impact: "More care for benign lesions, no significant cancer gain"
+impact_number: "3·9% vs 2·6%"
+impact_label: "of participants with claims for benign skin lesions at 12 months, offered the AI app vs care as usual"
+summary: >-
+  Adults insured with a Rotterdam-area not-for-profit insurer were randomised 3:2 to free access to an AI skin cancer risk
+  app or to care as usual, and their insurance claims for skin lesions were followed for 12 months.
+caveat: >-
+  A preprint, unblinded and measured through insurance claims; the cancer difference was not statistically significant,
+  and the study shows more care for benign lesions rather than whether the extra detections were early or life-saving.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: A
+  attribution: isolated
+  window: null
+comparison: "Free access to the SkinVision AI app (with teledermatologist review) vs care as usual, 3:2 randomisation, 12-month insurance claims"
+effect:
+  relative: "Claims for (pre)malignant skin lesions 2·7% (n=305) with the app vs 2·3% (n=171) without, not statistically significant"
+  absolute: "Claims for benign skin lesions 3·9% (n=443) with the app vs 2·6% (n=198) without; mean cost per participant €63 vs €47"
+reach: "19,009 adult members of a Dutch not-for-profit health insurer living in and around Rotterdam"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2025-11-19
+  added: 2026-12-25
+  updated: 2026-12-25
+sources:
+  - title: "medRxiv preprint: The impact of a SmartPhone applicatiOn for skin cancer risk assessmenT on the healthcare system (SPOT-study): A randomized controlled trial (Smak Gregoor et al.)"
+    url: https://doi.org/10.1101/2025.11.18.25340297
+    doi: 10.1101/2025.11.18.25340297
+    type: primary
+conflicts: "Funded by the insurer DSW and by SkinVision, the app's maker, which gave an unrestricted research grant to the Erasmus MC dermatology department; the trial was investigator-initiated and designed. It is a preprint and has not been peer reviewed."
+what_would_change: "A peer-reviewed version with stage-at-diagnosis and longer follow-up, or a trial in a higher-risk population where the balance of benefit and extra care could differ."
+notes: >-
+  Filed under not-because: the app arm did not significantly raise skin cancer claims and significantly raised claims, surgery and cost for benign lesions.
+  The text says the protocol was preregistered but gives no registry id, so evidence A rests on that statement.
+  verify: the source gives recruitment (August to December 2021) and follow-up lengths but no stated period in which the outcomes occurred, so no achieved dates are set and the window is left empty.
+history:
+  - date: 2026-12-25
+    note: Added by the backfill run.
+rationale: Participants were randomised to access to the app or to care as usual, so the arms differ in the AI app and the teledermatologist check that is part of its standard service.
+receipts:
+  - field: headline
+    quote: "(2·7% (n=305) vs. 2·3% (n=171)"
+    locator: Abstract, Findings
+    source: 0
+  - field: headline
+    quote: "(3·9% (n=443) vs. 2·6% (n=198)"
+    locator: Abstract, Findings
+    source: 0
+  - field: headline
+    quote: Among the 19,009 participants
+    locator: Abstract, Findings
+    source: 0
+  - field: impact_number
+    quote: "(3·9% (n=443) vs. 2·6% (n=198)"
+    locator: Abstract, Findings
+    source: 0
+  - field: effect.relative
+    quote: "(2·7% (n=305) vs. 2·3% (n=171)"
+    locator: Abstract, Findings
+    source: 0
+  - field: effect.absolute
+    quote: "(3·9% (n=443) vs. 2·6% (n=198)"
+    locator: Abstract, Findings
+    source: 0
+  - field: effect.absolute
+    quote: "(€63 (95% CI 58 to -67), vs. €47 (41 to -52); p<0·001)"
+    locator: Abstract, Findings
+    source: 0
+  - field: reach
+    quote: Among the 19,009 participants
+    locator: Abstract, Findings
+    source: 0

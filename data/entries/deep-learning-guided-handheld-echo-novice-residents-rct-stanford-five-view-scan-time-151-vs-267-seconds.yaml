@@ -1,0 +1,75 @@
+id: deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds
+section: because
+rank: 332
+headline: >-
+  Because of AI, internal medicine residents with no sonography training who used a deep-learning-guided handheld
+  ultrasound for two weeks acquired a five-view echocardiogram in a median of 151 seconds, against 267 seconds for
+  residents using the same device without the guidance, in a randomised trial at Stanford.
+impact: "Faster echo scans by novices"
+impact_number: "151 s vs 267 s"
+impact_label: "median time for novice residents to acquire a five-view limited echocardiogram, with vs without deep-learning guidance"
+summary: >-
+  Residents on inpatient general medicine wards were randomised to a portable ultrasound with or without real-time
+  deep-learning probe guidance for two weeks of routine care, then timed scanning a standardised patient on a different
+  device.
+caveat: >-
+  Outcomes were timed on a standardised patient, not on the residents' own patients, in a single centre with 33 of 38
+  residents completing, and the images the residents took on wards were not reviewed.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "Philips Lumify portable ultrasound with Ultrasight deep-learning guidance vs the same Lumify device without it, 1:1 randomisation of residents"
+effect:
+  relative: "Median five-view acquisition time 151 s with deep-learning guidance against 267 s without"
+  absolute: "116 seconds shorter per five-view limited echocardiogram"
+reach: "Internal medicine residents with no prior sonography training, inpatient general medicine services at one academic medical centre"
+dates:
+  achieved_start: 2023-09
+  achieved_end: 2024-09
+  published: 2025-11-01
+  added: 2026-12-25
+  updated: 2026-12-25
+sources:
+  - title: "Biology Methods & Protocols: Limited echocardiogram acquisition by novice clinicians aided with deep learning: A randomized controlled trial (Kumar et al.), full text"
+    url: https://doi.org/10.1093/biomethods/bpaf083
+    doi: 10.1093/biomethods/bpaf083
+    type: primary
+conflicts: "One author reports consultant fees from Caption Health, stated to be unrelated; the paper says the study was investigator-initiated, funding none declared, and that no device manufacturer oversaw or reviewed the data. The deep-learning software is the commercial Ultrasight product."
+what_would_change: "Replication measuring image quality and diagnostic yield on residents' own patients, or in clinicians outside residency."
+notes: >-
+  The paper lists ClinicalTrials.gov NCT05900440; the registration date was not in the text read, so evidence is B.
+  verify: the abstract gives 152 s and 266 s; the results text and Table 2 give 151 s and 267 s. The results text is used here.
+  The 116-second difference is computed from the two stated medians.
+  Window argued as pre: the trial ran September 2023 to September 2024, before the window that opened in December 2025.
+history:
+  - date: 2026-12-25
+    note: Added by the backfill run.
+rationale: The two arms used the same portable ultrasound hardware and differed only in the deep-learning guidance software, so the comparison isolates the AI.
+receipts:
+  - field: headline
+    quote: "(median 151 s [IQR: 115–195]) compared to the non-DL group (median 267 s [IQR: 206–325]"
+    locator: Results, Primary outcome
+    source: 0
+  - field: impact_number
+    quote: "(median 151 s [IQR: 115–195]) compared to the non-DL group (median 267 s [IQR: 206–325]"
+    locator: Results, Primary outcome
+    source: 0
+  - field: effect.relative
+    quote: "(median 151 s [IQR: 115–195]) compared to the non-DL group (median 267 s [IQR: 206–325]"
+    locator: Results, Primary outcome
+    source: 0
+  - field: effect.absolute
+    quote: "(median 151 s [IQR: 115–195]) compared to the non-DL group (median 267 s [IQR: 206–325]"
+    locator: Results, Primary outcome
+    source: 0
+  - field: dates.achieved_start
+    quote: conducted at a single academic medical center from September 2023 through September 2024
+    locator: Methods, Study population and setting
+    source: 0
+  - field: dates.achieved_end
+    quote: conducted at a single academic medical center from September 2023 through September 2024
+    locator: Methods, Study population and setting
+    source: 0
