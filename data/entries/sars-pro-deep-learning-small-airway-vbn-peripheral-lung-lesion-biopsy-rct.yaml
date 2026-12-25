@@ -1,0 +1,73 @@
+id: sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct
+section: because
+rank: 331
+headline: >-
+  Because of a deep-learning-improved bronchoscopic navigation system, biopsies of peripheral lung lesions gave a
+  positive diagnosis in 91.49% of patients versus 62.50% with the original navigation system, in a randomized trial
+  of 95 patients.
+impact: "Higher diagnostic yield for lung biopsy (RCT)"
+impact_number: "91.49% vs 62.50%"
+impact_label: "positive diagnostic rate, SARS-pro deep-learning navigation vs original VBN system"
+summary: >-
+  Adults with peripheral pulmonary lesions were randomly assigned to biopsy guided by the SARS-pro system, which
+  reconstructs small airways with deep learning, or by the original virtual bronchoscopic navigation system.
+caveat: >-
+  Only the abstract could be read; single centre, 95 patients, and the comparison is against an older navigation
+  system rather than no navigation. Registration is not stated in the abstract.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: B
+  attribution: isolated
+  window: pre
+comparison: "SARS-pro (deep-learning small airway reconstruction) vs the original VBN system, 1:1 randomized, single centre"
+effect:
+  relative: null
+  absolute: "Positive diagnostic rate 43 (91.49%) vs. 30 (62.50%), P = 0.002, full analysis set"
+reach: "95 eligible subjects recruited at one hospital"
+dates:
+  achieved_start: 2023-08
+  achieved_end: 2024-12
+  published: 2025-12-11
+  added: 2026-12-25
+  updated: 2026-12-25
+sources:
+  - title: "Efficacy of a virtual bronchoscopic navigation system improved by deep learning for biopsy of peripheral lung lesions: a single-center randomized controlled trial (International Journal of Surgery), abstract via Europe PMC"
+    url: https://doi.org/10.1097/JS9.0000000000004391
+    doi: 10.1097/JS9.0000000000004391
+    type: primary
+conflicts: "Only the abstract was read, so funding and disclosures could not be checked; the authors developed the modified system they tested."
+what_would_change: null
+notes: >-
+  verify: only the abstract was read; trial registration is not stated in it, so evidence is B rather than A.
+  verify: the control is the original VBN system, so the effect is of the deep-learning improvement, not of navigation itself.
+related: []
+history:
+  - date: 2026-12-25
+    note: Added by the backfill run.
+rationale: Patients were randomized 1:1 to biopsy with the deep-learning SARS-pro system or the original VBN system, so the arms differ only by the AI improvement.
+receipts:
+  - field: headline
+    quote: "43 (91.49%) vs. 30 (62.50%), P = 0.002"
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: "43 (91.49%) vs. 30 (62.50%), P = 0.002"
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: "43 (91.49%) vs. 30 (62.50%), P = 0.002"
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: Ninety-five eligible subjects were recruited
+    locator: Abstract, Results
+    source: 0
+  - field: dates.achieved_start
+    quote: between August 2023 and December 2024
+    locator: Abstract, Methods
+    source: 0
+  - field: dates.achieved_end
+    quote: between August 2023 and December 2024
+    locator: Abstract, Methods
+    source: 0

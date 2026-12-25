@@ -1791,3 +1791,16 @@ Looked at (82 candidates; 7 read) and rejected:
 - UniverSel sodium-intake tool (Nutrients): estimation-tool validation, no outcome in people.
 - Dutch parents' attitudes to paediatric AI: survey of opinion.
 - Remaining medRxiv and PubMed items: model development, reviews, meta-analyses, protocols or retrospective scores only.
+
+## 2026-12-25, slice 100: papers and trial results, 2025-12-08 to 2025-12-15
+
+Drafted (1):
+- sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct: randomized trial, 95 patients, positive diagnostic rate 91.49% vs 62.50%; abstract only, so reasonable at best (because, evidence B).
+
+Looked at (about 45 candidates; 4 read) and rejected:
+- Antimicrobial prescribing CDSS (Lancet Digital Health): clinical vignettes with clinicians, no patients.
+- CADe plus mucosal exposure device colonoscopy (Clin Transl Gastroenterol): CADe in both arms, the device is the tested change, compared with historical data.
+- OUD machine-learning phenotype (medRxiv, Yale ADAPT): outcomes are AUC and predictive values only.
+- Adapt2Quit correction: erratum to a protocol, already an entry.
+- CGM after discharge (NCT05360056): no AI intervention.
+- Remaining PubMed and medRxiv items: model development, reviews, surveys, meta-analyses, Mendelian randomization or retrospective scores only.
