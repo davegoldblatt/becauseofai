@@ -902,3 +902,17 @@ Dropped: AEA registrations in development or ongoing, EdArXiv review and Monte C
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - Source errors: 194 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+
+## 2026-12-25
+
+No entries drafted today (142 candidates, 7 flagged randomized).
+
+- Certified LLM diagnostic decision support in rheumatology: RCT, 82 physicians (RMD Open). [link](https://doi.org/10.1136/rmdopen-2026-007591). NCT07166692. Abstract read: vignette-based, no patients, top-1 accuracy not different between arms; faster case time (94 s vs 206 s). Fails "reached people" for now. Missing: any patient-facing outcome.
+- SONATA-A: AI echocardiography for cardiac amyloidosis, 5,000 people at 9 centres (thewitfire.in). [link](https://thewitfire.in/sonata-a-study-ai-echocardiography-cardiac-amyloidosis-asians-5000-participants-9-centres-singapore-china-nhcs-nuhcs-sahzu-us2-ai/). Study just starting. Missing: results, dates, comparison.
+
+Dropped: AEA registration in development (20514), nurse vignette study, medRxiv prediction, benchmark and validation papers, surveys, reviews, lawsuit and opinion news, the Berlin discharge-summary pilot (already logged 12-23).
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- Source errors: 178 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
