@@ -916,3 +916,17 @@ Dropped: AEA registration in development (20514), nurse vignette study, medRxiv 
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - Source errors: 178 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+
+## 2026-12-26
+
+No entries drafted today (79 candidates, 4 flagged randomized).
+
+- Face score from one routine ED photo predicting 30-day death (earth.com). [link](https://www.earth.com/science/ai-found-a-risk-of-death-in-patients-hospital-photos-that-their-vital-signs-missed/). Prediction study; no patients changed course. Missing: the paper, any intervention or outcome comparison.
+- Mental-health and rheumatology RCTs seen already: RMD Open certified-LLM rheumatology trial (logged 12-25, vignette-based).
+
+Dropped: BMC Medical Ethics student-perception RCT, nurse vignette study, medRxiv benchmark and prediction preprints (DR. INFO, SYPA, reoffending, COVID county, dengue), colposcopy and cytology validations, reviews, surveys, NBER theory papers, and news items with no organisation-reported number.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- Source errors: 205 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
