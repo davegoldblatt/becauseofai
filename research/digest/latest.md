@@ -1,4 +1,4 @@
-Because of AI, the day in plain words. Facts gathered 2026-12-25 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
+Because of AI, the day in plain words. Facts gathered 2026-12-26 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
 
 WHAT WE POSTED
 - Nothing new was posted to the account.
@@ -10,44 +10,26 @@ PEOPLE WHO REPLIED TO OR MENTIONED THE ACCOUNT (last 7 days, 0 new since yesterd
 - None.
 
 SITE TRAFFIC
-- 2026-12-24: 60 page views, 59 visits.
-  - /: 23
-  - /entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time: 3
-  - /entry/columbia-epic-ai-draft-replies-null: 3
+- 2026-12-25: 62 page views, 58 visits.
+  - /: 31
+  - /entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower: 3
+  - /entry/waymo-injury-crashes: 3
+  - /entry/octopus-energy-arlo-ai-email-assistant-customer-satisfaction: 3
+  - /changelog: 2
   - /entry/alertcalifornia-ai-cameras-before-911: 2
-  - /entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower: 2
-  - /entry/waymo-injury-crashes: 2
-  - /entry/computer-aided-detection-colonoscopy-adr-before-after-tertiary-centre-24-endoscopists: 2
-  - /entry/gpt4-wechat-agent-postoperative-care-orthopedic-rct-shenyang-physical-health-1-month: 2
+  - /entry/wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london: 2
+  - /entry/sierra-leone-gemini-math: 2
 
 THE REGISTRY
 - Live on the site, strict: 35 benefits, 15 null results, 5 watchlist items. Less certain, behind the switch: 17 reasonable, 92 speculative. Held off the site: 238.
-
-ENTRIES ADDED OR CHANGED IN THE LAST DAY
-- added: "An AI virtual patient simulator raised medical students' self-rated communication skills by 1.14 points, less than the 1.50 points from actor-based training, though it cost £33.48 per student against £61.75, in a crossover study at two UK medical schools." (held because the two models graded it differently)
-- added: "Because of AI, internal medicine residents with no sonography training who used a deep-learning-guided handheld ultrasound for two weeks acquired a five-view echocardiogram in a median of 151 seconds, against 267 seconds for residents using the same device without the guidance, in a randomised trial at Stanford." (held because a number on the entry is not in the source word for word)
-- added: "Because of AI, a low-dose coronary CT protocol that paired deep-learning image reconstruction with 80 kVp scanning and stronger contrast cut obese patients' effective radiation dose to 1.06 mSv, against 2.27 mSv on the standard protocol, in a randomised trial of 100 patients in Hangzhou." (held because the two models graded it differently)
-- added: "Because of AI, patients with cancer who were given a radiologist-reviewed, LLM-simplified version of their CT restaging report read it in a median of 2 minutes, against 7 minutes for those given the standard report, in a controlled trial of 200 adults." (live: https://becauseofai.org/entry/llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes)
-- added: "Because of AI lung nodule software, three US lung nodule clinics saw 232 new patients in matched months a year after go-live, up from 138 before, in a before-and-after study written with the software's maker." (live: https://becauseofai.org/entry/optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232)
-- added: "Offering free access to an AI skin cancer app (SkinVision) to Dutch health-insurance members did not significantly raise skin cancer detection (2·7% vs 2·3%) but did raise claims for benign skin lesions (3·9% vs 2·6%), in a randomised trial of 19,009 participants." (held because the two models graded it differently)
-- added: "Because of a deep-learning-improved bronchoscopic navigation system, biopsies of peripheral lung lesions gave a positive diagnosis in 91.49% of patients versus 62.50% with the original navigation system, in a randomized trial of 95 patients." (held because the two models graded it differently)
-- added: "Because of an AI-configured 3D-printed template guiding needle insertion, 17 women with cervical cancer got a lower bladder dose (4.92 Gy versus 5.10 Gy) than with free-hand brachytherapy." (held because the two models graded it differently)
-- added: "Because of an AI chatbot handling postoperative follow-up, staff in five Chongqing urology departments spent 2.34 minutes per patient session instead of 7.85 minutes on two-way text follow-up after voluntary medical male circumcision." (held because a number on the entry is not in the source word for word)
-- added: "Because of AI-guided training that built progressively harder case curricula and highlighted diagnostic features, first-year pathology residents classified prostate biopsy images more accurately straight after training, and breast images more accurately two to three weeks later, than residents who practised unassisted, in a quasi-randomized study of 121 residents." (live: https://becauseofai.org/entry/ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai)
+- No entry was added or changed.
 
 WHAT THE SECOND MODEL DECIDED IN THE LAST DAY
-- "Because of an AI-configured 3D-printed template guiding needle insertion, 17 women with cervical cancer got a lower bladder dose (4.92 Gy versus 5.10 Gy) than with free-hand brachytherapy.": held because the two models graded it differently. evidence: drafter C, verifier could not grade; attribution: drafter isolated, verifier bundled.
-- "Because of an AI chatbot handling postoperative follow-up, staff in five Chongqing urology departments spent 2.34 minutes per patient session instead of 7.85 minutes on two-way text follow-up after voluntary medical male circumcision.": held because a number on the entry is not in the source word for word. reach (receipt 4): contradicted, Although the abstract says 671 enrolled, the detailed results identify 671 eligible, 196 excluded, and 475 randomized; 388 completed follow-up..
-- "An AI chatbot did not beat peer role-play for exam practice: OSCE score differences were not significant among 19 Korean medicine students.": held because a number on the entry is not in the source word for word. effect.absolute (receipt 3): contradicted, The Results section gives the peer-role-play patient-education score as 22.0, whereas the entry and abstract give 22.2..
-- "Because of AI-guided training that built progressively harder case curricula and highlighted diagnostic features, first-year pathology residents classified prostate biopsy images more accurately straight after training, and breast images more accurately two to three weeks later, than residents who practised unassisted, in a quasi-randomized study of 121 residents.": agreed, so it is live. The abstract supports the reported accuracy gains and participant counts in a quasi-randomized comparison involving actual trainees. It does not establish when the benefits occurred or demonstrate improved patient care.
 - "An AI virtual patient simulator raised medical students' self-rated communication skills by 1.14 points, less than the 1.50 points from actor-based training, though it cost £33.48 per student against £61.75, in a crossover study at two UK medical schools.": held because the two models graded it differently. evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.
-- "Real-time AI polyp detection raised the adenoma detection rate from 36.1% to 52.3% in a randomized trial of 998 colonoscopy patients at two Korean hospitals.": held because a number on the entry is not in the source word for word. dates.achieved_start (receipt 7): unsupported, The source establishes May 2023, but not the specific day 2023-05-01.; dates.achieved_end (receipt 8): unsupported, The source establishes April 2025, but not the specific day 2025-04-30..
 - "Because of AI, internal medicine residents with no sonography training who used a deep-learning-guided handheld ultrasound for two weeks acquired a five-view echocardiogram in a median of 151 seconds, against 267 seconds for residents using the same device without the guidance, in a randomised trial at Stanford.": held because a number on the entry is not in the source word for word. headline (receipt 1): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; impact_number (receipt 2): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.relative (receipt 3): contra
 - "Because of AI, a low-dose coronary CT protocol that paired deep-learning image reconstruction with 80 kVp scanning and stronger contrast cut obese patients' effective radiation dose to 1.06 mSv, against 2.27 mSv on the standard protocol, in a randomised trial of 100 patients in Hangzhou.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
-- "AI polyp detection gave only a non-significant rise in the adenoma detection rate (63.4% vs 57.3%, p = 0.08) in a randomized colonoscopy trial at a New Zealand hospital.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
-- "With generative AI help, 72.8% of pharmacy students gave peers feedback on how to improve, against 22.8% writing it unaided, in a randomized study of 129 students.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
-- "Because of AI, patients with cancer who were given a radiologist-reviewed, LLM-simplified version of their CT restaging report read it in a median of 2 minutes, against 7 minutes for those given the standard report, in a controlled trial of 200 adults.": agreed, so it is live. The truncated abstract supports 200 participants and median reading times of 2 versus 7 minutes during April–May 2025. Alternating assignment supports a controlled comparison, but mandatory radiologist review prevents isolating the AI contribution, and preregistration and disclosures cannot be asses
-- "Because of AI lung nodule software, three US lung nodule clinics saw 232 new patients in matched months a year after go-live, up from 138 before, in a before-and-after study written with the software's maker.": agreed, so it is live. The vendor-involved before-and-after study supports increased clinic attendance from 138 to 232 patients, but cannot establish causality or improved cancer outcomes. The supplied document is an October 14, 2026 PLOS One paper, rather than the November 2025 preprint identified in the entry.
+- "llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes": agreed, so it is live. The truncated abstract supports 200 participants and median reading times of 2 versus 7 minutes during April–May 2025. Alternating assignment supports a controlled comparison, but mandatory radiologist review prevents isolating the AI contribution, and preregistration and disclosures cannot be asses
+- "optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232": agreed, so it is live. The vendor-involved before-and-after study supports increased clinic attendance from 138 to 232 patients, but cannot establish causality or improved cancer outcomes. The supplied document is an October 14, 2026 PLOS One paper, rather than the November 2025 preprint identified in the entry.
 - "Because of a deep-learning-improved bronchoscopic navigation system, biopsies of peripheral lung lesions gave a positive diagnosis in 91.49% of patients versus 62.50% with the original navigation system, in a randomized trial of 95 patients.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
 - "Offering free access to an AI skin cancer app (SkinVision) to Dutch health-insurance members did not significantly raise skin cancer detection (2·7% vs 2·3%) but did raise claims for benign skin lesions (3·9% vs 2·6%), in a randomised trial of 19,009 participants.": held because the two models graded it differently. attribution: drafter isolated, verifier bundled; window: drafter no grade, verifier pre.
 
@@ -291,10 +273,12 @@ STILL HELD OFF THE SITE (238)
 - "Because of AI, an ambient scribe and a language model drafted written feedback for first-year Yale medical students that scored a median 3.00 on a 0 to 5 feedback-quality scale, against 2.00 for instructors writing alone.": the two models graded it differently (since 2026-12-01). evidence: drafter B, verifier could not grade.
 - "Because of AI, obstetrics and gynecology residents who trained with an AI virtual-patient platform scored higher on colposcopy case analysis after one month than residents on traditional teaching alone, in a randomized trial of 60 residents at two Chinese teaching hospitals.": the two models graded it differently (since 2026-11-15). evidence: drafter B, verifier could not grade.
 
-LEADS THE MORNING SCAN LOGGED (3)
+LEADS THE MORNING SCAN LOGGED (5)
+- Certified LLM diagnostic decision support in rheumatology: RCT, 82 physicians (RMD Open). [link](https://doi.org/10.1136/rmdopen-2026-007591). NCT07166692. Abstract read: vignette-based, no patients, top-1 accuracy not different between arms; faster case time (94 s vs 206 s). Fails "reached people" for now. Missing: any patient-facing outcome.
+- SONATA-A: AI echocardiography for cardiac amyloidosis, 5,000 people at 9 centres (thewitfire.in). [link](https://thewitfire.in/sonata-a-study-ai-echocardiography-cardiac-amyloidosis-asians-5000-participants-9-centres-singapore-china-nhcs-nuhcs-sahzu-us2-ai/). Study just starting. Missing: results, dates, comparison.
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
-- Source errors: 194 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+- Source errors: 178 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
 
 NOTES
 - X: X API 402 on /users/2113445461487144960/tweets: credits depleted
