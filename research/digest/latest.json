@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T14:11:22.908Z",
-  "since": "2026-12-25T14:11:22Z",
+  "generated_at": "2026-12-27T14:33:10.473Z",
+  "since": "2026-12-26T14:33:10Z",
   "site": "https://becauseofai.org",
   "entries": {
     "published": 164,
@@ -1684,71 +1684,14 @@
       }
     ]
   },
-  "verifications": [
-    {
-      "id": "ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50",
-      "date": "2026-12-25",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.",
-      "record": "ai-virtual-patient-simulator-vs-actors-consultation-skills-medical-students-crossover-nottingham-skills-gain-1-14-vs-1-50/2026-12-25.json"
-    },
-    {
-      "id": "deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds",
-      "date": "2026-12-25",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "headline (receipt 1): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; impact_number (receipt 2): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.relative (receipt 3): contra",
-      "record": "deep-learning-guided-handheld-echo-novice-residents-rct-stanford-five-view-scan-time-151-vs-267-seconds/2026-12-25.json"
-    },
-    {
-      "id": "dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv",
-      "date": "2026-12-25",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "dlir-80kvp-low-dose-ccta-obese-patients-rct-zhejiang-radiation-dose-1-06-vs-2-27-msv/2026-12-25.json"
-    },
-    {
-      "id": "llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes",
-      "date": "2026-12-25",
-      "result": "published",
-      "reason": null,
-      "detail": "The truncated abstract supports 200 participants and median reading times of 2 versus 7 minutes during April–May 2025. Alternating assignment supports a controlled comparison, but mandatory radiologist review prevents isolating the AI contribution, and preregistration and disclosures cannot be asses",
-      "record": "llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes/2026-12-25.json"
-    },
-    {
-      "id": "optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232",
-      "date": "2026-12-25",
-      "result": "published",
-      "reason": null,
-      "detail": "The vendor-involved before-and-after study supports increased clinic attendance from 138 to 232 patients, but cannot establish causality or improved cancer outcomes. The supplied document is an October 14, 2026 PLOS One paper, rather than the November 2025 preprint identified in the entry.",
-      "record": "optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232/2026-12-25.json"
-    },
-    {
-      "id": "sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct",
-      "date": "2026-12-25",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "sars-pro-deep-learning-small-airway-vbn-peripheral-lung-lesion-biopsy-rct/2026-12-25.json"
-    },
-    {
-      "id": "skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent",
-      "date": "2026-12-25",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "attribution: drafter isolated, verifier bundled; window: drafter no grade, verifier pre.",
-      "record": "skinvision-ai-skin-cancer-app-rct-rotterdam-insurer-19009-benign-lesion-claims-3-9-vs-2-6-percent/2026-12-25.json"
-    }
-  ],
+  "verifications": [],
   "announced": [],
   "leads_added": [
-    "Certified LLM diagnostic decision support in rheumatology: RCT, 82 physicians (RMD Open). [link](https://doi.org/10.1136/rmdopen-2026-007591). NCT07166692. Abstract read: vignette-based, no patients, top-1 accuracy not different between arms; faster case time (94 s vs 206 s). Fails \"reached people\" for now. Missing: any patient-facing outcome.",
-    "SONATA-A: AI echocardiography for cardiac amyloidosis, 5,000 people at 9 centres (thewitfire.in). [link](https://thewitfire.in/sonata-a-study-ai-echocardiography-cardiac-amyloidosis-asians-5000-participants-9-centres-singapore-china-nhcs-nuhcs-sahzu-us2-ai/). Study just starting. Missing: results, dates, comparison.",
+    "Face score from one routine ED photo predicting 30-day death (earth.com). [link](https://www.earth.com/science/ai-found-a-risk-of-death-in-patients-hospital-photos-that-their-vital-signs-missed/). Prediction study; no patients changed course. Missing: the paper, any intervention or outcome comparison.",
+    "Mental-health and rheumatology RCTs seen already: RMD Open certified-LLM rheumatology trial (logged 12-25, vignette-based).",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
     "waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.",
-    "Source errors: 178 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run."
+    "Source errors: 205 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run."
   ],
   "x": {
     "username": "",
@@ -1758,41 +1701,41 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-25",
-    "pageviews": 62,
-    "visits": 58,
+    "day": "2026-12-26",
+    "pageviews": 20,
+    "visits": 17,
     "top_paths": [
       {
         "path": "/",
-        "views": 31
+        "views": 11
+      },
+      {
+        "path": "/entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time",
+        "views": 3
+      },
+      {
+        "path": "/entry/dwp-microsoft-365-copilot-trial-comparison-group-time-saved",
+        "views": 1
       },
       {
         "path": "/entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower",
-        "views": 3
+        "views": 1
       },
       {
-        "path": "/entry/waymo-injury-crashes",
-        "views": 3
+        "path": "/not-because-of-ai",
+        "views": 1
       },
       {
-        "path": "/entry/octopus-energy-arlo-ai-email-assistant-customer-satisfaction",
-        "views": 3
+        "path": "/entry/uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai",
+        "views": 1
       },
       {
-        "path": "/changelog",
-        "views": 2
+        "path": "/entry/masai-ai-mammography",
+        "views": 1
       },
       {
-        "path": "/entry/alertcalifornia-ai-cameras-before-911",
-        "views": 2
-      },
-      {
-        "path": "/entry/wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london",
-        "views": 2
-      },
-      {
-        "path": "/entry/sierra-leone-gemini-math",
-        "views": 2
+        "path": "/about",
+        "views": 1
       }
     ]
   },

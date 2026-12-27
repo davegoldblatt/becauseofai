@@ -1,4 +1,4 @@
-Because of AI, the day in plain words. Facts gathered 2026-12-26 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
+Because of AI, the day in plain words. Facts gathered 2026-12-27 14:33 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
 
 WHAT WE POSTED
 - Nothing new was posted to the account.
@@ -10,28 +10,19 @@ PEOPLE WHO REPLIED TO OR MENTIONED THE ACCOUNT (last 7 days, 0 new since yesterd
 - None.
 
 SITE TRAFFIC
-- 2026-12-25: 62 page views, 58 visits.
-  - /: 31
-  - /entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower: 3
-  - /entry/waymo-injury-crashes: 3
-  - /entry/octopus-energy-arlo-ai-email-assistant-customer-satisfaction: 3
-  - /changelog: 2
-  - /entry/alertcalifornia-ai-cameras-before-911: 2
-  - /entry/wysa-ai-conversational-agent-talking-therapies-waitlist-depression-rct-null-cnwl-london: 2
-  - /entry/sierra-leone-gemini-math: 2
+- 2026-12-26: 20 page views, 17 visits.
+  - /: 11
+  - /entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time: 3
+  - /entry/dwp-microsoft-365-copilot-trial-comparison-group-time-saved: 1
+  - /entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower: 1
+  - /not-because-of-ai: 1
+  - /entry/uw-madison-ambient-ai-stepped-wedge-rct-practitioner-work-exhaustion-66-clinicians-nejm-ai: 1
+  - /entry/masai-ai-mammography: 1
+  - /about: 1
 
 THE REGISTRY
 - Live on the site, strict: 35 benefits, 15 null results, 5 watchlist items. Less certain, behind the switch: 17 reasonable, 92 speculative. Held off the site: 238.
 - No entry was added or changed.
-
-WHAT THE SECOND MODEL DECIDED IN THE LAST DAY
-- "An AI virtual patient simulator raised medical students' self-rated communication skills by 1.14 points, less than the 1.50 points from actor-based training, though it cost £33.48 per student against £61.75, in a crossover study at two UK medical schools.": held because the two models graded it differently. evidence: drafter B, verifier could not grade; attribution: drafter isolated, verifier bundled.
-- "Because of AI, internal medicine residents with no sonography training who used a deep-learning-guided handheld ultrasound for two weeks acquired a five-view echocardiogram in a median of 151 seconds, against 267 seconds for residents using the same device without the guidance, in a randomised trial at Stanford.": held because a number on the entry is not in the source word for word. headline (receipt 1): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; impact_number (receipt 2): contradicted, The results support 151 versus 267 seconds, but the abstract reports 152 versus 266 seconds.; effect.relative (receipt 3): contra
-- "Because of AI, a low-dose coronary CT protocol that paired deep-learning image reconstruction with 80 kVp scanning and stronger contrast cut obese patients' effective radiation dose to 1.06 mSv, against 2.27 mSv on the standard protocol, in a randomised trial of 100 patients in Hangzhou.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
-- "llm-simplified-oncologic-ct-reports-cancer-patients-quasi-randomized-radiology-llama-reading-time-7-to-2-minutes": agreed, so it is live. The truncated abstract supports 200 participants and median reading times of 2 versus 7 minutes during April–May 2025. Alternating assignment supports a controlled comparison, but mandatory radiologist review prevents isolating the AI contribution, and preregistration and disclosures cannot be asses
-- "optellum-lung-nodule-ai-three-us-clinics-before-after-new-patients-138-to-232": agreed, so it is live. The vendor-involved before-and-after study supports increased clinic attendance from 138 to 232 patients, but cannot establish causality or improved cancer outcomes. The supplied document is an October 14, 2026 PLOS One paper, rather than the November 2025 preprint identified in the entry.
-- "Because of a deep-learning-improved bronchoscopic navigation system, biopsies of peripheral lung lesions gave a positive diagnosis in 91.49% of patients versus 62.50% with the original navigation system, in a randomized trial of 95 patients.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
-- "Offering free access to an AI skin cancer app (SkinVision) to Dutch health-insurance members did not significantly raise skin cancer detection (2·7% vs 2·3%) but did raise claims for benign skin lesions (3·9% vs 2·6%), in a randomised trial of 19,009 participants.": held because the two models graded it differently. attribution: drafter isolated, verifier bundled; window: drafter no grade, verifier pre.
 
 STILL HELD OFF THE SITE (238)
 - "Because of an autonomous AI eye exam at the point of care, 98% of non-White and 99.5% of White youth with diabetes completed a diabetic retinopathy screen, though before it fewer non-White youth had had a prior exam.": the two models graded it differently (since 2026-11-23). evidence: drafter C, verifier could not grade.
@@ -274,11 +265,11 @@ STILL HELD OFF THE SITE (238)
 - "Because of AI, obstetrics and gynecology residents who trained with an AI virtual-patient platform scored higher on colposcopy case analysis after one month than residents on traditional teaching alone, in a randomized trial of 60 residents at two Chinese teaching hospitals.": the two models graded it differently (since 2026-11-15). evidence: drafter B, verifier could not grade.
 
 LEADS THE MORNING SCAN LOGGED (5)
-- Certified LLM diagnostic decision support in rheumatology: RCT, 82 physicians (RMD Open). [link](https://doi.org/10.1136/rmdopen-2026-007591). NCT07166692. Abstract read: vignette-based, no patients, top-1 accuracy not different between arms; faster case time (94 s vs 206 s). Fails "reached people" for now. Missing: any patient-facing outcome.
-- SONATA-A: AI echocardiography for cardiac amyloidosis, 5,000 people at 9 centres (thewitfire.in). [link](https://thewitfire.in/sonata-a-study-ai-echocardiography-cardiac-amyloidosis-asians-5000-participants-9-centres-singapore-china-nhcs-nuhcs-sahzu-us2-ai/). Study just starting. Missing: results, dates, comparison.
+- Face score from one routine ED photo predicting 30-day death (earth.com). [link](https://www.earth.com/science/ai-found-a-risk-of-death-in-patients-hospital-photos-that-their-vital-signs-missed/). Prediction study; no patients changed course. Missing: the paper, any intervention or outcome comparison.
+- Mental-health and rheumatology RCTs seen already: RMD Open certified-LLM rheumatology trial (logged 12-25, vignette-based).
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
-- Source errors: 178 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+- Source errors: 205 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
 
 NOTES
 - X: X API 402 on /users/2113445461487144960/tweets: credits depleted
