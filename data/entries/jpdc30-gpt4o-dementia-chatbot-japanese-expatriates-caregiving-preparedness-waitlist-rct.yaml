@@ -88,22 +88,22 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-16
-  content: c88b5fd5533bab70600f93de90bf35efda6a843bdb9c898b92236b97a42ff74d
+  model: claude-opus-5-5
+  date: 2026-12-27
+  content: 0f5edc78fef2c4ff3c65031b1e8409b65431673424df3abdbc704a76f68bd342
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-16
+    model: claude-opus-5-5
+    date: 2026-12-27
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-16
+    date: 2026-12-27
     verdict: fail
-  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-27.json
 held:
   reason: ungrounded
   since: 2026-12-16
-  detail: "reach (receipt 4): unsupported, The quote counts 57 recruits, whereas the entry counts 56 randomized participants; the latter and the 37/19 allocation are confirmed in subsequent sentences.."
-  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
+  detail: "dates.achieved_start (receipt 9): unsupported, March 2025 dates recruitment, while benefits were assessed after one month of chatbot access; the first assessment month is not specified.."
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-27.json

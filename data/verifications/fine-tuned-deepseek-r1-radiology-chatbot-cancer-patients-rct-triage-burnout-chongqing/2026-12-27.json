@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
+  "date": "2026-12-27",
+  "as_of": "2026-12-27",
+  "entry_sha256": "94b7b450c8fbda0aca4a92cbc6819c7d14b7fe8d1050f91a1c1fe8f4b0e3f933",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-27"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1186/s12967-026-07738-6",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-27T18:47:36.253Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12958658/fullTextXML",
+      "sha256": "02dea7ae8d485986c4b9d7559146cbb7dc4a7cb76f2714f313712986edae558d",
+      "chars": 42945,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "empathy (4.42 ± 0.53 vs. 3.88 ± 0.67, P  = 0.002)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "exhaustion (1.85 ± 0.91 vs. 2.40 ± 1.22, P  < 0.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "a total of 1424 eligible patients were included in Sub-trial 1",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "For Sub-trial 2, 638 eligible patients were included",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "A total of 150 RHPs participated in this study",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-27",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": null
+      },
+      "attribution_rationale": "The randomized clinical comparison was providers using REC versus providers alone, with standardized training in both groups.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the paper supplies a registration date but no calendar dates for recruitment, intervention, or outcome measurement."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The paper declares no conflicts and reports public foundation funding; no vendor funding, equity, patent, or licence is disclosed."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The trial's calendar dates cannot be established from the supplied text; registration and publication dates do not date the measured benefit."
+      },
+      "summary": "The paper reports prospectively registered randomized trials and supports all receipted ratings and participant counts. It does not establish when the benefits occurred, so the dating test fails and the window remains unknown."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22462,
+      "output": 655,
+      "total": 23117,
+      "cached": 0,
+      "reasoning": 274
+    },
+    "duration_ms": 16002
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The paper reports prospectively registered randomized trials and supports all receipted ratings and participant counts. It does not establish when the benefits occurred, so the dating test fails and the window remains unknown.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Not dated yet (The trial's calendar dates cannot be established from the supplied text; registration and publication dates do not date the measured benefit.)."
+    ]
+  }
+}

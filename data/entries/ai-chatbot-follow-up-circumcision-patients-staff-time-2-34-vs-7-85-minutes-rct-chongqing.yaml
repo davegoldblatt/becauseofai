@@ -80,22 +80,21 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-24
-  content: 3c5272fe3c470bfb5b7618381652917cc47c021c9f0aeae510fc71130428a552
+  model: claude-opus-5-5
+  date: 2026-12-27
+  content: 25d2556c9d0978c9e6eed62620ee134166ffb866a0bd97f5bab40c82cd8ffc25
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-24
+    model: claude-opus-5-5
+    date: 2026-12-27
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-24
-    verdict: fail
-  record: ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-24.json
-held:
-  reason: ungrounded
-  since: 2026-12-24
-  detail: "reach (receipt 4): contradicted, Although the abstract says 671 enrolled, the detailed results identify 671 eligible, 196 excluded, and 475 randomized; 388 completed follow-up.."
-  record: ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-24.json
+    date: 2026-12-27
+    verdict: pass
+  record: ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-27.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C."
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said bundled. The entry shows the drafter's grade, isolated; treat that grade as unsettled."

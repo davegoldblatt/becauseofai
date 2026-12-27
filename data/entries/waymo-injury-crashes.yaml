@@ -117,3 +117,20 @@ drafted:
   vendor: anthropic
   model: claude-opus-5-5
   date: 2026-12-27
+  content: c669d771fd996346accbe1ecab3fde6d7410e7e9c8ddf6887215e6267b78387b
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-27
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-27
+    verdict: fail
+  record: waymo-injury-crashes/2026-12-27.json
+held:
+  reason: ungrounded
+  since: 2026-12-27
+  detail: "dates.achieved_end (receipt 11): unsupported, The source gives September 2026, without establishing September 30 at day precision.."
+  record: waymo-injury-crashes/2026-12-27.json

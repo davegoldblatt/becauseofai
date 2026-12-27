@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12",
+  "date": "2026-12-27",
+  "as_of": "2026-12-27",
+  "entry_sha256": "56faeb25c58168a7e312c7ef750ad89ef7e272da0b842b17fe6648a61f62409a",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-27"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.nber.org/papers/w36146",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-27T18:47:18.816Z",
+      "final_url": "https://www.nber.org/papers/w36146",
+      "sha256": "7ff756f4fec64f76b2d92e7037a2cc3d2d302e857679f2c0a38f7a89ac850edb",
+      "chars": 4938,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "with gains reaching 0.066 standard deviations two years after adoption",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The gains are largest in middle schools, where the estimated effect is 0.136 standard deviations after two years.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "with gains reaching 0.066 standard deviations two years after adoption",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-27",
+    "output": {
+      "full_text": false,
+      "source_kind": "preprint",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "preprint",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The staggered difference-in-differences comparison evaluates district AI adoption accompanied by greater training and professional development, without isolating AI from that support.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the source reports time since adoption but no calendar dates for measured benefits."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The acknowledgements disclose academic and foundation support but establish no vendor funding, employment, equity, patent, or licence conflict."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because publication timing and years since adoption do not establish when the benefits occurred."
+      },
+      "summary": "The working-paper abstract supports the reported achievement gains from a nationwide observational comparison of district adoption. The supplied landing page lacks full methods and results and does not establish calendar dates for the benefits."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12927,
+      "output": 590,
+      "total": 13517,
+      "cached": 8576,
+      "reasoning": 147
+    },
+    "duration_ms": 14952
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The working-paper abstract supports the reported achievement gains from a nationwide observational comparison of district adoption. The supplied landing page lacks full methods and results and does not establish calendar dates for the benefits.",
+    "confidence": "speculative",
+    "relaxed": [
+      "Source 0 could be read only in part (an abstract or a summary), not the full document.",
+      "Not dated yet (The dated test fails because publication timing and years since adoption do not establish when the benefits occurred.).",
+      "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C."
+    ],
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "C",
+        "verifier": "B"
+      }
+    ]
+  }
+}
