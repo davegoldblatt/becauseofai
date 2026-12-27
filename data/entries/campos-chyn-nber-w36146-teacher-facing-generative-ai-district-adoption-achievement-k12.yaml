@@ -30,7 +30,7 @@ dates:
   achieved_end: null
   published: 2026-12-01
   added: 2026-12-19
-  updated: 2026-12-19
+  updated: 2026-12-27
 sources:
   - title: "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER Working Paper 36146)"
     url: https://www.nber.org/papers/w36146
@@ -45,8 +45,18 @@ related: []
 history:
   - date: 2026-12-19
     note: Added by the daily scout.
+  - date: 2026-12-27
+    note: "Corrected: added the missing headline receipts (0.066 SD overall, 0.136 SD in middle schools). No value changed."
 rationale: Districts are compared before and after adoption against not-yet-adopting districts, but adoption coincides with training and changed instruction, so the AI platform is bundled with those changes.
 receipts:
+  - field: headline
+    quote: with gains reaching 0.066 standard deviations two years after adoption
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: The gains are largest in middle schools, where the estimated effect is 0.136 standard deviations after two years.
+    locator: Abstract
+    source: 0
   - field: impact_number
     quote: with gains reaching 0.066 standard deviations two years after adoption
     locator: Abstract

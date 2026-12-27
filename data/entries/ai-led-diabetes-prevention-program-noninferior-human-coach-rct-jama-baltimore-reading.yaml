@@ -30,11 +30,11 @@ effect:
   absolute: "Primary composite achieved by 58 of 183 (31.7%) in the AI-led arm and 59 of 185 (31.9%) in the human-led arm; programme initiated by 93.4% vs 82.7%"
 reach: "368 adults with prediabetes and overweight or obesity, referred at two US clinical sites (Baltimore, Maryland and Reading, Pennsylvania)"
 dates:
-  achieved_start: 2021-10-11
+  achieved_start: 2021-10
   achieved_end: 2024-12-16
   published: 2025-12-16
   added: 2026-12-22
-  updated: 2026-12-22
+  updated: 2026-12-27
 sources:
   - title: "JAMA: An AI-Powered Lifestyle Intervention vs Human Coaching in the Diabetes Prevention Program: A Randomized Clinical Trial (Mathioudakis et al.), abstract via Europe PMC"
     url: https://doi.org/10.1001/jama.2025.19563
@@ -63,6 +63,8 @@ related: []
 history:
   - date: 2026-12-22
     note: "Added by the backfill run."
+  - date: 2026-12-27
+    note: "Corrected achieved start to October 2021: the paper gives October 11 and the registry October 1, so only the month is certain."
 rationale: Participants in both arms were referred to a lifestyle programme and the only difference was whether the coaching was fully automated by AI or led by a human, so the comparison isolates the AI-led delivery.
 receipts:
   - field: headline

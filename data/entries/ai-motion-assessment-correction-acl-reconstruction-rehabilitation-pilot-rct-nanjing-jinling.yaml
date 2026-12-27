@@ -6,6 +6,8 @@ headline: >-
   recovering from ACL reconstruction had higher knee-function and balance scores
   than those given conventional rehabilitation in a pilot randomized trial.
 impact: "Higher Lysholm, IKDC and balance scores over four months after ACL surgery"
+impact_number: "68.54 vs 66.08"
+impact_label: "Lysholm knee score (0–100) four months after surgery, AI-guided vs conventional rehab"
 summary: >-
   Patients who had arthroscopic ACL reconstruction at a hospital in Nanjing
   were randomized to conventional therapist-led exercise or to rehabilitation
@@ -23,18 +25,18 @@ ai_type: classic-ml
 grades:
   evidence: B
   attribution: bundled
-  window: null
+  window: pre
 comparison: "AI-based assessment and correction system-guided rehabilitation vs conventional therapist-led rehabilitation after ACL reconstruction, randomized by random number table"
 effect:
   relative: null
-  absolute: null
+  absolute: "Four months after surgery: Lysholm 68.54 vs 66.08 and IKDC 68.00 vs 65.15 (both 0–100), Berg Balance 48.08 vs 45.98"
 reach: "79 patients who completed follow-up at one hospital"
 dates:
-  achieved_start: null
+  achieved_start: 2024-06
   achieved_end: null
   published: 2026-01-10
   added: 2026-12-20
-  updated: 2026-12-20
+  updated: 2026-12-27
 sources:
   - title: "Evaluation of the Efficacy of an Artificial Intelligence-Based Assessment and Correction System in the Rehabilitation of Patients Following Anterior Cruciate Ligament Reconstruction Surgery (J Clin Med 2026;15(2):575)"
     url: https://doi.org/10.3390/jcm15020575
@@ -43,9 +45,10 @@ sources:
 conflicts: "Funded by the National Natural Science Foundation of China; the authors report no competing interests. The paper says engineers responsible for the AI-based assessment system were consulted in refining the protocol."
 what_would_change: null
 notes: >-
-  verify: the source gives recruitment between June and December 2024 but no
-  period for the benefit itself, so achieved dates and the window grade are
-  left empty.
+  Recruitment ran June to December 2024 with four months of follow-up, so the
+  benefit predates the window (pre), as the verifier also graded it on
+  2026-12-20. The end of follow-up is not stated (about April 2025 at the
+  latest by arithmetic), so achieved_end is left empty.
   verify: the paper calls itself a pilot randomized trial and mentions no trial
   registration, so evidence is B and not A.
   verify: both arms also did supervised training; the AI system bundles
@@ -54,6 +57,8 @@ related: []
 history:
   - date: 2026-12-20
     note: Added by the backfill run.
+  - date: 2026-12-27
+    note: "Re-graded window to pre (recruitment June to December 2024, as the verifier also found); added achieved start, the four-month scores as the absolute effect, and the poster number."
 rationale: The AI system bundled movement assessment, exercise prescription and real-time correction and was compared with conventional therapist-led rehabilitation, so the trial tests the package and not the AI alone.
 receipts:
   - field: headline
@@ -64,10 +69,46 @@ receipts:
     quote: Ultimately, 79 patients completed all follow-up and were included in the statistical analysis
     locator: Methods 2.1 Study Design and Participants
     source: 0
+  - field: impact_number
+    quote: "Trial Group\t47.49 ± 4.52\t57.51 ± 4.73\t64.10 ± 4.85\t68.54 ± 4.54"
+    locator: Table 5, Lysholm scores, four months post-surgery
+    source: 0
+  - field: impact_number
+    quote: "Control Group\t47.83 ± 4.92\t54.95 ± 5.39\t60.65 ± 5.11\t66.08 ± 5.08"
+    locator: Table 5, Lysholm scores, four months post-surgery
+    source: 0
+  - field: effect.absolute
+    quote: "Trial Group\t47.49 ± 4.52\t57.51 ± 4.73\t64.10 ± 4.85\t68.54 ± 4.54"
+    locator: Table 5, Lysholm scores
+    source: 0
+  - field: effect.absolute
+    quote: "Control Group\t47.83 ± 4.92\t54.95 ± 5.39\t60.65 ± 5.11\t66.08 ± 5.08"
+    locator: Table 5, Lysholm scores
+    source: 0
+  - field: effect.absolute
+    quote: "Trial Group\t48.33 ± 4.91\t57.18 ± 5.49\t63.51 ± 3.89\t68.00 ± 3.81"
+    locator: Table 6, IKDC scores
+    source: 0
+  - field: effect.absolute
+    quote: "Control Group\t47.88 ± 4.08\t54.08 ± 4.52\t60.75 ± 5.45\t65.15 ± 4.02"
+    locator: Table 6, IKDC scores
+    source: 0
+  - field: effect.absolute
+    quote: "Trial Group\t33.95 ± 2.70\t39.95 ± 1.96\t43.49 ± 2.25\t48.08 ± 2.26"
+    locator: Table 7, Berg Balance Scale scores
+    source: 0
+  - field: effect.absolute
+    quote: "Control Group\t34.00 ± 2.58\t38.50 ± 1.13\t41.70 ± 2.23\t45.98 ± 3.12"
+    locator: Table 7, Berg Balance Scale scores
+    source: 0
+  - field: dates.achieved_start
+    quote: 80 patients undergoing ACL reconstruction between June to December 2024 were recruited for this randomised controlled trial
+    locator: Abstract, Methods
+    source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-20
+  model: claude-opus-5-5
+  date: 2026-12-27
   content: 720fa02bb165fd0937da0a7b1e66172114a6703647bc1b90b830d48ce1663a41
 verification:
   drafter:

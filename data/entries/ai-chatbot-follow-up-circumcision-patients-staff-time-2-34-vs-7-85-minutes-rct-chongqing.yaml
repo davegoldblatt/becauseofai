@@ -26,13 +26,13 @@ comparison: "Staff time per patient per session with AI-assisted consulting vers
 effect:
   relative: null
   absolute: "Staff time per patient per session averaged 2.34 (SD 1.95) minutes with AI-assisted consulting versus 7.85 (SD 2.65) minutes with two-way texting (P <.001)"
-reach: "671 eligible participants enrolled at five urology departments in Chongqing, China; 388 completed 30-day follow-up"
+reach: "475 participants randomized (of 671 eligible) at five urology departments in Chongqing, China; 388 completed 30-day follow-up"
 dates:
   achieved_start: 2023-10-10
   achieved_end: 2024-04-29
   published: 2025-11-17
   added: 2026-12-24
-  updated: 2026-12-24
+  updated: 2026-12-27
 sources:
   - title: "Application of Narrative and AI-Assisted Follow-Up After Voluntary Medical Male Circumcision: Multicenter, Double-Blind, Prospective, Randomized Controlled Trial (J Med Internet Res)"
     url: https://doi.org/10.2196/68573
@@ -46,6 +46,8 @@ related: []
 history:
   - date: 2026-12-24
     note: Added by the backfill run.
+  - date: 2026-12-27
+    note: "Corrected reach: 475 were randomized of 671 eligible (196 excluded), per the Results; the abstract says 671 enrolled. New receipts."
 rationale: The same trial staff followed patients up by the AI chatbot and by two-way texting, so the staff-time difference isolates the chatbot, though patients were not randomized to either.
 receipts:
   - field: headline
@@ -61,7 +63,11 @@ receipts:
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: 671 eligible participants were enrolled, with 388 completing the 30-day follow-up
+    quote: a total of 671 participants qualified for inclusion during their first outpatient visit, with 196 excluded for various reasons
+    locator: Results, Participants
+    source: 0
+  - field: reach
+    quote: Of the 475 participants randomly assigned to the SRT and NET groups, 189 and 199 participants completed the 30-day follow-up
     locator: Abstract, Results
     source: 0
   - field: dates.achieved_start

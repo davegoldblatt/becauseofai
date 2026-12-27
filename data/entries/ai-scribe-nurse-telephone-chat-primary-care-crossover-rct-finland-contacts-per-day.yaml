@@ -2,8 +2,8 @@ id: ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-p
 section: because
 rank: 292
 headline: >-
-  Because of AI-assisted documentation, nurses in telephone and chat primary care handled about
-  0.8 more contacts per working day in a randomized crossover study in Finland, with the gain
+  Because of AI-assisted documentation, nurses in telephone and chat primary care handled 0.77
+  more contacts per working day in a randomized crossover study in Finland, with the gain
   confined to telephone consultations.
 impact: "More patient contacts per nurse per day"
 impact_number: "+0.77"
@@ -19,43 +19,59 @@ ai_type: generative
 grades:
   evidence: B
   attribution: isolated
-  window: null
+  window: in
 comparison: "The same nurses during two-week periods of usual documentation, in a randomized crossover order"
 effect:
   relative: null
-  absolute: "AI assignment increased daily contact volume by 0.77 contacts (95% confidence interval [CI] 0.02 to 1.53; p=0.044)"
+  absolute: "0.77 more contacts per nurse per working day (95% CI 0.02 to 1.53); 1.60 more in telephone and −0.45 in chat consultations"
 reach: "29 nurses contributing 806 working days in telephone and chat primary care"
 dates:
   achieved_start: null
   achieved_end: null
   published: 2026-12-18
   added: 2026-12-19
-  updated: 2026-12-19
+  updated: 2026-12-27
 sources:
   - title: "Effect of an AI Scribe on Nursing Productivity in Telephone and Chat-Based Primary Care: A Randomized Crossover Study (medRxiv preprint)"
     url: https://www.medrxiv.org/content/10.64898/2026.12.17.26370621v1
     type: primary
+  - title: "ClinicalTrials.gov NCT07750600 (first submitted 2026-08-02, not yet recruiting, estimated start 2026-09)"
+    url: https://clinicaltrials.gov/study/NCT07750600
+    type: primary
 conflicts: "One author is employed by Tandem Health AB, the scribe's maker, and holds stock options; the trial is open-label. The preprint is not peer reviewed."
 what_would_change: null
 notes: >-
-  verify: only the abstract was available; the source gives no calendar period for the eight weeks, so dates and the window grade are left empty.
+  The preprint page gives no calendar period for the eight weeks, so the dates are left empty. Window in:
+  the registry record was first submitted on 2026-08-02 with the trial not yet recruiting (estimated start
+  2026-09), and the preprint was posted on 2026-12-18, so the eight weeks fall inside the window if the
+  registration was prospective, as the preprint's declaration implies.
   verify: the benefit is nurse productivity, not a patient outcome; the interval is 0.02 to 1.53.
 related: []
 history:
   - date: 2026-12-19
     note: Added by the daily scout.
+  - date: 2026-12-27
+    note: "Corrected: receipts re-quoted from the preprint page the reader returns, effect line reworded to its figures (the 0.77 is unchanged, the telephone and chat split added), registry record added, and window graded in from the registration and posting dates."
 rationale: Randomized crossover periods of AI-assisted documentation versus usual practice in the same nurses isolate the scribe's effect on contacts per day.
 receipts:
+  - field: headline
+    quote: AI scribe access increased daily contacts by 0.77 (95% confidence interval [CI], 0.02 to 1.53; P=0.04).
+    locator: Abstract, Results
+    source: 0
   - field: impact_number
-    quote: AI assignment increased daily contact volume by 0.77 contacts
+    quote: AI scribe access increased daily contacts by 0.77
     locator: Abstract, Results
     source: 0
   - field: effect.absolute
-    quote: AI assignment increased daily contact volume by 0.77 contacts (95% confidence interval [CI] 0.02 to 1.53; p=0.044)
+    quote: AI scribe access increased daily contacts by 0.77 (95% confidence interval [CI], 0.02 to 1.53; P=0.04).
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 1.60 additional contacts (95% CI, 0.61 to 2.59) in telephone and −0.45 (95% CI, −1.63 to 0.73) in chat consultations
     locator: Abstract, Results
     source: 0
   - field: reach
-    quote: The analytical population comprised 29 nurses contributing 806 working days.
+    quote: The analysis included 29 nurses and 806 working days.
     locator: Abstract, Results
     source: 0
 drafted:
