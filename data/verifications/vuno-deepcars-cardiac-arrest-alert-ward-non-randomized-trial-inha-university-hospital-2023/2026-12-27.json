@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023",
+  "date": "2026-12-27",
+  "as_of": "2026-12-27",
+  "entry_sha256": "8fa901c2bb05e6b30f04fd76587beceb0f42d22b9d7a64dfed5e43293ef83930",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-27"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3390/diagnostics16020335",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-27T18:50:07.689Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12839744/fullTextXML",
+      "sha256": "d747709701679874297e5ffeb91e42d4337e55b5d4c7f0c03a8870c5ea67ed29",
+      "chars": 42660,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The incidence of cardiac arrest significantly decreased from 2.07% to 1.06% (adjusted risk ratio (RR), 0.54; 95% confidence interval (CI), 0.20–0.88; p < 0.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "The incidence of cardiac arrest significantly decreased from 2.07% to 1.06% (adjusted risk ratio (RR), 0.54; 95% confidence interval (CI), 0.20–0.88; p < 0.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The incidence of cardiac arrest significantly decreased from 2.07% to 1.06% (adjusted risk ratio (RR), 0.54; 95% confidence interval (CI), 0.20–0.88; p < 0.01)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "In-hospital mortality also significantly declined (adjusted RR, 0.65; 95% CI, 0.32–0.98; p < 0.05)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "All-cause in-hospital mortality was 2.74% in the usual care cohort and 1.70% in the AI-SaMD-guided cohort",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "During the 1-year study period, 36,797 general ward admissions were screened, of which 35,627 were included",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Of 35,627 general ward admissions, 2906 triggered an AI-SaMD alert",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "conducted over 1 year (1 January to 31 December 2023) at Inha University Hospital",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "conducted over 1 year (1 January to 31 December 2023) at Inha University Hospital",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-27",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "ai-vs-ai",
+        "window": "pre"
+      },
+      "attribution_rationale": "Both cohorts received the same AI alerts; the comparison was between patients receiving reassessment or treatment within 24 hours and those receiving no such response.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Methods 2.1 gives 1 January through 31 December 2023."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The entry discloses VUNO funding, manufacturer implementation support, and two authors' VUNO employment."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The source supports the reported rates, adjusted risk ratios, admission counts, and 2023 study dates. It establishes an association with responding to AI alerts, while shared AI exposure and nonrandomized response groups prevent isolation of the AI's causal contribution."
+    },
+    "error": null,
+    "tokens": {
+      "input": 23616,
+      "output": 629,
+      "total": 24245,
+      "cached": 0,
+      "reasoning": 76
+    },
+    "duration_ms": 15372
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The source supports the reported rates, adjusted risk ratios, admission counts, and 2023 study dates. It establishes an association with responding to AI alerts, while shared AI exposure and nonrandomized response groups prevent isolation of the AI's causal contribution.",
+    "confidence": "speculative",
+    "relaxed": [
+      "The two checkers disagreed on attribution: the drafter said isolated and the verifier said ai-vs-ai. The entry shows the drafter's grade, isolated; treat that grade as unsettled."
+    ],
+    "splits": [
+      {
+        "grade": "attribution",
+        "drafter": "isolated",
+        "verifier": "ai-vs-ai"
+      }
+    ]
+  }
+}

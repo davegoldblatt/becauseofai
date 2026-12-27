@@ -945,3 +945,10 @@ Dropped: NEJM AI visual-AI perceptual learning study (already an entry), Science
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (v2, 2026-09-17) of the source; check for changed numbers.
 - Source errors: 134 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+
+## 2026-12-27 (weekly run)
+
+- JAMA, service use after AI-enabled prior authorization in Medicare. [link](https://jamanetwork.com/journals/jama/fullarticle/2855989). Still HTTP 403 to the reader. Missing: readable text (a PMC or Europe PMC copy), comparison, dates. A possible harm or not-because entry.
+- Accelerated cardiac MRI with vendor-agnostic AI, prospective randomized multi-centre study (Radiology: Cardiothoracic Imaging). [PubMed 43210698](https://pubmed.ncbi.nlm.nih.gov/43210698/). Still a 209-character stub. Missing: abstract or full text, scan-time numbers, dates.
+- Bihar flood early-warning evaluation, 30% lower post-flood medical costs where Google forecasts were used (PreventionWeb). [link](https://www.preventionweb.net/quick/96851). Still no primary evaluation found; it would bear on flood-hub-flash-floods `what_would_change`. Missing: the evaluator's report.
+- Fortell intelligibility RCT (IJA, Oct 2026). [DOI](https://doi.org/10.1080/14992027.2026.2741760). Abstract only. Missing: trial dates and the results table, needed to settle fortell-ai-hearing-aids' stale window and its "9.2 vs 3.1 dB" effect line.

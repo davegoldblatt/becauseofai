@@ -32,7 +32,7 @@ dates:
   achieved_end: null
   published: 2026-02-14
   added: 2026-12-18
-  updated: 2026-12-18
+  updated: 2026-12-27
 sources:
   - title: "Journal of Translational Medicine: A fine-tuned large language model chatbot for multi-scenario radiology cancer care: randomized controlled trial on interaction optimization, emotional support, and provider burnout reduction (Liu et al.)"
     url: https://doi.org/10.1186/s12967-026-07738-6
@@ -52,8 +52,14 @@ notes: >-
 history:
   - date: 2026-12-18
     note: "Added by the backfill run."
+  - date: 2026-12-27
+    note: "Corrected: added the missing impact receipt (factuality 4.12 vs 3.39). No value changed."
 rationale: Both arms were radiology providers with the same patients and scenarios, differing in whether the chatbot handled routine communication, so the comparison isolates the chatbot's contribution.
 receipts:
+  - field: impact
+    quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
+    locator: Abstract, Results
+    source: 0
   - field: headline
     quote: "RHP + REC group demonstrated superior dialogue quality in AT (factuality: 4.12 ± 0.86 vs. 3.39 ± 1.21, P  < 0.001)"
     locator: Abstract, Results
@@ -88,11 +94,20 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-18
-  content: 2f2baf5a10870e3350fadf80d5c073ddd672f4a8d4ecc7ce3c093c3d203b9a75
-held:
-  reason: ungrounded
-  since: 2026-12-18
-  detail: No receipt for impact.
-  record: fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-18.json
+  model: claude-opus-5-5
+  date: 2026-12-27
+  content: 94b7b450c8fbda0aca4a92cbc6819c7d14b7fe8d1050f91a1c1fe8f4b0e3f933
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-opus-5-5
+    date: 2026-12-27
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-27
+    verdict: pass
+  record: fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-27.json
+  confidence: speculative
+  relaxed:
+    - Not dated yet (The trial's calendar dates cannot be established from the supplied text; registration and publication dates do not date the measured benefit.).

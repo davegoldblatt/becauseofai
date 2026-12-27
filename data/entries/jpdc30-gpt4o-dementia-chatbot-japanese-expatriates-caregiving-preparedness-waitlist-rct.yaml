@@ -2,9 +2,10 @@ id: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-w
 section: because
 rank: 268
 headline: >-
-  A Japanese-language GPT-4o dementia chatbot raised caregiving preparedness by 0.46 points over a waitlist in a
-  randomized trial of 56 Japanese expatriates in China whose parents have dementia; filial anxiety did not change.
-impact: "More prepared to take on a caregiving role after one month with the chatbot"
+  Because of AI, Japanese expatriates in China whose parents have dementia felt more prepared to take on caregiving:
+  a GPT-4o chatbot raised preparedness by 0.46 points over a waitlist in a randomized trial of 56; filial anxiety did
+  not change.
+impact: "+0.46 points caregiving preparedness"
 impact_number: "+0.46"
 impact_label: "points of caregiving preparedness over waitlist (0–4 scale)"
 summary: >-
@@ -30,7 +31,7 @@ dates:
   achieved_end: null
   published: 2026-12-14
   added: 2026-12-16
-  updated: 2026-12-16
+  updated: 2026-12-27
 sources:
   - title: "Cheng and Du, When Parents Have Dementia and Are Far Away: A Web-Based Chatbot for Overseas Adult Children, Randomized Waitlist-Controlled Trial and Acceptability Study (JMIR Aging, full text via Europe PMC)"
     url: https://doi.org/10.2196/87336
@@ -45,11 +46,17 @@ related: []
 history:
   - date: 2026-12-16
     note: Added by the daily scout.
+  - date: 2026-12-27
+    note: "Corrected the reach receipt, which quoted the 57 recruited rather than the 56 randomized; headline now starts \"Because of AI\" and the impact is shortened to its number. No value changed."
 rationale: Participants were randomized to the chatbot or a waitlist, so the arms differ only by access to the AI chatbot.
 receipts:
   - field: headline
     quote: improving it by 0.46 (95% CI 0.19-0.73) points over the control group
     locator: Results
+    source: 0
+  - field: headline
+    quote: All except 1 provided written informed consent to participate (N=56).
+    locator: Results, Study Flow
     source: 0
   - field: impact_number
     quote: improving it by 0.46 (95% CI 0.19-0.73) points over the control group
@@ -59,9 +66,21 @@ receipts:
     quote: this effect was equivalent to a Cohen d of 0.64
     locator: Results
     source: 0
+  - field: impact
+    quote: improving it by 0.46 (95% CI 0.19-0.73) points over the control group
+    locator: Results, Intervention Effects
+    source: 0
+  - field: effect.absolute
+    quote: improving it by 0.46 (95% CI 0.19-0.73) points over the control group
+    locator: Results, Intervention Effects
+    source: 0
   - field: reach
-    quote: Between March and June 2025, a snowball sample of 57 individuals was recruited through Akira and her network.
-    locator: Results, Participants
+    quote: All except 1 provided written informed consent to participate (N=56).
+    locator: Results, Study Flow
+    source: 0
+  - field: reach
+    quote: randomized into the intervention (n=37) and the waitlist control (n=19) groups
+    locator: Results, Study Flow
     source: 0
   - field: dates.achieved_start
     quote: Between March and June 2025, a snowball sample of 57 individuals was recruited through Akira and her network.
@@ -69,22 +88,22 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-16
-  content: c88b5fd5533bab70600f93de90bf35efda6a843bdb9c898b92236b97a42ff74d
+  model: claude-opus-5-5
+  date: 2026-12-27
+  content: 0f5edc78fef2c4ff3c65031b1e8409b65431673424df3abdbc704a76f68bd342
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-16
+    model: claude-opus-5-5
+    date: 2026-12-27
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-16
+    date: 2026-12-27
     verdict: fail
-  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-27.json
 held:
   reason: ungrounded
   since: 2026-12-16
-  detail: "reach (receipt 4): unsupported, The quote counts 57 recruits, whereas the entry counts 56 randomized participants; the latter and the 37/19 allocation are confirmed in subsequent sentences.."
-  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-16.json
+  detail: "dates.achieved_start (receipt 9): unsupported, March 2025 dates recruitment, while benefits were assessed after one month of chatbot access; the first assessment month is not specified.."
+  record: jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-27.json

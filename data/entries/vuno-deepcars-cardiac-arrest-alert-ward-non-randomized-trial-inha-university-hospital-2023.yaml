@@ -30,13 +30,13 @@ comparison: "Alerted patients reassessed or treated within 24 h (AI-guided cohor
 effect:
   relative: "Adjusted risk ratio 0.54 (95% CI 0.20–0.88) for ward cardiac arrest; adjusted RR 0.65 (95% CI 0.32–0.98) for in-hospital mortality"
   absolute: "Cardiac arrest 2.07% vs 1.06%; in-hospital mortality 2.74% vs 1.70%"
-reach: "35,627 general ward admissions screened by the AI, 2906 of which triggered an alert"
+reach: "36,797 general ward admissions screened by the AI and 35,627 included, 2906 of which triggered an alert"
 dates:
   achieved_start: 2023-01
   achieved_end: 2023-12
   published: 2026-01-20
   added: 2026-12-20
-  updated: 2026-12-20
+  updated: 2026-12-27
 sources:
   - title: "Clinical Effectiveness of an Artificial Intelligence-Based Prediction Model for Cardiac Arrest in General Ward-Admitted Patients: A Non-Randomized Controlled Trial (Diagnostics 2026;16(2):335)"
     url: https://doi.org/10.3390/diagnostics16020335
@@ -56,6 +56,8 @@ related: []
 history:
   - date: 2026-12-20
     note: Added by the backfill run.
+  - date: 2026-12-27
+    note: "Corrected reach: 36,797 admissions were screened and 35,627 included (Results 3.1); the entry had called the 35,627 screened. New receipt."
 rationale: Both cohorts were alerted by the same AI score in the same hospital and year, and differed in whether staff acted on the alert, so the comparison isolates the effect of responding to the AI's alert, though without randomization.
 receipts:
   - field: headline
@@ -79,6 +81,10 @@ receipts:
     locator: Results 3.2.1
     source: 0
   - field: reach
+    quote: During the 1-year study period, 36,797 general ward admissions were screened, of which 35,627 were included
+    locator: Results 3.1
+    source: 0
+  - field: reach
     quote: Of 35,627 general ward admissions, 2906 triggered an AI-SaMD alert
     locator: Abstract, Results
     source: 0
@@ -92,22 +98,20 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-20
-  content: c3dc70027e26674795666e821958218a97ba4236ecffc5dc8c09c549c0fd1f80
+  model: claude-opus-5-5
+  date: 2026-12-27
+  content: 8fa901c2bb05e6b30f04fd76587beceb0f42d22b9d7a64dfed5e43293ef83930
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-20
+    model: claude-opus-5-5
+    date: 2026-12-27
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-20
-    verdict: fail
-  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json
-held:
-  reason: ungrounded
-  since: 2026-12-20
-  detail: "reach (receipt 6): contradicted, Results 3.1 reports 36,797 admissions screened and 35,627 included, contradicting the field's 35,627 screened; 2,906 alerted admissions is supported.."
-  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-20.json
+    date: 2026-12-27
+    verdict: pass
+  record: vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-27.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on attribution: the drafter said isolated and the verifier said ai-vs-ai. The entry shows the drafter's grade, isolated; treat that grade as unsettled."

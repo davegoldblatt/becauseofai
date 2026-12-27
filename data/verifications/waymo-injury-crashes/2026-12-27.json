@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "waymo-injury-crashes",
+  "date": "2026-12-27",
+  "as_of": "2026-12-27",
+  "entry_sha256": "c669d771fd996346accbe1ecab3fde6d7410e7e9c8ddf6887215e6267b78387b",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-27"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://waymo.com/safety/impact/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-27T18:50:26.580Z",
+      "final_url": "https://waymo.com/safety/impact/",
+      "sha256": "638f5e35e70838ea4d9580e5da587576a69ed156605fb0ffb00018054ffe814c",
+      "chars": 98116,
+      "truncated": false
+    },
+    {
+      "index": 1,
+      "url": "https://waymo.com/blog/shorts/safetydata-september26/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-27T18:50:26.680Z",
+      "final_url": "https://waymo.com/blog/shorts/safetydata-september26/",
+      "sha256": "23716ceddeb510447103f01f6c55c4edc6b0e06fc92b7a35343f32dba58eb35e",
+      "chars": 4147,
+      "truncated": false
+    },
+    {
+      "index": 2,
+      "url": "https://waymo.com/blog/shorts/safetydata-june26/",
+      "ok": true,
+      "method": "html",
+      "fetched_at": "2026-12-27T18:50:26.783Z",
+      "final_url": "https://waymo.com/blog/shorts/safetydata-june26/",
+      "sha256": "aeacf27bde03d0246d23d5fb8abe1496620a097fd9592d5ca49a14d8b29bc9ab",
+      "chars": 5560,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "84% Fewer injury-causing crashes (1080 fewer)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Through September 2026, Waymo has driven 339.1M rider-only miles without a human driver",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "84% Fewer injury-causing crashes (1080 fewer)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "84% Fewer injury-causing crashes (1080 fewer)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "84% Fewer injury-causing crashes (1080 fewer)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "95% Fewer serious injury or worse crashes (71 fewer)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "All Locations\t0.63\t4.00",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "84% Fewer injury-causing crashes (1080 fewer)",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Through September 2026, Waymo has driven 339.1M rider-only miles without a human driver",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 2,
+      "quote": "Waymo now drives more than 4 million miles every week.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "Through September 2026, Waymo has driven 339.1M rider-only miles without a human driver",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-27",
+    "output": {
+      "full_text": true,
+      "source_kind": "operational-report",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "operational-report",
+          "full_text": true
+        },
+        {
+          "source": 1,
+          "kind": "press-release",
+          "full_text": true
+        },
+        {
+          "source": 2,
+          "kind": "press-release",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "unsupported",
+          "note": "The source gives September 2026, without establishing September 30 at day precision."
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "bundled",
+        "window": "ongoing"
+      },
+      "attribution_rationale": "The comparison measures the complete Waymo service, including vehicle hardware and remote assistance, against geographically adjusted human driving benchmarks rather than isolating AI alone.",
+      "achieved_dates": {
+        "from": "report-body",
+        "conflicting": false,
+        "note": "The dashboard reports cumulative results through September 2026; earlier updates cover March and June rather than conflicting periods, and no exact end day or operational start date is supplied."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "Waymo produces the dashboard and its benchmark analysis; the entry discloses company ownership of the data and methodology."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The sources support company-reported estimates of 1,080 fewer injury-causing crashes, an 84% reduction, over 339.1 million driverless miles through September 2026 against a documented human benchmark. They do not isolate AI from the complete service, establish an exact September end day, or directly count people whose injuries were prevented."
+    },
+    "error": null,
+    "tokens": {
+      "input": 41125,
+      "output": 739,
+      "total": 41864,
+      "cached": 8576,
+      "reasoning": 113
+    },
+    "duration_ms": 19420
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "dates.achieved_end (receipt 11): unsupported, The source gives September 2026, without establishing September 30 at day precision.."
+  }
+}

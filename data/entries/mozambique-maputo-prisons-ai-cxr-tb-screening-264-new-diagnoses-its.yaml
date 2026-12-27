@@ -32,10 +32,10 @@ effect:
 reach: "7,912 incarcerated people screened in three prisons in Maputo, Mozambique"
 dates:
   achieved_start: 2023-07-11
-  achieved_end: 2024-06
+  achieved_end: 2024
   published: 2026-04-03
   added: 2026-12-13
-  updated: 2026-12-14
+  updated: 2026-12-27
 sources:
   - title: "BMC Global and Public Health: Accelerating tuberculosis diagnosis in Mozambican prisons using digital chest X-rays with computer-aided detection: a longitudinal, comprehensive health intervention (Olotu et al.)"
     url: https://doi.org/10.1186/s44263-026-00256-z
@@ -59,6 +59,8 @@ history:
     note: "Added by the backfill run."
   - date: 2026-12-14
     note: "Verified: added the missing receipt for impact (264 new diagnoses) from the abstract; no value changed."
+  - date: 2026-12-27
+    note: "Corrected achieved end to 2024: the source says only the second quarter of 2024, not a month."
 rationale: The AI chest X-ray screening was delivered together with treatment, preventive therapy and other health assessments and compared with prior periods and control prisons, so the package rather than the AI alone was tested (bundled).
 receipts:
   - field: headline
@@ -104,21 +106,19 @@ receipts:
 drafted:
   vendor: anthropic
   model: claude-opus-5-5
-  date: 2026-12-14
-  content: 1665fa6b6a4db57bf7a23df654153f51ed55aa1af853a6cc53923a10b94eafbf
+  date: 2026-12-27
+  content: ae11b250a21dd25dd81d03b15921e1b19d5b291373400ebe56e46d2ab6dfc959
 verification:
   drafter:
     vendor: anthropic
     model: claude-opus-5-5
-    date: 2026-12-14
+    date: 2026-12-27
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-14
-    verdict: fail
-  record: mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-14.json
-held:
-  reason: ungrounded
-  since: 2026-12-13
-  detail: "dates.achieved_end (receipt 9): unsupported, The source reports the second quarter of 2024, without explicitly specifying an achieved end month.."
-  record: mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-14.json
+    date: 2026-12-27
+    verdict: pass
+  record: mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-27.json
+  confidence: reasonable
+  relaxed:
+    - The achieved dates come from the abstract; the methods were not available.

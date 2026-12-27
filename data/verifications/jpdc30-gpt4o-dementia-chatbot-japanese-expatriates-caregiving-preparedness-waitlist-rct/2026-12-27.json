@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct",
+  "date": "2026-12-27",
+  "as_of": "2026-12-27",
+  "entry_sha256": "0f5edc78fef2c4ff3c65031b1e8409b65431673424df3abdbc704a76f68bd342",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-27"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.2196/87336",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-27T18:48:10.120Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13869190/fullTextXML",
+      "sha256": "325eb49c50ab8ff4bbd9c10b3842b17587c5c7f9887106fc6913eed971fae295",
+      "chars": 48735,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "improving it by 0.46 (95% CI 0.19-0.73) points over the control group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "All except 1 provided written informed consent to participate (N=56).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "improving it by 0.46 (95% CI 0.19-0.73) points over the control group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "this effect was equivalent to a Cohen d of 0.64",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "improving it by 0.46 (95% CI 0.19-0.73) points over the control group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "improving it by 0.46 (95% CI 0.19-0.73) points over the control group",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "All except 1 provided written informed consent to participate (N=56).",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "randomized into the intervention (n=37) and the waitlist control (n=19) groups",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "Between March and June 2025, a snowball sample of 57 individuals was recruited through Akira and her network.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-27",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "unsupported",
+          "note": "March 2025 dates recruitment, while benefits were assessed after one month of chatbot access; the first assessment month is not specified."
+        }
+      ],
+      "grades": {
+        "evidence": "A",
+        "attribution": "isolated",
+        "window": "pre"
+      },
+      "attribution_rationale": "Randomized participants received either the chatbot alone or waitlist control, with no other intervention resources provided.",
+      "achieved_dates": {
+        "from": "results",
+        "conflicting": false,
+        "note": "Results place recruitment in March–June 2025, and methods specify one-month follow-up, establishing pre-window benefits but not the exact achieved start month."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The intervention developer conducted all phases of its evaluation; the entry discloses this despite the paper declaring no conflicts."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The prospectively registered randomized trial supports a 0.46-point improvement in self-reported preparedness among 56 participants, with no significant filial anxiety effects. It establishes benefits in 2025, but not a March benefit onset or subsequent changes in caregiving behavior."
+    },
+    "error": null,
+    "tokens": {
+      "input": 22842,
+      "output": 795,
+      "total": 23637,
+      "cached": 0,
+      "reasoning": 212
+    },
+    "duration_ms": 18605
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "ungrounded",
+    "detail": "dates.achieved_start (receipt 9): unsupported, March 2025 dates recruitment, while benefits were assessed after one month of chatbot access; the first assessment month is not specified.."
+  }
+}

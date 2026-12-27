@@ -27,11 +27,11 @@ effect:
   absolute: "Adenoma detection rate 52.3% with CADe vs 36.1% with conventional colonoscopy"
 reach: "998 patients randomized (497 CADe, 501 conventional) at two tertiary hospitals in Seoul"
 dates:
-  achieved_start: 2023-05-01
-  achieved_end: 2025-04-30
+  achieved_start: 2023-05
+  achieved_end: 2025-04
   published: 2025-11-27
   added: 2026-12-24
-  updated: 2026-12-24
+  updated: 2026-12-27
 sources:
   - title: "Gut and Liver: Clinical Efficacy of Real-Time Artificial Intelligence-Assisted Colonoscopy in Colorectal Polyp Detection: A Prospective Multicenter Randomized Controlled Trial (Jeon et al.)"
     url: https://doi.org/10.5009/gnl250369
@@ -45,6 +45,8 @@ notes: >-
 history:
   - date: 2026-12-24
     note: "Added by the backfill run."
+  - date: 2026-12-27
+    note: "Corrected achieved dates to month precision (May 2023 to April 2025), which is all the source gives."
 rationale: Both arms had the same colonoscopy, endoscopists and randomization, and differed only in whether the CADe overlay was switched on, so the comparison isolates the AI (isolated).
 receipts:
   - field: headline
@@ -81,22 +83,18 @@ receipts:
     source: 0
 drafted:
   vendor: anthropic
-  model: claude-sonnet-5-5
-  date: 2026-12-24
-  content: 9de99739211915a8d17ba9fd25fe93885a0a7133012c5873104ceb8f15f47901
+  model: claude-opus-5-5
+  date: 2026-12-27
+  content: 259ad282ae0160fdb2d2bb3038d8bc6bad43a15abd03b35ee9d4b930298ee497
 verification:
   drafter:
     vendor: anthropic
-    model: claude-sonnet-5-5
-    date: 2026-12-24
+    model: claude-opus-5-5
+    date: 2026-12-27
   verifier:
     vendor: openai
     model: gpt-6.1-sol
-    date: 2026-12-24
-    verdict: fail
-  record: ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-24.json
-held:
-  reason: ungrounded
-  since: 2026-12-24
-  detail: "dates.achieved_start (receipt 7): unsupported, The source establishes May 2023, but not the specific day 2023-05-01.; dates.achieved_end (receipt 8): unsupported, The source establishes April 2025, but not the specific day 2025-04-30.."
-  record: ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-24.json
+    date: 2026-12-27
+    verdict: pass
+  record: ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-27.json
+  confidence: strict
