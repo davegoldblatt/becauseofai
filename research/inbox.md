@@ -930,3 +930,18 @@ Dropped: BMC Medical Ethics student-perception RCT, nurse vignette study, medRxi
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
 - Source errors: 205 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+
+## 2026-12-27
+
+No entries drafted today (39 candidates, 1 flagged randomized).
+
+- Leeds first UK site to pair Lucida Medical's Pi prostate MRI AI with same-day biopsy (Yorkshire Evening Post). [link](https://www.yorkshireeveningpost.co.uk/health/city-first-in-the-uk-to-get-ai-powered-same-day-prostate-cancer-checks-9520576). News rewrite, page returned 403 to the reader; no number. Missing: the trust's own announcement, any result.
+- Deep learning prostate cancer detection on transrectal ultrasound (Eur J Radiol). [link](https://doi.org/10.1016/j.ejrad.2026.113429). Detection model; no abstract seen. Missing: evidence it reached patients or a comparison of outcomes.
+
+Dropped: NEJM AI visual-AI perceptual learning study (already an entry), Science LLM safe-advice abandonment study (model behaviour, no people), face-score ED photo (logged 12-26), Alpha School reporting, medRxiv prediction and benchmark preprints, reviews, editorials, NBER theory papers, PR wire marketing items.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
+- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (v2, 2026-09-17) of the source; check for changed numbers.
+- Source errors: 134 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
