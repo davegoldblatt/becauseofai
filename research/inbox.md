@@ -952,3 +952,16 @@ Dropped: NEJM AI visual-AI perceptual learning study (already an entry), Science
 - Accelerated cardiac MRI with vendor-agnostic AI, prospective randomized multi-centre study (Radiology: Cardiothoracic Imaging). [PubMed 43210698](https://pubmed.ncbi.nlm.nih.gov/43210698/). Still a 209-character stub. Missing: abstract or full text, scan-time numbers, dates.
 - Bihar flood early-warning evaluation, 30% lower post-flood medical costs where Google forecasts were used (PreventionWeb). [link](https://www.preventionweb.net/quick/96851). Still no primary evaluation found; it would bear on flood-hub-flash-floods `what_would_change`. Missing: the evaluator's report.
 - Fortell intelligibility RCT (IJA, Oct 2026). [DOI](https://doi.org/10.1080/14992027.2026.2741760). Abstract only. Missing: trial dates and the results table, needed to settle fortell-ai-hearing-aids' stale window and its "9.2 vs 3.1 dB" effect line.
+
+## 2026-12-28
+
+No entries drafted today (50 candidates, 4 flagged randomized).
+
+- CBT chatbot for burnout and stress in registered nurses and nursing assistants, RCT (J Nurs Manag). [DOI](https://doi.org/10.1155/jonm/9214421). Reader returned HTTP 403 and Europe PMC held no abstract yet. Missing: readable text, trial dates, absolute numbers.
+- AI Information and High School Students' College Major Choices, randomized information experiment, Shaanxi (AEA RCT Registry 18826). [link](https://www.socialscienceregistry.org/trials/18826). Ongoing to 2028-12-31; a protocol to watch, not a lead yet.
+
+Dropped: Rho AI osteoporosis validation (NCT06830005, de-identified retrospective images, no patient reached), medRxiv prediction and benchmark preprints, reviews, editorials, NBER theory papers, GPT-simulated voter experiment, news items with no organisation-reported number (earth.com photo-risk study already logged 12-26).
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- Source errors: 204 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
