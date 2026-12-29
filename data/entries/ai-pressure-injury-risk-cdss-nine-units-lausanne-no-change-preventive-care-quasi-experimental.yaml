@@ -100,3 +100,24 @@ receipts:
     quote: between 1 January and 31 December 2025
     locator: Methods, Data
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-29
+  content: a2112719eeb2a16cc888ac110498191132672823d9ed1b069f3744a4714f2b4f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-29
+    verdict: pass
+  record: ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental/2026-12-29.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C."
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
+    - "The two checkers disagreed on window: the drafter said pre and the verifier said in. The entry shows the more cautious of the two, pre."

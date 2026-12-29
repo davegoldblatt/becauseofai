@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental",
+  "date": "2026-12-29",
+  "as_of": "2026-12-29",
+  "entry_sha256": "a2112719eeb2a16cc888ac110498191132672823d9ed1b069f3744a4714f2b4f",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-29"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.3389/frhs.2026.1880579",
+      "ok": true,
+      "method": "europepmc",
+      "fetched_at": "2026-12-29T19:57:01.467Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13912032/fullTextXML",
+      "sha256": "920c0e59cedae50faa88f0d028fcecbb681312cb0ec58ec37820930f9b011a6d",
+      "chars": 67891,
+      "truncated": false
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Adoption remained low across units despite initial interest, with only one unit achieving routine use.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "The study was conducted in nine acute care units of a Swiss university hospital.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact",
+      "source": 0,
+      "quote": "Adoption remained low across units despite initial interest, with only one unit achieving routine use.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Adoption remained low across units despite initial interest, with only one unit achieving routine use.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "The study was conducted in nine acute care units of a Swiss university hospital.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.relative",
+      "source": 0,
+      "quote": "no significant period-by-arm interaction was observed for either preventive measures or risk assessment outcomes",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "In Arm 1, 82.37% (SD: 13.50) EOC had at least one documented preventive measure",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "The study was conducted in nine acute care units of a Swiss university hospital.",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_start",
+      "source": 0,
+      "quote": "between 1 January and 31 December 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    },
+    {
+      "field": "dates.achieved_end",
+      "source": 0,
+      "quote": "between 1 January and 31 December 2025",
+      "found": true,
+      "exact": false,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-29",
+    "output": {
+      "full_text": true,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": true
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.relative",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_start",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "dates.achieved_end",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": "B",
+        "attribution": "isolated",
+        "window": "in"
+      },
+      "attribution_rationale": "Arm 2 received the CDSS with standard care and no formal implementation strategies, while Arm 3 received standard care alone, providing a nonrandomized comparison isolating CDSS availability.",
+      "achieved_dates": {
+        "from": "methods",
+        "conflicting": false,
+        "note": "Data collection covered 1 January–31 December 2025; the final days overlap the twelve-month window, although almost all observation preceded it."
+      },
+      "conflict": {
+        "in_source": true,
+        "stated_in_entry": true,
+        "note": "The institutional developers participated in evaluating their own system; the entry discloses developer involvement and foundation funding."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": true,
+        "note": ""
+      },
+      "summary": "The controlled observational study supports no detectable deployment-related improvement in documented prevention processes and routine adoption in one unit. Nine units participated, but only six received the CDSS; nonrandom allocation and low uptake limit causal interpretation."
+    },
+    "error": null,
+    "tokens": {
+      "input": 28412,
+      "output": 859,
+      "total": 29271,
+      "cached": 0,
+      "reasoning": 331
+    },
+    "duration_ms": 23499
+  },
+  "adjudication": {
+    "result": "published",
+    "reason": null,
+    "detail": "The controlled observational study supports no detectable deployment-related improvement in documented prevention processes and routine adoption in one unit. Nine units participated, but only six received the CDSS; nonrandom allocation and low uptake limit causal interpretation.",
+    "confidence": "speculative",
+    "relaxed": [
+      "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C.",
+      "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled.",
+      "The two checkers disagreed on window: the drafter said pre and the verifier said in. The entry shows the more cautious of the two, pre."
+    ],
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "C",
+        "verifier": "B"
+      },
+      {
+        "grade": "attribution",
+        "drafter": "bundled",
+        "verifier": "isolated"
+      },
+      {
+        "grade": "window",
+        "drafter": "pre",
+        "verifier": "in"
+      }
+    ]
+  }
+}
