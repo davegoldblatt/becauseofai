@@ -965,3 +965,18 @@ Dropped: Rho AI osteoporosis validation (NCT06830005, de-identified retrospectiv
 ### Alerts
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - Source errors: 204 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+
+## 2026-12-29
+
+One entry drafted (139 candidates, 14 flagged randomized).
+
+- Is AI the new calculator? Gains with the tool and learning without it (arXiv cs.CY). [link](https://arxiv.org/abs/2612.45142). Meta-analysis of 39 studies plus a reanalysis of a field experiment with 839 high school maths students. Missing: a single completed primary experiment with dates; the reanalysis source paper may be the entry.
+- AI-assisted Teach-back training for nursing students, exploratory randomized study (Nurse Educ Today). [DOI](https://doi.org/10.1016/j.nedt.2026.107580). Reader returned an 11-character stub. Missing: readable abstract, numbers, dates.
+- LOCATOR multi-centre RCT of radiotherapy autocontouring (Frontiers in Oncology). [DOI](https://doi.org/10.3389/fonc.2026.2009713). Check whether it is a protocol. Missing: results, dates.
+- NCT05405712, digital peer support for OUD recovery, results posted. [link](https://clinicaltrials.gov/study/NCT05405712). AI role unclear. Missing: what the AI did, outcomes.
+
+Dropped: AEA registrations (protocols or simulated-participant experiments), Rho AI osteoporosis validation (retrospective), medRxiv prediction and benchmark preprints, reviews, protocols, news items with no organisation-reported number.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- Source errors: 202 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.

@@ -1,0 +1,123 @@
+id: ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental
+section: not-because
+rank: 338
+headline: >-
+  An AI pressure-injury risk dashboard in nine Lausanne hospital units did not
+  change risk assessment or preventive care, and only one unit came to use it
+  routinely.
+impact: "No measurable change in preventive care; 1 of 9 units used it routinely"
+impact_number: "1 of 9"
+impact_label: "hospital units adopted the AI pressure-injury risk tool routinely; preventive care did not change"
+summary: >-
+  Lausanne University Hospital put an hourly AI risk score for hospital-acquired
+  pressure injury on ward computers in nine acute care units, with or without a
+  bundle of implementation strategies, against units with standard care. The
+  proportion of care episodes with a documented preventive measure did not
+  change over the year in a way tied to the tool.
+caveat: >-
+  Units were allocated without randomization and the data are monthly
+  unit-level aggregates, so the study cannot rule out small effects; the
+  authors attribute the null mainly to low adoption and workflow fit, not to the
+  model's accuracy.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: pre
+comparison: "Three arms in nine units, not randomized: AI risk dashboard with implementation strategies, dashboard without them, and standard care without the dashboard; pre-post over three four-month periods"
+effect:
+  relative: "No significant period-by-arm interaction for documented preventive measures or risk assessment (adjusted p≥0.05)"
+  absolute: "In the dashboard-plus-strategies arm, 82.37% of episodes of care had at least one documented preventive measure on average, with no significant difference between periods"
+reach: "Nine acute care units (three psychogeriatric, three medical, three surgical) of a Swiss university hospital, all adult patients admitted in 2025"
+dates:
+  achieved_start: 2025-01
+  achieved_end: 2025-12
+  published: 2026-12-11
+  added: 2026-12-29
+  updated: 2026-12-29
+sources:
+  - title: "Frontiers in Health Services: Implementation of an AI based CDSS for detection of risk of HAPI: a quasi-experimental pre-post hybrid type II study (Pouzols et al.)"
+    url: https://doi.org/10.3389/frhs.2026.1880579
+    doi: 10.3389/frhs.2026.1880579
+    type: primary
+conflicts: >-
+  Several authors are from the groups that developed the risk model, and the
+  study was funded by the CHUV Foundation with money from the Alcea Foundation.
+  The authors declare no commercial or financial conflicts.
+what_would_change: "A controlled study in which units use the tool routinely and show lower pressure-injury rates or more preventive care than comparison units."
+notes: >-
+  Filed under not-because: the hospital tested the tool in practice and found no
+  change in the process measures. Pressure-injury rates were recorded but the
+  abstract reports no effect on them.
+  verify: the published date 2026-12-11 is taken from the article header
+  (11 12 2026); the study window is the calendar year 2025 as the methods state.
+  verify: dashboard arms differed from control at baseline (for example 82.37%
+  vs 61.01% of episodes with a preventive measure), so arm averages are not an
+  effect.
+history:
+  - date: 2026-12-29
+    note: "Added by the daily scout."
+rationale: Units were assigned to the dashboard with strategies, the dashboard alone, or standard care without randomization, so the arms differ by more than the AI tool alone and the comparison bundles AI with implementation support.
+receipts:
+  - field: headline
+    quote: Adoption remained low across units despite initial interest, with only one unit achieving routine use.
+    locator: Abstract
+    source: 0
+  - field: headline
+    quote: The study was conducted in nine acute care units of a Swiss university hospital.
+    locator: Methods, Setting and participants
+    source: 0
+  - field: impact
+    quote: Adoption remained low across units despite initial interest, with only one unit achieving routine use.
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: Adoption remained low across units despite initial interest, with only one unit achieving routine use.
+    locator: Abstract
+    source: 0
+  - field: impact_number
+    quote: The study was conducted in nine acute care units of a Swiss university hospital.
+    locator: Methods, Setting and participants
+    source: 0
+  - field: effect.relative
+    quote: no significant period-by-arm interaction was observed for either preventive measures or risk assessment outcomes
+    locator: Abstract
+    source: 0
+  - field: effect.absolute
+    quote: "In Arm 1, 82.37% (SD: 13.50) EOC had at least one documented preventive measure"
+    locator: Results, preventive measures
+    source: 0
+  - field: reach
+    quote: The study was conducted in nine acute care units of a Swiss university hospital.
+    locator: Methods, Setting and participants
+    source: 0
+  - field: dates.achieved_start
+    quote: between 1 January and 31 December 2025
+    locator: Methods, Data
+    source: 0
+  - field: dates.achieved_end
+    quote: between 1 January and 31 December 2025
+    locator: Methods, Data
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-29
+  content: a2112719eeb2a16cc888ac110498191132672823d9ed1b069f3744a4714f2b4f
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-29
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-29
+    verdict: pass
+  record: ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental/2026-12-29.json
+  confidence: speculative
+  relaxed:
+    - "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C."
+    - "The two checkers disagreed on attribution: the drafter said bundled and the verifier said isolated. The entry shows the drafter's grade, bundled; treat that grade as unsettled."
+    - "The two checkers disagreed on window: the drafter said pre and the verifier said in. The entry shows the more cautious of the two, pre."
