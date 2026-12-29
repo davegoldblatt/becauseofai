@@ -1,4 +1,4 @@
-Because of AI, the day in plain words. Facts gathered 2026-12-28 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
+Because of AI, the day in plain words. Facts gathered 2026-12-29 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
 
 WHAT WE POSTED
 - Nothing new was posted to the account.
@@ -10,33 +10,19 @@ PEOPLE WHO REPLIED TO OR MENTIONED THE ACCOUNT (last 7 days, 0 new since yesterd
 - None.
 
 SITE TRAFFIC
-- 2026-12-27: 28 page views, 27 visits.
-  - /: 12
-  - /entry/golden-bridge-ii-stroke: 3
-  - /changelog: 2
+- 2026-12-28: 34 page views, 31 visits.
+  - /: 14
+  - /entry/ambient-scribes-nejm-ai: 3
+  - /entry/waymo-injury-crashes: 2
   - /not-because-of-ai: 1
-  - /entry/kenya-ai-consult-null: 1
-  - /entry/ambient-scribes-nejm-ai: 1
-  - /entry/winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year: 1
-  - /method: 1
+  - /entry/gb-0895-phase-3: 1
+  - /entry/mgb-ucsf-ai-scribes-five-academic-centres-ehr-time-jama: 1
+  - /entry/khanmigo-hamilton-county-remedial-math-rct: 1
+  - /entry/recursion-rec-4881-fap-tupelo-polyp-burden: 1
 
 THE REGISTRY
 - Live on the site, strict: 35 benefits, 15 null results, 5 watchlist items. Less certain, behind the switch: 18 reasonable, 97 speculative. Held off the site: 232.
-- A bulk change touched 12 entries at once (a rebuild of the files, not 12 new entries).
-
-WHAT THE SECOND MODEL DECIDED IN THE LAST DAY
-- "Because of an AI chatbot handling postoperative follow-up, staff in five Chongqing urology departments spent 2.34 minutes per patient session instead of 7.85 minutes on two-way text follow-up after voluntary medical male circumcision.": agreed, so it is live. The paper supports lower measured staff time with AI-assisted follow-up, 2.34 versus 7.85 minutes per patient session, in a nonrandomized comparison within a clinical trial. It does not establish an isolated causal AI effect or a randomized patient benefit from the chatbot.
-- "Because of AI, adults with prediabetes referred to a fully automated AI-led lifestyle programme met a diabetes-risk-reduction benchmark as often as those referred to human coaches: 31.7% (58 of 183) against 31.9% (59 of 185).": agreed, so it is live. The sources support the reported counts, percentages and noninferiority result in 368 randomized adults, with follow-up ending in 2024. They establish effectiveness of the tested AI-containing package relative to human-led referral, without isolating AI's contribution or establishing long-term diabe
-- "Because of an AI motion-capture assessment and correction system, 79 patients recovering from ACL reconstruction had higher knee-function and balance scores than those given conventional rehabilitation in a pilot randomized trial.": held because a number on the entry is not in the source word for word. dates.achieved_start (receipt 11): unsupported, June 2024 dates recruitment and surgery; AI rehabilitation began one month after surgery, with comparative benefits measured subsequently..
-- "Because of AI-assisted documentation, nurses in telephone and chat primary care handled 0.77 more contacts per working day in a randomized crossover study in Finland, with the gain confined to telephone consultations.": held because the two models graded it differently. evidence: drafter B, verifier A; window: drafter in, verifier could not grade.
-- "Real-time AI polyp detection raised the adenoma detection rate from 36.1% to 52.3% in a randomized trial of 998 colonoscopy patients at two Korean hospitals.": agreed, so it is live. The source supports increased adenoma detection in 998 randomized patients, with a preregistered primary endpoint and study dates preceding the window. It does not establish improved cancer incidence or survival.
-- "Because school districts adopted teacher-facing generative AI platforms, student achievement in maths and English rose by 0.066 standard deviations after two years, and by 0.136 in middle schools, in a nationwide difference-in-differences working paper.": agreed, so it is live. The working-paper abstract supports the reported achievement gains from a nationwide observational comparison of district adoption. The supplied landing page lacks full methods and results and does not establish calendar dates for the benefits.
-- "Because of AI, cancer patients rated radiology appointment-triage answers as more factual when a fine-tuned DeepSeek R1 chatbot helped the nurse (4.12 vs 3.39), in a randomized trial at three tertiary hospitals.": agreed, so it is live. The paper reports prospectively registered randomized trials and supports all receipted ratings and participant counts. It does not establish when the benefits occurred, so the dating test fails and the window remains unknown.
-- "Because of AI, Japanese expatriates in China whose parents have dementia felt more prepared to take on caregiving: a GPT-4o chatbot raised preparedness by 0.46 points over a waitlist in a randomized trial of 56; filial anxiety did not change.": held because a number on the entry is not in the source word for word. dates.achieved_start (receipt 9): unsupported, March 2025 dates recruitment, while benefits were assessed after one month of chatbot access; the first assessment month is not specified..
-- "Screening with digital chest X-rays read by AI (Qure.ai) in three Maputo prisons found 264 new TB diagnoses among 7,912 people screened, and TB case notifications rose about 52% in those prisons while falling in two control prisons.": agreed, so it is live. The source supports 264 new TB diagnoses among 7,912 people screened and an approximately 52% increase in notifications during 2023–2024. It evaluates a bundled intervention and does not isolate AI's contribution or establish reductions in mortality.
-- "Because of an AI-assisted telemedicine platform for chronic wounds, patients needed 5.5 clinic visits against 13.2 with conventional care in a randomized trial of 40 patients, with similar healing.": held because the two models graded it differently. evidence: drafter B, verifier could not grade.
-- "Because of an AI cardiac-arrest alert acted on within 24 hours, ward cardiac arrest fell from 2.07% to 1.06% among alerted patients in a one-year non-randomized trial at a Korean hospital.": agreed, so it is live. The source supports the reported rates, adjusted risk ratios, admission counts, and 2023 study dates. It establishes an association with responding to AI alerts, while shared AI exposure and nonrandomized response groups prevent isolation of the AI's causal contribution.
-- "Because of AI, there were an estimated 1,080 fewer injury-causing crashes across 339 million driverless miles.": held because a number on the entry is not in the source word for word. dates.achieved_end (receipt 11): unsupported, The source gives September 2026, without establishing September 30 at day precision..
+- No entry was added or changed.
 
 STILL HELD OFF THE SITE (232)
 - "Because of an autonomous AI eye exam at the point of care, 98% of non-White and 99.5% of White youth with diabetes completed a diabetic retinopathy screen, though before it fewer non-White youth had had a prior exam.": the two models graded it differently (since 2026-11-23). evidence: drafter C, verifier could not grade.
@@ -272,17 +258,11 @@ STILL HELD OFF THE SITE (232)
 - "Because of AI, an ambient scribe and a language model drafted written feedback for first-year Yale medical students that scored a median 3.00 on a 0 to 5 feedback-quality scale, against 2.00 for instructors writing alone.": the two models graded it differently (since 2026-12-01). evidence: drafter B, verifier could not grade.
 - "Because of AI, obstetrics and gynecology residents who trained with an AI virtual-patient platform scored higher on colposcopy case analysis after one month than residents on traditional teaching alone, in a randomized trial of 60 residents at two Chinese teaching hospitals.": the two models graded it differently (since 2026-11-15). evidence: drafter B, verifier could not grade.
 
-LEADS THE MORNING SCAN LOGGED (10)
-- JAMA, service use after AI-enabled prior authorization in Medicare. [link](https://jamanetwork.com/journals/jama/fullarticle/2855989). Still HTTP 403 to the reader. Missing: readable text (a PMC or Europe PMC copy), comparison, dates. A possible harm or not-because entry.
-- Accelerated cardiac MRI with vendor-agnostic AI, prospective randomized multi-centre study (Radiology: Cardiothoracic Imaging). [PubMed 43210698](https://pubmed.ncbi.nlm.nih.gov/43210698/). Still a 209-character stub. Missing: abstract or full text, scan-time numbers, dates.
-- Bihar flood early-warning evaluation, 30% lower post-flood medical costs where Google forecasts were used (PreventionWeb). [link](https://www.preventionweb.net/quick/96851). Still no primary evaluation found; it would bear on flood-hub-flash-floods `what_would_change`. Missing: the evaluator's report.
-- Fortell intelligibility RCT (IJA, Oct 2026). [DOI](https://doi.org/10.1080/14992027.2026.2741760). Abstract only. Missing: trial dates and the results table, needed to settle fortell-ai-hearing-aids' stale window and its "9.2 vs 3.1 dB" effect line.
-- Leeds first UK site to pair Lucida Medical's Pi prostate MRI AI with same-day biopsy (Yorkshire Evening Post). [link](https://www.yorkshireeveningpost.co.uk/health/city-first-in-the-uk-to-get-ai-powered-same-day-prostate-cancer-checks-9520576). News rewrite, page returned 403 to the reader; no number. Missing: the trust's own announcement, any result.
-- Deep learning prostate cancer detection on transrectal ultrasound (Eur J Radiol). [link](https://doi.org/10.1016/j.ejrad.2026.113429). Detection model; no abstract seen. Missing: evidence it reached patients or a comparison of outcomes.
+LEADS THE MORNING SCAN LOGGED (4)
+- CBT chatbot for burnout and stress in registered nurses and nursing assistants, RCT (J Nurs Manag). [DOI](https://doi.org/10.1155/jonm/9214421). Reader returned HTTP 403 and Europe PMC held no abstract yet. Missing: readable text, trial dates, absolute numbers.
+- AI Information and High School Students' College Major Choices, randomized information experiment, Shaanxi (AEA RCT Registry 18826). [link](https://www.socialscienceregistry.org/trials/18826). Ongoing to 2028-12-31; a protocol to watch, not a lead yet.
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
-- waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.
-- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (v2, 2026-09-17) of the source; check for changed numbers.
-- Source errors: 134 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+- Source errors: 204 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
 
 NOTES
 - X: X API 402 on /users/2113445461487144960/tweets: credits depleted

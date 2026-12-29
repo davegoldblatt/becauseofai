@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T14:11:31.099Z",
-  "since": "2026-12-27T14:11:31Z",
+  "generated_at": "2026-12-29T14:11:34.571Z",
+  "since": "2026-12-28T14:11:34Z",
   "site": "https://becauseofai.org",
   "entries": {
     "published": 170,
@@ -14,92 +14,7 @@
       "reasonable": 18,
       "speculative": 97
     },
-    "changed": [
-      {
-        "id": "ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing",
-        "headline": "Because of an AI chatbot handling postoperative follow-up, staff in five Chongqing urology departments spent 2.34 minutes per patient session instead of 7.85 minutes on two-way text follow-up after voluntary medical male circumcision.",
-        "change": "changed",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing"
-      },
-      {
-        "id": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading",
-        "headline": "Because of AI, adults with prediabetes referred to a fully automated AI-led lifestyle programme met a diabetes-risk-reduction benchmark as often as those referred to human coaches: 31.7% (58 of 183) against 31.9% (59 of 185).",
-        "change": "changed",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading"
-      },
-      {
-        "id": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling",
-        "headline": "Because of an AI motion-capture assessment and correction system, 79 patients recovering from ACL reconstruction had higher knee-function and balance scores than those given conventional rehabilitation in a pilot randomized trial.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day",
-        "headline": "Because of AI-assisted documentation, nurses in telephone and chat primary care handled 0.77 more contacts per working day in a randomized crossover study in Finland, with the gain confined to telephone consultations.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent",
-        "headline": "Real-time AI polyp detection raised the adenoma detection rate from 36.1% to 52.3% in a randomized trial of 998 colonoscopy patients at two Korean hospitals.",
-        "change": "changed",
-        "state": "published",
-        "url": "https://becauseofai.org/entry/ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent"
-      },
-      {
-        "id": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12",
-        "headline": "Because school districts adopted teacher-facing generative AI platforms, student achievement in maths and English rose by 0.066 standard deviations after two years, and by 0.136 in middle schools, in a nationwide difference-in-differences working paper.",
-        "change": "changed",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12"
-      },
-      {
-        "id": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
-        "headline": "Because of AI, cancer patients rated radiology appointment-triage answers as more factual when a fine-tuned DeepSeek R1 chatbot helped the nurse (4.12 vs 3.39), in a randomized trial at three tertiary hospitals.",
-        "change": "changed",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing"
-      },
-      {
-        "id": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct",
-        "headline": "Because of AI, Japanese expatriates in China whose parents have dementia felt more prepared to take on caregiving: a GPT-4o chatbot raised preparedness by 0.46 points over a waitlist in a randomized trial of 56; filial anxiety did not change.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      },
-      {
-        "id": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its",
-        "headline": "Screening with digital chest X-rays read by AI (Qure.ai) in three Maputo prisons found 264 new TB diagnoses among 7,912 people screened, and TB case notifications rose about 52% in those prisons while falling in two control prisons.",
-        "change": "changed",
-        "state": "published as reasonable",
-        "url": "https://becauseofai.org/entry/mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its"
-      },
-      {
-        "id": "ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients",
-        "headline": "Because of an AI-assisted telemedicine platform for chronic wounds, patients needed 5.5 clinic visits against 13.2 with conventional care in a randomized trial of 40 patients, with similar healing.",
-        "change": "changed",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023",
-        "headline": "Because of an AI cardiac-arrest alert acted on within 24 hours, ward cardiac arrest fell from 2.07% to 1.06% among alerted patients in a one-year non-randomized trial at a Korean hospital.",
-        "change": "changed",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023"
-      },
-      {
-        "id": "waymo-injury-crashes",
-        "headline": "Because of AI, there were an estimated 1,080 fewer injury-causing crashes across 339 million driverless miles.",
-        "change": "changed",
-        "state": "held (ungrounded)",
-        "url": null
-      }
-    ],
+    "changed": [],
     "held_list": [
       {
         "id": "access2-autonomous-ai-diabetic-eye-exam-youth-screening-completion",
@@ -1727,116 +1642,13 @@
       }
     ]
   },
-  "verifications": [
-    {
-      "id": "ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing",
-      "date": "2026-12-27",
-      "result": "published",
-      "reason": null,
-      "detail": "The paper supports lower measured staff time with AI-assisted follow-up, 2.34 versus 7.85 minutes per patient session, in a nonrandomized comparison within a clinical trial. It does not establish an isolated causal AI effect or a randomized patient benefit from the chatbot.",
-      "record": "ai-chatbot-follow-up-circumcision-patients-staff-time-2-34-vs-7-85-minutes-rct-chongqing/2026-12-27.json"
-    },
-    {
-      "id": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading",
-      "date": "2026-12-27",
-      "result": "published",
-      "reason": null,
-      "detail": "The sources support the reported counts, percentages and noninferiority result in 368 randomized adults, with follow-up ending in 2024. They establish effectiveness of the tested AI-containing package relative to human-led referral, without isolating AI's contribution or establishing long-term diabe",
-      "record": "ai-led-diabetes-prevention-program-noninferior-human-coach-rct-jama-baltimore-reading/2026-12-27.json"
-    },
-    {
-      "id": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling",
-      "date": "2026-12-27",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "dates.achieved_start (receipt 11): unsupported, June 2024 dates recruitment and surgery; AI rehabilitation began one month after surgery, with comparative benefits measured subsequently..",
-      "record": "ai-motion-assessment-correction-acl-reconstruction-rehabilitation-pilot-rct-nanjing-jinling/2026-12-27.json"
-    },
-    {
-      "id": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day",
-      "date": "2026-12-27",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier A; window: drafter in, verifier could not grade.",
-      "record": "ai-scribe-nurse-telephone-chat-primary-care-crossover-rct-finland-contacts-per-day/2026-12-27.json"
-    },
-    {
-      "id": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent",
-      "date": "2026-12-27",
-      "result": "published",
-      "reason": null,
-      "detail": "The source supports increased adenoma detection in 998 randomized patients, with a preregistered primary endpoint and study dates preceding the window. It does not establish improved cancer incidence or survival.",
-      "record": "ainex-enad-det-01-cade-colonoscopy-adr-rct-two-korean-tertiary-centres-52-vs-36-percent/2026-12-27.json"
-    },
-    {
-      "id": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12",
-      "date": "2026-12-27",
-      "result": "published",
-      "reason": null,
-      "detail": "The working-paper abstract supports the reported achievement gains from a nationwide observational comparison of district adoption. The supplied landing page lacks full methods and results and does not establish calendar dates for the benefits.",
-      "record": "campos-chyn-nber-w36146-teacher-facing-generative-ai-district-adoption-achievement-k12/2026-12-27.json"
-    },
-    {
-      "id": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
-      "date": "2026-12-27",
-      "result": "published",
-      "reason": null,
-      "detail": "The paper reports prospectively registered randomized trials and supports all receipted ratings and participant counts. It does not establish when the benefits occurred, so the dating test fails and the window remains unknown.",
-      "record": "fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing/2026-12-27.json"
-    },
-    {
-      "id": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct",
-      "date": "2026-12-27",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "dates.achieved_start (receipt 9): unsupported, March 2025 dates recruitment, while benefits were assessed after one month of chatbot access; the first assessment month is not specified..",
-      "record": "jpdc30-gpt4o-dementia-chatbot-japanese-expatriates-caregiving-preparedness-waitlist-rct/2026-12-27.json"
-    },
-    {
-      "id": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its",
-      "date": "2026-12-27",
-      "result": "published",
-      "reason": null,
-      "detail": "The source supports 264 new TB diagnoses among 7,912 people screened and an approximately 52% increase in notifications during 2023–2024. It evaluates a bundled intervention and does not isolate AI's contribution or establish reductions in mortality.",
-      "record": "mozambique-maputo-prisons-ai-cxr-tb-screening-264-new-diagnoses-its/2026-12-27.json"
-    },
-    {
-      "id": "ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients",
-      "date": "2026-12-27",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter B, verifier could not grade.",
-      "record": "ulcer-care-ai-telemedicine-chronic-wounds-rct-fewer-clinic-visits-40-patients/2026-12-27.json"
-    },
-    {
-      "id": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023",
-      "date": "2026-12-27",
-      "result": "published",
-      "reason": null,
-      "detail": "The source supports the reported rates, adjusted risk ratios, admission counts, and 2023 study dates. It establishes an association with responding to AI alerts, while shared AI exposure and nonrandomized response groups prevent isolation of the AI's causal contribution.",
-      "record": "vuno-deepcars-cardiac-arrest-alert-ward-non-randomized-trial-inha-university-hospital-2023/2026-12-27.json"
-    },
-    {
-      "id": "waymo-injury-crashes",
-      "date": "2026-12-27",
-      "result": "held",
-      "reason": "ungrounded",
-      "detail": "dates.achieved_end (receipt 11): unsupported, The source gives September 2026, without establishing September 30 at day precision..",
-      "record": "waymo-injury-crashes/2026-12-27.json"
-    }
-  ],
+  "verifications": [],
   "announced": [],
   "leads_added": [
-    "JAMA, service use after AI-enabled prior authorization in Medicare. [link](https://jamanetwork.com/journals/jama/fullarticle/2855989). Still HTTP 403 to the reader. Missing: readable text (a PMC or Europe PMC copy), comparison, dates. A possible harm or not-because entry.",
-    "Accelerated cardiac MRI with vendor-agnostic AI, prospective randomized multi-centre study (Radiology: Cardiothoracic Imaging). [PubMed 43210698](https://pubmed.ncbi.nlm.nih.gov/43210698/). Still a 209-character stub. Missing: abstract or full text, scan-time numbers, dates.",
-    "Bihar flood early-warning evaluation, 30% lower post-flood medical costs where Google forecasts were used (PreventionWeb). [link](https://www.preventionweb.net/quick/96851). Still no primary evaluation found; it would bear on flood-hub-flash-floods `what_would_change`. Missing: the evaluator's report.",
-    "Fortell intelligibility RCT (IJA, Oct 2026). [DOI](https://doi.org/10.1080/14992027.2026.2741760). Abstract only. Missing: trial dates and the results table, needed to settle fortell-ai-hearing-aids' stale window and its \"9.2 vs 3.1 dB\" effect line.",
-    "Leeds first UK site to pair Lucida Medical's Pi prostate MRI AI with same-day biopsy (Yorkshire Evening Post). [link](https://www.yorkshireeveningpost.co.uk/health/city-first-in-the-uk-to-get-ai-powered-same-day-prostate-cancer-checks-9520576). News rewrite, page returned 403 to the reader; no number. Missing: the trust's own announcement, any result.",
-    "Deep learning prostate cancer detection on transrectal ultrasound (Eur J Radiol). [link](https://doi.org/10.1016/j.ejrad.2026.113429). Detection model; no abstract seen. Missing: evidence it reached patients or a comparison of outcomes.",
+    "CBT chatbot for burnout and stress in registered nurses and nursing assistants, RCT (J Nurs Manag). [DOI](https://doi.org/10.1155/jonm/9214421). Reader returned HTTP 403 and Europe PMC held no abstract yet. Missing: readable text, trial dates, absolute numbers.",
+    "AI Information and High School Students' College Major Choices, randomized information experiment, Shaanxi (AEA RCT Registry 18826). [link](https://www.socialscienceregistry.org/trials/18826). Ongoing to 2028-12-31; a protocol to watch, not a lead yet.",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
-    "waymo-injury-crashes: waymo.com/safety/impact now reports data through 2026-09; the entry's achieved end is 2026-06.",
-    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref shows a new version (v2, 2026-09-17) of the source; check for changed numbers.",
-    "Source errors: 134 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run."
+    "Source errors: 204 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run."
   ],
   "x": {
     "username": "",
@@ -1846,20 +1658,20 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-27",
-    "pageviews": 28,
-    "visits": 27,
+    "day": "2026-12-28",
+    "pageviews": 34,
+    "visits": 31,
     "top_paths": [
       {
         "path": "/",
-        "views": 12
+        "views": 14
       },
       {
-        "path": "/entry/golden-bridge-ii-stroke",
+        "path": "/entry/ambient-scribes-nejm-ai",
         "views": 3
       },
       {
-        "path": "/changelog",
+        "path": "/entry/waymo-injury-crashes",
         "views": 2
       },
       {
@@ -1867,19 +1679,19 @@
         "views": 1
       },
       {
-        "path": "/entry/kenya-ai-consult-null",
+        "path": "/entry/gb-0895-phase-3",
         "views": 1
       },
       {
-        "path": "/entry/ambient-scribes-nejm-ai",
+        "path": "/entry/mgb-ucsf-ai-scribes-five-academic-centres-ehr-time-jama",
         "views": 1
       },
       {
-        "path": "/entry/winnow-ai-kitchen-food-waste-tracking-hospitality-28000-tonnes-per-year",
+        "path": "/entry/khanmigo-hamilton-county-remedial-math-rct",
         "views": 1
       },
       {
-        "path": "/method",
+        "path": "/entry/recursion-rec-4881-fap-tupelo-polyp-burden",
         "views": 1
       }
     ]
