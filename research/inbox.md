@@ -980,3 +980,16 @@ Dropped: AEA registrations (protocols or simulated-participant experiments), Rho
 ### Alerts
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - Source errors: 202 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+
+## 2026-12-30
+
+No entries drafted today (175 candidates, 16 flagged randomized).
+
+- NCT05570734, Latino diabetes care-coordination trial, results posted (ClinicalTrials.gov). [link](https://clinicaltrials.gov/study/NCT05570734). AI role unclear. Missing: what the AI did, outcomes.
+- Machine learning prediction of acupuncture response in depression (Front Psychiatry). [DOI](https://doi.org/10.3389/fpsyt.2026.1915840). Prediction model inside an RCT; no patient benefit from the AI. Missing: any deployed use.
+
+Dropped: AEA registrations (protocols or simulated-participant experiments), the HAPI CDSS pre-post study (already an entry: ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental), medRxiv prediction and benchmark preprints, reviews, news items (listicle, lawsuit, hospital-photo risk model, commentary), items already logged on 12-28 and 12-29.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- Source errors: 203 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
