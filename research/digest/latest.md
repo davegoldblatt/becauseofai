@@ -1,4 +1,4 @@
-Because of AI, the day in plain words. Facts gathered 2026-12-29 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
+Because of AI, the day in plain words. Facts gathered 2026-12-30 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
 
 WHAT WE POSTED
 - Nothing new was posted to the account.
@@ -10,19 +10,24 @@ PEOPLE WHO REPLIED TO OR MENTIONED THE ACCOUNT (last 7 days, 0 new since yesterd
 - None.
 
 SITE TRAFFIC
-- 2026-12-28: 34 page views, 31 visits.
-  - /: 14
-  - /entry/ambient-scribes-nejm-ai: 3
-  - /entry/waymo-injury-crashes: 2
-  - /not-because-of-ai: 1
-  - /entry/gb-0895-phase-3: 1
-  - /entry/mgb-ucsf-ai-scribes-five-academic-centres-ehr-time-jama: 1
-  - /entry/khanmigo-hamilton-county-remedial-math-rct: 1
-  - /entry/recursion-rec-4881-fap-tupelo-polyp-burden: 1
+- 2026-12-29: 47 page views, 47 visits.
+  - /: 18
+  - /entry/fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing: 2
+  - /entry/ucla-chart-summarizer-rct: 2
+  - /entry/recursion-rec-4881-fap-tupelo-polyp-burden: 2
+  - /entry/fido-northumbrian-leaks: 1
+  - /entry/ai-micro-tese-nonobstructive-azoospermia: 1
+  - /entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower: 1
+  - /entry/waymo-injury-crashes: 1
 
 THE REGISTRY
-- Live on the site, strict: 35 benefits, 15 null results, 5 watchlist items. Less certain, behind the switch: 18 reasonable, 97 speculative. Held off the site: 232.
-- No entry was added or changed.
+- Live on the site, strict: 35 benefits, 15 null results, 5 watchlist items. Less certain, behind the switch: 18 reasonable, 98 speculative. Held off the site: 232.
+
+ENTRIES ADDED OR CHANGED IN THE LAST DAY
+- added: "An AI pressure-injury risk dashboard in nine Lausanne hospital units did not change risk assessment or preventive care, and only one unit came to use it routinely." (live: https://becauseofai.org/entry/ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental)
+
+WHAT THE SECOND MODEL DECIDED IN THE LAST DAY
+- "An AI pressure-injury risk dashboard in nine Lausanne hospital units did not change risk assessment or preventive care, and only one unit came to use it routinely.": agreed, so it is live. The controlled observational study supports no detectable deployment-related improvement in documented prevention processes and routine adoption in one unit. Nine units participated, but only six received the CDSS; nonrandom allocation and low uptake limit causal interpretation.
 
 STILL HELD OFF THE SITE (232)
 - "Because of an autonomous AI eye exam at the point of care, 98% of non-White and 99.5% of White youth with diabetes completed a diabetic retinopathy screen, though before it fewer non-White youth had had a prior exam.": the two models graded it differently (since 2026-11-23). evidence: drafter C, verifier could not grade.
@@ -258,11 +263,13 @@ STILL HELD OFF THE SITE (232)
 - "Because of AI, an ambient scribe and a language model drafted written feedback for first-year Yale medical students that scored a median 3.00 on a 0 to 5 feedback-quality scale, against 2.00 for instructors writing alone.": the two models graded it differently (since 2026-12-01). evidence: drafter B, verifier could not grade.
 - "Because of AI, obstetrics and gynecology residents who trained with an AI virtual-patient platform scored higher on colposcopy case analysis after one month than residents on traditional teaching alone, in a randomized trial of 60 residents at two Chinese teaching hospitals.": the two models graded it differently (since 2026-11-15). evidence: drafter B, verifier could not grade.
 
-LEADS THE MORNING SCAN LOGGED (4)
-- CBT chatbot for burnout and stress in registered nurses and nursing assistants, RCT (J Nurs Manag). [DOI](https://doi.org/10.1155/jonm/9214421). Reader returned HTTP 403 and Europe PMC held no abstract yet. Missing: readable text, trial dates, absolute numbers.
-- AI Information and High School Students' College Major Choices, randomized information experiment, Shaanxi (AEA RCT Registry 18826). [link](https://www.socialscienceregistry.org/trials/18826). Ongoing to 2028-12-31; a protocol to watch, not a lead yet.
+LEADS THE MORNING SCAN LOGGED (6)
+- Is AI the new calculator? Gains with the tool and learning without it (arXiv cs.CY). [link](https://arxiv.org/abs/2612.45142). Meta-analysis of 39 studies plus a reanalysis of a field experiment with 839 high school maths students. Missing: a single completed primary experiment with dates; the reanalysis source paper may be the entry.
+- AI-assisted Teach-back training for nursing students, exploratory randomized study (Nurse Educ Today). [DOI](https://doi.org/10.1016/j.nedt.2026.107580). Reader returned an 11-character stub. Missing: readable abstract, numbers, dates.
+- LOCATOR multi-centre RCT of radiotherapy autocontouring (Frontiers in Oncology). [DOI](https://doi.org/10.3389/fonc.2026.2009713). Check whether it is a protocol. Missing: results, dates.
+- NCT05405712, digital peer support for OUD recovery, results posted. [link](https://clinicaltrials.gov/study/NCT05405712). AI role unclear. Missing: what the AI did, outcomes.
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
-- Source errors: 204 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
+- Source errors: 202 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run.
 
 NOTES
 - X: X API 402 on /users/2113445461487144960/tweets: credits depleted
