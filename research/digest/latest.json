@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T14:11:27.857Z",
-  "since": "2026-12-29T14:11:27Z",
+  "generated_at": "2026-12-31T14:11:22.313Z",
+  "since": "2026-12-30T14:11:22Z",
   "site": "https://becauseofai.org",
   "entries": {
     "published": 171,
@@ -14,15 +14,7 @@
       "reasonable": 18,
       "speculative": 98
     },
-    "changed": [
-      {
-        "id": "ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental",
-        "headline": "An AI pressure-injury risk dashboard in nine Lausanne hospital units did not change risk assessment or preventive care, and only one unit came to use it routinely.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental"
-      }
-    ],
+    "changed": [],
     "held_list": [
       {
         "id": "access2-autonomous-ai-diabetic-eye-exam-youth-screening-completion",
@@ -1650,24 +1642,13 @@
       }
     ]
   },
-  "verifications": [
-    {
-      "id": "ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental",
-      "date": "2026-12-29",
-      "result": "published",
-      "reason": null,
-      "detail": "The controlled observational study supports no detectable deployment-related improvement in documented prevention processes and routine adoption in one unit. Nine units participated, but only six received the CDSS; nonrandom allocation and low uptake limit causal interpretation.",
-      "record": "ai-pressure-injury-risk-cdss-nine-units-lausanne-no-change-preventive-care-quasi-experimental/2026-12-29.json"
-    }
-  ],
+  "verifications": [],
   "announced": [],
   "leads_added": [
-    "Is AI the new calculator? Gains with the tool and learning without it (arXiv cs.CY). [link](https://arxiv.org/abs/2612.45142). Meta-analysis of 39 studies plus a reanalysis of a field experiment with 839 high school maths students. Missing: a single completed primary experiment with dates; the reanalysis source paper may be the entry.",
-    "AI-assisted Teach-back training for nursing students, exploratory randomized study (Nurse Educ Today). [DOI](https://doi.org/10.1016/j.nedt.2026.107580). Reader returned an 11-character stub. Missing: readable abstract, numbers, dates.",
-    "LOCATOR multi-centre RCT of radiotherapy autocontouring (Frontiers in Oncology). [DOI](https://doi.org/10.3389/fonc.2026.2009713). Check whether it is a protocol. Missing: results, dates.",
-    "NCT05405712, digital peer support for OUD recovery, results posted. [link](https://clinicaltrials.gov/study/NCT05405712). AI role unclear. Missing: what the AI did, outcomes.",
+    "NCT05570734, Latino diabetes care-coordination trial, results posted (ClinicalTrials.gov). [link](https://clinicaltrials.gov/study/NCT05570734). AI role unclear. Missing: what the AI did, outcomes.",
+    "Machine learning prediction of acupuncture response in depression (Front Psychiatry). [DOI](https://doi.org/10.3389/fpsyt.2026.1915840). Prediction model inside an RCT; no patient benefit from the AI. Missing: any deployed use.",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
-    "Source errors: 202 source fetches failed today (mostly 503s and Crossref rate limits), so those checks did not run."
+    "Source errors: 203 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run."
   ],
   "x": {
     "username": "",
@@ -1677,32 +1658,20 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-29",
-    "pageviews": 47,
-    "visits": 47,
+    "day": "2026-12-30",
+    "pageviews": 23,
+    "visits": 22,
     "top_paths": [
       {
         "path": "/",
-        "views": 18
+        "views": 9
       },
       {
-        "path": "/entry/fine-tuned-deepseek-r1-radiology-chatbot-cancer-patients-rct-triage-burnout-chongqing",
+        "path": "/entry/tampa-general-palantir-sepsis-deaths-886-lives",
         "views": 2
       },
       {
-        "path": "/entry/ucla-chart-summarizer-rct",
-        "views": 2
-      },
-      {
-        "path": "/entry/recursion-rec-4881-fap-tupelo-polyp-burden",
-        "views": 2
-      },
-      {
-        "path": "/entry/fido-northumbrian-leaks",
-        "views": 1
-      },
-      {
-        "path": "/entry/ai-micro-tese-nonobstructive-azoospermia",
+        "path": "/entry/planai-consultation-response-analysis-five-planning-authorities",
         "views": 1
       },
       {
@@ -1710,7 +1679,19 @@
         "views": 1
       },
       {
-        "path": "/entry/waymo-injury-crashes",
+        "path": "/entry/heidi-ambient-scribe-boston",
+        "views": 1
+      },
+      {
+        "path": "/entry/alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv",
+        "views": 1
+      },
+      {
+        "path": "/entry/masai-ai-mammography",
+        "views": 1
+      },
+      {
+        "path": "/entry/recursion-rec-4881-fap-tupelo-polyp-burden",
         "views": 1
       }
     ]
