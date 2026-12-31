@@ -993,3 +993,18 @@ Dropped: AEA registrations (protocols or simulated-participant experiments), the
 ### Alerts
 - columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
 - Source errors: 203 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
+
+## 2026-12-31
+
+- PRIME CXR AI triage, Singapore polyclinic (JMIR AI). [DOI](https://doi.org/10.2196/106556). Drafted as an entry (abstract only).
+- AI-assisted Teach-back training, nursing students RCT (Nurse Educ Today). [DOI](https://doi.org/10.1016/j.nedt.2026.107580). Drafted as an entry (abstract only).
+- Farmer.Chat generative AI for smallholders in Kenya, AEA RCT 17035. [link](https://www.socialscienceregistry.org/trials/17035). Ongoing registration; missing: results.
+- Talk with Ted AI conversational agent, dementia care communication training RCT (Dementia). [DOI](https://doi.org/10.1177/14713012261519924). Qualitative follow-up only; missing: the trial's primary outcome paper.
+- AI-assisted CGM interpretation learning RCT for residents (Postgrad Med J). [DOI](https://doi.org/10.1093/postmj/qgag172). Publisher blocked the reader; missing: text and numbers.
+- AI teleconsultation scheduling framework, real-world evaluation (Telemed J E Health). [DOI](https://doi.org/10.1177/15305627261519521). Not read; missing: comparison and numbers.
+
+### Alerts
+- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
+- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref reports a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed.
+- Source errors: 113 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
+

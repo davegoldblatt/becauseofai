@@ -1,0 +1,77 @@
+id: prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes
+section: because
+rank: 337
+headline: >-
+  Because of AI chest X-ray triage at a Singapore primary care polyclinic, time to clinical
+  decision fell by 3.86 minutes more than at a control site across 2,989 chest X-rays.
+impact: "Faster clinical decision on chest X-rays in primary care"
+impact_number: "3.86 min"
+impact_label: "shorter time to clinical decision on chest X-rays than the control site"
+summary: >-
+  The PRIME CXR pilot put an AI triage step into routine chest X-ray work at a Singapore public
+  polyclinic. Compared with a control site over the same period, time from image to actionable
+  information fell by an adjusted ratio of 0.78, an absolute 3.86 minutes.
+caveat: >-
+  Read from the abstract only. A quasi-experimental pre-post design with one intervention and one
+  control site, an operational outcome (time), not a patient health outcome, and only 77.5% of
+  eligible X-rays were triaged. The lower bound of the absolute reduction is 0.08 minutes.
+domain: medicine
+ai_type: classic-ml
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "Pre-post change in time to clinical decision at the AI-triage polyclinic against a contemporaneous control polyclinic, adjusted for demographics, classification, day and time"
+effect:
+  relative: "22.4% greater relative reduction in time to clinical decision than the control site (adjusted ratio 0.78, 95% CI 0.68-0.89)"
+  absolute: "Absolute reduction of 3.86 minutes (95% CI 0.08-7.66); 7.25 minutes (95% CI 2.32-12.29) for normal chest X-rays"
+reach: "2,989 chest X-ray examinations analysed across intervention and control sites; 703 of 907 eligible X-rays triaged at the intervention site"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-30
+  added: 2026-12-31
+  updated: 2026-12-31
+sources:
+  - title: "JMIR AI: AI-Assisted Chest X-Ray Triage Workflow in Primary Care: Real-World Pilot Implementation Evaluation (Fong et al.)"
+    url: https://doi.org/10.2196/106556
+    doi: 10.2196/106556
+    type: primary
+conflicts: "Not stated in the abstract; the authors are from the implementing Singapore health system, so the evaluation is not independent of the programme."
+notes: >-
+  verify: only the Europe PMC abstract could be read, so the entry can be at most reasonable.
+  verify: the abstract gives no study period, so achieved dates and the window grade are empty.
+  verify: the outcome is time to clinical decision, not a diagnosis or patient outcome.
+history:
+  - date: 2026-12-31
+    note: "Added by the daily scout."
+rationale: Bundled because the comparison is a pre-post change against a control polyclinic, and the AI triage came with new system filters and manual workflow protocols that cannot be separated from it.
+receipts:
+  - field: headline
+    quote: corresponding to an absolute reduction of 3.86 minutes (95% CI 0.08-7.66)
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: corresponding to an absolute reduction of 3.86 minutes (95% CI 0.08-7.66)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.relative
+    quote: AI-assisted triage was associated with a 22.4% greater relative reduction in TCD compared with the control site (adjusted ratio 0.78, 95% CI 0.68-0.89)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: corresponding to an absolute reduction of 3.86 minutes (95% CI 0.08-7.66)
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: adjusted absolute reduction of 7.25 minutes (95% CI 2.32-12.29)
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: A total of 2989 CXR examinations were analyzed across intervention and control sites.
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 77.5% (703/907) were successfully triaged
+    locator: Abstract, Results
+    source: 0
