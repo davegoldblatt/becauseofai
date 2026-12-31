@@ -75,3 +75,24 @@ receipts:
     quote: 77.5% (703/907) were successfully triaged
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-31
+  content: 1c321c0ecefb867938bd47667e805244a01bf477314c90d7a3a2b99d8d1cca38
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-31
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-31
+    verdict: pass
+  record: prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes/2026-12-31.json
+  confidence: speculative
+  relaxed:
+    - Source 0 could be read only in part (an abstract or a summary), not the full document.
+    - Not dated yet (The dated test fails because the abstract gives no dates for when the measured benefit occurred.).
+    - "The two checkers disagreed on evidence: the drafter said C and the verifier said B. The entry shows the more cautious of the two, C."

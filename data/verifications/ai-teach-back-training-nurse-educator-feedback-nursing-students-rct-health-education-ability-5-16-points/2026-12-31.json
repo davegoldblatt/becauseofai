@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "kind": "verification",
+  "entry": "ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points",
+  "date": "2026-12-31",
+  "as_of": "2026-12-31",
+  "entry_sha256": "7f6bd4d702322608577b6cf13403eafdec13389f81998fd00f7608c223f1865e",
+  "drafter": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-31"
+  },
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doi.org/10.1016/j.nedt.2026.107580",
+      "ok": true,
+      "method": "europepmc-abstract",
+      "fetched_at": "2026-12-31T19:49:28.452Z",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.nedt.2026.107580%22&format=json&resultType=core",
+      "sha256": "eab52208b1673145dd224a4285d6c663253646194ef76fc58faec86746a15b36",
+      "chars": 2276,
+      "truncated": false,
+      "partial": true
+    }
+  ],
+  "quote_checks": [
+    {
+      "field": "headline",
+      "source": 0,
+      "quote": "Intention-to-treat adjusted mean differences were 5.16 points for health-education ability (95% CI 2.96-7.36",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "impact_number",
+      "source": 0,
+      "quote": "Intention-to-treat adjusted mean differences were 5.16 points for health-education ability (95% CI 2.96-7.36",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "Intention-to-treat adjusted mean differences were 5.16 points for health-education ability (95% CI 2.96-7.36",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "3.67 for communication competence (95% CI 2.38-4.96",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "effect.absolute",
+      "source": 0,
+      "quote": "6.48 for self-efficacy (95% CI 3.75-9.21",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "140 nursing students received four weeks of AI-assisted Teach-back training or classroom instruction",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    },
+    {
+      "field": "reach",
+      "source": 0,
+      "quote": "Follow-up data were available for 63 intervention and 66 control students",
+      "found": true,
+      "exact": true,
+      "status": "supported"
+    }
+  ],
+  "verifier": {
+    "vendor": "openai",
+    "model": "gpt-6.1-sol",
+    "via": "codex-login",
+    "date": "2026-12-31",
+    "output": {
+      "full_text": false,
+      "source_kind": "paper",
+      "source_findings": [
+        {
+          "source": 0,
+          "kind": "paper",
+          "full_text": false
+        }
+      ],
+      "receipts": [
+        {
+          "field": "headline",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "impact_number",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "effect.absolute",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        },
+        {
+          "field": "reach",
+          "status": "supported",
+          "note": ""
+        }
+      ],
+      "grades": {
+        "evidence": null,
+        "attribution": "bundled",
+        "window": null
+      },
+      "attribution_rationale": "The randomized comparison tested AI-simulated patients, AI feedback, educator review, script revision, and rehearsal together against conventional training.",
+      "achieved_dates": {
+        "from": "not-applicable",
+        "conflicting": false,
+        "note": "The entry has no achieved dates; the abstract gives training and follow-up durations but no calendar dates."
+      },
+      "conflict": {
+        "in_source": false,
+        "stated_in_entry": false,
+        "note": "The abstract provides no conflict-of-interest information; the entry accurately states that disclosure is unavailable."
+      },
+      "tests": {
+        "reached_people": true,
+        "measured_against": true,
+        "ai_counterfactual": true,
+        "dated": false,
+        "note": "The dated test fails because the abstract does not establish when training or outcomes occurred."
+      },
+      "summary": "The abstract supports the reported participant counts and numerical improvements from a randomized comparison of a bundled training intervention. It does not establish achieved dates or primary-endpoint preregistration, so the window and evidence grades cannot be assigned."
+    },
+    "error": null,
+    "tokens": {
+      "input": 12749,
+      "output": 625,
+      "total": 13374,
+      "cached": 0,
+      "reasoning": 120
+    },
+    "duration_ms": 17151
+  },
+  "adjudication": {
+    "result": "held",
+    "reason": "grade-split",
+    "detail": "evidence: drafter C, verifier could not grade.",
+    "splits": [
+      {
+        "grade": "evidence",
+        "drafter": "C",
+        "verifier": null
+      }
+    ]
+  }
+}

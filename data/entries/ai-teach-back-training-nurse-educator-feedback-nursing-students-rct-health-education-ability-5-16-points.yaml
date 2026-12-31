@@ -76,3 +76,24 @@ receipts:
     quote: Follow-up data were available for 63 intervention and 66 control students
     locator: Abstract, Results
     source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-31
+  content: 7f6bd4d702322608577b6cf13403eafdec13389f81998fd00f7608c223f1865e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-31
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-31
+    verdict: fail
+  record: ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points/2026-12-31.json
+held:
+  reason: grade-split
+  since: 2026-12-31
+  detail: "evidence: drafter C, verifier could not grade."
+  record: ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points/2026-12-31.json
