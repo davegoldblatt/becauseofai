@@ -1,0 +1,99 @@
+id: ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points
+section: because
+rank: 338
+headline: >-
+  Because of AI-assisted Teach-back training with nurse educator review, 140 nursing students
+  scored 5.16 points higher in health-education ability than students taught conventionally.
+impact: "Higher health-education ability in nursing students (exploratory RCT)"
+impact_number: "+5.16 pts"
+impact_label: "health-education ability, AI-assisted Teach-back vs conventional training"
+summary: >-
+  In an exploratory randomized study, 140 nursing students had four weeks of Teach-back training
+  with an AI-simulated patient and educator-reviewed AI feedback, or classroom instruction with
+  peer role-play and educator feedback. The AI group scored higher at two-week follow-up.
+caveat: >-
+  Read from the abstract only. An exploratory study with 129 of 140 followed up (all 140 in the
+  intention-to-treat analysis); the authors say the differences in training structure preclude
+  attributing the result to AI alone, and no long-term or clinical benefit is shown.
+domain: education
+ai_type: generative
+grades:
+  evidence: C
+  attribution: bundled
+  window: null
+comparison: "AI-assisted Teach-back training with nurse educator review vs classroom instruction, case discussions, peer role-play and nurse educator feedback, randomized"
+effect:
+  relative: null
+  absolute: "Intention-to-treat adjusted mean difference of 5.16 points in health-education ability (95% CI 2.96-7.36); 3.67 for communication competence; 6.48 for self-efficacy"
+reach: "140 nursing students randomized; follow-up data for 63 intervention and 66 control students"
+dates:
+  achieved_start: null
+  achieved_end: null
+  published: 2026-12-21
+  added: 2026-12-31
+  updated: 2026-12-31
+sources:
+  - title: "Nurse Education Today: AI-assisted Teach-back training with nurse educator-calibrated feedback for nursing students: An exploratory randomized educational intervention study (Wu et al.)"
+    url: https://doi.org/10.1016/j.nedt.2026.107580
+    doi: 10.1016/j.nedt.2026.107580
+    type: primary
+conflicts: "Not stated in the abstract."
+notes: >-
+  verify: only the Europe PMC abstract could be read, so the entry can be at most reasonable.
+  verify: the abstract gives no study dates, so achieved dates and the window grade are empty.
+  verify: trial registration was not seen, so evidence is graded C.
+  verify: three students reported psychological discomfort.
+history:
+  - date: 2026-12-31
+    note: "Added by the daily scout."
+rationale: Bundled because the comparison arm differed in training structure as well as in the AI, so the gain cannot be attributed to the AI alone, as the authors state.
+receipts:
+  - field: headline
+    quote: Intention-to-treat adjusted mean differences were 5.16 points for health-education ability (95% CI 2.96-7.36
+    locator: Abstract, Results
+    source: 0
+  - field: impact_number
+    quote: Intention-to-treat adjusted mean differences were 5.16 points for health-education ability (95% CI 2.96-7.36
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: Intention-to-treat adjusted mean differences were 5.16 points for health-education ability (95% CI 2.96-7.36
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 3.67 for communication competence (95% CI 2.38-4.96
+    locator: Abstract, Results
+    source: 0
+  - field: effect.absolute
+    quote: 6.48 for self-efficacy (95% CI 3.75-9.21
+    locator: Abstract, Results
+    source: 0
+  - field: reach
+    quote: 140 nursing students received four weeks of AI-assisted Teach-back training or classroom instruction
+    locator: Abstract, Methods
+    source: 0
+  - field: reach
+    quote: Follow-up data were available for 63 intervention and 66 control students
+    locator: Abstract, Results
+    source: 0
+drafted:
+  vendor: anthropic
+  model: claude-sonnet-5-5
+  date: 2026-12-31
+  content: 7f6bd4d702322608577b6cf13403eafdec13389f81998fd00f7608c223f1865e
+verification:
+  drafter:
+    vendor: anthropic
+    model: claude-sonnet-5-5
+    date: 2026-12-31
+  verifier:
+    vendor: openai
+    model: gpt-6.1-sol
+    date: 2026-12-31
+    verdict: fail
+  record: ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points/2026-12-31.json
+held:
+  reason: grade-split
+  since: 2026-12-31
+  detail: "evidence: drafter C, verifier could not grade."
+  record: ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points/2026-12-31.json
