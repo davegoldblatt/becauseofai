@@ -1008,3 +1008,16 @@ Dropped: AEA registrations (protocols or simulated-participant experiments), the
 - jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref reports a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed.
 - Source errors: 113 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
 
+
+## 2027-01-01
+
+No entries drafted today (116 candidates, 16 flagged randomized).
+
+- AI-based Tai Chi tutoring system, university physical education RCT (Education and Information Technologies, via ERIC). [DOI](http://dx.doi.org/10.1007/s10639-026-14132-8). Reader returned a 230-character stub; missing: text, outcomes, dates.
+- Longitudinal AI-ECG monitoring of response to intensive blood pressure control, secondary analysis of two RCTs (medRxiv). [DOI](https://doi.org/10.64898/2026.12.05.26369604). Retrospective model analysis; missing: any deployed use reaching patients.
+
+Dropped: AEA registrations (protocols or in development; Farmer.Chat already logged 12-31), protocols, qualitative follow-ups, machine-learning predictor analyses, reviews, and news items (EY study, AI license waste, agent-privacy explainer, OpenGov customer go-lives).
+
+### Alerts
+- columbia-star-birth, fortell-ai-hearing-aids, maryland-ai-tutor-negative, sierra-leone-gemini-math: window "in" but achieved date falls before the 12-month window ending 2027-01-01; re-grade or re-verify.
+- Source errors: 156 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
