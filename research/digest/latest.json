@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T14:11:22.313Z",
-  "since": "2026-12-30T14:11:22Z",
+  "generated_at": "2027-01-01T14:11:38.371Z",
+  "since": "2026-12-31T14:11:38Z",
   "site": "https://becauseofai.org",
   "entries": {
-    "published": 171,
-    "held": 232,
+    "published": 172,
+    "held": 233,
     "counts": {
       "because": 35,
       "not-because": 15,
@@ -12,9 +12,24 @@
     },
     "lower_levels": {
       "reasonable": 18,
-      "speculative": 98
+      "speculative": 99
     },
-    "changed": [],
+    "changed": [
+      {
+        "id": "ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points",
+        "headline": "Because of AI-assisted Teach-back training with nurse educator review, 140 nursing students scored 5.16 points higher in health-education ability than students taught conventionally.",
+        "change": "added",
+        "state": "held (grade-split)",
+        "url": null
+      },
+      {
+        "id": "prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes",
+        "headline": "Because of AI chest X-ray triage at a Singapore primary care polyclinic, time to clinical decision fell by 3.86 minutes more than at a control site across 2,989 chest X-rays.",
+        "change": "added",
+        "state": "published as speculative",
+        "url": "https://becauseofai.org/entry/prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes"
+      }
+    ],
     "held_list": [
       {
         "id": "access2-autonomous-ai-diabetic-eye-exam-youth-screening-completion",
@@ -218,6 +233,13 @@
         "reason": "grade-split",
         "since": "2026-11-16",
         "detail": "evidence: drafter B, verifier could not grade; attribution: drafter bundled, verifier ai-vs-ai; window: drafter no grade, verifier pre."
+      },
+      {
+        "id": "ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points",
+        "headline": "Because of AI-assisted Teach-back training with nurse educator review, 140 nursing students scored 5.16 points higher in health-education ability than students taught conventionally.",
+        "reason": "grade-split",
+        "since": "2026-12-31",
+        "detail": "evidence: drafter C, verifier could not grade."
       },
       {
         "id": "ai-teleorthodontics-triage-public-clinic-crossover-rct",
@@ -1642,13 +1664,35 @@
       }
     ]
   },
-  "verifications": [],
+  "verifications": [
+    {
+      "id": "ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points",
+      "date": "2026-12-31",
+      "result": "held",
+      "reason": "grade-split",
+      "detail": "evidence: drafter C, verifier could not grade.",
+      "record": "ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points/2026-12-31.json"
+    },
+    {
+      "id": "prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes",
+      "date": "2026-12-31",
+      "result": "published",
+      "reason": null,
+      "detail": "The abstract supports the reported reductions in time to clinical decision and examination counts in a controlled observational evaluation of a bundled AI program. It does not establish achieved dates or a window grade.",
+      "record": "prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes/2026-12-31.json"
+    }
+  ],
   "announced": [],
   "leads_added": [
-    "NCT05570734, Latino diabetes care-coordination trial, results posted (ClinicalTrials.gov). [link](https://clinicaltrials.gov/study/NCT05570734). AI role unclear. Missing: what the AI did, outcomes.",
-    "Machine learning prediction of acupuncture response in depression (Front Psychiatry). [DOI](https://doi.org/10.3389/fpsyt.2026.1915840). Prediction model inside an RCT; no patient benefit from the AI. Missing: any deployed use.",
+    "PRIME CXR AI triage, Singapore polyclinic (JMIR AI). [DOI](https://doi.org/10.2196/106556). Drafted as an entry (abstract only).",
+    "AI-assisted Teach-back training, nursing students RCT (Nurse Educ Today). [DOI](https://doi.org/10.1016/j.nedt.2026.107580). Drafted as an entry (abstract only).",
+    "Farmer.Chat generative AI for smallholders in Kenya, AEA RCT 17035. [link](https://www.socialscienceregistry.org/trials/17035). Ongoing registration; missing: results.",
+    "Talk with Ted AI conversational agent, dementia care communication training RCT (Dementia). [DOI](https://doi.org/10.1177/14713012261519924). Qualitative follow-up only; missing: the trial's primary outcome paper.",
+    "AI-assisted CGM interpretation learning RCT for residents (Postgrad Med J). [DOI](https://doi.org/10.1093/postmj/qgag172). Publisher blocked the reader; missing: text and numbers.",
+    "AI teleconsultation scheduling framework, real-world evaluation (Telemed J E Health). [DOI](https://doi.org/10.1177/15305627261519521). Not read; missing: comparison and numbers.",
     "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
-    "Source errors: 203 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run."
+    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref reports a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed.",
+    "Source errors: 113 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run."
   ],
   "x": {
     "username": "",
@@ -1658,40 +1702,40 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-30",
-    "pageviews": 23,
-    "visits": 22,
+    "day": "2026-12-31",
+    "pageviews": 19,
+    "visits": 19,
     "top_paths": [
       {
         "path": "/",
         "views": 9
       },
       {
-        "path": "/entry/tampa-general-palantir-sepsis-deaths-886-lives",
+        "path": "/changelog",
         "views": 2
       },
       {
-        "path": "/entry/planai-consultation-response-analysis-five-planning-authorities",
+        "path": "/about",
+        "views": 1
+      },
+      {
+        "path": "/entry/tampa-general-palantir-sepsis-deaths-886-lives",
+        "views": 1
+      },
+      {
+        "path": "/entry/mhclg-planassist-householder-planning-tasks",
+        "views": 1
+      },
+      {
+        "path": "/entry/fido-northumbrian-leaks",
+        "views": 1
+      },
+      {
+        "path": "/entry/sierra-leone-gemini-math",
         "views": 1
       },
       {
         "path": "/entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower",
-        "views": 1
-      },
-      {
-        "path": "/entry/heidi-ambient-scribe-boston",
-        "views": 1
-      },
-      {
-        "path": "/entry/alibaba-taobao-agentic-ai-human-in-the-loop-customer-service-rct-chat-duration-ratings-arxiv",
-        "views": 1
-      },
-      {
-        "path": "/entry/masai-ai-mammography",
-        "views": 1
-      },
-      {
-        "path": "/entry/recursion-rec-4881-fap-tupelo-polyp-burden",
         "views": 1
       }
     ]
