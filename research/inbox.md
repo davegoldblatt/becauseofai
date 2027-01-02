@@ -1021,3 +1021,19 @@ Dropped: AEA registrations (protocols or in development; Farmer.Chat already log
 ### Alerts
 - columbia-star-birth, fortell-ai-hearing-aids, maryland-ai-tutor-negative, sierra-leone-gemini-math: window "in" but achieved date falls before the 12-month window ending 2027-01-01; re-grade or re-verify.
 - Source errors: 156 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
+
+
+## 2027-01-02
+
+No entries drafted today (83 candidates, 11 flagged randomized).
+
+- TraCer AI gestational age estimation by transcerebellar diameter, Kenya and The Gambia, 1,337 women (Ultrasound Obstet Gynecol). [DOI](https://doi.org/10.1002/uog.70397). Abstract only; agreement with clinical dating and reclassification of preterm births, no patient outcome benefit; missing: full text, absolute reclassification numbers, whether care changed.
+- Prospective multisite LLM inpatient summary deployment, Mayo Clinic, 14,516 patients (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.31.26371446v1). Reached people but no comparison or benefit measure (LLM-as-judge quality only); missing: clinician time or outcome effect.
+- CARS cart with AI4Glioma virtual H&E (medRxiv). [link](https://www.medrxiv.org/content/10.64898/2026.12.23.26371323v1). Ex vivo tissue validation, no patient benefit; missing: in-surgery use and outcomes.
+- AI-assisted CGM interpretation learning RCT for residents (Postgrad Med J). [DOI](https://doi.org/10.1093/postmj/qgag172). Already logged 12-31; still missing text and numbers.
+
+Dropped: AEA registrations (protocols, in development or ongoing without results), protocols, ML predictor and model-validation papers, reviews, news and opinion items.
+
+### Alerts
+- columbia-star-birth, fortell-ai-hearing-aids, maryland-ai-tutor-negative, sierra-leone-gemini-math: window "in" but achieved date falls before the 12-month window ending 2027-01-02; re-grade or re-verify.
+- Source errors: 161 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
