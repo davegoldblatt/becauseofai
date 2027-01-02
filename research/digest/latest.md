@@ -1,4 +1,4 @@
-Because of AI, the day in plain words. Facts gathered 2027-01-01 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
+Because of AI, the day in plain words. Facts gathered 2027-01-02 14:11 UTC, covering the last 24 hours. The email is written from this file; every number here is measured.
 
 WHAT WE POSTED
 - Nothing new was posted to the account.
@@ -10,26 +10,19 @@ PEOPLE WHO REPLIED TO OR MENTIONED THE ACCOUNT (last 7 days, 0 new since yesterd
 - None.
 
 SITE TRAFFIC
-- 2026-12-31: 19 page views, 19 visits.
-  - /: 9
-  - /changelog: 2
+- 2027-01-01: 29 page views, 28 visits.
+  - /: 16
+  - /entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time: 2
+  - /entry/khanmigo-hamilton-county-remedial-math-rct: 2
   - /about: 1
-  - /entry/tampa-general-palantir-sepsis-deaths-886-lives: 1
-  - /entry/mhclg-planassist-householder-planning-tasks: 1
-  - /entry/fido-northumbrian-leaks: 1
-  - /entry/sierra-leone-gemini-math: 1
-  - /entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower: 1
+  - /entry/nestle-zest-ai-surplus-redistribution-fareshare: 1
+  - /entry/prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes: 1
+  - /entry/unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points: 1
+  - /entry/ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai: 1
 
 THE REGISTRY
 - Live on the site, strict: 35 benefits, 15 null results, 5 watchlist items. Less certain, behind the switch: 18 reasonable, 99 speculative. Held off the site: 233.
-
-ENTRIES ADDED OR CHANGED IN THE LAST DAY
-- added: "Because of AI-assisted Teach-back training with nurse educator review, 140 nursing students scored 5.16 points higher in health-education ability than students taught conventionally." (held because the two models graded it differently)
-- added: "Because of AI chest X-ray triage at a Singapore primary care polyclinic, time to clinical decision fell by 3.86 minutes more than at a control site across 2,989 chest X-rays." (live: https://becauseofai.org/entry/prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes)
-
-WHAT THE SECOND MODEL DECIDED IN THE LAST DAY
-- "Because of AI-assisted Teach-back training with nurse educator review, 140 nursing students scored 5.16 points higher in health-education ability than students taught conventionally.": held because the two models graded it differently. evidence: drafter C, verifier could not grade.
-- "Because of AI chest X-ray triage at a Singapore primary care polyclinic, time to clinical decision fell by 3.86 minutes more than at a control site across 2,989 chest X-rays.": agreed, so it is live. The abstract supports the reported reductions in time to clinical decision and examination counts in a controlled observational evaluation of a bundled AI program. It does not establish achieved dates or a window grade.
+- No entry was added or changed.
 
 STILL HELD OFF THE SITE (233)
 - "Because of an autonomous AI eye exam at the point of care, 98% of non-White and 99.5% of White youth with diabetes completed a diabetic retinopathy screen, though before it fewer non-White youth had had a prior exam.": the two models graded it differently (since 2026-11-23). evidence: drafter C, verifier could not grade.
@@ -266,16 +259,11 @@ STILL HELD OFF THE SITE (233)
 - "Because of AI, an ambient scribe and a language model drafted written feedback for first-year Yale medical students that scored a median 3.00 on a 0 to 5 feedback-quality scale, against 2.00 for instructors writing alone.": the two models graded it differently (since 2026-12-01). evidence: drafter B, verifier could not grade.
 - "Because of AI, obstetrics and gynecology residents who trained with an AI virtual-patient platform scored higher on colposcopy case analysis after one month than residents on traditional teaching alone, in a randomized trial of 60 residents at two Chinese teaching hospitals.": the two models graded it differently (since 2026-11-15). evidence: drafter B, verifier could not grade.
 
-LEADS THE MORNING SCAN LOGGED (9)
-- PRIME CXR AI triage, Singapore polyclinic (JMIR AI). [DOI](https://doi.org/10.2196/106556). Drafted as an entry (abstract only).
-- AI-assisted Teach-back training, nursing students RCT (Nurse Educ Today). [DOI](https://doi.org/10.1016/j.nedt.2026.107580). Drafted as an entry (abstract only).
-- Farmer.Chat generative AI for smallholders in Kenya, AEA RCT 17035. [link](https://www.socialscienceregistry.org/trials/17035). Ongoing registration; missing: results.
-- Talk with Ted AI conversational agent, dementia care communication training RCT (Dementia). [DOI](https://doi.org/10.1177/14713012261519924). Qualitative follow-up only; missing: the trial's primary outcome paper.
-- AI-assisted CGM interpretation learning RCT for residents (Postgrad Med J). [DOI](https://doi.org/10.1093/postmj/qgag172). Publisher blocked the reader; missing: text and numbers.
-- AI teleconsultation scheduling framework, real-world evaluation (Telemed J E Health). [DOI](https://doi.org/10.1177/15305627261519521). Not read; missing: comparison and numbers.
-- columbia-star-birth and fortell-ai-hearing-aids: window "in" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.
-- jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref reports a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed.
-- Source errors: 113 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
+LEADS THE MORNING SCAN LOGGED (4)
+- AI-based Tai Chi tutoring system, university physical education RCT (Education and Information Technologies, via ERIC). [DOI](http://dx.doi.org/10.1007/s10639-026-14132-8). Reader returned a 230-character stub; missing: text, outcomes, dates.
+- Longitudinal AI-ECG monitoring of response to intensive blood pressure control, secondary analysis of two RCTs (medRxiv). [DOI](https://doi.org/10.64898/2026.12.05.26369604). Retrospective model analysis; missing: any deployed use reaching patients.
+- columbia-star-birth, fortell-ai-hearing-aids, maryland-ai-tutor-negative, sierra-leone-gemini-math: window "in" but achieved date falls before the 12-month window ending 2027-01-01; re-grade or re-verify.
+- Source errors: 156 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run.
 
 NOTES
 - X: X API 402 on /users/2113445461487144960/tweets: credits depleted

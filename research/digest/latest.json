@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T14:11:38.371Z",
-  "since": "2026-12-31T14:11:38Z",
+  "generated_at": "2027-01-02T14:11:01.013Z",
+  "since": "2027-01-01T14:11:01Z",
   "site": "https://becauseofai.org",
   "entries": {
     "published": 172,
@@ -14,22 +14,7 @@
       "reasonable": 18,
       "speculative": 99
     },
-    "changed": [
-      {
-        "id": "ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points",
-        "headline": "Because of AI-assisted Teach-back training with nurse educator review, 140 nursing students scored 5.16 points higher in health-education ability than students taught conventionally.",
-        "change": "added",
-        "state": "held (grade-split)",
-        "url": null
-      },
-      {
-        "id": "prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes",
-        "headline": "Because of AI chest X-ray triage at a Singapore primary care polyclinic, time to clinical decision fell by 3.86 minutes more than at a control site across 2,989 chest X-rays.",
-        "change": "added",
-        "state": "published as speculative",
-        "url": "https://becauseofai.org/entry/prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes"
-      }
-    ],
+    "changed": [],
     "held_list": [
       {
         "id": "access2-autonomous-ai-diabetic-eye-exam-youth-screening-completion",
@@ -1664,35 +1649,13 @@
       }
     ]
   },
-  "verifications": [
-    {
-      "id": "ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points",
-      "date": "2026-12-31",
-      "result": "held",
-      "reason": "grade-split",
-      "detail": "evidence: drafter C, verifier could not grade.",
-      "record": "ai-teach-back-training-nurse-educator-feedback-nursing-students-rct-health-education-ability-5-16-points/2026-12-31.json"
-    },
-    {
-      "id": "prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes",
-      "date": "2026-12-31",
-      "result": "published",
-      "reason": null,
-      "detail": "The abstract supports the reported reductions in time to clinical decision and examination counts in a controlled observational evaluation of a bundled AI program. It does not establish achieved dates or a window grade.",
-      "record": "prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes/2026-12-31.json"
-    }
-  ],
+  "verifications": [],
   "announced": [],
   "leads_added": [
-    "PRIME CXR AI triage, Singapore polyclinic (JMIR AI). [DOI](https://doi.org/10.2196/106556). Drafted as an entry (abstract only).",
-    "AI-assisted Teach-back training, nursing students RCT (Nurse Educ Today). [DOI](https://doi.org/10.1016/j.nedt.2026.107580). Drafted as an entry (abstract only).",
-    "Farmer.Chat generative AI for smallholders in Kenya, AEA RCT 17035. [link](https://www.socialscienceregistry.org/trials/17035). Ongoing registration; missing: results.",
-    "Talk with Ted AI conversational agent, dementia care communication training RCT (Dementia). [DOI](https://doi.org/10.1177/14713012261519924). Qualitative follow-up only; missing: the trial's primary outcome paper.",
-    "AI-assisted CGM interpretation learning RCT for residents (Postgrad Med J). [DOI](https://doi.org/10.1093/postmj/qgag172). Publisher blocked the reader; missing: text and numbers.",
-    "AI teleconsultation scheduling framework, real-world evaluation (Telemed J E Health). [DOI](https://doi.org/10.1177/15305627261519521). Not read; missing: comparison and numbers.",
-    "columbia-star-birth and fortell-ai-hearing-aids: window \"in\" but achieved date 2025-11 is before the 12-month window; re-grade or re-verify.",
-    "jordan-nursing-students-ai-chatbot-substance-abuse-prevention-quasi-experiment: Crossref reports a new version (10.12688/f1000research.183558.2, 2026-09-17); check whether numbers changed.",
-    "Source errors: 113 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run."
+    "AI-based Tai Chi tutoring system, university physical education RCT (Education and Information Technologies, via ERIC). [DOI](http://dx.doi.org/10.1007/s10639-026-14132-8). Reader returned a 230-character stub; missing: text, outcomes, dates.",
+    "Longitudinal AI-ECG monitoring of response to intensive blood pressure control, secondary analysis of two RCTs (medRxiv). [DOI](https://doi.org/10.64898/2026.12.05.26369604). Retrospective model analysis; missing: any deployed use reaching patients.",
+    "columbia-star-birth, fortell-ai-hearing-aids, maryland-ai-tutor-negative, sierra-leone-gemini-math: window \"in\" but achieved date falls before the 12-month window ending 2027-01-01; re-grade or re-verify.",
+    "Source errors: 156 source fetches failed today (ISRCTN 404, Crossref rate limits), so those checks did not run."
   ],
   "x": {
     "username": "",
@@ -1702,16 +1665,20 @@
     "note": "X API failed: X API 402 on /users/2113445461487144960/tweets: credits depleted"
   },
   "traffic": {
-    "day": "2026-12-31",
-    "pageviews": 19,
-    "visits": 19,
+    "day": "2027-01-01",
+    "pageviews": 29,
+    "visits": 28,
     "top_paths": [
       {
         "path": "/",
-        "views": 9
+        "views": 16
       },
       {
-        "path": "/changelog",
+        "path": "/entry/bbva-italy-germany-contact-centre-ai-copilots-handling-time",
+        "views": 2
+      },
+      {
+        "path": "/entry/khanmigo-hamilton-county-remedial-math-rct",
         "views": 2
       },
       {
@@ -1719,23 +1686,19 @@
         "views": 1
       },
       {
-        "path": "/entry/tampa-general-palantir-sepsis-deaths-886-lives",
+        "path": "/entry/nestle-zest-ai-surplus-redistribution-fareshare",
         "views": 1
       },
       {
-        "path": "/entry/mhclg-planassist-householder-planning-tasks",
+        "path": "/entry/prime-cxr-ai-triage-primary-care-singapore-polyclinic-time-to-clinical-decision-3-86-minutes",
         "views": 1
       },
       {
-        "path": "/entry/fido-northumbrian-leaks",
+        "path": "/entry/unicef-eduten-ai-maths-pilot-bhutan-grade-5-numeracy-11-2-points",
         "views": 1
       },
       {
-        "path": "/entry/sierra-leone-gemini-math",
-        "views": 1
-      },
-      {
-        "path": "/entry/iihs-waymo-driverless-police-reportable-crash-rate-68-percent-lower",
+        "path": "/entry/ai-guided-perceptual-learning-pathology-residents-histology-quasi-randomized-nejm-ai",
         "views": 1
       }
     ]
